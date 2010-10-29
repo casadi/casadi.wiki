@@ -36,4 +36,16 @@ cmake ..
 make
 ```
 
+*Installation on Windows*
+
+There are two ways to build CasADi on a Windows machine. The first way is to build it inside [Cygwin](http://www.cygwin.com). You will need an installation of Cygwin with the following packages installed:
+
+* gcc
+* cmake
+* subversion
+* ???
+
+After installing Cygwin, you should be able to follow the installation instructions for Linux above.
+
+The second way to install CasADi is to use CMake directly from Windows. CMake is platform independent and should be able to generate project files to build with e.g. Microsoft Visual C++. Please consult the CMake website for this option (and feel free to add installation instructions to this Wiki).
 
