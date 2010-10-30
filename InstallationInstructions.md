@@ -27,13 +27,9 @@ cmake ..
 make
 ```
 
-The Python interface is currently built separately:
+The Python interface is built as a separate target:
 ```
-cd OPTICON-SOFTWARE/swig_interface
-mkdir build
-cd build
-cmake ..
-make
+make python
 ```
 
 *Installation on Windows*
