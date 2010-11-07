@@ -32,6 +32,11 @@ The Python interface is built as a separate target:
 make python
 ```
 
+The html API documentation is built as a separate target:
+```
+make doc
+```
+
 *Installation on Windows*
 
 There are two ways to build CasADi on a Windows machine. The first way is to build it inside [Cygwin](http://www.cygwin.com). You will need an installation of Cygwin with the following packages installed:
