@@ -6,3 +6,5 @@ More information soon.
 
 [[FAQ]]
 
+[Installation instructions](wiki/InstallationInstructions)
+
