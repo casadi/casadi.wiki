@@ -2,7 +2,7 @@
 
 *Prerequisites*
 
-CasADi is written in self-contained C++, thus requiring nothing but a C++-compiler with an implementation of the Standard Template Library, STL. To build the code, we use [CMake](http://www.cmake.org), version 2.6 or later. The Python-interface requires [SWIG](http://swig.org) and the interfaces to Sundials, Ipopt and ACADO Toolkit require the respective programs to be installed, preferably as shared libraries. The interface has been written for Python 2.6, but has also been tested successfully on Python 2.5. 
+CasADi is written in self-contained C++, thus requiring nothing but a C++-compiler with an implementation of the Standard Template Library, STL (meaning any reasonably recent compiler should work). To build the code, we use [CMake](http://www.cmake.org), version 2.6 or later. The Python-interface requires [SWIG](http://swig.org) and the interfaces to Sundials, Ipopt and ACADO Toolkit require the respective programs to be installed, preferably as shared libraries. The interface has been written for Python 2.6, but has also been tested successfully on Python 2.5. 
 
 *Installation on LINUX*
 
