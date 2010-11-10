@@ -31,6 +31,11 @@ The Python interface is built as a separate target:
 make python
 ```
 
+To be able to use the Python interface, make sure that the swig interface is in your Python path, e.g. by inserting the following line into your .bashrc file:
+```
+export PYTHONPATH=:${PYTHONPATH}:path-to-casadi-build/swig_interface:path-to-casadi-build/lib
+```
+
 The html API documentation is built as a separate target:
 ```
 make doc
