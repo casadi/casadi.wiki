@@ -2,7 +2,7 @@
 
 *Prerequisites*
 
-CasADi is written in self-contained C++, thus requiring nothing but a C++-compiler with an implementation of the Standard Template Library, STL (meaning any reasonably recent compiler should work). To build the code, we use [CMake](http://www.cmake.org), version 2.6 or later. The Python-interface requires [SWIG](http://swig.org) and the interfaces to Sundials, Ipopt and ACADO Toolkit require the respective programs to be installed, preferably as shared libraries. The interface has been written for Python 2.6, but has also been tested successfully on Python 2.5. 
+CasADi is written in self-contained C++, thus requiring nothing but a C++-compiler with an implementation of the Standard Template Library, STL (meaning any reasonably recent compiler should work). To build the code, we use [CMake](http://www.cmake.org), version 2.6 or later. The Python-interface requires [SWIG](http://swig.org) and the interfaces to Sundials, Ipopt and ACADO Toolkit require the respective programs to be installed, preferably as shared libraries. The interface has been written for Python 2.6, but has also been tested successfully on Python 2.5. The experimental Octave interface also requires SWIG. 
 
 *Installation on LINUX*
 
@@ -29,6 +29,11 @@ make
 The Python interface is built as a separate target:
 ```
 make python
+```
+
+To generate the experimental Octave interface, type (you will need to manually add the .oct filename extension to the dynamic libraries):
+```
+make octave
 ```
 
 To be able to use the Python interface, make sure that the swig interface is in your Python path, e.g. by inserting the following line into your .bashrc file:
