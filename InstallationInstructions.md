@@ -31,9 +31,13 @@ The Python interface is built as a separate target:
 make python
 ```
 
-To be able to use the Python interface, make sure that the swig interface is in your Python path, e.g. by inserting the following line into your .bashrc file:
+To be able to use the Python interface you can install it using the command (as root or using sudo)
 ```
-export PYTHONPATH=:${PYTHONPATH}:path-to-casadi-build/swig_interface:path-to-casadi-build/lib
+make install_python
+```
+or you need to make sure that the swig interface is in your Python path, e.g. by inserting the following line into your .bashrc file:
+```
+export PYTHONPATH=:${PYTHONPATH}:path-to-casadi-build/swig/python
 ```
 
 To generate the experimental Octave interface, type (you will need to manually add the .oct filename extension to the dynamic libraries):
@@ -59,4 +63,3 @@ After installing Cygwin, you should be able to follow the installation instructi
 
 The second way to install CasADi is to use CMake directly from Windows. CMake is platform independent and should be able to generate project files to build with e.g. Microsoft Visual C++. Please consult the CMake website for this option (and feel free to add installation instructions to this Wiki).
 
- 
