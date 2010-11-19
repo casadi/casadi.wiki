@@ -4,3 +4,5 @@ The tutorials only deal with CasADi's python interface, which closely mimics the
 
 There exists an [overview of tutorials](http://casadi.sourceforge.net/tutorials/overview.html) available in the form of a directed graph. The arrows indicate what tutorials should be read first.
 
+``` Image map inclusion seems to fail.
+[[Image(http://casadi.sourceforge.net/tutorials/overview.png, usemap=http://casadi.sourceforge.net/tutorials/overview.map)]]
