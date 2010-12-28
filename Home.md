@@ -10,3 +10,5 @@ More information soon.
 
 [[tutorials]]
 
+[API docs from doxygen](http://casadi.sourceforge.net/api/html/annotated.html)
+
