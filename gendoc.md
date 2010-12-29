@@ -1,0 +1,39 @@
+# How to generate documentation? 
+
+## Doxygen C++ 
+
+### Write 
+
+Latex formulas: \\f$a+b\\f$
+
+### Make 
+Running make doc in the build directory will create documentation.
+All results will be placed in /doc:
+ * html contains the html output
+ * latex contains helper files to interpret latex formulas 
+ * XML contains the documentation in a parseable format
+
+### Publish 
+Run the /doc/publish.py script to publish to sourceforge.
+
+
+## Sphinx Python 
+
+### Write 
+There are several methods:
+ * docstrings can be read in from Doxygen.
+ * docstrings can be added in the swig files (%feature("docstring")).
+ * Changing the Sphynx index file /doc/sphinx/index.rst
+In any case, change the index file to add new classes/functions.
+
+### Make 
+ * Ensure you have made the Doxygen documentation first.
+ * Generate /doc/doc.i from doxygen XML output with the help of /doc/doc2swig.py.
+make sure you have run make rebuild-cache in the builddir after this.
+ * Do a make python in the builddir.
+ * Do a make html in the /doc/sphinx.
+ * Output is found in /doc/sphinx/_build/html
+
+### Publish 
+Run the /doc/publish.py script to publish to sourceforge.
+
