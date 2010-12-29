@@ -1,3 +1,4 @@
-Instruction manual for project admins
+############Instruction manual for project admins
 
-Howto
+Howto...
+umentation](gendoc)
