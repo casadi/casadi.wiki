@@ -15,3 +15,4 @@ More information soon.
 
 [Publication about CasADi](http://www.ep.liu.se/ecp/047/011/ecp4710011.pdf)
 
+[howto](wiki/admin)
