@@ -4,6 +4,7 @@
 
 ### Write 
 
+Use the standard doxygen features to annotate header files.
 Latex formulas: \\f$a+b\\f$
 
 ### Make 
@@ -28,8 +29,8 @@ In any case, change the index file to add new classes/functions.
 
 ### Make 
  * Ensure you have made the Doxygen documentation first.
- * Generate /doc/doc.i from doxygen XML output with the help of /doc/doc2swig.py.
-make sure you have run make rebuild-cache in the builddir after this.
+ * Generate /doc/doc.i from doxygen XML output with the help of /doc/doc2swig.py
+ * Do a make rebuild-cache in the builddir.
  * Do a make python in the builddir.
  * Do a make html in the /doc/sphinx.
  * Output is found in /doc/sphinx/_build/html
