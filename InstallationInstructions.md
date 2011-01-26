@@ -57,9 +57,17 @@ There are two ways to build CasADi on a Windows machine. The first way is to bui
 * gcc<br>
 * cmake<br>
 * subversion<br>
-* ???<br>
+* (more?)<br>
 
 After installing Cygwin, you should be able to follow the installation instructions for Linux above.
 
-The second way to install CasADi is to use CMake directly from Windows. CMake is platform independent and should be able to generate project files to build with e.g. Microsoft Visual C++. Please consult the CMake website for this option (and feel free to add installation instructions to this Wiki).
+The second way to install CasADi is to use CMake directly from Windows. CMake is platform independent and is be able to generate project files to build with Microsoft Visual C++ (or and in a similar fashion with other compilers) . This is covered in next session.
+
+This is how to compile with Visual C++ in Windows:
+1. Install CMake, Visual C++ and TortoiseSVN<br>
+2. Checkout CasADi from SVN using TortoiseSVN<br>
+3. Start Visual C++, open the command prompt from inside the program<br>
+5. Start the CMake gui from the command prompt by typing "cmake-gui"<br>
+6. Follow the instructions on the screen to generate an "nmake" makefile<br>
+7. Compile the program by typing "nmake" in the build directory from the VC command prompt<br>
 
