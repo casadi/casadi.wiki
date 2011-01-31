@@ -5,6 +5,20 @@
 ### Write 
 
 Use the standard doxygen features to annotate header files.
+Use one of the following paradigms:
+
+```
+/// Brief description.
+void myfun()
+```
+
+```
+/** \brief Brief description.
+*   Detailed description.
+*/
+void myfun()
+```
+
 Latex formulas: \\f$a+b\\f$
 
 ### Make 
