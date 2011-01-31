@@ -2,3 +2,4 @@
 
 Howto...
  * [generate documentation](gendoc)
+ * [typemaps](write)
