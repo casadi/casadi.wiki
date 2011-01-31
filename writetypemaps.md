@@ -1,11 +1,11 @@
 ## Outline 
 A typical input typemap consists of three basic parts:
- typemap(in):
+ `typemap(in)`:
 contains the actual conversion
- typemap(typecheck):
+ `typemap(typecheck)`:
 necessary when you have a method with multiple signatures
- typemap(freearg):
-free memory that was allocated in typemap(in) , if any.
+ `typemap(freearg)`:
+free memory that was allocated in `typemap(in)` , if any.
 
 
 The general pattern is:
@@ -23,7 +23,7 @@ or even more general:
 }
 ```
 
-Defining argumentpattern = singleargumentpattern | (singleargumentpattern+), we have the following typical typemaps:
+Defining `argumentpattern = singleargumentpattern | (singleargumentpattern+)`, we have the following typical typemaps:
 
 ```
 %typemap(typecheck,precedence=...) argumentpattern {
@@ -44,14 +44,14 @@ if ($1)
 ## Details 
 
 ### Passing data between typemaps 
-A typemap(in) can allocate variables that are available for all typemaps with the same argumentpattern.
-Typically, localvariables would contain PyObject *temp and the typemap(freearg) would contain the code delete temp$argnum
+A `typemap(in)` can allocate variables that are available for all typemaps with the same argumentpattern.
+Typically, localvariables would contain `PyObject *temp` and the `typemap(freearg)` would contain the code `delete temp$argnum`
 ### Throwing Exceptions 
-Use the macro SWIG_exception_fail, not SWIG_Error, inside typemaps. Example:
-SWIG_exception_fail(SWIG_TypeError, "Wrong type of argument"); 
+Use the macro `SWIG_exception_fail`, not `SWIG_Error`, inside typemaps. Example:
+`SWIG_exception_fail(SWIG_TypeError, "Wrong type of argument");` 
 
 ### Accessing called objects 
-When writing a typemap for a member function, you can access the object with arg1.
+When writing a typemap for a member function, you can access the object with `arg1`.
 
 
 ## Alternatives 
@@ -65,8 +65,3 @@ import numpy as n
 return n.matrix(self.getArray())
 %}
 };
-```
-
-
-See: [[typemaps_development]] for more in-depth information of how we structure typemaps.
-
