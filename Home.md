@@ -13,5 +13,6 @@ More information soon.
 [API docs](http://casadi.sourceforge.net/api/html/annotated.html)
 [Python API docs](http://casadi.sourceforge.net/api/python/html/index.html)
 
-[[publications]]
+[[Publications]]
 
+[Admin howto](wiki/adminhowto)
