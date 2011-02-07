@@ -17,3 +17,11 @@ f.setOption("verbose",True)
 
 ```py
 f.addMonitor("eval_h")
+```
+
+`addMonitor` works for example on CVodeIntegrator, where you can use any combination of:
+ * eval_f
+ * eval_grad_f
+ * eval_g
+ * eval_jac_g
+ * eval_h
