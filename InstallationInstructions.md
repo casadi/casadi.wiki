@@ -34,6 +34,12 @@ cd build
 Generate a makefile and build
 ```
 cmake ..
+```
+
+Look at the output and make sure that CMake was able to find the software that you wanted to use together with CasADi. If a certain software was not found correctly, edit the CMakeCache.txt file which should have been generated in your build directory. Note that CasADi will only compile interfaces to software it is able to locate.
+
+Now build CasADi from source:
+```
 make
 ```
 
@@ -82,4 +88,3 @@ This is how to compile with Visual C++ in Windows:
 6. Follow the instructions on the screen to generate an "nmake" makefile<br>
 7. Compile the program by typing "nmake" in the build directory from the VC command prompt<br>
 
-ns of the program in question.
