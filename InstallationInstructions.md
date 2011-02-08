@@ -11,11 +11,17 @@ Point environment variables to the installations of external software to be inte
 export ACADO=/usr/local/ACADOToolkit
 export SUNDIALS=/usr/local
 export IPOPT=/usr/local
+export KNITRO=/usr/local
 ```
 
-Check out CasADi from SVN. Create a build directory for an out-of-source build:
+Check out CasADi from SVN. We recommend you to use the trunk version for the latest bug fixes:
 ```
-cd OPTICON-SOFTWARE
+svn co https://casadi.svn.sourceforge.net/svnroot/casadi/trunk
+```
+
+Create a build directory for an out-of-source build:
+```
+cd casadi
 mkdir build
 cd build
 ```
