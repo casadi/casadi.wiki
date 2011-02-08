@@ -16,7 +16,12 @@ export KNITRO=/usr/local
 
 Check out CasADi from SVN. We recommend you to use the trunk version for the latest bug fixes:
 ```
-svn co https://casadi.svn.sourceforge.net/svnroot/casadi/trunk
+svn co https://casadi.svn.sourceforge.net/svnroot/casadi/trunk casadi
+```
+
+Alternatively, you can also check out a release:
+```
+svn co https://casadi.svn.sourceforge.net/svnroot/casadi/tags/v1.1.0beta casadi
 ```
 
 Create a build directory for an out-of-source build:
@@ -67,7 +72,7 @@ There are two ways to build CasADi on a Windows machine. The first way is to bui
 
 After installing Cygwin, you should be able to follow the installation instructions for Linux above.
 
-The second way to install CasADi is to use CMake directly from Windows. CMake is platform independent and is be able to generate project files to build with Microsoft Visual C++ (or and in a similar fashion with other compilers) . This is covered in next session.
+The second way to install CasADi is to use CMake directly from Windows. CMake is platform independent and is be able to generate project files to build with Microsoft Visual C++ (or and in a similar fashion with other compilers).
 
 This is how to compile with Visual C++ in Windows:
 1. Install CMake, Visual C++ and TortoiseSVN<br>
@@ -77,3 +82,4 @@ This is how to compile with Visual C++ in Windows:
 6. Follow the instructions on the screen to generate an "nmake" makefile<br>
 7. Compile the program by typing "nmake" in the build directory from the VC command prompt<br>
 
+ns of the program in question.
