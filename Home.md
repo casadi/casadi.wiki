@@ -27,4 +27,14 @@ C++ code, depending only on the Standard Template Library.
 
 [[Publications]]
 
-min howto](wiki/adminhowto)
+[Admin howto](wiki/adminhowto)
+
+
+
+----
+**NEWS**
+
+*8 Februay 2011:*<br>
+Version 1.1.0beta has now been released, the first completely public release. You will find it in the Sourceforge SVN, where the code is now located. Enjoy!
+
+
