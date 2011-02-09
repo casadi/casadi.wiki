@@ -10,7 +10,7 @@ optimization, using either a collocation approach, or a shooting-based
 approach using embedded ODE/DAE-integrators. In either case, CasADi
 relieves the user from the work of efficiently calculating the
 relevant derivative or ODE/DAE sensitivity information to an arbitrary
-degree, as needed by the NLP solver. This together a full-featured [Python](http://www.python.org/) front end, 
+degree, as needed by the NLP solver. This together with a full-featured [Python](http://www.python.org/) front end, 
 and back ends to state-of-the-art codes such as [Sundials](https://computation.llnl.gov/casc/sundials/main.html), [IPOPT](http://www.coin-or.org/Ipopt/) and [KNITRO](http://www.ziena.com/knitro.html), drastically reduces the effort of implementing the methods compared to a pure C/C++/Fortran approach.
 
 CasADi is an open-source tool, written in self-contained
