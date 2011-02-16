@@ -19,7 +19,7 @@ CasADi is an open-source tool, written in self-contained C++ code, depending onl
 
 [Installation instructions](wiki/InstallationInstructions)
 
-[[tutorials]]
+[Tutorials (by Joris Gillis)](wiki/tutorials)
 
 [API docs](http://casadi.sourceforge.net/api/html/annotated.html)
 [Python API docs](http://casadi.sourceforge.net/api/python/html/index.html)
