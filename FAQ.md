@@ -19,7 +19,7 @@ f.setOption("verbose",True)
 f.addMonitor("eval_h")
 ```
 
-`addMonitor` works for example on CVodeIntegrator, where you can use any combination of:
+In the Ipopt interface, for example, `addMonitor` allows you to monitor:
  * eval_f
  * eval_grad_f
  * eval_g
