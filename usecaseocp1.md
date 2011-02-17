@@ -11,7 +11,7 @@ s.t. [x,y]' = f(t,[x,y],[a,b]) in [0,T]
         -1 <= a    <= 1
 ```
 
-The values of b and x(0) are fixed and known.
+The values of `b` and `x(0)` are fixed and known.
 
 ## A first approach 
 
@@ -53,7 +53,7 @@ qend=integrator([t0,tend,vertcat([x0,y0]),vertcat([a,b]),dq0])
 
 ```
 
-qend is now only depending on the symbolic variables y0 and b. You can safely ignore dq0 here.
+`qend` is now only depending on the symbolic variables `y0` and `b`. You can safely ignore `dq0` here.
 
 A problem arises now. We want to formulate the objective f for IPOPT. IPOPTSolver is expecting an MXFunction who's first and only input is an MX of decision variables.
 
@@ -64,7 +64,6 @@ f = MXFunction([ vertcat([y0,b]) ],[ qend[1] ])
 
 However, this is not allowed. The input must be a truly primitive MX, not a composed one.
 
-## A revised approach 
 The solution is to start from a primitive MX grouping all decision variables:
 
 ```py
@@ -92,8 +91,3 @@ solver.solve()
 print solver.output()
 
 ```
-
-
-## Results 
-
-The code from this example gives a segfault now. Ticketed as #84.
