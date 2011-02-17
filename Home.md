@@ -30,7 +30,7 @@ CasADi is an open-source tool, written in self-contained C++ code, depending onl
 [[Publications]]
 
 [Admin howto](wiki/adminhowto)
-
+[Use cases](wiki/usecases)
 
 
 ----
