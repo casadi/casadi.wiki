@@ -64,6 +64,7 @@ f = MXFunction([ vertcat([y0,b]) ],[ qend[1] ])
 
 However, this is not allowed. The input must be a truly primitive MX, not a composed one.
 
+## A revised approach 
 The solution is to start from a primitive MX grouping all decision variables:
 
 ```py
@@ -91,3 +92,8 @@ solver.solve()
 print solver.output()
 
 ```
+
+
+## Results 
+
+The code from this example gives a segfault now. Ticketed as #84.
