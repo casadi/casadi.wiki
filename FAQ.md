@@ -25,3 +25,20 @@ In the Ipopt interface, for example, addMonitor allows you to monitor:
  * eval_g
  * eval_jac_g
  * eval_h
+
+**Q: Help! I got segmentation fault. What do do?**
+
+A: First find out where the segmentation fault took place, for example using gdb (here it helps if you've built CasADi in debug mode!). gdb works from the command line and you can also use it for python scripts:
+```
+gdb python
+run example_name.py
+bt
+```
+
+If the segmentation fault took place inside CasADi, please notify the developers.
+
+**Q:  My segmentation fault was caused in CVAdataStore... **
+
+A: There appears to be something wrong with the checkpointing, either in CasADi's Sundials interface or (more likely) in Sundials itself. Increasing the number of steps per checkpoint (so that no checkpoints are created at all) is a workaround fix:
+```py
+integrator.setOption("steps_per_checkpoint",1000)
