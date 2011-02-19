@@ -39,6 +39,6 @@ If the segmentation fault took place inside CasADi, please notify the developers
 
 **Q:  My segmentation fault was caused in CVAdataStore... **
 
-A: There appears to be something wrong with the checkpointing, either in CasADi's Sundials interface or (more likely) in Sundials itself. Increasing the number of steps per checkpoint (so that no checkpoints are created at all) is a workaround fix:
+A: There appears to be [something wrong](checkpointingbug) with the checkpointing, either in CasADi's Sundials interface or (more likely) in Sundials itself. Increasing the number of steps per checkpoint (so that no checkpoints are created at all) is a workaround fix:
 ```py
 integrator.setOption("steps_per_checkpoint",1000)
