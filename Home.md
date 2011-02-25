@@ -17,6 +17,7 @@ Every feature of CasADi (with very few exceptions) are available both from C++ a
 
 CasADi is an open-source tool, written in self-contained C++ code, depending only on the Standard Template Library. It is developed by Joel Andersson at the [Optimization in Engineering Center, OPTEC](http://www.kuleuven.be/optec/) of the K.U. Leuven under supervision of [Moritz Diehl](http://homes.esat.kuleuven.be/~mdiehl/).
 
+[List of interfaces](wiki/interfaces)
 
 [[FAQ]]
 
