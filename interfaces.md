@@ -11,8 +11,8 @@
    * [CSparse](http://www.cise.ufl.edu/research/sparse/CSparse/) (sparse direct)
 
  * Integrators
-   * CVodes from the [Sundials suite](https://computation.llnl.gov/casc/sundials/main.html) (sensitivity capable explicit multi-step methods)
-   * IDAS from the [Sundials suite](https://computation.llnl.gov/casc/sundials/main.html) (sensitivity capable  implicit multi-step methods)
+   * CVodes from the [Sundials suite](https://computation.llnl.gov/casc/sundials/main.html) (sensitivity capable multi-step methods for ODE:s)
+   * IDAS from the [Sundials suite](https://computation.llnl.gov/casc/sundials/main.html) (sensitivity capable multi-step methods for DAE:s)
 
  *  Nonlinear algebraic solver
    * KINSOL from the [Sundials suite](https://computation.llnl.gov/casc/sundials/main.html)
