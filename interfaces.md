@@ -15,7 +15,7 @@
    * IDAS from the [Sundials suite](https://computation.llnl.gov/casc/sundials/main.html) (sensitivity capable multi-step methods for DAE:s)
 
  *  Nonlinear algebraic solver
-   * KINSOL from the [Sundials suite](https://computation.llnl.gov/casc/sundials/main.html)
+   * KINSOL from the [Sundials suite](https://computation.llnl.gov/casc/sundials/main.html) (Note: Extended with sensitivity capabilities)
 
  * Optimal control software
    * [ACADO Toolkit](http://www.acadotoolkit.org/)
