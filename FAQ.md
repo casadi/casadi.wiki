@@ -42,3 +42,6 @@ If the segmentation fault took place inside CasADi, please notify the developers
 A: There appears to be [something wrong](checkpointingbug) with the checkpointing, either in CasADi's Sundials interface or (more likely) in Sundials itself. Increasing the number of steps per checkpoint (so that no checkpoints are created at all) is a workaround fix:
 ```py
 integrator.setOption("steps_per_checkpoint",1000)
+```
+
+**Q: My attempts to use KINSol solver always result in 'The linear solver's setup function failed in an unrecoverable manner.' **
