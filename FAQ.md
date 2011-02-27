@@ -44,4 +44,6 @@ A: There appears to be [something wrong](checkpointingbug) with the checkpointin
 integrator.setOption("steps_per_checkpoint",1000)
 ```
 
-**Q: My attempts to use KINSol solver always result in 'The linear solver's setup function failed in an unrecoverable manner.' **
+**Q: My attempts to use KINSol solver always result in "The linear solver's setup function failed in an unrecoverable manner." **
+
+: This could indicate that you should provide (better) initial conditions. Use output(0) to set them.
