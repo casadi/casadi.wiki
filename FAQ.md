@@ -46,4 +46,8 @@ integrator.setOption("steps_per_checkpoint",1000)
 
 **Q: My attempts to use KINSol solver always result in "The linear solver's setup function failed in an unrecoverable manner." **
 
-: This could indicate that you should provide (better) initial conditions. Use `output(0)` to set them.
+A: This could indicate that you should provide (better) initial conditions. Use `output(0)` to set them.
+
+**Q: Using the IPOPT solver on a simple system with an obvious solution, I get reports of "infeasibility" unless I specifify bounds**
+
+A: Beware that the inputs NLP_UBX and NLP_LBX to the ipoptsolver are both identically zero by default, such that the only feasibly point is all-zero. In fact any inputs in Casadi are always default zero. Just pick some reasonable bounds for your problem.
