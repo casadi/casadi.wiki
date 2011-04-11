@@ -19,7 +19,7 @@ void myfun()
 void myfun()
 ```
 
-Latex formulas: `\\f$a+b\\f$`
+Latex formulas: `\\f$a+b\\f$` or `\\f[multiline expression\\f]`
 
 ### Make 
 Running `make doc` in the build directory will create documentation.
