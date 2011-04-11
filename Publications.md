@@ -1,0 +1,1 @@
+ * [Towards a Computer Algebra System with Automatic Differentiation for use with Object-Oriented modelling languages](http://www.ep.liu.se/ecp/047/011/ecp4710011.pdf), Joel Andersson; Boris Houska; Moritz Diehl, 3rd International Workshop on Equation-Based Object-Oriented Modeling Languages and Tools, Oslo, Norway, October 2010
