@@ -100,4 +100,4 @@ Try installing libmumps-seq-4.9.2 .
 To get started quickly, with a maximum of dependencies grabbed from ubuntu repositories, try:
 
 ```
-sudo apt-get install cmake python-dev liblapack-dev coinor-libipopt-dev libsundials-* mpich-bin libblas-dev libmumps-seq-4.9.2
+sudo apt-get install subversion cmake liblapack-dev coinor-libipopt-dev libsundials-* mpich-bin libblas-dev libmumps-seq-4.9.2  gfortran python-dev python-numpy swig1.3
