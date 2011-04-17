@@ -92,10 +92,12 @@ To install external software (Sundials, Ipopt etc.), on your Windows please cons
 
 ## Common problem resolution 
 
+
 ImportError: /usr/lib/libipopt.so.0: undefined symbol: MPI_Init
 
+Try installing libmumps-seq-4.9.2 .
 ## Installing dependencies in Ubuntu 
 To get started quickly, with a maximum of dependencies grabbed from ubuntu repositories, try:
 
 ```
-sudo apt-get install cmake python-dev liblapack-dev coinor-libipopt-dev libsundials-* mpich-bin libblas-dev
+sudo apt-get install cmake python-dev liblapack-dev coinor-libipopt-dev libsundials-* mpich-bin libblas-dev libmumps-seq-4.9.2
