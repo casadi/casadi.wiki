@@ -98,4 +98,4 @@ To install external software (Sundials, Ipopt etc.), on your Windows please cons
 To get started quickly, with a maximum of dependencies grabbed from ubuntu repositories, try:
 
 ```
-sudo apt-get install cmake python-dev liblapack-dev coinor-libipopt-dev libsundials-* mpich-bin
+sudo apt-get install cmake python-dev liblapack-dev coinor-libipopt-dev libsundials-* mpich-bin libblas-dev
