@@ -92,3 +92,10 @@ To install external software (Sundials, Ipopt etc.), on your Windows please cons
 
 ## Common problem resolution 
 
+ImportError: /usr/lib/libipopt.so.0: undefined symbol: MPI_Init
+
+## Installing dependencies in Ubuntu 
+To get started quickly, with a maximum of dependencies grabbed from ubuntu repositories, try:
+
+```
+sudo apt-get install cmake python-dev liblapack-dev coinor-libipopt-dev libsundials-* mpich-bin
