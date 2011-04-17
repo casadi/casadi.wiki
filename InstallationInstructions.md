@@ -88,3 +88,7 @@ This is how to compile with Visual C++ in Windows:
 6. Follow the instructions on the screen to generate an "nmake" makefile<br>
 7. Compile the program by typing "nmake" in the build directory from the VC command prompt<br>
 
+To install external software (Sundials, Ipopt etc.), on your Windows please consult the installation instructions of the program in question.
+
+## Common problem resolution 
+
