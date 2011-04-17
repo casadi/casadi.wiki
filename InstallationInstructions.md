@@ -67,6 +67,12 @@ The html API documentation is built as a separate target:
 make doc
 ```
 
+You may run the unittests to see if the installation was successful:
+```
+cd test/python
+python alltests.py
+```
+
 *Installation on Windows*
 
 There are two ways to build CasADi on a Windows machine. The first way is to build it inside [Cygwin](http://www.cygwin.com). You will need an installation of Cygwin with the following packages installed:
@@ -100,4 +106,4 @@ Try installing libmumps-seq-4.9.2 .
 To get started quickly, with a maximum of dependencies grabbed from ubuntu repositories, try:
 
 ```
-sudo apt-get install subversion cmake liblapack-dev coinor-libipopt-dev libsundials-* mpich-bin libblas-dev libmumps-seq-4.9.2  gfortran python-dev python-numpy swig1.3
+sudo apt-get install subversion cmake liblapack-dev coinor-libipopt-dev libsundials-* mpich-bin libblas-dev libmumps-seq-4.9.2  gfortran python-dev python-numpy swig1.3 python-scipy
