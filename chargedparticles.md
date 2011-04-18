@@ -4,13 +4,10 @@ The complexity of the problem goes as N^2.
 Concentrating only on the CPU time of the most expensive operation, a full jacobian evaluation, I get on a single core
 
 For N=100:
- * SX, symbolic  0.7 sec
- * SX, forward seed, 15 sec
- * MX, forward seed, 16 sec
-(Single core 2.80GHz, Ubuntu through VirtualBox)
+ * SX, symbolic  1.0 sec
+ * SX, forward seed, 26 sec
+ * MX, forward seed, 30 sec
 
- * SX, symbolic 0.016 sec
-(Quad core, Ubuntu native)
 
 SX approach:
 ```py
@@ -317,4 +314,3 @@ plot(f.output(0),f.output(1),'o')
 quiver(f.output(0),f.output(1),f.output(2),f.output(3))
 quiver(f.output(0),f.output(1),f.output(4),f.output(5),color='r')
 show()
-```
