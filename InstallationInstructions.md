@@ -103,7 +103,13 @@ To install external software (Sundials, Ipopt etc.), on your Windows please cons
 
 Try installing libmumps-seq-4.9.2 .
 ## Installing dependencies in Ubuntu 
-To get started quickly, with a maximum of dependencies grabbed from ubuntu repositories, try:
+To get started quickly, with a maximum of dependencies grabbed from Ubuntu repositories, try:
 
 ```
-sudo apt-get install subversion cmake liblapack-dev coinor-libipopt-dev libsundials-* mpich-bin libblas-dev libmumps-seq-4.9.2  gfortran python-dev python-numpy swig1.3 python-scipy
+sudo apt-get install subversion cmake liblapack-dev coinor-libipopt-dev libsundials-* mpich-bin libblas-dev libmumps-seq-4.9.2  gfortran python-dev python-numpy swig1.3 python-scipy --install-recommends
+```
+
+Tested on freshly installed Ubuntus:
+ * Natty (beta2): works fine.
+ * Maverick: coinor-libipopt is (mistakenly?) configured to use ma27 by default. You need to install that manually. Also libsundials-idas is missing. Works fine otherwise.
+ * Lucid: coinor-libipopt is (mistakenly?) configured to use ma27 by default. You need to install that manually.  Also libsundials-idas is missing. Works fine otherwise.
