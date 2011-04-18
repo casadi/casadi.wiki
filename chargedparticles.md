@@ -7,7 +7,10 @@ For N=100:
  * SX, symbolic  1.0 sec
  * SX, forward seed, 26 sec
  * MX, forward seed, 30 sec
+(Single core 2.80GHz, Ubuntu through VirtualBox)
 
+ * SX, symbolic 0.016 sec
+(Quad core, Ubuntu native)
 
 SX approach:
 ```py
