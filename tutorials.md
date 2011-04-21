@@ -12,3 +12,6 @@ There exists an [overview of tutorials](http://casadi.sourceforge.net/tutorials/
 ```comment
 Image map inclusion seems to fail.
 [[Image(http://casadi.sourceforge.net/tutorials/overview.png, usemap=http://casadi.sourceforge.net/tutorials/overview.map)]]
+```
+
+ 
