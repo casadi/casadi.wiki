@@ -32,6 +32,7 @@ These outputs can be included in the API-documentation by issuing:
 
 {{{python fetch_examples_pdf.py }}} in {{{/documentation/api-doc}}}
 
-See [gendoc] for further instructions on compiling documentation.
+See [wiki:gendoc] for further instructions on compiling documentation.
 
 
+cumentation-examples can be run in the unittest suite.
