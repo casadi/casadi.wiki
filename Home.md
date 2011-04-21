@@ -17,22 +17,28 @@ Every feature of CasADi (with very few exceptions) are available both from C++ a
 
 CasADi is an open-source tool, written in self-contained C++ code, depending only on the Standard Template Library. It is developed by Joel Andersson at the [Optimization in Engineering Center, OPTEC](http://www.kuleuven.be/optec/) of the K.U. Leuven under supervision of [Moritz Diehl](http://homes.esat.kuleuven.be/~mdiehl/).
 
-[List of interfaces](wiki/interfaces)
 
-[[FAQ]]
 
-[Installation instructions](wiki/InstallationInstructions)
+Help:
+ * [Installation instructions](wiki/InstallationInstructions)
+ * [[FAQ]]
+ * [Forum](http://sourceforge.net/projects/casadi/forums/forum/1271244)
 
-[Tutorials](wiki/tutorials)
+API:
+ * [C++ API docs](http://casadi.sourceforge.net/api/html/annotated.html)
+ * [Python API docs](http://casadi.sourceforge.net/api/html/annotated.html). We recommend using the C++ API docs, even for python.
 
-[API docs](http://casadi.sourceforge.net/api/html/annotated.html)
-[Python API docs](http://casadi.sourceforge.net/api/python/html/index.html)
+Hands-on:
+ * [Tutorials](wiki/tutorials)
+ * [Examples](wiki/tutorials)
 
-[[Publications]]
+
+Manual:
+ * [List of interfaces](wiki/interfaces)
+ * [[Publications]]
+ **(no user guide yet)*
 
 [Admin howto](wiki/adminhowto)
-
-[Examples](wiki/examples)
 
 ----
 **NEWS**
