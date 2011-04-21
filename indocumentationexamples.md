@@ -32,8 +32,8 @@ These outputs can be included in the API-documentation by issuing:
 
 {{{python fetch_examples_pdf.py }}} in {{{/documentation/api-doc}}}
 
+See [wiki:indocumentationexamplessetup] for further instructions on compiling these examples.
 See [wiki:gendoc] for further instructions on compiling documentation.
-
 
 in-documentation-examples can be run in the [wiki:unittests] suite.
 
