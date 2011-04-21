@@ -8,3 +8,5 @@ Code snippets:
 Small projects:
 
  * [ocp1](usecaseocp1)
+ * [[chargedparticles]]
+
