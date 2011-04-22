@@ -29,11 +29,11 @@ All results will be placed in /doc:
  * XML contains the documentation in a parseable format
 
 (Optional) You can generate the header information for options (see #108) by issuing:
-python generate_options_doc.py inside /documentation/api-doc. This will only run after Doxygen has already made a first pass. After this, Doxygen will need another pass.
+python extra/generate_options_doc.py inside /documentation/api-doc. This will only run after Doxygen has already made a first pass. After this, Doxygen will need another pass.
 
 (Optional) You can generate the [in-documentation-examples](indocumentationexamples) after [setup](indocumentationexamplessetup) by issuing:
 make inside /documentation/examples and
-python fetch_examples_pdf.py inside /documentation/api-doc to put the example pdfs inside the documentation directories. This does not require Doxygen to already have made a first pass. After this, Doxygen will need another pass.
+python extra/fetch_examples_pdf.py inside /documentation/api-doc to put the example pdfs inside the documentation directories. This does not require Doxygen to already have made a first pass. After this, Doxygen will need another pass.
 ### Publish 
 Run the /documentation/api-doc/publish.py script to publish to sourceforge.
 
@@ -58,3 +58,4 @@ In any case, change the index file to add new classes/functions.
 ### Publish 
 Run the /doc/publish.py script to publish to sourceforge.
 
+howto]]
