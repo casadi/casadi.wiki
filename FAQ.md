@@ -51,3 +51,8 @@ A: This could indicate that you should provide (better) initial conditions. Use 
 **Q: Using the IPOPT solver on a simple system with an obvious solution, I get reports of "infeasibility" unless I specifify bounds**
 
 A: Beware that the inputs NLP_UBX and NLP_LBX to the ipoptsolver are both identically zero by default, such that the only feasibly point is all-zero. In fact any inputs in Casadi are always default zero. Just pick some reasonable bounds for your problem.
+
+**Q: How do I point the build system to another flavour of Python?**
+
+A: introduce a "SET(CMAKE_USE_PYTHON_VERSION myversionnumber)" into the main CMakeLists.txt file.
+
