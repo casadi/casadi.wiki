@@ -10,7 +10,7 @@ The CMake generated linker and include flags will be harvested by `/documentatio
 The CMake framework is not used the in-documentation-examples themselves. Rather pure `make` and shell-scripts carry out the magic to lower the maintenance burden.
 
 ## Prerequisites Python 
-You need to have installed pyreport
+You need to have installed pyreport `easy_install pyreport` and docutils `sudo apt-get install python-docutils`
 
 ## Setup 
 
