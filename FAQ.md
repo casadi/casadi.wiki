@@ -50,7 +50,7 @@ A: This could indicate that you should provide (better) initial conditions. Use 
 
 **Q: I want to evaluate a function/integrate/solve for different numerical arguments and collect output as I go, but I end up with all the output being identical**
 
-A: Note that fx.output() always returns a matrix pointing to the same matrixNode. If you want to collect multiple values, clone the return value of fx.output() before doing the next evaluation.
+A: Note that copies in Python are shallow by default and fx.output() gives a reference/pointer to an internal data structure. So if you want save fx.output(), you need to make a deep copy using for example DMatrix(fx.output()) before doing the next evaluation.
 
 **Q: Using the IPOPT solver on a simple system with an obvious solution, I get reports of "infeasibility" unless I specifify bounds**
 
@@ -60,3 +60,4 @@ A: Beware that the inputs NLP_UBX and NLP_LBX to the ipoptsolver are both identi
 
 A: introduce a "SET(CMAKE_USE_PYTHON_VERSION myversionnumber)" into the main CMakeLists.txt file.
 
+_FOUND, PYTHON_LIBRARIES, PYTHON_INCLUDE_PATH) and !PythonInterp (PYTHONINTERP_FOUND, PYTHON_EXECUTABLE).
