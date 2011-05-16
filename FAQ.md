@@ -60,4 +60,12 @@ A: Beware that the inputs NLP_UBX and NLP_LBX to the ipoptsolver are both identi
 
 A: introduce a "SET(CMAKE_USE_PYTHON_VERSION myversionnumber)" into the main CMakeLists.txt file.
 
-_FOUND, PYTHON_LIBRARIES, PYTHON_INCLUDE_PATH) and !PythonInterp (PYTHONINTERP_FOUND, PYTHON_EXECUTABLE).
+Background: the SWIG build system relies on !PythonLibs (PYTHONLIBS_FOUND, PYTHON_LIBRARIES, PYTHON_INCLUDE_PATH) and !PythonInterp (PYTHONINTERP_FOUND, PYTHON_EXECUTABLE).
+
+**Q: I keep getting this weird error when I try simple MX multiplication in python**
+```
+Possible C/C++ prototypes are:
+prod(CasADi::MX *,CasADi::MX const &)
+prod(CasADi::MX *,double)
+```
+A: You have probably done a from numpy import * after the casadi import. This overwrote casadi.prod.
