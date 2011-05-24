@@ -57,9 +57,16 @@ or you need to make sure that the swig interface is in your Python path, e.g. by
 export PYTHONPATH=:${PYTHONPATH}:path-to-casadi-build/swig/python
 ```
 
-To generate the experimental Octave interface, type (you will need to manually add the .oct filename extension to the dynamic libraries):
+To generate the experimental Octave front-end, type:
 ```
 make octave
+```
+
+To use the Octave front-end, you need to manually rename the generated dynamic library (on my Ubuntu it is called libcasadi_octave.so) to casadi.oct (it has to be called exactly like this) and place it in your Octave path.
+
+To load the interface, simply start Octave and type:
+```
+casadi
 ```
 
 The html API documentation is built as a separate target:
