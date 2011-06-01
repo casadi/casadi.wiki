@@ -6,3 +6,5 @@
 
  * Removed signature for the ODE right hand side. Instead there is now one common signature for both DAE:s and ODE:s.
 
+ * The signature for the integrators have changed, INTEGRATOR_T0 and INTEGRATOR_TF are no longer inputs but options. As mentioned above, INTEGRATOR_Z0 and INTEGRATOR_ZF have also been removed. 
+
