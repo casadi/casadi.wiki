@@ -48,8 +48,11 @@ Version 1.1.0beta has now been released, the first completely public release. Yo
 
 
 *1 June 2011:*<br>
-Version 1.2.0beta has now been released. See the [list of changes](wiki/changes_1_2_0) for a list of changes from the previous release. New or improved features include:
+Version 1.2.0beta has now been released. See the [list of changes](wiki/changes_1_2_0) for a list of changes from the previous release. Also see the [changes from the release to the current trunk version](wiki/changes_1_3_0).
+
+New or improved features include:
  * Extensive bug fixes
  * A major documentation effort (thanks Joris and Attila!)
  * A Python-based test suite 
  * A first version of a symbolic Jacobian generation for the MX class
+ * An Octave front-end (working but not yet completed)
