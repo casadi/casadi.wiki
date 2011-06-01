@@ -43,7 +43,14 @@ Manual:
 ----
 **NEWS**
 
-*8 Februay 2011:*<br>
+*8 February 2011:*<br>
 Version 1.1.0beta has now been released, the first completely public release. You will find it in the Sourceforge SVN, where the code is now located. Enjoy!
+
+
+*1 June 2011:*<br>
+Version 1.2.0beta has now been released. See the [list of changes](wiki/changes_1_2_0) for a list of changes from the previous release. New features include:
+
+* A first version of a symbolic Jacobian generation for the MX class
+
 
 
