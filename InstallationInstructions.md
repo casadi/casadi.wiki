@@ -23,7 +23,7 @@ svn co https://casadi.svn.sourceforge.net/svnroot/casadi/trunk casadi
 
 Alternatively, you can also check out a release:
 ```
-svn co https://casadi.svn.sourceforge.net/svnroot/casadi/tags/v1.1.0beta casadi
+svn co https://casadi.svn.sourceforge.net/svnroot/casadi/tags/v1.2.0beta casadi
 ```
 
 Create a build directory for an out-of-source build:
@@ -120,4 +120,3 @@ Tested on freshly installed Ubuntus:
  * Natty (beta2): works fine.
  * Maverick: coinor-libipopt is (mistakenly?) configured to use ma27 by default. You need to install that manually. Also libsundials-idas is missing. Works fine otherwise.
  * Lucid: coinor-libipopt is (mistakenly?) configured to use ma27 by default. You need to install that manually.  Also libsundials-idas is missing. Works fine otherwise.
-inor-libipopt-dev and libmumps-seq-4.9.2 not available from repositories. Do a manual install of ipopt. Also libsundials-idas is missing. Works fine otherwise.
