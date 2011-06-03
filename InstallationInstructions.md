@@ -64,7 +64,12 @@ To generate the experimental Octave front-end, type:
 make octave
 ```
 
-To use the Octave front-end, make sure that the generated Octave module (casadi.oct) is in your Octave path. To use it, simply start Octave and type:
+To use the Octave front-end, make sure that the generated Octave module (casadi.oct) is in your Octave path, for example by adding the following lines to ~/.octaverc (create it if it doesn't already exist):
+```
+addpath('~/dev/casadi/trunk/build/lib');
+```
+
+Change the path to whatever is appropriate on your system. To use the CasADi-Octave front-end, simply start Octave and type:
 ```
 casadi
 ```
