@@ -87,18 +87,28 @@ python alltests.py
 
 *Installation on Windows*
 
-There are two ways to build CasADi on a Windows machine. The first way is to build it inside [Cygwin](http://www.cygwin.com). You will need an installation of Cygwin with the following packages installed:
+There are a number of different ways to build CasADi on a Windows machine. The first way is to build it inside [Cygwin](http://www.cygwin.com). You will need an installation of Cygwin with the following packages installed:
 
-* gcc<br>
-* cmake<br>
-* subversion<br>
-* (more?)<br>
+ * gcc<br>
+ * cmake<br>
+ * subversion<br>
+ * (more?)<br>
 
 After installing Cygwin, you should be able to follow the installation instructions for Linux above.
 
-The second way to install CasADi is to use CMake directly from Windows. CMake is platform independent and is be able to generate project files to build with Microsoft Visual C++ (or and in a similar fashion with other compilers).
+A second way to install CasADi is to use CMake directly from Windows. CMake is platform independent and is be able to generate project files to build with Microsoft Visual C++ (or and in a similar fashion with other compilers).
 
-This is how to compile with Visual C++ in Windows:
+There are two different ways build CasADi using Visual C++. What we recommend is to generate Visual Studio solution files the following way:
+
+1. Install CMake, Visual C++ and TortoiseSVN<br>
+2. Checkout CasADi from SVN using TortoiseSVN<br>
+3. Start a commando prompt (e.g. by selecting "Run" in the "Start" menu and typing cmd)<br>
+4. Go to the source directory and generate a build directory for an out of source build<br>
+5. Generate a solution file with the command: "cmake -G"Visual Studio 10" .."
+6. Start Visual Studio, import the generated solution file
+
+A second way to compile CasADi with Visual C++ is to use nmake:<br>
+
 1. Install CMake, Visual C++ and TortoiseSVN<br>
 2. Checkout CasADi from SVN using TortoiseSVN<br>
 3. Start Visual C++, open the command prompt from inside the program<br>
