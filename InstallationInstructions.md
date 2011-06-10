@@ -123,15 +123,32 @@ To install external software (Sundials, Ipopt etc.), on your Windows please cons
 
 `ImportError: /usr/lib/libipopt.so.0: undefined symbol: MPI_Init`
 
-Try installing libmumps-seq-4.9.2 .
+Install libmumps-seq-4.9.2 .
+
+
+`fatal error: octave/oct.h: No such file or directory`
+
+Install octave3.2-headers
+
 ## Installing dependencies in Ubuntu 
 To get started quickly, with a maximum of dependencies grabbed from Ubuntu repositories, try:
 
+CasADi:
 ```
 sudo apt-get install subversion cmake liblapack-dev coinor-libipopt-dev libsundials-* mpich-bin libblas-dev libmumps-seq-4.9.2  gfortran python-dev python-numpy swig1.3 python-scipy --install-recommends
 ```
 
+Python interface:
+```
+sudo apt-get install python-dev python-numpy python-scipy --install-recommends
+```
+
+Octave interface:
+```
+sudo apt-get install octave3.2-headers
+```
+
 Tested on freshly installed Ubuntus:
- * Natty (beta2): works fine.
+ * Natty: works fine.
  * Maverick: coinor-libipopt is (mistakenly?) configured to use ma27 by default. You need to install that manually. Also libsundials-idas is missing. Works fine otherwise.
  * Lucid: coinor-libipopt is (mistakenly?) configured to use ma27 by default. You need to install that manually.  Also libsundials-idas is missing. Works fine otherwise.
