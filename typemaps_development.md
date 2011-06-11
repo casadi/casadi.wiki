@@ -12,12 +12,12 @@ SWIGOBJECT:
 An object that is a thin wrapper around CPPOBJECT, introduced by SWIG
 
 The basic meta class members are:
- meta<T>:couldbe:
+ `meta<T>:couldbe`:
 returns a boolean that indicates if the GUESTOBJECT could ultimately be converted into CPPOBJECT of type T
- meta<T>:as:
+ `meta<T>:as`:
 Converts the GUESTOBJECT to a CPPOBJECT. Returns false on failure.
- meta<T>:expected_message:
-The error message that will be thrown when a typemap receives a failed meta<T>:as call
+ `meta<T>:expected_message`:
+The error message that will be thrown when a typemap receives a failed `meta<T>:as` call
 
 ### Typical code 
 
@@ -78,23 +78,23 @@ return p.isType();
 
 ### Advanced 
 
- meta<T>:name:
+ `meta<T>:name`:
 The SWIG type name for T
- meta<T>:isa:
+ `meta<T>:isa`:
 returns a boolean that indicates if the GUESTOBJECT is a SWIGOBJECT in disguise
- meta<T>:expected_message:
-The error message that will be thrown when a typemap receives a failed meta<T>:as call
- meta<T>:couldbe_sequence:
+ `meta<T>:expected_message`:
+The error message that will be thrown when a typemap receives a failed `meta<T>:as` call
+ `meta<T>:couldbe_sequence`:
    (Python only, default implementation) Checks if the GUESTOBJECT could be a sequence of CPPOBJECTS of type T
- meta<T>:as_vector:
+ `meta<T>:as_vector`:
    (Python only, default implementation) Attempts to make a std::vector of CPPOBJECTS of type T from the GUESTOBJECT
 
 ## Macro's 
 
- NATIVERETURN:
-   (Python only) Speedy return inside meta<T>::as when a GUESTOBJECT is a SWIGOBJECT in disguise
- %my_generic_const_typemap:
-Writes a simple input typemap for 'const std::vector\<T\>&', using meta<T>
- %meta_vector:
-Writes a meta\< std::vector\<T\> \> explicitation using meta<T>::couldbe_sequence and meta<T>::as_vector.
- %meta_pair:
+ `NATIVERETURN`:
+   (Python only) Speedy return inside `meta<T>::as` when a GUESTOBJECT is a SWIGOBJECT in disguise
+ `%my_generic_const_typemap`:
+Writes a simple input typemap for 'const std::vector\<T\>&', using `meta<T>`
+ `%meta_vector`:
+Writes a meta\< std::vector\<T\> \> explicitation using `meta<T>::couldbe_sequence` and `meta<T>::as_vector`.
+ `%meta_pair`:
