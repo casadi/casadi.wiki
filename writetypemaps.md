@@ -67,3 +67,6 @@ return n.matrix(self.getArray())
 };
 ```
 
+
+See: [[typemaps_development]] for more in-depth information of how we structure typemaps.
+
