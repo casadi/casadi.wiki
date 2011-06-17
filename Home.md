@@ -36,6 +36,7 @@ Hands-on:
 Manual:
  * [List of interfaces](wiki/interfaces)
  * [[Publications]]
+ * [Design decisions](wiki/designdecisions)
  **(no user guide yet)*
 
 [Admin howto](wiki/adminhowto)
