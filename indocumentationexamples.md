@@ -6,7 +6,7 @@ We refer to in-documentation-examples as code files that:
  * are to be included in the API-docs
 
 The location of these examples is `/documentation/examples`.
-You can add python file `.py` or C++ files `.cc` in an arbitrary sub-directory.
+You can add python file `.py`, C++ files `.cc` or octave files `.m` in an arbitrary sub-directory.
 Each example (even the python ones) should be accompanied by a header file with the same name.
 
 The structure of the header file for python examples is as follows:
