@@ -6,3 +6,5 @@ This is why indexing into SXMatrix returns a 1x1 matrix, rather than SX. The sam
 [source:trunk/casadi CasADi core] classes should quickly become stable. Casadi should stay feature minimal, small, easy to maintain. Extra features should go in the *_tools.{c,h}pp files. These "tools collections" can grow larger and larger, and eventually can be split into multiple files.
 Growth on [source:trunk/interfaces CasADi interfaces] has no restrictions.
 
+## The mapping from CasADi C++ to a hosted language should be close to 1-to-1 
+
