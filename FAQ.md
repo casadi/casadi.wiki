@@ -15,11 +15,6 @@ A: Use option verbose or addMonitor on functions.
 f.setOption("verbose",True)
 ```
 
-**Q: How do I get a scalar from DMatrix?**
-A: You can always use toScalar() member function
-In python, the float() global function works as well. In normal circumstances, you don't need this in python. The 1x1 DMatrix will be interpreted as float when required. Notify the [[developers]] if you have a non-working use case.
-In octave, you may need to resort to toScalar() for now.
-
 ```py
 f.addMonitor("eval_h")
 ```
@@ -30,6 +25,11 @@ In the Ipopt interface, for example, addMonitor allows you to monitor:
  * eval_g
  * eval_jac_g
  * eval_h
+
+**Q: How do I get a scalar from DMatrix?**
+A: You can always use toScalar() member function
+In python, the float() global function works as well. In normal circumstances, you don't need this in python. The 1x1 DMatrix will be interpreted as float when required. Notify the [[developers]] if you have a non-working use case.
+In octave, you may need to resort to toScalar() for now.
 
 **Q: Help! I got segmentation fault. What do do?**
 
@@ -74,3 +74,4 @@ prod(CasADi::MX *,CasADi::MX const &)
 prod(CasADi::MX *,double)
 ```
 A: You have probably done a from numpy import * after the casadi import. This overwrote casadi.prod.
+Solution: import casadi as C and use C.prod instead of prod.
