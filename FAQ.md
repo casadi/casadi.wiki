@@ -15,6 +15,11 @@ A: Use option verbose or addMonitor on functions.
 f.setOption("verbose",True)
 ```
 
+**Q: How do I get a scalar from DMatrix?**
+A: You can always use toScalar() member function
+In python, the float() global function works as well. In normal circumstances, you don't need this in python. The 1x1 DMatrix will be interpreted as float when required. Notify the [[developers]] if you have a non-working use case.
+In octave, you may need to resort to toScalar() for now.
+
 ```py
 f.addMonitor("eval_h")
 ```
