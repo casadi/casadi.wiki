@@ -27,7 +27,6 @@ Help:
 
 API:
  * [C++ API docs](http://casadi.sourceforge.net/api/html/annotated.html)
- * [Python API docs](http://casadi.sourceforge.net/api/html/annotated.html). We recommend using the C++ API docs, even for python.
 
 Hands-on:
  * [Tutorials](wiki/tutorials)
