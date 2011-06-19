@@ -23,6 +23,7 @@ Help:
  * [Installation instructions](wiki/InstallationInstructions)
  * [[FAQ]]
  * [Forum](http://sourceforge.net/projects/casadi/forums/forum/1271244)
+ * [IRC #casadi on freenode](http://webchat.freenode.net/?channels=casadi)
 
 API:
  * [C++ API docs](http://casadi.sourceforge.net/api/html/annotated.html)
