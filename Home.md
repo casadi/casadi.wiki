@@ -13,7 +13,7 @@ relevant derivative or ODE/DAE sensitivity information to an arbitrary
 degree, as needed by the NLP solver. This together with a full-featured [Python](http://www.python.org/) front end, 
 and back ends to state-of-the-art codes such as [Sundials](https://computation.llnl.gov/casc/sundials/main.html) (CVODES, IDAS and KINSOL), [IPOPT](http://www.coin-or.org/Ipopt/) and [KNITRO](http://www.ziena.com/knitro.html), drastically reduces the effort of implementing the methods compared to a pure C/C++/Fortran approach. More experimental interfaces include the NLP solver [LiftOpt](http://www.liftopt.org) (CasADi provides automatic lifting) and the optimal control framework [ACADO Toolkit](http://www.acadotoolkit.org).
 
-Every feature of CasADi (with very few exceptions) are available both from C++ and Python, with little to no difference in performance, so the user has the possibility of working completely in C++, completely in Python or using a mix of the two. We recommend new users to try out the Python version first, as it allows more interactivity.
+Every feature of CasADi (with very few exceptions) is available both from C++ and Python, with little to no difference in performance, so the user has the possibility of working completely in C++, completely in Python or using a mix of the two. We recommend new users to try out the Python version first, as it allows more interactivity.
 
 CasADi is an open-source tool, written in self-contained C++ code, depending only on the Standard Template Library. It is developed by Joel Andersson at the [Optimization in Engineering Center, OPTEC](http://www.kuleuven.be/optec/) of the K.U. Leuven under supervision of [Moritz Diehl](http://homes.esat.kuleuven.be/~mdiehl/).
 
