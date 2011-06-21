@@ -27,6 +27,7 @@ In the Ipopt interface, for example, addMonitor allows you to monitor:
  * eval_h
 
 **Q: How do I get a scalar from DMatrix?**
+
 A: You can always use toScalar() member function
 In python, the float() global function works as well. In normal circumstances, you don't need this in python. The 1x1 DMatrix will be interpreted as float when required. Notify the [[developers]] if you have a non-working use case.
 In octave, you may need to resort to toScalar() for now.
@@ -77,3 +78,5 @@ A: You have probably done a from numpy import * after the casadi import. This ov
 Solution: import casadi as C and use C.prod instead of prod.
 
 **Q: ExternalFunction doesn't find my library, though it is in the working directory**
+
+ On linux, try prefixing the library name with "./"
