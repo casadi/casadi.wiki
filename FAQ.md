@@ -75,3 +75,5 @@ prod(CasADi::MX *,double)
 ```
 A: You have probably done a `from numpy import *` after the casadi import. This overwrote casadi.prod.
 Solution: `import casadi as C` and use `C.prod` instead of `prod`.
+
+**Q: ExternalFunction doesn't find my library, though it is in the working directory**
