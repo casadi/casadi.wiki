@@ -1,1 +1,2 @@
  * [Towards a Computer Algebra System with Automatic Differentiation for use with Object-Oriented modelling languages](http://www.ep.liu.se/ecp/047/011/ecp4710011.pdf), Joel Andersson; Boris Houska; Moritz Diehl, 3rd International Workshop on Equation-Based Object-Oriented Modeling Languages and Tools, Oslo, Norway, October 2010
+ * [Integration of CasADi and JModelica.org](http://www.control.lth.se/Publication/and+11mod11.html), Joel Andersson; Johan Åkesson; Fracesco Casella; Moritz Diehl, 8th International Modelica Conference, March 2011
