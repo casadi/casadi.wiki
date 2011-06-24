@@ -31,6 +31,7 @@ API:
 Hands-on:
  * [Tutorials](wiki/tutorials)
  * [Examples](wiki/tutorials)
+ * [Usage patterns](wiki/usagepatterns)
 
 
 Manual:
