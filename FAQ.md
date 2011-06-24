@@ -1,36 +1,24 @@
 ## Frequently Asked Questions 
 
-**Q: The build system is not able locate DlsMat or experiences linking problems with some IDA-libraries **
-
-A: Make sure that you are using Sundials 2.4, the latest version at the time of writing. 
-
+### Meta 
 **Q: I am not familiar with Python, can I use CasADi from Matlab instead? **
 
 A: No, but you can, in principle, use CasADi from Octave, which uses syntax almost identical to Matlab. Both the Octave and the Python interfaces are auto-generated using SWIG. CasADi was interfaced with Matlab at some point, but the work was discontinued since it was impossible to maintain. If someone writes a SWIG to Matlab-interface in the near future, please let us know.
 
-**Q: How do I get debugging information?**
 
-A: Use option verbose or addMonitor on functions.
-```py
-f.setOption("verbose",True)
-```
+### Installing 
+**Q: The build system is not able locate DlsMat or experiences linking problems with some IDA-libraries **
 
-```py
-f.addMonitor("eval_h")
-```
+A: Make sure that you are using Sundials 2.4, the latest version at the time of writing. 
 
-In the Ipopt interface, for example, addMonitor allows you to monitor:
- * eval_f
- * eval_grad_f
- * eval_g
- * eval_jac_g
- * eval_h
 
-**Q: How do I get a scalar from DMatrix?**
+**Q: How do I point the build system to another flavour of Python?**
 
-A: You can always use toScalar() member function
-In python, the float() global function works as well. In normal circumstances, you don't need this in python. The 1x1 DMatrix will be interpreted as float when required. Notify the [[developers]] if you have a non-working use case.
-In octave, you may need to resort to toScalar() for now.
+A: introduce a "SET(CMAKE_USE_PYTHON_VERSION myversionnumber)" into the main CMakeLists.txt file.
+
+Background: the SWIG build system relies on !PythonLibs (PYTHONLIBS_FOUND, PYTHON_LIBRARIES, PYTHON_INCLUDE_PATH) and !PythonInterp (PYTHONINTERP_FOUND, PYTHON_EXECUTABLE).
+
+### Using 
 
 **Q: Help! I got segmentation fault. What do do?**
 
@@ -62,12 +50,6 @@ A: Note that copies in Python are shallow by default and fx.output() gives a ref
 
 A: Beware that the inputs NLP_UBX and NLP_LBX to the ipoptsolver are both identically zero by default, such that the only feasibly point is all-zero. In fact any inputs in Casadi are always default zero. Just pick some reasonable bounds for your problem.
 
-**Q: How do I point the build system to another flavour of Python?**
-
-A: introduce a "SET(CMAKE_USE_PYTHON_VERSION myversionnumber)" into the main CMakeLists.txt file.
-
-Background: the SWIG build system relies on !PythonLibs (PYTHONLIBS_FOUND, PYTHON_LIBRARIES, PYTHON_INCLUDE_PATH) and !PythonInterp (PYTHONINTERP_FOUND, PYTHON_EXECUTABLE).
-
 **Q: I keep getting this weird error when I try simple MX multiplication in python**
 ```
 Possible C/C++ prototypes are:
@@ -79,4 +61,33 @@ Solution: import casadi as C and use C.prod instead of prod.
 
 **Q: ExternalFunction doesn't find my library, though it is in the working directory**
 
- On linux, try prefixing the library name with "./"
+A: On linux, try prefixing the library name with "./"
+
+**Q: In python, I cannot even do basic operations like sqrt: I get a NameError: name 'sqrt' is not defined**
+
+A: You should do a from numpy import * before you can use this functionality.
+
+### How do I ... 
+
+**... get debugging information?**
+
+A: Use option verbose or addMonitor on functions.
+```py
+f.setOption("verbose",True)
+```
+
+```py
+f.addMonitor("eval_h")
+```
+
+In the Ipopt interface, for example, addMonitor allows you to monitor:
+ * eval_f
+ * eval_grad_f
+ * eval_g
+ * eval_jac_g
+ * eval_h
+
+**... get a scalar from DMatrix?**
+
+A: You can always use toScalar() member function
+In python, the float() global function works as well. In normal circumstances, you don't need this in python. The 1x1 DMatrix will be interpreted as float when required. Notify the [[developers]] if you have a non-working use case.
