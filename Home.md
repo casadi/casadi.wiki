@@ -32,6 +32,7 @@ Hands-on:
  * [Tutorials](wiki/tutorials)
  * [Examples](wiki/tutorials)
  * [Usage patterns](wiki/usagepatterns)
+ * [Speed up tricks](wiki/speeduptricks)
 
 
 Manual:
