@@ -67,3 +67,11 @@ C += dot(A,B)
 ```
 
 You can inspect the size of trees with the countNodes method.
+
+## Avoiding DMatrix for numerics 
+DMatrix is not intended to be used as the datatype in a loop, since  it is not optimized for speed.
+
+In python, use the scipy datatypes instead. Conversion from a DMatrix `A` to a scipy sparse matrix `B` is easy with `B = A.toCsr_matrix()`. Conversion in the other way is done with the DMatrix constructor `A = DMatrix(B)` or implicitely.
+
+In Octave, use the native sparse matrix format.
+
