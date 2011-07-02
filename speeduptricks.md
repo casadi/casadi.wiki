@@ -69,9 +69,17 @@ C += dot(A,B)
 You can inspect the size of trees with the countNodes method.
 
 ## Avoiding DMatrix for numerics 
-DMatrix is not intended to be used as the datatype in a loop, since  it is not optimized for speed.
+DMatrix is not intended to be used for computationally heavy operations, like inside time critical loops. Inside CasADi, it is mostly used to store matrices, rather than to perform operations on them and its design decisions are largely dictated by the use of the same template (Matrix\<\>) for symbolic operations. Said that, it uses a standard general sparse matrix format (compressed row storage) so by improving the algorithms, so if a a particular operation is slow, it should be possible to improve it or interface code. What has and continously is being optimized in CasADi are the SX and MX virtual machines (implemented as SXFunction and MXFunction), which perform a sequence of scalar or matrix valued operations.
 
-In python, use the scipy datatypes instead. Conversion from a DMatrix `A` to a scipy sparse matrix `B` is easy with `B = A.toCsr_matrix()`. Conversion in the other way is done with the DMatrix constructor `A = DMatrix(B)` or implicitely.
+For time critical calculations in Python, use the scipy datatypes instead. Conversion from a DMatrix `A` to a scipy sparse matrix `B` is easy with `B = A.toCsr_matrix()`. Conversion in the other way is done with the DMatrix constructor `A = DMatrix(B)` or implicitely.
 
 In Octave, use the native sparse matrix format.
 
+In C++, use a package such as eigen (or uBlas/MTL).
+
+## Convert MXFunction to SXFunction 
+The MXFunction is not yet nearly as efficient as SXFunction, so for small to medium size problems you can achieve speedups of several orders of magnitudes by converting an MXFunction to an SXFunction.
+```
+fcn_mx = MXFunction(...,...)
+fcn_mx.init()
+fcn_sx = SXFunction(fcn_mx)
