@@ -30,7 +30,7 @@ f.evaluate()
 C = f.output()
 ```
 
-It is not unusual to see a speed-up of factor 1000.
+It is not unusual to see a speed-up of factor 1000. For even faster evaluation of the matrix product, convert the MXFunction to an SXFunction and possibly even to C code (see below).
 
 ## Automatic typecasting 
 
@@ -69,7 +69,7 @@ C += dot(A,B)
 You can inspect the size of trees with the countNodes method.
 
 ## Avoiding DMatrix for numerics 
-DMatrix is not intended to be used for computationally heavy operations, like inside time critical loops. Inside CasADi, it is mostly used to store matrices, rather than to perform operations on them and its design decisions are largely dictated by the use of the same template (Matrix\<\>) for symbolic operations. Said that, it uses a standard general sparse matrix format (compressed row storage) so by improving the algorithms, so if a a particular operation is slow, it should be possible to improve it or interface code. What has and continously is being optimized in CasADi are the SX and MX virtual machines (implemented as SXFunction and MXFunction), which perform a sequence of scalar or matrix valued operations.
+DMatrix is not intended to be used for computationally heavy operations, like inside time critical loops. Inside CasADi, it is mostly used to store matrices, rather than to perform operations on them and its design decisions are largely dictated by the use of the same template (Matrix\<\>) for symbolic operations. Said that, it uses a standard general sparse matrix format (compressed row storage) so if a particular operation is slow, it should be possible to improve it by implementing standard textbook algorithms or interfacing external code. What has been and continuously is being optimized in CasADi are the SX and MX virtual machines (implemented as SXFunction and MXFunction), which perform a sequence of scalar or matrix valued operations.
 
 For time critical calculations in Python, use the scipy datatypes instead. Conversion from a DMatrix `A` to a scipy sparse matrix `B` is easy with `B = A.toCsr_matrix()`. Conversion in the other way is done with the DMatrix constructor `A = DMatrix(B)` or implicitely.
 
@@ -86,4 +86,4 @@ fcn_sx = SXFunction(fcn_mx)
 ```
 
 ## C code generation - Just-in-time compilation 
-For even faster evaluation, C code can be generated from an SXFunction. This can increase evaluation speeds with a factor 10, but comes at the expense of long compilation times and limits to how large expressions that can be handled. The C code can be compiled "on the fly" if desired by calling the system compiler to compile it to a dynamically linked library which can be read in to a running program. Have a look at examples/python/c_code_generation.py for a demonstration on how to use this feature. 
+compilation times and limits to how large expressions that can be handled. The C code can be compiled "on the fly" if desired by calling the system compiler to compile it to a dynamically linked library which can be read in to a running program. Have a look at examples/python/c_code_generation.py for a demonstration on how to use this feature. If you notice that compilation takes a long time, turn off your compiler code optimization. Using GCC's "-O3" might generate 30 % faster code, but could take more than 10 longer to complete.  
