@@ -83,3 +83,6 @@ The MXFunction is not yet nearly as efficient as SXFunction, so for small to med
 fcn_mx = MXFunction(...,...)
 fcn_mx.init()
 fcn_sx = SXFunction(fcn_mx)
+```
+
+## C code generation - Just-in-time compilation 
