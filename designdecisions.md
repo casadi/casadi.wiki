@@ -8,3 +8,6 @@ Growth on [source:trunk/interfaces CasADi interfaces] has no restrictions.
 
 ## The mapping from CasADi C++ to a hosted language should be close to 1-to-1 
 
+## Before a new release, including minor releases, make sure to check all the points in the [ReleaseChecklist release checklist] 
+
+## No external dependencies are allowed in the core 
