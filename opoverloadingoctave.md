@@ -24,8 +24,22 @@ Scalar operations have other names. For example:
 
 ## Concatenation 
 
-Concatenation (horzcat, vertcat) is the operation performed when doing [a b] or [a;b]. This section describes the way we*suspect* that concatenation works in octave 3.2.4.
+Concatenation (horzcat, vertcat) is the operation performed when doing [a b] or [a;b]. This section how we get concatenation to work.
 
+Every object (string, matrix, number, class instance, swig object, ...) in octave is an instance of `octave_base_value`, thinly wrapped by `octave_value`.
+
+For class instances, concatenation works automagically when you have `vertcat.m` and `horzcat.m` defined in an '@' subfolder. This magic requires `octave_base_value::is_object()`, a virtual function, to return 1. (it's not enough to have an `isobject.m` function).
+
+SWIG objects are represented by `octave_swig_ref` and `octave_swig_type` instances. Both inherit from `octave_base_value` and are defined in `octrun.swg`. Adding an extra virtual function declaration for `is_object()` in `octrun.swg` does the trick. There is a [[experimental/joris/patch-1.3.40.patch](/casadi/casadi/blob/f9c764346aeba3abcab1e057d0f9958c5c406fbe/experimental/joris/patch-1.3.40.patch) patchfile] that does exactly this.
+
+SWIG happily allows for internal header files to be [overruled](http://permalink.gmane.org/gmane.comp.programming.swig/17588) by local ones. So adding a patch copy of octrun.swg in the casadi repository would in principle work. However, since SWIG is GPL, we cannot just include such a file. That's why there is an on-the-fly-patch mechanism.
+
+The patch mechanism relies on CMAKE's `copy` , `copy_directory` and `ADD_CUSTOM_COMMAND` directives. The actual patching is done with an [[swig/swig_lib/octrun_patch.m octave script]. The mechanism is*hoped* to be platform independant.](/casadi/casadi/blob/master/swig/swig_lib/octrun_patch.m octave script]. The mechanism is*hoped* to be platform independant.)
+
+
+### Obsolete 
+
+The information below is correct afaik, but we didn't use it in the end.
 
  * It all starts with a call to "DEFUN(vertcat" or "DEFUN(horzcat"  in `data.cc`
  * The operation get's passed on to `do_cat` in `data.cc`, which will query `dims()` on all arguments to see if they match up for concatenation. When they match up, the first argument is copied and resize to size 0-0 and then again resized to the final concatenated shape. The last step is a whole series of `do_cat_op(v1,v2,ra_idx)` operations.
