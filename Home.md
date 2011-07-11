@@ -24,6 +24,7 @@ Help:
  * [[FAQ]]
  * [Forum](http://sourceforge.net/projects/casadi/forums/forum/1271244)
  * [IRC #casadi on freenode](http://webchat.freenode.net/?channels=casadi)
+ * [Known issues](wiki/knownissues)
 
 API:
  * [C++ API docs](http://casadi.sourceforge.net/api/html/annotated.html) A good reference when using CasADi.
