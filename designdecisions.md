@@ -11,3 +11,5 @@ Growth on [source:trunk/interfaces CasADi interfaces] has no restrictions.
 ## Before a new release, including minor releases, make sure to check all the points in the [ReleaseChecklist release checklist] 
 
 ## No external dependencies are allowed in the core 
+It is important that the core of CasADi remains completely stand-alone.
+
