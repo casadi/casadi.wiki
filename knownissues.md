@@ -8,5 +8,7 @@ See the [report:1 ticket system], for a detailed list.
  * Sparsity detection does not work for MXFunction with sparse inputs
 
 **Python frontend**
+ * Deep copying expressions using copy.deepcopy(x) does not work in general #156.
 
 **Octave frontend**
+st one dimension argument: x = MX("x",1)
