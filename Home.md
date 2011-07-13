@@ -37,6 +37,7 @@ Hands-on:
 
 
 Manual:
+ * [List of concepts](wiki/listofconcepts)
  * [List of interfaces](wiki/interfaces)
  * [[Publications]]
  * [Design decisions](wiki/designdecisions)
