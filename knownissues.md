@@ -9,3 +9,4 @@ See the [report:1 ticket system], for a detailed list.
 
 **Python frontend**
  * Deep copying expressions using copy.deepcopy(x) does not work in general #156.
+ * Segfault possible when getting saving references to internal variables belonging to temporary variables #179
