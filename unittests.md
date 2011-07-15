@@ -10,3 +10,5 @@ You can also check:
 ## Trunktesterbot 
 CasADi trunktester bot is a service that checks every 10 minutes for an update of CasADi's trunk. When a new version is found, CasADi is recompiled with make all python octave after removing build/swig/ca*. After that, the equivalent of make trunktesterbot in test/ is run. If any compilation or test fails, the author of the relevant commit(s) is notified by mail. 
 
+You can add tests to the system by extending Makefile in test/. Note that the trunktester bot runs with default CasADi flags, except for the build_mode which is DEBUG. The trunktesterbot is maintained by [[jgillis]].
+
