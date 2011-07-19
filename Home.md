@@ -10,8 +10,7 @@ optimization, using either a collocation approach, or a shooting-based
 approach using embedded ODE/DAE-integrators. In either case, CasADi
 relieves the user from the work of efficiently calculating the
 relevant derivative or ODE/DAE sensitivity information to an arbitrary
-degree, as needed by the NLP solver. This together with a full-featured [Python](http://www.python.org/) front end, 
-and back ends to state-of-the-art codes such as [Sundials](https://computation.llnl.gov/casc/sundials/main.html) (CVODES, IDAS and KINSOL), [IPOPT](http://www.coin-or.org/Ipopt/) and [KNITRO](http://www.ziena.com/knitro.html), drastically reduces the effort of implementing the methods compared to a pure C/C++/Fortran approach.
+degree, as needed by the NLP solver. This together with full-featured [Python](http://www.python.org/) and [Octave](http://www.octave.org/) front ends, as well as back ends to state-of-the-art codes such as [Sundials](https://computation.llnl.gov/casc/sundials/main.html) (CVODES, IDAS and KINSOL), [IPOPT](http://www.coin-or.org/Ipopt/) and [KNITRO](http://www.ziena.com/knitro.html), drastically reduces the effort of implementing the methods compared to a pure C/C++/Fortran approach.
 
 Every feature of CasADi (with very few exceptions) is available both from C++ and Python, with little to no difference in performance, so the user has the possibility of working completely in C++, completely in Python or using a mix of the two. We recommend new users to try out the Python version first, as it allows more interactivity. There is also a likewise near-complete front-end to Octave, with similar properties.
 
