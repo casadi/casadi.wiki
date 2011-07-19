@@ -27,7 +27,7 @@ Help:
  * [Known issues](wiki/knownissues)
 
 API:
- * [C++ API docs](http://casadi.sourceforge.net/api/html/annotated.html) A good reference when using CasADi.
+ * [C++ API docs](http://casadi.sourceforge.net/api/html/annotated.html) A good reference when using CasADi. The Python and Octave APIs, being automatically generated, follow the C++ API very closely.
 
 Hands-on:
  * [Tutorials](wiki/tutorials)
