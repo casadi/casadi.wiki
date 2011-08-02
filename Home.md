@@ -45,6 +45,7 @@ Manual:
 Mailing lists:
  * [Announcements](https://lists.sourceforge.net/mailman/listinfo/casadi-announcements) for new releases of CasADi and other major events (few mails per year)
  * [Developers](https://lists.sourceforge.net/mailman/listinfo/casadi-developers)
+ * No*users* mailing list, please use the [forum](http://sourceforge.net/projects/casadi/forums/forum/1271244)
 
 [Admin howto](wiki/adminhowto)
 
