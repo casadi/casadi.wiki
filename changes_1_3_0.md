@@ -6,3 +6,4 @@ Changes from version 1.2.0beta to trunk
  * Created a function expand() in MXFunction which expands a matrix valued graph into a scalar valued graph, i.e. transforms and MXFunction to an SXFunction
  * SXFunction is now more strict on requiring the init() function to be called explicitly. Whenever e.g. Jacobians are requested from a function, it must have been initialized.
  * An automated test robot now checks that the trunk compiles after every commit. If the trunk gets broken, an email will be sent to the person causing it.
+ * New interfaces: OOQP, qpOASES
