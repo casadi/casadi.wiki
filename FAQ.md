@@ -3,8 +3,7 @@
 ### Meta 
 **Q: I am not familiar with Python, can I use CasADi from Matlab instead? **
 
-A: No, but you can, in principle, use CasADi from Octave, which uses syntax almost identical to Matlab. Both the Octave and the Python interfaces are auto-generated using SWIG. CasADi was interfaced with Matlab at some point, but the work was discontinued since it was impossible to maintain. If someone writes a SWIG to Matlab-interface in the near future, please let us know.
-
+A: No, but you can use CasADi from Octave, which uses syntax almost identical to Matlab. The Octave front-end is now complete and ready to use, but not as well tested or documented as the Python front-end. CasADi was indeed interfaced with Matlab at some point, but the work was discontinued since it was impossible to maintain. If someone plans to write a SWIG-to-Matlab interface in the near future, please let us know.
 
 ### Installing 
 **Q: The build system is not able locate DlsMat or experiences linking problems with some IDA-libraries **
@@ -99,3 +98,4 @@ In the Ipopt interface, for example, addMonitor allows you to monitor:
 
 A: You can always use toScalar() member function
 In python, the float() global function works as well. In normal circumstances, you don't need this in python. The 1x1 DMatrix will be interpreted as float when required. Notify the [[developers]] if you have a non-working use case.
+ar() for now.
