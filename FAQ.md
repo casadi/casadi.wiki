@@ -67,6 +67,14 @@ A: On linux, try prefixing the library name with "./"
 
 A: You should do a `from numpy import *` before you can use this functionality.
 
+**Q: In using the IdasIntegrator, I get error `Module "IDASolve" returned flag -3 ("IDA_ERR_FAIL"). Consult Idas documentation.`**
+
+A: This might indicate that your supplied system is not index-1
+
+**Q: In using the IdasIntegrator, I get an error `Module "IDACalcIC" returned flag -14 ("IDA_NO_RECOVERY"). Consult Idas documentation.`**
+
+A: This might indicate that you are initialising at a point that where your system is (possibly only locally) not index-1.
+
 ### How do I ... 
 
 **... get debugging information?**
