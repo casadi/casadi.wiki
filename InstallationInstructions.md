@@ -20,6 +20,7 @@ Check out CasADi from SVN. We recommend you to use the trunk version for the lat
 ```
 svn co https://casadi.svn.sourceforge.net/svnroot/casadi/trunk casadi
 ```
+(you can check the state of the trunk [here](trunkstate))
 
 Alternatively, you can also check out a release:
 ```
