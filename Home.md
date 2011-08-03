@@ -14,9 +14,7 @@ degree, as needed by the NLP solver. This together with full-featured [Python](h
 
 Every feature of CasADi (with very few exceptions) is available in C++, Python and Octave, with little to no difference in performance, so the user has the possibility of working completely in C++, Python or Octave or mixing the languages. We recommend new users to try out the Python version first, since it allows interactivity and is more stable and better documented than the Octave front-end.
 
-CasADi is an open-source tool, written in self-contained C++ code, depending only on the Standard Template Library. It is developed by Joel Andersson at the [Optimization in Engineering Center, OPTEC](http://www.kuleuven.be/optec/) of the K.U. Leuven under supervision of [Moritz Diehl](http://homes.esat.kuleuven.be/~mdiehl/).
-
-
+CasADi is an open-source tool, written in self-contained C++ code, depending only on the Standard Template Library. It is developed by Joel Andersson at the [Optimization in Engineering Center, OPTEC](http://www.kuleuven.be/optec/) of the K.U. Leuven under supervision of [Moritz Diehl](http://homes.esat.kuleuven.be/~mdiehl/). CasADi is distributed under the [LGPL](http://www.gnu.org/licenses/lgpl.html) license, meaning the code can be used royalty-free also in commercial applications.
 
 Help:
  * [Installation instructions](wiki/InstallationInstructions)
