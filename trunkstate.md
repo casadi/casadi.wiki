@@ -1,1 +1,0 @@
-This page describes the current state of the CasADi [source:trunk].
