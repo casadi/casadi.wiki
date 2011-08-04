@@ -1,1 +1,1 @@
-The [source:trunk] was found WORKING by [[casaditestbot]]. The last checked revision was fc373524e873818393d4bcbcfda57caca151acb8 -\> 5486a37840f9682a5b964586dca22a6a885f9711
+The [source:trunk] was found WORKING by [[trunktesterbot]]. The last checked revision was 5486a37840f9682a5b964586dca22a6a885f9711 -\> 32c81840b0f12327017918349ffd46c3b75a266a
