@@ -1,1 +1,1 @@
-test
+The [source:trunk] was found WORKING by [[casaditestbot]]. The last checked revision was fc373524e873818393d4bcbcfda57caca151acb8 -\> 5486a37840f9682a5b964586dca22a6a885f9711
