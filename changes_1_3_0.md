@@ -5,5 +5,5 @@ Changes from version 1.2.0beta to trunk
  * Moved eval(...) member functions from SXFunction to XFunction, meaning that they are now available for both SXFunction and MXFunction
  * Created a function expand() in MXFunction which expands a matrix valued graph into a scalar valued graph, i.e. transforms and MXFunction to an SXFunction
  * SXFunction is now more strict on requiring the init() function to be called explicitly. Whenever e.g. Jacobians are requested from a function, it must have been initialized.
- * An automated test robot now checks that the trunk compiles after every commit. If the trunk gets broken, an email will be sent to the person causing it.
+ * An automated [test robot](https://sourceforge.net/apps/trac/casadi/wiki/trunkstate) now checks that the trunk compiles after every commit. If the trunk gets broken, an email will be sent to the person causing and to the developers' mailing list.
  * New interfaces: OOQP, qpOASES
