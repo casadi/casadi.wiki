@@ -8,3 +8,4 @@ We distinguish between:
 There is also:
  * [Tutorials](tutorials) 
  * [Unittests](unittests)
+ * The CasADi source itself. 
