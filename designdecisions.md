@@ -12,4 +12,3 @@ Growth on [source:trunk/interfaces CasADi interfaces] has no restrictions.
 It is important that the core of CasADi remains completely stand-alone.
 
 ## casadi Octave syntax mirror that of symbolic matlab syntax as much as possible 
-
