@@ -10,3 +10,4 @@ See the [report:1 ticket system], for a detailed list.
 
 **Python frontend**
  * Deep copying expressions using copy.deepcopy(x) does not work in general #156.
+ * a+=b will not works as expected when a is a numpy type. This is a limitation of numpy #213
