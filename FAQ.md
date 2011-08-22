@@ -94,8 +94,9 @@ In the Ipopt interface, for example, addMonitor allows you to monitor:
  * eval_jac_g
  * eval_h
 
+A: Use printme to inspect the numerical value of symbolic variables when they are evaluated.
+
 **... get a scalar from DMatrix?**
 
 A: You can always use toScalar() member function
 In python, the float() global function works as well. In normal circumstances, you don't need this in python. The 1x1 DMatrix will be interpreted as float when required. Notify the [[developers]] if you have a non-working use case.
-ar() for now.
