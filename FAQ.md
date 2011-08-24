@@ -3,7 +3,7 @@
 ### Meta 
 **Q: I am not familiar with Python, can I use CasADi from Matlab instead? **
 
-A: No, but you can use CasADi from Octave, which uses syntax almost identical to Matlab. The Octave front-end is now complete and ready to use, but not as well tested or documented as the Python front-end. CasADi was indeed interfaced with Matlab at some point, but the work was discontinued since it was impossible to maintain. If someone plans to write a SWIG-to-Matlab interface in the near future, please let us know.
+A: No, but you can use CasADi from Octave, which uses syntax almost identical to Matlab. The Octave front-end is now complete and ready to use, but not as well tested or documented as the Python front-end. CasADi was indeed interfaced with Matlab at some point, but the work was discontinued since it was impossible to maintain. We are also [interested](https://sourceforge.net/apps/trac/casadi/ticket/176) in adding a Matlab module to SWIG based and at the same time add a front-end to CasADi, but we currently do not have the manpower for this task. If you are willing to take on this task, please let us know. We would be happy to provide guidance.
 
 ### Installing 
 **Q: The build system is not able locate DlsMat or experiences linking problems with some IDA-libraries **
