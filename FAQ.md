@@ -3,7 +3,7 @@
 ### Meta 
 **Q: I am not familiar with Python, can I use CasADi from Matlab instead? **
 
-A: No, but you can use CasADi from Octave, which uses syntax almost identical to Matlab. The Octave front-end is now complete and ready to use, but not as well tested or documented as the Python front-end. CasADi was indeed interfaced with Matlab at some point, but the work was discontinued since it was impossible to maintain. We are also [interested](https://sourceforge.net/apps/trac/casadi/ticket/176) in adding a Matlab module to SWIG based and at the same time add a front-end to CasADi, but we currently do not have the manpower for this task. If you are willing to take on this task, please let us know. We would be happy to provide guidance.
+A: No, but you can use CasADi from Octave, which uses syntax almost identical to Matlab. The Octave front-end is now complete and ready to use, but not as well tested or documented as the Python front-end. CasADi was indeed interfaced with Matlab at some point, but the work was discontinued since it was impossible to maintain. We are also [interested](https://sourceforge.net/apps/trac/casadi/ticket/176) in adding a Matlab module to SWIG (we have some ideas on how to do it) and at the same time add a front-end to CasADi, but we currently do not have the manpower for this task. If you are willing to take on this task, please let us know. We would be happy to provide guidance.
 
 ### Installing 
 **Q: The build system is not able locate DlsMat or experiences linking problems with some IDA-libraries **
@@ -100,3 +100,4 @@ A: Use `printme` to inspect the numerical value of symbolic variables when they 
 
 A: You can always use toScalar() member function
 In python, the float() global function works as well. In normal circumstances, you don't need this in python. The 1x1 DMatrix will be interpreted as float when required. Notify the [[developers]] if you have a non-working use case.
+rt to toScalar() for now.
