@@ -12,3 +12,9 @@ Growth on [source:trunk/interfaces CasADi interfaces] has no restrictions.
 It is important that the core of CasADi remains completely stand-alone.
 
 ## casadi Octave syntax mirror that of symbolic matlab syntax as much as possible 
+
+## casadi should throw helpful and information-loaded error messages for new/confused users 
+e.g. When multiplying matrices of inequal size:
+```
+RuntimeError: matrix_matrix: dimension mismatch.
+Left argument has shape (2 x 2 = 4 | 4), right has shape (5 x 5 = 25 | 25)
