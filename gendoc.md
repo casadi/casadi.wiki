@@ -38,7 +38,7 @@ All results will be placed in /doc:
 Run the `/documentation/api-doc/publish.py` script to publish to sourceforge.
 
 
-## Sphinx Python 
+## Python 
 
 ### Write 
 There are several methods:
@@ -49,13 +49,12 @@ In any case, change the index file to add new classes/functions.
 
 ### Make 
  * Ensure you have made the Doxygen documentation first.
- * Generate `/doc/doc.i` from doxygen XML output with the help of `/doc/doc2swig.py`
+ * Generate `/swig/doc.i` from doxygen XML output with the help of `/documentation/extra/doc2swig.sh`
  * Do a `make rebuild-cache` in the builddir.
  * Do a `make python` in the builddir.
  * Do a `make html` in the `/doc/sphinx`.
  * Output is found in `/doc/sphinx/_build/html`
 
 ### Publish 
-Run the `/doc/publish.py` script to publish to sourceforge.
+Run `make publish` inside `/documentation` publish to sourceforge.
 
-howto]]
