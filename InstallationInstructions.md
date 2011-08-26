@@ -112,9 +112,9 @@ A second way to compile CasADi with Visual C++ is to use nmake:<br>
 
 1. Install CMake, Visual C++ and TortoiseSVN<br>
 2. Checkout CasADi from SVN using TortoiseSVN<br>
-3. Start Visual C++, open the command prompt from inside the program<br>
-5. Start the CMake gui from the command prompt by typing "cmake-gui"<br>
-6. Follow the instructions on the screen to generate an "nmake" makefile<br>
+3. Start Visual C++, open the command prompt from inside the program<br> (or launch "Visual Studio 20xx Command Prompt" from the Start Menu)<br>
+5. Start the CMake gui from the command prompt by typing "cmake-gui"<br> (if the command is not recognised, look for cmake-gui in the Start Menu, right click it, select properties and copy the target field. Paste this into the command prompt instead.)<br>
+6. Follow the instructions on the screen to generate an "nmake" makefile<br> (Use default native compilers is okay)<br>
 7. Compile the program by typing "nmake" in the build directory from the VC command prompt<br>
 
 To install external software (Sundials, Ipopt etc.), on your Windows please consult the installation instructions of the program in question.
