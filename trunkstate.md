@@ -1,4 +1,7 @@
 The [source:trunk] was found BROKEN by [[trunktesterbot]]. The last checked revision was. 
-Here's the log file: {{{log file
+Here's the log file: {{{
+## Testing started Thu, 25 Aug 2011 21:02:38 +0000 
 
-14ba1 -\> a8b68f68093a1d5204d5e8741ebcd01e4270b380
+## Testing ended Thu, 25 Aug 2011 21:29:17 +0000 
+
+
