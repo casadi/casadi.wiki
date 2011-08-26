@@ -95,7 +95,10 @@ There are a number of different ways to build CasADi on a Windows machine. The f
  * subversion<br>
  * (more?)<br>
 
-After installing Cygwin, you should be able to follow the installation instructions for Linux above.
+After installing Cygwin, you should be able to follow the installation instructions for Linux above. But do note the following caveats:
+
+ * For path names in evironmental variables, use a forward slash instead of backslash. And replace 'C:' with '/cygdrive/c'. <br>
+For example, `export ACADO=/cygdrive/c/ACADOToolkit` if your ACADO installation resides in `C:\\ACADOToolkit`.
 
 A second way to install CasADi is to use CMake directly from Windows. CMake is platform independent and is be able to generate project files to build with Microsoft Visual C++ (or and in a similar fashion with other compilers).
 
