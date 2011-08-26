@@ -117,7 +117,7 @@ A second way to compile CasADi with Visual C++ is to use nmake:<br>
 2. Checkout CasADi from SVN using TortoiseSVN<br>
 3. Start Visual C++, open the command prompt from inside the program<br> (or launch "Visual Studio 20xx Command Prompt" from the Start Menu)<br>
 5. Start the CMake gui from the command prompt by typing "cmake-gui"<br> (if the command is not recognised, look for cmake-gui in the Start Menu, right click it, select properties and copy the target field. Paste this into the command prompt instead.)<br>
-6. Follow the instructions on the screen to generate an "nmake" makefile<br> (Use default native compilers is okay)<br>
+6. Follow the instructions on the screen to generate an "nmake" makefile<br> (Make sure to select "NMake generator". "Use default native compilers" is okay)<br>
 7. Compile the program by typing "nmake" in the build directory from the VC command prompt<br>
 
 To install external software (Sundials, Ipopt etc.), on your Windows please consult the installation instructions of the program in question.
@@ -156,3 +156,4 @@ Tested on freshly installed Ubuntus:
  * Natty: works fine.
  * Maverick: coinor-libipopt is (mistakenly?) configured to use ma27 by default. You need to install that manually. Also libsundials-idas is missing. Works fine otherwise.
  * Lucid: coinor-libipopt is (mistakenly?) configured to use ma27 by default. You need to install that manually.  Also libsundials-idas is missing. Works fine otherwise.
+mps-seq-4.9.2 not available from repositories. Do a manual install of ipopt. Also libsundials-idas is missing. Works fine otherwise.
