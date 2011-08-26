@@ -111,6 +111,26 @@ There are two different ways build CasADi using Visual C++. What we recommend is
 5. Generate a solution file with the command: "cmake -G"Visual Studio 10" .."
 6. Start Visual Studio, import the generated solution file
 
+Problems that may arise:
+```
+The C compiler "c:/Program Files (x86)/Microsoft Visual Studio
+9.0/VC/bin/cl.exe" is not able to compile a simple test program.
+
+error MSB4066: The attribute "Label" in element <ItemGroup> is
+unrecognized.
+```
+Try using another generator. "Visual Studio 10" was just an example. Try out the following generators:
+"Visual Studio 10", "Visual Studio 10 Win64", "Visual Studio 6", "Visual Studio 7", "Visual Studio 7 .NET 2003", "Visual Studio 8 2005", "Visual Studio 8 2005 Win64", "Visual Studio 9 2008", "Visual Studio 9 2008 Win64".
+
+```
+The Fortran compiler "ifort" is not able to compile a simple test program.
+
+'C:\work\casadi\build\CMakeFiles\CMakeTmp\cmTryCompileExec.vfproj' cannot
+be opened because its project type (.vfproj) is not supported by this
+version of the application.
+```
+Set the WITH_FORTRAN flag to OFF.
+
 A second way to compile CasADi with Visual C++ is to use nmake:<br>
 
 1. Install CMake, Visual C++ and TortoiseSVN<br>
@@ -156,4 +176,3 @@ Tested on freshly installed Ubuntus:
  * Natty: works fine.
  * Maverick: coinor-libipopt is (mistakenly?) configured to use ma27 by default. You need to install that manually. Also libsundials-idas is missing. Works fine otherwise.
  * Lucid: coinor-libipopt is (mistakenly?) configured to use ma27 by default. You need to install that manually.  Also libsundials-idas is missing. Works fine otherwise.
-mps-seq-4.9.2 not available from repositories. Do a manual install of ipopt. Also libsundials-idas is missing. Works fine otherwise.
