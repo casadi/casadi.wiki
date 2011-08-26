@@ -109,7 +109,7 @@ There are two different ways build CasADi using Visual C++. What we recommend is
 3. Start a commando prompt (e.g. by selecting "Run" in the "Start" menu and typing cmd)<br>
 4. Go to the source directory and generate a build directory for an out of source build<br>
 5. Generate a solution file with the command: "cmake -G"Visual Studio 10" .."
-6. Start Visual Studio, import the generated solution file
+6. Start Visual Studio, import the generated solution file<br>(File -\> Open -\> Project , browse to .sln file in the build directory)
 
 Problems that may arise:
 ```
@@ -176,3 +176,4 @@ Tested on freshly installed Ubuntus:
  * Natty: works fine.
  * Maverick: coinor-libipopt is (mistakenly?) configured to use ma27 by default. You need to install that manually. Also libsundials-idas is missing. Works fine otherwise.
  * Lucid: coinor-libipopt is (mistakenly?) configured to use ma27 by default. You need to install that manually.  Also libsundials-idas is missing. Works fine otherwise.
+positories. Do a manual install of ipopt. Also libsundials-idas is missing. Works fine otherwise.
