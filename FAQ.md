@@ -17,6 +17,13 @@ A: introduce a "SET(CMAKE_USE_PYTHON_VERSION myversionnumber)" into the main CMa
 
 Background: the SWIG build system relies on !PythonLibs (PYTHONLIBS_FOUND, PYTHON_LIBRARIES, PYTHON_INCLUDE_PATH) and !PythonInterp (PYTHONINTERP_FOUND, PYTHON_EXECUTABLE).
 
+**Q: On Windows, using CMake, I get an error:**
+```
+Error running link command: The parameter is incorrect
+NMAKE : fatal error U1077: '"C:\Program Files (x86)\CMake 2.8\bin\cmake.exe"' :return code '0x2'
+```
+A: 
+
 ### Using 
 
 **Q: Help! I got segmentation fault. What do do?**
@@ -100,4 +107,3 @@ A: Use printme to inspect the numerical value of symbolic variables when they ar
 
 A: You can always use toScalar() member function
 In python, the float() global function works as well. In normal circumstances, you don't need this in python. The 1x1 DMatrix will be interpreted as float when required. Notify the [[developers]] if you have a non-working use case.
-rt to toScalar() for now.
