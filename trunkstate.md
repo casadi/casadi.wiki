@@ -1,4 +1,8 @@
 The [source:trunk] was found BROKEN by [[trunktesterbot]]. The last checked revision was 5c4be18fbfe4aa40c93d531bd09a200a519d3b8f -\> 48b464c88e9ea500dc4aa29746afe136c9925fc9. 
+
+Well, not really broken, this is more like an internal error: we switched acado distributions and this requires a forced recompilation.
+
+
 Here's the log file: 
 ```
 == Testing started Mon, 29 Aug 2011 02:07:13 +0000 ==
