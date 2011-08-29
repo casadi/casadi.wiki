@@ -99,6 +99,7 @@ After installing Cygwin, you should be able to follow the installation instructi
 
  * For path names in evironmental variables, use a forward slash instead of backslash. And replace 'C:' with '/cygdrive/c'. <br>
 For example, export ACADO=/cygdrive/c/ACADOToolkit if your ACADO installation resides in C:\\ACADOToolkit.
+ * After the make install_python step, you may experience a "Permission Denied Error". If so, manually set execute permission to _casadi.dll by issueing this command: chmod +x pathto/_casadi.dll
 
 This method has been succesfully tested with Ipopt, Sundials installed natively in Windows and python+numpy installed via the Cygwin Installer.
 
@@ -178,4 +179,3 @@ Tested on freshly installed Ubuntus:
  * Natty: works fine.
  * Maverick: coinor-libipopt is (mistakenly?) configured to use ma27 by default. You need to install that manually. Also libsundials-idas is missing. Works fine otherwise.
  * Lucid: coinor-libipopt is (mistakenly?) configured to use ma27 by default. You need to install that manually.  Also libsundials-idas is missing. Works fine otherwise.
- * Karmic:  coinor-libipopt-dev and libmumps-seq-4.9.2 not available from repositories. Do a manual install of ipopt. Also libsundials-idas is missing. Works fine otherwise.
