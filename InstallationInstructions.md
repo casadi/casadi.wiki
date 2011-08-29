@@ -100,6 +100,8 @@ After installing Cygwin, you should be able to follow the installation instructi
  * For path names in evironmental variables, use a forward slash instead of backslash. And replace 'C:' with '/cygdrive/c'. <br>
 For example, export ACADO=/cygdrive/c/ACADOToolkit if your ACADO installation resides in C:\\ACADOToolkit.
 
+This method hqs been succesfully tested with Ipopt, Sundials installed natively in Windows and python+numpy installed via the Cygwin Installer.
+
 A second way to install CasADi is to use CMake directly from Windows. CMake is platform independent and is be able to generate project files to build with Microsoft Visual C++ (or and in a similar fashion with other compilers).
 
 There are two different ways build CasADi using Visual C++. What we recommend is to generate Visual Studio solution files the following way:
@@ -176,4 +178,3 @@ Tested on freshly installed Ubuntus:
  * Natty: works fine.
  * Maverick: coinor-libipopt is (mistakenly?) configured to use ma27 by default. You need to install that manually. Also libsundials-idas is missing. Works fine otherwise.
  * Lucid: coinor-libipopt is (mistakenly?) configured to use ma27 by default. You need to install that manually.  Also libsundials-idas is missing. Works fine otherwise.
-positories. Do a manual install of ipopt. Also libsundials-idas is missing. Works fine otherwise.
