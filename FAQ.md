@@ -22,7 +22,12 @@ Background: the SWIG build system relies on !PythonLibs (PYTHONLIBS_FOUND, PYTHO
 Error running link command: The parameter is incorrect
 NMAKE : fatal error U1077: '"C:\Program Files (x86)\CMake 2.8\bin\cmake.exe"' :return code '0x2'
 ```
-A: 
+A: The NMake approach is not recommended. Try the first approach.
+
+**Q: Whenever I attempt to use the python interface, I get an error:**
+```
+ImportError: /usr/lib/libcoinhsl.so.0: undefined symbol: metis_nodend_
+```
 
 ### Using 
 
