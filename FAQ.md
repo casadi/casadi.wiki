@@ -86,6 +86,15 @@ A: This might indicate that your supplied system is not index-1
 
 A: This might indicate that you are initialising at a point that where your system is (possibly only locally) not index-1.
 
+**Q: In using IpoptSolver with MA57 linear_solver, I get the following error**:
+```
+Tried to obtain MA57 from shared library "libhsl.so", but the following error occured:
+/usr/lib/libhsl.so: undefined symbol: dgemm_
+```
+
+A: 
+
+
 ### How do I ... 
 
 **... get debugging information?**
