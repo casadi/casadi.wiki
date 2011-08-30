@@ -95,6 +95,15 @@ Tried to obtain MA57 from shared library "libhsl.so", but the following error oc
 A: Verify that the symbol is indeed missing:
 `strings /usr/lib/libhsl.so | grep dgemm_ `.
 
+**Q: I compiled swig using WITH_SWIG_SPLIT, and I'm seeing strange behaviour.**
+
+A: The SWIG manual warns about the use of static libraries. Set ENABLE_SHARED to ON if you haven't already.
+
+```
+terminate called after throwing an instance of 'swig::stop_iteration'
+```
+A: We don't know how to resolve this error. Fall back to WITH_SWIG_SPLIT=OFF. 
+
 
 ### How do I ... 
 
