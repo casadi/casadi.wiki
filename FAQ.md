@@ -92,7 +92,8 @@ Tried to obtain MA57 from shared library "libhsl.so", but the following error oc
 /usr/lib/libhsl.so: undefined symbol: dgemm_
 ```
 
-A: 
+A: Verify that the symbol is indeed missing:
+strings /usr/lib/libhsl.so | grep dgemm_ .
 
 
 ### How do I ... 
