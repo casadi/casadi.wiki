@@ -20,10 +20,10 @@ RuntimeError: matrix_matrix: dimension mismatch.
 Left argument has shape (2 x 2 = 4 | 4), right has shape (5 x 5 = 25 | 25)
 ```
 
-## Non-public C++ data members should have names ending with underscore "_" 
+## Non-public C++ data members should have names starting with lower case and end with underscore "_" 
 
 
 ## CasADi is a C++ package - C syntax must be avoided 
 E.g. for printing, error handling, macros, malloc/free etc.
 
-SharedObject internal classes must have one constructor only, use of the implicit copy constructor is encouraged 
+lasses must have one constructor only, use of the implicit copy constructor is encouraged 
