@@ -7,12 +7,12 @@
 Use the standard doxygen features to annotate header files.
 Use one of the following paradigms:
 
-```
+```cpp
 /// Brief description.
 void myfun()
 ```
 
-```
+```cpp
 /** \brief Brief description.
 *   Detailed description.
 */
@@ -20,6 +20,31 @@ void myfun()
 ```
 
 Latex formulas: `\\f$a+b\\f$` or `\\f[multiline expression\\f]`
+
+To avoid duplication of documentation, try to use copydoc where possible:
+
+```cpp
+/** \defgroup MyBaseClass_
+Here is some important remarks
+*/
+
+/**
+* MyBaseClass does something useful.
+* @copydoc MyBaseClass_
+*/
+class MyBaseClass {
+...
+}
+
+
+/**
+* MyDerivedClass is a fancy version of MyBaseClass
+* @copydoc MyBaseClass_
+*/
+class MyDerivedClass : public MyBaseClass {
+...
+}
+```
 
 ### Make 
 Running `make doc` in the build directory will create documentation.
