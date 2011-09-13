@@ -8,13 +8,13 @@ The interfaces to Sundials, Ipopt, etc. require the respective programs to be in
 
 *Installation on LINUX*
 
-Point environment variables to the installations of external software to be interfaced:
+Point environment variables to the installations of external software to be interfaced (this is in fact only necessary if they have been installed to nonstandard locations):
 ```
-export ACADO=/usr/local/ACADOToolkit
 export SUNDIALS=/usr/local
 export IPOPT=/usr/local
 export KNITRO=/usr/local
 ```
+If you wish to compile the ACADO interface, make sure to build it with the included CMake script and install it. Note that we try to keep the interface in synch with ACADO toolkit's trunk.
 
 Check out CasADi from SVN. We recommend you to use the trunk version for the latest bug fixes:
 ```
@@ -179,3 +179,4 @@ Tested on freshly installed Ubuntus:
  * Natty: works fine.
  * Maverick: coinor-libipopt is (mistakenly?) configured to use ma27 by default. You need to install that manually. Also libsundials-idas is missing. Works fine otherwise.
  * Lucid: coinor-libipopt is (mistakenly?) configured to use ma27 by default. You need to install that manually.  Also libsundials-idas is missing. Works fine otherwise.
+ * Karmic:  coinor-libipopt-dev and libmumps-seq-4.9.2 not available from repositories. Do a manual install of ipopt. Also libsundials-idas is missi
