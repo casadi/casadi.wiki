@@ -5,6 +5,24 @@
 
 A: No, but you can use CasADi from Octave, which uses syntax almost identical to Matlab. The Octave front-end is now complete and ready to use, but not as well tested or documented as the Python front-end. CasADi was indeed interfaced with Matlab at some point, but the work was discontinued since it was impossible to maintain. We are also [interested](https://sourceforge.net/apps/trac/casadi/ticket/176) in adding a Matlab module to SWIG (we have some ideas on how to do it) and at the same time add a front-end to CasADi, but we currently do not have the manpower for this task. If you are willing to take on this task, please let us know. We would be happy to provide guidance.
 
+**Q: What makes CasADi different from other CAS systems?**
+
+Many CAS systems use trees to represent expressions, while CasADi uses graphs.
+Consider this simple CasADI program that runs in a blink of an eye with a very small memory footprint:
+
+```py
+from casadi import *
+x=SX("x")
+y=SX("y")
+for i in range(1000):
+x=(x+y)*x
+```
+
+This code takes forever on other CAS systems:
+
+ * Maxima: x:'x$for i from 1 thru 1000 do ((x: (x+y)*x));
+ * Matlab/MuPAD: x=sym('x');y=sym('y');for i=1:1000;x=(x+y)*x;end
+
 ### Installing 
 **Q: The build system is not able locate DlsMat or experiences linking problems with some IDA-libraries **
 
