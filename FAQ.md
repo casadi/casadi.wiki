@@ -18,9 +18,23 @@ for i in range(100):
 y = sin(y)*y
 ```
 
-In CasADi, this code executes in the blink of a second, whereas conventional computer algebra systems fails to construct the expression altogether. For comparison, test for example:
- * In Maxima: x:'x$for i from 1 thru 1000 do ((x: (x+y)*x));
- * In Matlab/MuPAD: x=sym('x');y=sym('y');for i=1:1000;x=(x+y)*x;end
+In CasADi, this code executes in the blink of a second, whereas conventional computer algebra systems fail to construct the expression altogether. For comparison, test for example:
+ * In Matlab using the Symbolic Math Toolbox: 
+   {{{
+x=sym('x');
+y=x;
+for i=1:100
+y = sin(y)*y;
+end
+   
+`
+ * In Maple (version 15):
+   ...
+ * In Sympy:
+   ...
+ * In Maxima:
+   ...
+
 
 Another important features are the support for symbolic sparse matrices and highly efficient virtual machines for numerically evaluating functions defined by expression graphs made up by scalar valued operations (as above) or sparse matrix valued operations.
 
@@ -150,3 +164,4 @@ A: Use printme to inspect the numerical value of symbolic variables when they ar
 
 A: You can always use toScalar() member function
 In python, the float() global function works as well. In normal circumstances, you don't need this in python. The 1x1 DMatrix will be interpreted as float when required. Notify the [[developers]] if you have a non-working use case.
+ now.
