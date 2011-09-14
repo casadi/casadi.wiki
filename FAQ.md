@@ -7,21 +7,22 @@ A: No, but you can use CasADi from Octave, which uses syntax almost identical to
 
 **Q: What makes CasADi different from other CAS systems?**
 
-Many CAS systems use trees to represent expressions, while CasADi uses graphs.
-Consider this simple CasADI program that runs in a blink of an eye with a very small memory footprint:
+CasADi makes no attept of being a complete CAS in terms of the types of operations supported. There is only a limited support for operations such as symbolic simplifications, integrals, limits etc. On the other hand, CasADi contains state-of-the-art implementations of several flavors of [automatic differentiation](http://en.wikipedia.org/wiki/Automatic_differentiation) and uses a memory efficient way of representing symbolic expressions, inspired from this field. This makes it possible to represent very large expressions that conventional computer algebra systems fail to handle. Consider for example the following script:
 
 ```py
 from casadi import *
+from numpy import *
 x=SX("x")
-y=SX("y")
-for i in range(1000):
-x=(x+y)*x
+y=x
+for i in range(100):
+y = sin(y)*y
 ```
 
-This code takes forever on other CAS systems:
+In CasADi, this code executes in the blink of a second, whereas conventional computer algebra systems fails to construct the expression altogether. For comparison, test for example:
+ * In Maxima: x:'x$for i from 1 thru 1000 do ((x: (x+y)*x));
+ * In Matlab/MuPAD: x=sym('x');y=sym('y');for i=1:1000;x=(x+y)*x;end
 
- * Maxima: x:'x$for i from 1 thru 1000 do ((x: (x+y)*x));
- * Matlab/MuPAD: x=sym('x');y=sym('y');for i=1:1000;x=(x+y)*x;end
+Another important features are the support for symbolic sparse matrices and highly efficient virtual machines for numerically evaluating functions defined by expression graphs made up by scalar valued operations (as above) or sparse matrix valued operations.
 
 ### Installing 
 **Q: The build system is not able locate DlsMat or experiences linking problems with some IDA-libraries **
