@@ -30,9 +30,15 @@ end
 ```
  * In Maple (version 15):
    ...
- * In Sympy:
-   ...
- * In Maxima:
+ * In Sympy (version ??):
+```py
+from sympy import *
+x=symbols("x")
+y=x
+for i in range(100):
+y = sin(y)*y
+```
+* In Maxima:
    ...
 
 
@@ -164,4 +170,3 @@ A: Use `printme` to inspect the numerical value of symbolic variables when they 
 
 A: You can always use toScalar() member function
 In python, the float() global function works as well. In normal circumstances, you don't need this in python. The 1x1 DMatrix will be interpreted as float when required. Notify the [[developers]] if you have a non-working use case.
-() for now.
