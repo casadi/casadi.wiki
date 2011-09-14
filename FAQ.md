@@ -29,7 +29,12 @@ end
    
 `
  * In Maple (version 15):
-   ...
+```
+y := x;
+for k from 1 to 100 do
+y := sin(y)*y;
+end do;
+```
  * In Sympy (version ??):
 ```py
 from sympy import *
@@ -39,8 +44,9 @@ for i in range(100):
 y = sin(y)*y
 ```
 * In Maxima:
-   ...
-
+```
+x: 'x; y: x; for i from 1 thru 100 do ((y: sin(y)*y)); end;
+```
 
 Another important features are the support for symbolic sparse matrices and highly efficient virtual machines for numerically evaluating functions defined by expression graphs made up by scalar valued operations (as above) or sparse matrix valued operations.
 
