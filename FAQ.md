@@ -48,7 +48,7 @@ y = sin(y)*y
 x: 'x; y: x; for i from 1 thru 100 do ((y: sin(y)*y)); end;
 ```
 
-Another important features are the support for symbolic sparse matrices and highly efficient virtual machines for numerically evaluating functions defined by expression graphs made up by scalar valued operations (as above) or sparse matrix valued operations.
+Other important features are the support for symbolic sparse matrices and highly efficient virtual machines for numerically evaluating functions defined by expression graphs made up by scalar valued operations (as above) or sparse matrix valued operations.
 
 ### Installing 
 **Q: The build system is not able locate DlsMat or experiences linking problems with some IDA-libraries **
@@ -125,11 +125,11 @@ A: You should do a from numpy import * before you can use this functionality.
 
 **Q: In using the IdasIntegrator, I get error Module "IDASolve" returned flag -3 ("IDA_ERR_FAIL"). Consult Idas documentation.**
 
-A: This might indicate that your supplied system is not index-1
+A: Consult Idas documentation. (Tip: Have you made sure that the DAE Jacobian is non-singular, i.e. index-1?)
 
 **Q: In using the IdasIntegrator, I get an error Module "IDACalcIC" returned flag -14 ("IDA_NO_RECOVERY"). Consult Idas documentation.**
 
-A: This might indicate that you are initialising at a point that where your system is (possibly only locally) not index-1.
+A: Consult Idas documentation. (Tip: Have you made sure that the DAE Jacobian is non-singular, i.e. index-1?)
 
 **Q: In using IpoptSolver with MA57 linear_solver, I get the following error**:
 ```
@@ -176,3 +176,4 @@ A: Use printme to inspect the numerical value of symbolic variables when they ar
 
 A: You can always use toScalar() member function
 In python, the float() global function works as well. In normal circumstances, you don't need this in python. The 1x1 DMatrix will be interpreted as float when required. Notify the [[developers]] if you have a non-working use case.
+rt to toScalar() for now.
