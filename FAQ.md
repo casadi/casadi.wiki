@@ -69,7 +69,7 @@ NMAKE : fatal error U1077: '"C:\Program Files (x86)\CMake 2.8\bin\cmake.exe"' :r
 ```
 A: The NMake approach is not recommended. Try the first approach.
 
-**Q: Whenever I attempt to use the python interface, I get an error:**
+**Q: Whenever I attempt to use the Python interface, I get an error:**
 ```
 ImportError: /usr/lib/libcoinhsl.so.0: undefined symbol: metis_nodend_
 ```
@@ -78,12 +78,19 @@ ImportError: /usr/lib/libcoinhsl.so.0: undefined symbol: metis_nodend_
 
 **Q: Help! I got segmentation fault. What do do?**
 
-A: First find out where the segmentation fault took place, for example using gdb (here it helps if you've built CasADi in debug mode!). gdb works from the command line and you can also use it for python scripts:
+A: First find out where the segmentation fault took place, for example using gdb (here it helps if you've built CasADi in debug mode!). gdb works from the command line and you can also use it for Python scripts:
 ```
 gdb python
 run example_name.py
 bt
 ```
+
+Another excellent debugging tool in Linux is Valgrind. Valgrind, as gdb, can be used through Python (though in this case you might need to suppress some errors).
+```
+valgrind python example_name.py
+```
+
+If you have compiled CasADi using either Visual C++ or Eclipse, use the debugging facilities available in these tools.
 
 If the segmentation fault took place inside CasADi, please notify the developers.
 
@@ -176,4 +183,4 @@ A: Use printme to inspect the numerical value of symbolic variables when they ar
 
 A: You can always use toScalar() member function
 In python, the float() global function works as well. In normal circumstances, you don't need this in python. The 1x1 DMatrix will be interpreted as float when required. Notify the [[developers]] if you have a non-working use case.
-rt to toScalar() for now.
+In octave, you may ne
