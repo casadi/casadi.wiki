@@ -2,7 +2,7 @@
 
 *Prerequisites*
 
-CasADi is written in self-contained C++, thus requiring nothing but a C++-compiler with an implementation of the Standard Template Library, STL (meaning any reasonably recent compiler should work). To build the code, we use [CMake](http://www.cmake.org), version 2.6 or later. The Python front-end requires [SWIG](http://swig.org) (version 1.3 tested). It has been written for Python 2.6, but has also been tested successfully on Python 2.5. The still somewhat rudimentary Octave front-end also requires SWIG.
+CasADi is written in self-contained C++, thus requiring nothing but a C++-compiler with an implementation of the Standard Template Library, STL (meaning any reasonably recent compiler should work). To build the code, we use [CMake](http://www.cmake.org), version 2.6 or later. The Python front-end requires [SWIG](http://swig.org) (version 1.3 and 2.0 tested). It has been written for Python 2.6, but has also been tested successfully on Python 2.5. The still somewhat rudimentary Octave front-end also requires SWIG.
 
 The interfaces to Sundials, Ipopt, etc. require the respective programs to be installed, preferably as shared libraries. The only exception is CSparse, which source code comes bundled with CasADi.
 
@@ -179,4 +179,4 @@ Tested on freshly installed Ubuntus:
  * Natty: works fine.
  * Maverick: coinor-libipopt is (mistakenly?) configured to use ma27 by default. You need to install that manually. Also libsundials-idas is missing. Works fine otherwise.
  * Lucid: coinor-libipopt is (mistakenly?) configured to use ma27 by default. You need to install that manually.  Also libsundials-idas is missing. Works fine otherwise.
- * Karmic:  coinor-libipopt-dev and libmumps-seq-4.9.2 not available from repositories. Do a manual install of ipopt. Also libsundials
+ * Karmic:  coinor-libipopt-dev and libmumps-seq-4.9.2 not available from repositories. Do a manual install of ipopt. Also lib-idas is missing. Works fine otherwise.
