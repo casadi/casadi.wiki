@@ -63,3 +63,14 @@ New or improved features include:
  * A Python-based test suite 
  * A first version of a symbolic Jacobian generation for the MX class
  * An Octave front-end (working but not yet completed)
+
+*10 October 2011:*<br>
+Version 1.3.0beta has now been released. See the [list of changes](wiki/changes_1_3_0) for a list of changes from the previous release. Also see the [changes from the release to the current trunk version](wiki/changes_1_4_0).
+
+New or improved features include:
+ * Extensive bug fixes
+ * Interfaces to several new tools, including the OOQP, qpOASES and the ACADO integrators
+ * A feature complete Octave front-end (though not as stable as the Python front-end)
+ * Faster, more economical symbolic and numeric Jacobians through graph coloring
+ * Symbolic Jacobian generation for the MX class, using both forward and adjoint mode (still beta)
+ * An automated test robot compiles the trunk and runs the test suit after every commit with GCC as well as Visual C++, making the trunk notably more stable than before. Thanks Joris for this great feature!
