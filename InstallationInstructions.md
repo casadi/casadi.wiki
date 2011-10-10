@@ -24,7 +24,7 @@ svn co https://casadi.svn.sourceforge.net/svnroot/casadi/trunk casadi
 
 Alternatively, you can also check out a release:
 ```
-svn co https://casadi.svn.sourceforge.net/svnroot/casadi/tags/v1.2.0beta casadi
+svn co https://casadi.svn.sourceforge.net/svnroot/casadi/tags/v1.3.0beta casadi
 ```
 
 Create a build directory for an out-of-source build:
