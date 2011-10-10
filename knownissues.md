@@ -8,5 +8,8 @@ See the [report:1 ticket system], for a detailed list.
  * Sparsity detection does not work for MXFunction with sparse inputs
  * SXFunction.jacobian only works for dense outputs (in forward mode)
 
-**Python frontend**
+**Python front-end**
  * Deep copying expressions using copy.deepcopy(x) does not work in general #156.
+ * a+=b will not work when a is a numpy type and b a casadi type. This is a limitation of numpy #213. An error will be thrown.
+
+**Octave front-end**
