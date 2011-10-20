@@ -1,1 +1,1 @@
-The [source:trunk] was found WORKING by [[trunktesterbot]]. The last checked revision was 0de50311e08f9657a129afbc562232141ccf1e41 -\> 329a73d991a71579e28d63faa69debf62f528390
+The [source:trunk] was found WORKING by [[trunktesterbot]]. The last checked revision was 329a73d991a71579e28d63faa69debf62f528390 -\> d9e1632713a146a6470cd679d130bf00b6357faa
