@@ -8,3 +8,4 @@
  * An automated [test robot](https://sourceforge.net/apps/trac/casadi/wiki/trunkstate) now checks that the trunk compiles after every commit. If the trunk gets broken, an email will be sent to the person causing and to the developers' mailing list.
  * New interfaces: OOQP, qpOASES
  * A simple graph coloring algorithm for minimizing the number of forward or adjoint sweeps when calculating the Jacobian symbolically or numerically.
+ * Passing function pointers as options. The syntax for setting a user-defined linear solver for the integrators is now setOption("linear_solver_creator",IpoptSolver) in Python/Octave and setOption("linear_solver_creator",IpoptSolver::creator) in C++. The old style with the function setLinearSolver(...) will be depreciated.
