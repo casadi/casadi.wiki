@@ -28,7 +28,8 @@ API:
 
 Hands-on:
  * [Tutorials](wiki/tutorials)
- * [Examples](wiki/tutorials)
+ * [Examples](wiki/examples)
+ * [Cheatsheets](wiki/cheatsheets)
  * [Usage patterns](wiki/usagepatterns)
  * [Speed up tricks](wiki/speeduptricks)
 
