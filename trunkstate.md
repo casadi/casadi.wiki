@@ -1,10 +1,11 @@
-The [source:trunk] was found BROKEN by [[trunktesterbot]]. The last checked revision was 401b226d980dd908bebff72f61c80889a0587464 -\> 1a632bac3036536ed6f9854e6d2ed8df874c91cf. 
+The [source:trunk] was found BROKEN by [[trunktesterbot]]. The last checked revision was 401b226d980dd908bebff72f61c80889a0587464 -\> 45bd465b44ce33a7e17780dbf23fdb1eb0c185f3. 
 Here's the log file: 
 ```
-== Testing started Fri, 11 Nov 2011 03:07:12 +0000 ==
+== Testing started Sat, 12 Nov 2011 03:07:09 +0000 ==
 make unittests_py in /test 
 Error occured during 'make unittests_py' in /test.
 === begin STDERR ===
+make: *** [unittests_py] Error 1
 === end STDERR ===
 === begin STDOUT ===
 python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py" -memcheck
@@ -466,7 +467,7 @@ self.assertEqual(repr(fcn),'f','SX representation is wrong') # @Joris - this is 
 AssertionError: SX representation is wrong
 
 ----------------------------------------------------------------------
-Ran 35 tests in 1.222s
+Ran 35 tests in 1.120s
 
 FAILED (failures=1)
 
@@ -512,5 +513,5 @@ Ran 8 tests, 1 fails.
 === end STDOUT ===
 make examples_code_py in /test 
 make examples_code_cpp in /test 
-== Testing ended Fri, 11 Nov 2011 03:54:34 +0000 ==
+== Testing ended Sat, 12 Nov 2011 03:54:22 +0000 ==
 
