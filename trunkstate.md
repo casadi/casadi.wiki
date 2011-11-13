@@ -1,7 +1,7 @@
 The [source:trunk] was found BROKEN by [[trunktesterbot]]. The last checked revision was 401b226d980dd908bebff72f61c80889a0587464 -\> 45bd465b44ce33a7e17780dbf23fdb1eb0c185f3. 
 Here's the log file: 
 ```
-== Testing started Sat, 12 Nov 2011 03:07:09 +0000 ==
+== Testing started Sun, 13 Nov 2011 03:07:09 +0000 ==
 make unittests_py in /test 
 Error occured during 'make unittests_py' in /test.
 === begin STDERR ===
@@ -467,7 +467,7 @@ self.assertEqual(repr(fcn),'f','SX representation is wrong') # @Joris - this is 
 AssertionError: SX representation is wrong
 
 ----------------------------------------------------------------------
-Ran 35 tests in 1.120s
+Ran 35 tests in 1.044s
 
 FAILED (failures=1)
 
@@ -513,5 +513,6 @@ Ran 8 tests, 1 fails.
 === end STDOUT ===
 make examples_code_py in /test 
 make examples_code_cpp in /test 
-== Testing ended Sat, 12 Nov 2011 03:54:22 +0000 ==
+== Testing ended Sun, 13 Nov 2011 03:54:13 +0000 ==
 
+```
