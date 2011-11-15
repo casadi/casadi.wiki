@@ -83,3 +83,80 @@ In any case, change the index file to add new classes/functions.
 ### Publish 
 Run `make publish` inside `/documentation` publish to sourceforge.
 
+## Latex 
+
+There is a helper package available to have code snippets in your latex document that actually compile (and thus can be unittested) and run, so that output can be transcluded.
+
+To insert a code snippet, do:
+```
+\begin{casadicpp}
+\begin{verbatim}
+#include "casadi/sx/sx.hpp"
+using namespace CasADi;
+int main(int argc, char* argv[]){
+SX x("x");
+cout << "x: " << x << endl;
+}
+\end{verbatim}
+\end{casadicpp}
+```
+
+This will give you a fancy formatted, linenumbered output in html/pdf. 
+
+Issue this command to calculate the last example and transclude the results in place.
+
+`\\casadicppresult`
+
+You can have the main construct and headers automatically by doing:
+
+```
+\begin{casadicpp}[main]
+\begin{verbatim}
+SX x("x");
+cout << "x: " << x << endl;
+\end{verbatim}
+\end{casadicpp}
+```
+
+
+You can divide your code into multiple snippets with a label:
+
+```
+\begin{casadicpp}[main]
+\begin{verbatim}
+SX x("x");
+\end{verbatim}
+\label{firstpart}
+\end{casadicpp}
+```
+
+```
+\begin{casadicpp}[main]
+\begin{verbatim}
+SX expr;
+\end{verbatim}
+\label{secondpart}
+\end{casadicpp}
+```
+
+Use a second optional argument to indicate dependance 
+```
+\begin{casadicpp}[main][firstpart,secondpart]
+\begin{verbatim}
+cout << "x: " << x << endl;
+\end{verbatim}
+\end{casadicpp}
+```
+
+Use `//@hide` to have lines that execute, but are not included in latex source:
+
+```
+\begin{casadicpp}[main]
+\begin{verbatim}
+SX x("x"); //@hide
+cout << "x: " << x << endl;
+\end{verbatim}
+\end{casadicpp}
+```
+
+
