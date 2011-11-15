@@ -2,6 +2,8 @@
 
 A good introduction of CasADi's features comes [bundled with the API docs](http://casadi.sourceforge.net/api/html/index.html).
 
+There is another standalone C++ tutorial available in [html](http://casadi.sourceforge.net/tutorials/cpp/casadi-doc/casadi-doc.html) or [pdf](http://casadi.sourceforge.net/tutorials/cpp/casadi-doc.pdf) form. 
+
 ## Python 
 There is a [set of basic tutorials](http://casadi.sourceforge.net/tutorials) in the make to help you get started.
 
