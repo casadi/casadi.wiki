@@ -13,7 +13,7 @@ B = huge sparse DMatrix
 
 
 loop: 
-C = dot(A,B)
+C = mul(A,B)
 ```
 
 After:
@@ -23,7 +23,7 @@ After:
 A = huge sparse DMatrix
 B = huge sparse DMatrix
 
-f = MXFunction([A,B],[prod(A,B)])
+f = MXFunction([A,B],[mul(A,B)])
 f.init()
 loop: 
 f.evaluate()
@@ -46,7 +46,7 @@ B = SXMatrix
 
 C = 0
 loop:
-C += dot(A,B)
+C += mul(A,B)
 
 ```
 
@@ -61,7 +61,7 @@ A = SXMatrix(A)
 
 C = 0
 loop:
-C += dot(A,B)
+C += mul(A,B)
 
 
 ```
