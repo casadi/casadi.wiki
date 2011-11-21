@@ -87,6 +87,7 @@ python alltests.py
 ```
 
 *Installation on Windows - precompiled binaries*
+
 We are currently testing the distribution of precompiled binaries for Windows. In the [files directory](https://sourceforge.net/projects/casadi/files/) you will find a precompiled version of CasADi for Win32 and Python 2.7. The binary includes both Sundials and Ipopt (albeit only with the Mumps linear solver due to license restrictions).
 
 To use it you need a Python distribution with the common scientific packages (NumPy, SciPy,  matplotlib, ...) and a good editor (we recommend using [packages.python.org/spyder Spyder]. Installing [Python(x,y)](http://www.pythonxy.com) should give you such a distribution with all required dependencies, including Spyder.
@@ -189,3 +190,4 @@ Tested on freshly installed Ubuntus:
  * Maverick: coinor-libipopt is (mistakenly?) configured to use ma27 by default. You need to install that manually. Also libsundials-idas is missing. Works fine otherwise.
  * Lucid: coinor-libipopt is (mistakenly?) configured to use ma27 by default. You need to install that manually.  Also libsundials-idas is missing. Works fine otherwise.
  * Karmic:  coinor-libipopt-dev and libmumps-seq-4.9.2 not available from repositories. Do a manual install of ipopt. Also libsundials-idas is missing. Works fine otherwise.
+**Note*: In order to obtain full Sundials package (https://computation.llnl.gov/casc/sundials/), one will need to compile and install the whole package.
