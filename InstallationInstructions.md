@@ -190,4 +190,4 @@ Tested on freshly installed Ubuntus:
  * Maverick: coinor-libipopt is (mistakenly?) configured to use ma27 by default. You need to install that manually. Also libsundials-idas is missing. Works fine otherwise.
  * Lucid: coinor-libipopt is (mistakenly?) configured to use ma27 by default. You need to install that manually.  Also libsundials-idas is missing. Works fine otherwise.
  * Karmic:  coinor-libipopt-dev and libmumps-seq-4.9.2 not available from repositories. Do a manual install of ipopt. Also libsundials-idas is missing. Works fine otherwise.
-**Note*: In order to obtain full Sundials package (https://computation.llnl.gov/casc/sundials/), one will need to compile and install the whole package.
+ **Note*: In order to obtain full Sundials package (https://computation.llnl.gov/casc/sundials/), one will need to compile and install the whole package.
