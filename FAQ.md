@@ -102,6 +102,7 @@ integrator.setOption("steps_per_checkpoint",1000)
 ```
 
 A better option to patch CVodes using the [following instructions](checkpointingbug). It is possible that the same error appears in IDAS.
+
  
 **Q: My attempts to use KINSol solver always result in "The linear solver's setup function failed in an unrecoverable manner." **
 
@@ -185,3 +186,4 @@ A: Use printme to inspect the numerical value of symbolic variables when they ar
 
 A: You can always use toScalar() member function
 In python, the float() global function works as well. In normal circumstances, you don't need this in python. The 1x1 DMatrix will be interpreted as float when required. Notify the [[developers]] if you have a non-working use case.
+n octave, you may need to resort to toScalar() for now.
