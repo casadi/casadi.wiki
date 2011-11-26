@@ -164,23 +164,25 @@ A: We don't know how to resolve this error. Fall back to WITH_SWIG_SPLIT=OFF.
 
 **... get debugging information?**
 
-A: Use option verbose or addMonitor on functions.
+A: Use option `verbose` and option `monitor`.
 ```py
 f.setOption("verbose",True)
 ```
 
 ```py
-f.addMonitor("eval_h")
+f.setOption("monitor",["eval_f"])
 ```
 
 In the Ipopt interface, for example, `addMonitor` allows you to monitor:
- * eval_f
- * eval_grad_f
- * eval_g
- * eval_jac_g
- * eval_h
+ * `eval_f`
+ * `eval_grad_f`
+ * `eval_jac_g`
 
-A: Use `printme` to inspect the numerical value of symbolic variables when they are evaluated.
+The API docs provides a table with available monitors for each function. Monitors are added to the source code ad-hoc when the need arises.
+
+A: Use `[printme` to inspect the numerical value of symbolic variables when they are evaluated. 
+
+A: Use [[graphdrawing]] to see a graphical representation of an SX or MX graph.
 
 **... get a scalar from DMatrix?**
 
