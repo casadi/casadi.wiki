@@ -6,3 +6,5 @@ from casadi.tools import *
 dotdraw(myexpression)
 ```
 
+This functionality needs `dot` and `pydot` to be installed.
+
