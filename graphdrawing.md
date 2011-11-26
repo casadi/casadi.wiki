@@ -1,0 +1,8 @@
+Some primitive dot-graph drawing of SX and MX graphs is available in python as follows:
+
+```py
+from casadi.tools import *
+
+dotdraw(myexpression)
+```
+
