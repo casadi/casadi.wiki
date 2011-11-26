@@ -13,3 +13,6 @@ See the [report:1 ticket system], for a detailed list.
  * a+=b will not work when a is a numpy type and b a casadi type. This is a limitation of numpy #213. An error will be thrown.
 
 **Octave front-end**
+ * The Octave front-end does not work with the trunk version of SWIG. This is due to the fact that the Octave patcher currently cannot detect if a patch has already been applied or not. See #240.
+
+**Ipopt interface**
