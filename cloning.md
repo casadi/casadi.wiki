@@ -9,8 +9,28 @@ The strategy is thread-unsafe by itself.
 ### Safety pass O(n) 
 This is a graph coloring problem
 
- * Let each node have a flag `enum is_safe { S_UNITIALISED , S_UNKNOWN, S_SAFE, S_UNSAFE, S_UNSAFE_INHERITED}  `. Make sure that nodes that are initialized have `S_UNITIALISED`.
- * ...
+ * Let each node have a flag `enum is_safe { S_UNKNOWN, S_SAFE, S_UNSAFE}  `. Make sure that nodes that are initialized have `S_UNKNOWN`.
+
+ * pseudo code:
+```
+
+is_safe node::safetyFlagSetting():
+
+if !this.isSafe():
+is_safe_ = S_UNSAFE
+else:
+for node in dependencies:
+if node.is_safe_ is S_UNKNOWN:
+result = node.safetyFlagSetting()
+else:
+result = node.is_safe_
+if result = S_UNSAFE:
+is_safe_ = S_UNSAFE
+break
+is_safe_ = S_SAFE
+return is_safe_
+
+```
 
 ### Copying pass O(n) 
 This is a graph coloring problem
