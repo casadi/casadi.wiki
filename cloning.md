@@ -3,7 +3,7 @@ Cloning is needed to parallelize code. In order to make the parallelized code me
 We define a flag safety for each node that indicates if it is thread-safe to evaluate this node in different threads concurrently. Unsafety propagates up the hierarchy. Any node that has an unsafe flag in its descendants must be copied. 
 
 
-############Strategy
+## Strategy 
 The strategy is thread-unsafe by itself.
 
 ### Safety pass O(n) 
@@ -36,7 +36,18 @@ return is_safe_
 This is a graph coloring problem
 
  * Let each node have a field  SharedObjectNode * copy_to_ . Make sure that nodes that are initialized have a null pointer here.
- * ...
+ * pseudo code
+```
+
+is_safe node::deepcopy():
+
+if is_safe_ = S_UNSAFE
+if (!copy_to_)
+copy_to_ = clone()
+for node in dependencies:
+node.deepcopy()
+    
+```
 
 ### Clean up phase O(n) 
  * reset the is_safe and copy_to_ flags
