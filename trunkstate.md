@@ -1,7 +1,7 @@
-The [source:trunk] was found BROKEN by [[trunktesterbot]]. The last checked revision was 48cc43ade5840976e66c48b1cdca2bbabddf8261 -\> cd0a8fb1b09f5f9d5f06aaf573e87783e332cc69. 
+The [source:trunk] was found BROKEN by [[trunktesterbot]]. The last checked revision was cd0a8fb1b09f5f9d5f06aaf573e87783e332cc69 -\> c0aab4bd191e137de3b5e800a2a072ef1e1b4aa4. 
 Here's the log file: 
 ```
-== Testing started Mon, 28 Nov 2011 03:07:23 +0000 ==
+== Testing started Tue, 29 Nov 2011 03:07:13 +0000 ==
 make unittests_py in /test 
 Error occured during 'make unittests_py' in /test.
 === begin STDERR ===
@@ -34,12 +34,12 @@ ERROR: test_Parallelizer (__main__.FXtests)
 Traceback (most recent call last):
 File "fx.py", line 39, in test_Parallelizer
 p.evaluate(1,1)
-File "/home/jg/programs/casadi/trunktester/testbed/build/swig/python/casadi/casadi.py", line 10473, in evaluate
+File "/home/jg/programs/casadi/trunktester/testbed/build/swig/python/casadi/casadi.py", line 10464, in evaluate
 return _casadi.FX_evaluate(self, nfdir, nadir)
 RuntimeError: ParallelizerInternal::evaluate: OPENMP support was not available during CasADi compilation
 
 ----------------------------------------------------------------------
-Ran 2 tests in 0.157s
+Ran 2 tests in 0.079s
 
 FAILED (errors=1)
 
@@ -67,7 +67,7 @@ returncode:  1
 Traceback (most recent call last):
 File "parallelizer.py", line 27, in <module>
 p.evaluate(1,1)
-File "/home/jg/programs/casadi/trunktester/testbed/build/swig/python/casadi/casadi.py", line 10473, in evaluate
+File "/home/jg/programs/casadi/trunktester/testbed/build/swig/python/casadi/casadi.py", line 10464, in evaluate
 return _casadi.FX_evaluate(self, nfdir, nadir)
 RuntimeError: ParallelizerInternal::evaluate: OPENMP support was not available during CasADi compilation
 
@@ -101,5 +101,6 @@ make examples_indoc_cpp in /test
 make tutorials in /test 
 make examples_code_py in /test 
 make examples_code_cpp in /test 
-== Testing ended Mon, 28 Nov 2011 04:21:06 +0000 ==
+== Testing ended Tue, 29 Nov 2011 03:49:08 +0000 ==
 
+```
