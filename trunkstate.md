@@ -1,3 +1,5 @@
+This is an internal issue in the trunkbot system, which i just resolved. The trunk is not really broken.
+
 The [source:trunk] was found BROKEN by [[trunktesterbot]]. The last checked revision was b39b4eea70f9a75bcd2a6ae10ad04038be5f9d57 -\> e36b3472892bc26fe30720d8ca8f19a744032039. 
 Here's the log file: 
 ```
