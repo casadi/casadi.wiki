@@ -1,7 +1,7 @@
-The [source:trunk] was found BROKEN by [[trunktesterbot]]. The last checked revision was 316aaaab7be473fd43c1a016d76abf2ab54a6a48 -\> b39b4eea70f9a75bcd2a6ae10ad04038be5f9d57. 
+The [source:trunk] was found BROKEN by [[trunktesterbot]]. The last checked revision was b39b4eea70f9a75bcd2a6ae10ad04038be5f9d57 -\> e36b3472892bc26fe30720d8ca8f19a744032039. 
 Here's the log file: 
 ```
-== Testing started Sun, 11 Dec 2011 03:07:13 +0000 ==
+== Testing started Mon, 12 Dec 2011 03:07:14 +0000 ==
 make unittests_py in /test 
 make unittests_oct in /test 
 make examples_indoc_py in /test 
@@ -39,5 +39,5 @@ make[1]: *** [misc/limitPrinting_c.run] Error 1
 make tutorials in /test 
 make examples_code_py in /test 
 make examples_code_cpp in /test 
-== Testing ended Sun, 11 Dec 2011 03:52:49 +0000 ==
+== Testing ended Mon, 12 Dec 2011 03:54:26 +0000 ==
 
