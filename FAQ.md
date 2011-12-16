@@ -192,7 +192,7 @@ In octave, you may need to resort to toScalar() for now.
 
 **... plot intermediate results of an nlp on the screen interactively**
 
-A: You need to use the Python interface. First follow [eiki:enableIpoptCallback these instructions].
+A: You need to use the Python interface. First follow [these instructions](enableIpoptCallback).
 
 Some python snippets you may need:
 ```py
@@ -211,3 +211,4 @@ axis.autoscale_view()
 lines.set_ydata
 ```
 
+    Strangely, animated plotting does not seem to work in Spyder.
