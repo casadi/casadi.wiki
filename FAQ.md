@@ -188,3 +188,26 @@ A: Use [[graphdrawing]] to see a graphical representation of an SX or MX graph.
 
 A: You can always use toScalar() member function
 In python, the float() global function works as well. In normal circumstances, you don't need this in python. The 1x1 DMatrix will be interpreted as float when required. Notify the [[developers]] if you have a non-working use case.
+In octave, you may need to resort to toScalar() for now.
+
+**... plot intermediate results of an nlp on the screen interactively**
+
+A: You need to use the Python interface. First follow [eiki:enableIpoptCallback these instructions].
+
+Some python snippets you may need:
+```py
+import matplotlib
+matplotlib.interactive(True)
+
+ion()
+```
+
+```
+axis.relim()
+axis.autoscale_view()
+```
+
+```
+lines.set_ydata
+```
+
