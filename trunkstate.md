@@ -1,10 +1,11 @@
-The [source:trunk] was found BROKEN by [[trunktesterbot]]. The last checked revision was cd30fc64ab497a6973f28c04d4b052e3ac6de0ae -\> eaac3aeb73159ec773cf600459fccb7d918c4f08. 
+The [source:trunk] was found BROKEN by [[trunktesterbot]]. The last checked revision was eaac3aeb73159ec773cf600459fccb7d918c4f08 -\> e3013ada91661379dea476524a89f99d657b8fb1. 
 Here's the log file: 
 ```
-== Testing started Thu, 05 Jan 2012 17:43:18 +0000 ==
+== Testing started Thu, 05 Jan 2012 22:01:50 +0000 ==
 make unittests_py in /test 
 Error occured during 'make unittests_py' in /test.
 === begin STDERR ===
+make: *** [unittests_py] Error 1
 === end STDERR ===
 === begin STDOUT ===
 python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py" -memcheck
@@ -79,14 +80,14 @@ Number of inequality constraint evaluations          = 0
 Number of equality constraint Jacobian evaluations   = 10
 Number of inequality constraint Jacobian evaluations = 0
 Number of Lagrangian Hessian evaluations             = 0
-Total CPU secs in IPOPT (w/o function evaluations)   =      0.220
+Total CPU secs in IPOPT (w/o function evaluations)   =      0.160
 Total CPU secs in NLP function evaluations           =      0.060
 
 EXIT: Optimal Solution Found.
 time spent in eval_f: 0 s.
 time spent in eval_grad_f: 0 s.
-time spent in eval_g: 0.18 s.
-time spent in eval_jac_g: 0.09 s.
+time spent in eval_g: 0.21 s.
+time spent in eval_jac_g: 0.04 s.
 time spent in eval_h: 0 s.
 time spent in callback function: 0 s.
 time spent in callback preparation: 0 s.
@@ -104,8 +105,8 @@ Sorting DAE
 INSERT INTO `wiki` VALUES (cstr.T-250.052),cost)
 cstr.c cstr.T cost
 Single shooting
-time spent in eval_f: 0.01 s.
-time spent in eval_grad_f: 0.03 s.
+time spent in eval_f: 0 s.
+time spent in eval_grad_f: 0.05 s.
 time spent in eval_g: 0 s.
 time spent in eval_jac_g: 0 s.
 time spent in eval_h: 0 s.
@@ -160,7 +161,7 @@ Number of inequality constraint evaluations          = 8
 Number of equality constraint Jacobian evaluations   = 0
 Number of inequality constraint Jacobian evaluations = 8
 Number of Lagrangian Hessian evaluations             = 0
-Total CPU secs in IPOPT (w/o function evaluations)   =      0.010
+Total CPU secs in IPOPT (w/o function evaluations)   =      0.020
 Total CPU secs in NLP function evaluations           =      0.000
 
 EXIT: Optimal Solution Found.
@@ -174,7 +175,7 @@ time spent in callback preparation: 0 s.
 Linear-quadratic problem, discrete, using IPOPT
 time spent in eval_f: 0.01 s.
 time spent in eval_grad_f: 0 s.
-time spent in eval_g: 0 s.
+time spent in eval_g: 0.01 s.
 time spent in eval_jac_g: 0 s.
 time spent in eval_h: 0 s.
 time spent in callback function: 0 s.
@@ -190,7 +191,7 @@ self.assertAlmostEqual(ocp_sol,exact_sol,10,"Linear-quadratic problem solution u
 AssertionError: Linear-quadratic problem solution using IPOPT
 
 ----------------------------------------------------------------------
-Ran 7 tests in 1.970s
+Ran 7 tests in 2.144s
 
 FAILED (failures=1)
 
@@ -212,5 +213,5 @@ make examples_indoc_cpp in /test
 make tutorials in /test 
 make examples_code_py in /test 
 make examples_code_cpp in /test 
-== Testing ended Thu, 05 Jan 2012 18:30:22 +0000 ==
+== Testing ended Thu, 05 Jan 2012 22:54:27 +0000 ==
 
