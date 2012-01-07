@@ -211,4 +211,7 @@ axis.autoscale_view()
 lines.set_ydata
 ```
 
-    Strangely, animated plotting does not seem to work in Spyder.
+Strangely, animated plotting does not seem to work in Spyder.
+
+**... capture the output (stdout) generated from casadi in python**
+
