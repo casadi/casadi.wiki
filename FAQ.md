@@ -159,6 +159,13 @@ terminate called after throwing an instance of 'swig::stop_iteration'
 ```
 A: We don't know how to resolve this error. Fall back to WITH_SWIG_SPLIT=OFF. 
 
+**Q: The derivatives I get out of CasADi are wrong. ipoptsolver.setOption('derivative_check','first-order') reveals this.**
+
+A: There are some non-CasADi related reasons for sensitivities going wrong:
+
+ * #320 - The sundials interface might require setting fsens_abstol, fsens_reltol and fsens_err_con to non-default values in some special cases.
+
+While we give priority to fixing bugs dealing with sensitivity and we build in regression tests, it is not impossible to find a genuine bug. Please report this. 
 
 ### How do I ... 
 
