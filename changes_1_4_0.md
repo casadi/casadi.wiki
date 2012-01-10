@@ -7,3 +7,4 @@
   * To avoid confusion with Python's and Matlab's prod and dot functions, matrix multiplication in CasADi now uses the syntax "mul" instead of prod or dot. Using the old syntax will cause a compilation error in C++, and a runtime error in Python.
   * Sparse matrices of type CasAD::Matrix<> or CasADi::MX can now be created with the syntax MX::sparse(n,m) instead of MX::zeros(n,m). MX::zeros(n,m) will be used to create dense n-by-m matrices before the next release. The change will give a syntax which should be more familiar to Matlab users.
   * The MultipleShooting now expects continuous time dynamics, rather than discrete time as before.
+  * sum(matrix,axis=0) has been dropped in favor of sumRows ad sumCols. Also, sum_all has been renamed to sumAll for better consistency.
