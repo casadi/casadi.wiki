@@ -40,7 +40,7 @@ Manual:
  * [List of interfaces](wiki/interfaces)
  * [[Publications]]
  * [Design decisions](wiki/designdecisions)
- **(no user guide yet)*
+ * [Users' guide](wiki/users_guide)*
 
 Mailing lists:
  * [Announcements](https://lists.sourceforge.net/mailman/listinfo/casadi-announcements) for new releases of CasADi and other major events (few mails per year)
