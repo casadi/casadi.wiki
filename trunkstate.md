@@ -1,7 +1,7 @@
-The [source:trunk] was found BROKEN by [[trunktesterbot]]. The last checked revision was 5684d9ff8b2c01c4eee712c1e6691ac8433a8252 -\> 3347fe8889abe215af44c64a14ec4e42f4b6dd6a. 
+The [source:trunk] was found BROKEN by [[trunktesterbot]]. The last checked revision was 5684d9ff8b2c01c4eee712c1e6691ac8433a8252 -\> 59c326ab303f45d9c3a55835afd541784eaaacdc. 
 Here's the log file: 
 ```
-== Testing started Tue, 31 Jan 2012 03:07:22 +0000 ==
+== Testing started Wed, 01 Feb 2012 03:07:14 +0000 ==
 make unittests_py in /test 
 Error occured during 'make unittests_py' in /test.
 === begin STDERR ===
@@ -78,7 +78,7 @@ Parametric NLP has inconsistent parameter dimensions. F has got (12x1=12|12) as 
 
 
 ----------------------------------------------------------------------
-Ran 3 tests in 0.225s
+Ran 3 tests in 0.178s
 
 FAILED (errors=1)
 
@@ -99,5 +99,6 @@ make examples_indoc_cpp in /test
 make tutorials in /test 
 make examples_code_py in /test 
 make examples_code_cpp in /test 
-== Testing ended Tue, 31 Jan 2012 04:03:34 +0000 ==
+== Testing ended Wed, 01 Feb 2012 04:09:01 +0000 ==
 
+```
