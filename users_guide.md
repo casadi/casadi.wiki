@@ -1,1 +1,0 @@
-The users' guide of CasADi is currently being written.
