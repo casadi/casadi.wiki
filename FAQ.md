@@ -167,6 +167,14 @@ A: There are some non-CasADi related reasons for sensitivities going wrong:
 
 While we give priority to fixing bugs dealing with sensitivity and we build in regression tests, it is not impossible to find a genuine bug. Please report this. 
 
+**Q: I get an error that reads 'Please notify the CasADi developers.' **
+
+A: Right, that's a genuine bug. Please do [notify us](reportbug) to make CasADi better.
+
+**Q: I am a CasADi developer. How do I fix the above error?**
+
+A: The most important thing is to get a stacktrace, so you can see where things went wrong. For C++ code, just use [[gdb]]. For python code, first put CasadiOptions.setCatchErrorsPython(False) somewhere high in the python code. The error will now crash the python interface, and you will be able to use [[gdb]] to get a stacktrace.
+
 ### How do I ... 
 
 **... get debugging information?**
