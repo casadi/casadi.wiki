@@ -78,14 +78,14 @@ ImportError: /usr/lib/libcoinhsl.so.0: undefined symbol: metis_nodend_
 
 **Q: Help! I got segmentation fault. What do do?**
 
-A: First find out where the segmentation fault took place, for example using gdb (here it helps if you've built CasADi in debug mode!). gdb works from the command line and you can also use it for Python scripts:
+A: First find out where the segmentation fault took place, for example using [[gdb]] (here it helps if you've built CasADi in debug mode!). [[gdb]] works from the command line and you can also use it for Python scripts:
 ```
 gdb python
 run example_name.py
 bt
 ```
 
-Another excellent debugging tool in Linux is Valgrind. Valgrind, as gdb, can be used through Python (though in this case you might need to suppress some errors).
+Another excellent debugging tool in Linux is Valgrind. Valgrind, as [[gdb]], can be used through Python (though in this case you might need to suppress some errors).
 ```
 valgrind python example_name.py
 ```
