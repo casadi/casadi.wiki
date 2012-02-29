@@ -86,3 +86,6 @@ fcn_sx = SXFunction(fcn_mx)
 ```
 
 ## C code generation - Just-in-time compilation 
+For even faster evaluation, C code can be generated from an SXFunction. This can increase evaluation speeds with a factor 10, but comes at the expense of long compilation times and limits to how large expressions that can be handled. The C code can be compiled "on the fly" if desired by calling the system compiler to compile it to a dynamically linked library which can be read in to a running program. Have a look at examples/python/c_code_generation.py for a demonstration on how to use this feature. If you notice that compilation takes a long time, turn off your compiler code optimization. Using GCC's "-O3" might generate 30 % faster code, but could at the same time slow down the compilation time with a factor 10 or more.
+
+## Sundials suite 
