@@ -12,3 +12,8 @@ python -m cProfile -o stats.prof myscript.py
 runsnake stats.prof
 ```
 
+Note that python profiling stops at the SWIG boundary. To really get profiling of C++ as well, try 'perf', a statistical profiler:
+
+```
+perf record -- python myscript.py
+perf report -n --comm=python
