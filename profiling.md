@@ -3,9 +3,12 @@ This may also be referred to as*benchmarking*.
 
 ## How to profile a CasADi C++ program? 
 
+Compile CasADi and you C++ program with a -pg flag.
 
 ## How to profile a CasADi python program? 
 
 ```
 python -m cProfile -o stats.prof myscript.py
 runsnake stats.prof
+```
+
