@@ -1,7 +1,7 @@
-The [source:trunk] was found BROKEN by [[trunktesterbot]]. The last checked revision was 5fcdce2ffc1035133a666b06e74ddc890aeeaec1 -\> 1508f224e882067e34d868019d3f1ac21de486b5. 
+The [source:trunk] was found BROKEN by [[trunktesterbot]]. The last checked revision was 1508f224e882067e34d868019d3f1ac21de486b5 -\> 661e579a2b9e07a059627079de405d0b8a55d261. 
 Here's the log file: 
 ```
-== Testing started Fri, 16 Mar 2012 03:07:17 +0000 ==
+== Testing started Sat, 17 Mar 2012 03:07:15 +0000 ==
 make unittests_py in /test 
 make unittests_oct in /test 
 make examples_indoc_py in /test 
@@ -41,5 +41,6 @@ Please notify the CasADi developers.
 11. test_superlu_casadi.cpp
 Ran 11 tests, 1 fails.
 === end STDOUT ===
-== Testing ended Fri, 16 Mar 2012 05:56:47 +0000 ==
+== Testing ended Sat, 17 Mar 2012 06:54:55 +0000 ==
 
+```
