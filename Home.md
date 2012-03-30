@@ -16,12 +16,13 @@ Every feature of CasADi (with very few exceptions) is available in C++, Python a
 
 CasADi is an open-source tool, written in self-contained C++ code, depending only on the Standard Template Library. It is developed by Joel Andersson and Joris Gillis at the [Optimization in Engineering Center, OPTEC](http://www.kuleuven.be/optec/) of the K.U. Leuven under supervision of [Moritz Diehl](http://homes.esat.kuleuven.be/~mdiehl/). CasADi is distributed under the [LGPL](http://www.gnu.org/licenses/lgpl.html) license, meaning the code can be used royalty-free also in commercial applications.
 
-Help:
+Help and support:
  * [Installation instructions](wiki/InstallationInstructions)
  * [[FAQ]]
  * [Forum](http://sourceforge.net/projects/casadi/forums/forum/1271244)
  * [IRC #casadi on freenode](http://webchat.freenode.net/?channels=casadi)
  * [Known issues](wiki/knownissues)
+ * [Additional support](wiki/support)
 
 API:
  * [C++ API docs](http://casadi.sourceforge.net/api/html/annotated.html) A good reference when using CasADi. The Python and Octave APIs, being automatically generated, follow the C++ API very closely.
