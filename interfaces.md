@@ -1,7 +1,7 @@
 # List of interfaced software packages 
 ----
  * NLP solvers
-   * [IPOPT](http://www.coin-or.org/Ipopt/) (primal-dual interior point)
+   * [IPOPT](http://www.coin-or.org/Ipopt/) (primal-dual interior point) [Ipopt tips](ipopttips)
    * [KNITRO](http://www.ziena.com/knitro.htm) (interior point or SQP)
    * [LiftOpt](http://www.iwr.uni-heidelberg.de/~Jan.Albersmeyer/liftopt/) (lifted Newton)
 
@@ -23,4 +23,3 @@
    * [CPLEX](http://www-01.ibm.com/software/integration/optimization/cplex-optimizer/)
 
 
-(*) Source code included
