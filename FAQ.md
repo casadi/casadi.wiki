@@ -74,6 +74,9 @@ A: The NMake approach is not recommended. Try the first approach.
 ImportError: /usr/lib/libcoinhsl.so.0: undefined symbol: metis_nodend_
 ```
 
+ * ImportError: libmpichcxx.so.2: cannot open shared object file: No such file or directory
+ ** sudo apt-get install libmpich2-dev
+
 ### Using 
 
 **Q: Help! I got segmentation fault. What do do?**
