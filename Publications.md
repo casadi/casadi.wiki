@@ -4,7 +4,7 @@ To cite CasADi, please use the following bibtex entry:
 @INPROCEEDINGS{Andersson2012,
 author = {Joel Andersson and Johan {\AA}kesson and Moritz Diehl},
 title = {{CasADi} -- {A} symbolic package for automatic differentiation and optimal control},
-booktitle = {Proc. 6th International Conference on Automatic Differentiation},
+booktitle = {Recent Advances in Algorithmic Differentiation},
 year = {2012},
 editor={S. Forth and P. Hovland and E. Phipps and J. Utke and A. Walther},
 series={{L}ecture {N}otes in {C}omputational {S}cience and {E}ngineering},
