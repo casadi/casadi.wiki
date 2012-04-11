@@ -86,6 +86,9 @@ cd test/python
 python alltests.py
 ```
 
+*Installation on Mac*
+The installation on Mac follows the description for Linux above. You can use macports to get the required prerequisites. Dynamic linking with Ipopt appears to cause problems when compiling the Python interface, so make sure that the CasADi Python front-end is linked to a static Ipopt installation. See also https://sourceforge.net/apps/trac/casadi/ticket/201.
+
 *Installation on Windows - precompiled binaries*
 
 We are currently testing the distribution of precompiled binaries for Windows. In the [files directory](https://sourceforge.net/projects/casadi/files/) you will find a precompiled version of CasADi for Win32 and Python 2.7. The binary includes both Sundials and Ipopt (albeit only with the Mumps linear solver due to license restrictions).
