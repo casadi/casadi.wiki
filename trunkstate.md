@@ -1,4 +1,4 @@
-The [source:trunk] was found BROKEN by [[trunktesterbot]]. The last checked revision was 30e3c506d2be78f5fff5e165206aab2f3fc4c155, 2575]. 
+The [source:trunk] was found BROKEN by [[trunktesterbot]]. The last checked revision was 8271c843a07733f34fd4b2a2f03a414a731357f3. 
 Here's the log file for step 'trunktesterbot': 
 ```
 python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py" -memcheck
@@ -14,12 +14,11 @@ Running test in python
 09. ocp.py
 10. mx.py
 11. nlp.py
-12. pylab.py
-13. fx.py
-14. ad.py
-15. sx.py
-16. mx_jacobian_sparsity.py
-Ran 16 tests, 0 fails.
+12. fx.py
+13. ad.py
+14. sx.py
+15. mx_jacobian_sparsity.py
+Ran 15 tests, 0 fails.
 python internal/test_oct.py octave
 Running test in octave
 01. concat.m
@@ -61,15 +60,52 @@ Running test in ../documentation/examples
 01. SXFunction_constr_oct.m
 Ran 1 tests, 0 fails.
 python internal/test_cpp.py '../documentation/examples' -memcheck
-Compiling
-make[1]: Entering directory `/home/casadibot/slaves/trunktesterbot/full/source/documentation/examples'
-make[1]: Leaving directory `/home/casadibot/slaves/trunktesterbot/full/source/documentation/examples'
-
-make[1]: *** No rule to make target `../../build/bin/ctemplate', needed by `SX/SXaddition.run'.  Stop.
+Running test in ../documentation/examples
+01. SXaddition.run
+02. limitPrinting_c.run
+03. range.run
+04. all.run
+Ran 4 tests, 0 fails.
+python internal/test_py.py '../documentation/tutorials/python/src' -memcheck
+Running test in ../documentation/tutorials/python/src
+01. withnumpy.py
+02. matrix.py
+03. mx.py
+04. sxfunction.py
+05. sx_advanced.py
+06. sx.py
+07. sundials.py
+08. ipopt.py
+Ran 8 tests, 0 fails.
+python internal/test_py.py '../examples/python' -skipfiles="c_code_generation.py"
+Running test in ../examples/python
+01. sundials_testing.py
+02. simple_dae.py
+03. vdp_multiple_shooting.py
+In ../examples/python, vdp_multiple_shooting.py failed:
+==============================
+returncode:  1
 
 Traceback (most recent call last):
-File "internal/test_cpp.py", line 17, in <module>
-raise Exception("Was unable to compile.")
-Exception: Was unable to compile.
-make: *** [examples_indoc_cpp] Error 1
+File "vdp_multiple_shooting.py", line 38, in <module>
+f_d.init()
+File "/home/casadibot/slaves/trunktesterbot/full/source/build/swig/python/casadi/casadi.py", line 4367, in init
+return _casadi.SharedObject_init(self)
+RuntimeError: When trying to check the assertion "fq_.getNumOutputs()==DAE_NUM_OUT" on line 66 of file "/home/casadibot/slaves/trunktesterbot/full/source/integration/collocation_integrator_internal.cpp", caught: 
+The assertion "!isNull()" on line 103 of file "/home/casadibot/slaves/trunktesterbot/full/source/casadi/shared_object.cpp" failed. 
+(Hint for developers: CasadiOptions.setCatchErrorsPython(False) to obtain gdb stacktrace in python.)
+Please notify the CasADi developers.
+
+
+==============================
+04. vdp_collocation.py
+05. dae_collocation.py
+06. lqr_control.py
+07. ipopt_nl.py
+08. biegler_10_1.py
+09. vdp_indirect_single_shooting.py
+10. vdp_single_shooting.py
+11. thermodynamics_example.py
+Ran 11 tests, 1 fails.
+make: *** [examples_code_py] Error 1
 
