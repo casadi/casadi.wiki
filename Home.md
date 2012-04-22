@@ -1,9 +1,8 @@
 ![](https://sourceforge.net/apps/trac/casadi/raw-attachment/wiki/TitleIndex/casadi.png)<br/>
 
-CasADi is a minimalistic computer algebra system implementing
-[automatic differentiation](http://en.wikipedia.org/wiki/Automatic_differentiation) in forward and
-adjoint modes by means of a hybrid symbolic/numeric approach. 
-It is designed to be a low-level tool for quick,
+CasADi is symbolic framework for [automatic differentiation](http://en.wikipedia.org/wiki/Automatic_differentiation) and numeric optimization. Using the syntax of computer algebra systems, it implements
+automatic differentiation in forward and adjoint modes by means of a hybrid symbolic/numeric approach. 
+The main purpose of the tool is to be a low-level tool for quick,
 yet highly efficient implementation of algorithms for numerical
 optimization. Of particular interest is dynamic
 optimization, using either a collocation approach, or a shooting-based
