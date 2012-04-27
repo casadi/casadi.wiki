@@ -6,5 +6,5 @@ from casadi.tools import *
 dotdraw(myexpression)
 ```
 
-This functionality needs dot and pydot to be installed.
+This functionality needs dot and pydot to be installed. You can grab them with apt-get install python-pydot.
 
