@@ -89,74 +89,44 @@ There is a helper package available to have code snippets in your latex document
 
 To insert a code snippet, do:
 ```
-\begin{casadicpp}
-\begin{verbatim}
-#include "casadi/sx/sx.hpp"
-using namespace CasADi;
-int main(int argc, char* argv[]){
-SX x("x");
-cout << "x: " << x << endl;
-}
-\end{verbatim}
-\end{casadicpp}
+\usepackage{pytex}
+
+\begin{pytexTemplate}{main}
+from casadi import *
+\end{pytexTemplate}
+
+\pytexStart{main}
+
+\begin{pytex}
+print ssym("x",2,3)
+\end{pytex}
 ```
 
-This will give you a fancy formatted, linenumbered output in html/pdf. 
-
-Issue this command to calculate the last example and transclude the results in place.
-
-`\\casadicppresult`
-
-You can have the main construct and headers automatically by doing:
-
+This must go in the preamble:
 ```
-\begin{casadicpp}[main]
-\begin{verbatim}
-SX x("x");
-cout << "x: " << x << endl;
-\end{verbatim}
-\end{casadicpp}
+\usepackage{pytex}
 ```
 
 
-You can divide your code into multiple snippets with a label:
-
+This command groups common code into a template called `main`:
 ```
-\begin{casadicpp}[main]
-\begin{verbatim}
-SX x("x");
-\end{verbatim}
-\label{firstpart}
-\end{casadicpp}
+\begin{pytexTemplate}{main}
+from casadi import *
+\end{pytexTemplate}
 ```
 
+This command starts a new python script file
 ```
-\begin{casadicpp}[main]
-\begin{verbatim}
-SX expr;
-\end{verbatim}
-\label{secondpart}
-\end{casadicpp}
+\pytexStart{main}
 ```
 
-Use a second optional argument to indicate dependance 
+This commands adds content to the latest opened python script file, and transcludes result if available
 ```
-\begin{casadicpp}[main][firstpart,secondpart]
-\begin{verbatim}
-cout << "x: " << x << endl;
-\end{verbatim}
-\end{casadicpp}
+\begin{pytex}
+print ssym("x",2,3)
+\end{pytex}
 ```
 
-Use `//@hide` to have lines that execute, but are not included in latex source:
-
-```
-\begin{casadicpp}[main]
-\begin{verbatim}
-SX x("x"); //@hide
-cout << "x: " << x << endl;
-\end{verbatim}
-\end{casadicpp}
-```
+To make results available for transclusion, `python pytex.py` must be run inbetween two `pdflatex` calls.
 
 
