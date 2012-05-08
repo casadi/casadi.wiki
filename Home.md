@@ -22,11 +22,9 @@ Help and support:
  * [IRC #casadi on freenode](http://webchat.freenode.net/?channels=casadi)
  * [Known issues](wiki/knownissues)
  * [Additional support](wiki/support)
-
-API:
- * [C++ API docs](http://casadi.sourceforge.net/api/html/annotated.html) A good reference when using CasADi. The Python and Octave APIs, being automatically generated, follow the C++ API very closely.
-
-Hands-on:
+ 
+Getting Started:: 
+ * [Users' guide](wiki/users_guide)*
  * [Tutorials](wiki/tutorials)
  * [Examples](wiki/examples)
  * [Workshops](wiki/workshops)
@@ -34,13 +32,12 @@ Hands-on:
  * [Usage patterns](wiki/usagepatterns)
  * [Tips and tricks](wiki/tipsandtricks)
 
-
-Manual:
+References:
+ * [C++ API docs](http://casadi.sourceforge.net/api/html/annotated.html) A good reference when using CasADi. The Python and Octave APIs, being automatically generated, follow the C++ API very closely.
  * [List of concepts](wiki/listofconcepts)
  * [List of interfaces](wiki/interfaces)
  * [[Publications]]
  * [Design decisions](wiki/designdecisions)
- * [Users' guide](wiki/users_guide)*
 
 Mailing lists:
  * [Announcements](https://lists.sourceforge.net/mailman/listinfo/casadi-announcements) for new releases of CasADi and other major events (few mails per year)
