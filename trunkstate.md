@@ -231,24 +231,24 @@ Number of inequality constraint evaluations          = 0
 Number of equality constraint Jacobian evaluations   = 12
 Number of inequality constraint Jacobian evaluations = 0
 Number of Lagrangian Hessian evaluations             = 0
-Total CPU secs in IPOPT (w/o function evaluations)   =      0.212
-Total CPU secs in NLP function evaluations           =      2.372
+Total CPU secs in IPOPT (w/o function evaluations)   =      0.220
+Total CPU secs in NLP function evaluations           =      2.320
 
 EXIT: Optimal Solution Found.
-time spent in eval_f: 0 s.
+time spent in eval_f: 0.02 s.
 time spent in eval_grad_f: 0 s.
-time spent in eval_g: 1.22 s.
-time spent in eval_jac_g: 2.42 s.
+time spent in eval_g: 1.26 s.
+time spent in eval_jac_g: 2.38 s.
 time spent in eval_h: 0 s.
 time spent in callback function: 0 s.
 time spent in callback preparation: 0 s.
 
-*** glibc detected *** ./bin/cstr: corrupted double-linked list: 0x0000000001784da0 ***
+*** glibc detected *** ./bin/cstr: corrupted double-linked list: 0x0000000000e31da0 ***
 ======= Backtrace: =========
-/lib/x86_64-linux-gnu/libc.so.6(+0x72606)[0x2b64863bd606]
-/lib/x86_64-linux-gnu/libc.so.6(+0x72a7d)[0x2b64863bda7d]
-/lib/x86_64-linux-gnu/libc.so.6(+0x73f38)[0x2b64863bef38]
-/lib/x86_64-linux-gnu/libc.so.6(cfree+0x6c)[0x2b64863c233c]
+/lib/x86_64-linux-gnu/libc.so.6(+0x72606)[0x2abc5f8be606]
+/lib/x86_64-linux-gnu/libc.so.6(+0x72a7d)[0x2abc5f8bea7d]
+/lib/x86_64-linux-gnu/libc.so.6(+0x73f38)[0x2abc5f8bff38]
+/lib/x86_64-linux-gnu/libc.so.6(cfree+0x6c)[0x2abc5f8c333c]
 ./bin/cstr(_ZN6CasADi19CRSSparsityInternalD0Ev+0x2e)[0x4ea8ae]
 ./bin/cstr(_ZN6CasADi12SharedObject10count_downEv+0x20)[0x4c4d10]
 ./bin/cstr(_ZSt8_DestroyIPN6CasADi10FunctionIOEEvT_S3_+0x15e)[0x48f5ee]
@@ -256,138 +256,138 @@ time spent in callback preparation: 0 s.
 ./bin/cstr(_ZN6CasADi14OptimalControl24MultipleShootingInternalD0Ev+0x9)[0x4bd3a9]
 ./bin/cstr(_ZN6CasADi12SharedObject10count_downEv+0x20)[0x4c4d10]
 ./bin/cstr(main+0x2192)[0x44ffe2]
-/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xfd)[0x2b6486369ead]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xfd)[0x2abc5f86aead]
 ./bin/cstr[0x4521c5]
 ======= Memory map: ========
 00400000-00677000 r-xp 00000000 08:03 7061871                            /home/casadibot/slaves/trunktesterbot/full/source/build/bin/cstr
 00876000-0087e000 rw-p 00276000 08:03 7061871                            /home/casadibot/slaves/trunktesterbot/full/source/build/bin/cstr
-0175a000-043be000 rw-p 00000000 00:00 0                                  [heap]
-2b6482d9c000-2b6482dbb000 r-xp 00000000 08:01 4415501                    /lib/x86_64-linux-gnu/ld-2.13.so
-2b6482dbb000-2b6482dbd000 rw-p 00000000 00:00 0 
-2b6482fbb000-2b6482fbc000 r--p 0001f000 08:01 4415501                    /lib/x86_64-linux-gnu/ld-2.13.so
-2b6482fbc000-2b6482fbd000 rw-p 00020000 08:01 4415501                    /lib/x86_64-linux-gnu/ld-2.13.so
-2b6482fbd000-2b6482fbe000 rw-p 00000000 00:00 0 
-2b6482fbe000-2b648362e000 r-xp 00000000 08:01 524390                     /usr/local/lib/libipopt.so.1.8.1
-2b648362e000-2b648382e000 ---p 00670000 08:01 524390                     /usr/local/lib/libipopt.so.1.8.1
-2b648382e000-2b64838fb000 rw-p 00670000 08:01 524390                     /usr/local/lib/libipopt.so.1.8.1
-2b64838fb000-2b6483ad8000 rw-p 00000000 00:00 0 
-2b6483afa000-2b6483afb000 rw-p 00000000 00:00 0 
-2b6483afb000-2b6483c1c000 r-xp 00000000 08:01 2697829                    /usr/lib/libdmumps_seq-4.9.2.so
-2b6483c1c000-2b6483c1e000 rw-p 00120000 08:01 2697829                    /usr/lib/libdmumps_seq-4.9.2.so
-2b6483c1e000-2b6483c20000 rw-p 00000000 00:00 0 
-2b6483c20000-2b6483c5d000 r-xp 00000000 08:01 524380                     /usr/local/lib/libcoinhsl.so.1.3.1
-2b6483c5d000-2b6483e5c000 ---p 0003d000 08:01 524380                     /usr/local/lib/libcoinhsl.so.1.3.1
-2b6483e5c000-2b6483e5d000 rw-p 0003c000 08:01 524380                     /usr/local/lib/libcoinhsl.so.1.3.1
-2b6483e5d000-2b6483ff0000 r-xp 00000000 08:01 524385                     /usr/local/lib/libcoinmumps.so.1.4.0
-2b6483ff0000-2b64841ef000 ---p 00193000 08:01 524385                     /usr/local/lib/libcoinmumps.so.1.4.0
-2b64841ef000-2b64841f2000 rw-p 00192000 08:01 524385                     /usr/local/lib/libcoinmumps.so.1.4.0
-2b64841f2000-2b64841f6000 rw-p 00000000 00:00 0 
-2b64841f6000-2b648423f000 r-xp 00000000 08:01 7709399                    /usr/local/lib/libcoinmetis.so.1.2.1
-2b648423f000-2b648443e000 ---p 00049000 08:01 7709399                    /usr/local/lib/libcoinmetis.so.1.2.1
-2b648443e000-2b648443f000 rw-p 00048000 08:01 7709399                    /usr/local/lib/libcoinmetis.so.1.2.1
-2b648443f000-2b6484d48000 r-xp 00000000 08:01 7848705                    /usr/lib/atlas-base/atlas/liblapack.so.3gf.0
-2b6484d48000-2b6484f47000 ---p 00909000 08:01 7848705                    /usr/lib/atlas-base/atlas/liblapack.so.3gf.0
-2b6484f47000-2b6484f4c000 rw-p 00908000 08:01 7848705                    /usr/lib/atlas-base/atlas/liblapack.so.3gf.0
-2b6484f4c000-2b6485059000 rw-p 00000000 00:00 0 
-2b6485059000-2b6485371000 r-xp 00000000 08:01 7848712                    /usr/lib/atlas-base/atlas/libblas.so.3gf.0
-2b6485371000-2b6485571000 ---p 00318000 08:01 7848712                    /usr/lib/atlas-base/atlas/libblas.so.3gf.0
-2b6485571000-2b6485579000 rw-p 00318000 08:01 7848712                    /usr/lib/atlas-base/atlas/libblas.so.3gf.0
-2b6485579000-2b648557a000 rw-p 00000000 00:00 0 
-2b648557a000-2b648557c000 r-xp 00000000 08:01 4415502                    /lib/x86_64-linux-gnu/libdl-2.13.so
-2b648557c000-2b648577c000 ---p 00002000 08:01 4415502                    /lib/x86_64-linux-gnu/libdl-2.13.so
-2b648577c000-2b648577d000 r--p 00002000 08:01 4415502                    /lib/x86_64-linux-gnu/libdl-2.13.so
-2b648577d000-2b648577e000 rw-p 00003000 08:01 4415502                    /lib/x86_64-linux-gnu/libdl-2.13.so
-2b648577e000-2b6485795000 r-xp 00000000 08:01 4415497                    /lib/x86_64-linux-gnu/libpthread-2.13.so
-2b6485795000-2b6485994000 ---p 00017000 08:01 4415497                    /lib/x86_64-linux-gnu/libpthread-2.13.so
-2b6485994000-2b6485995000 r--p 00016000 08:01 4415497                    /lib/x86_64-linux-gnu/libpthread-2.13.so
-2b6485995000-2b6485996000 rw-p 00017000 08:01 4415497                    /lib/x86_64-linux-gnu/libpthread-2.13.so
-2b6485996000-2b648599a000 rw-p 00000000 00:00 0 
-2b648599a000-2b6485a85000 r-xp 00000000 08:01 7972393                    /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.16
-2b6485a85000-2b6485c85000 ---p 000eb000 08:01 7972393                    /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.16
-2b6485c85000-2b6485c8d000 r--p 000eb000 08:01 7972393                    /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.16
-2b6485c8d000-2b6485c8f000 rw-p 000f3000 08:01 7972393                    /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.16
-2b6485c8f000-2b6485ca5000 rw-p 00000000 00:00 0 
-2b6485ca5000-2b6485d26000 r-xp 00000000 08:01 4415499                    /lib/x86_64-linux-gnu/libm-2.13.so
-2b6485d26000-2b6485f25000 ---p 00081000 08:01 4415499                    /lib/x86_64-linux-gnu/libm-2.13.so
-2b6485f25000-2b6485f26000 r--p 00080000 08:01 4415499                    /lib/x86_64-linux-gnu/libm-2.13.so
-2b6485f26000-2b6485f27000 rw-p 00081000 08:01 4415499                    /lib/x86_64-linux-gnu/libm-2.13.so
-2b6485f27000-2b6485f34000 r-xp 00000000 08:01 7972380                    /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0
-2b6485f34000-2b6486133000 ---p 0000d000 08:01 7972380                    /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0
-2b6486133000-2b6486134000 rw-p 0000c000 08:01 7972380                    /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0
-2b6486134000-2b6486149000 r-xp 00000000 08:01 4415517                    /lib/x86_64-linux-gnu/libgcc_s.so.1
-2b6486149000-2b6486349000 ---p 00015000 08:01 4415517                    /lib/x86_64-linux-gnu/libgcc_s.so.1
-2b6486349000-2b648634a000 rw-p 00015000 08:01 4415517                    /lib/x86_64-linux-gnu/libgcc_s.so.1
-2b648634a000-2b648634b000 rw-p 00000000 00:00 0 
-2b648634b000-2b64864c5000 r-xp 00000000 08:01 4415492                    /lib/x86_64-linux-gnu/libc-2.13.so
-2b64864c5000-2b64866c5000 ---p 0017a000 08:01 4415492                    /lib/x86_64-linux-gnu/libc-2.13.so
-2b64866c5000-2b64866c9000 r--p 0017a000 08:01 4415492                    /lib/x86_64-linux-gnu/libc-2.13.so
-2b64866c9000-2b64866ca000 rw-p 0017e000 08:01 4415492                    /lib/x86_64-linux-gnu/libc-2.13.so
-2b64866ca000-2b64866cf000 rw-p 00000000 00:00 0 
-2b64866cf000-2b648670a000 r-xp 00000000 08:01 7697996                    /usr/lib/libmumps_common_seq-4.9.2.so
-2b648670a000-2b648670b000 rw-p 0003b000 08:01 7697996                    /usr/lib/libmumps_common_seq-4.9.2.so
-2b648670b000-2b648670c000 rw-p 00000000 00:00 0 
-2b648670c000-2b6486721000 r-xp 00000000 08:01 3088386                    /usr/lib/libpord_seq-4.9.2.so
-2b6486721000-2b6486722000 rw-p 00014000 08:01 3088386                    /usr/lib/libpord_seq-4.9.2.so
-2b6486722000-2b6486723000 rw-p 00000000 00:00 0 
-2b6486723000-2b648672b000 r-xp 00000000 08:01 7698296                    /usr/lib/libmpiseq_seq-4.9.2.so
-2b648672b000-2b648672c000 rw-p 00007000 08:01 7698296                    /usr/lib/libmpiseq_seq-4.9.2.so
-2b648672c000-2b6486842000 r-xp 00000000 08:01 7972385                    /usr/lib/x86_64-linux-gnu/libgfortran.so.3.0.0
-2b6486842000-2b6486a41000 ---p 00116000 08:01 7972385                    /usr/lib/x86_64-linux-gnu/libgfortran.so.3.0.0
-2b6486a41000-2b6486a43000 rw-p 00115000 08:01 7972385                    /usr/lib/x86_64-linux-gnu/libgfortran.so.3.0.0
-2b6486a43000-2b6486a44000 rw-p 00000000 00:00 0 
-2b6486a44000-2b6486a79000 r-xp 00000000 08:01 7972389                    /usr/lib/x86_64-linux-gnu/libquadmath.so.0.0.0
-2b6486a79000-2b6486c79000 ---p 00035000 08:01 7972389                    /usr/lib/x86_64-linux-gnu/libquadmath.so.0.0.0
-2b6486c79000-2b6486c7a000 rw-p 00035000 08:01 7972389                    /usr/lib/x86_64-linux-gnu/libquadmath.so.0.0.0
-2b6486c7a000-2b6486c7b000 rw-p 00000000 00:00 0 
-2b6486c7b000-2b6486c82000 r-xp 00000000 08:01 4415511                    /lib/x86_64-linux-gnu/librt-2.13.so
-2b6486c82000-2b6486e81000 ---p 00007000 08:01 4415511                    /lib/x86_64-linux-gnu/librt-2.13.so
-2b6486e81000-2b6486e82000 r--p 00006000 08:01 4415511                    /lib/x86_64-linux-gnu/librt-2.13.so
-2b6486e82000-2b6486e83000 rw-p 00007000 08:01 4415511                    /lib/x86_64-linux-gnu/librt-2.13.so
-2b6486e83000-2b6486e88000 rw-p 00000000 00:00 0 
-2b6486fc2000-2b6486fc3000 ---p 00000000 00:00 0 
-2b6486fc3000-2b64871c3000 rw-p 00000000 00:00 0 
-2b64871c3000-2b64871c4000 ---p 00000000 00:00 0 
-2b64871c4000-2b64873c4000 rw-p 00000000 00:00 0 
-2b64873c4000-2b64873c5000 ---p 00000000 00:00 0 
-2b64873c5000-2b64875c5000 rw-p 00000000 00:00 0 
-2b64875c5000-2b64875c6000 ---p 00000000 00:00 0 
-2b64875c6000-2b64877c6000 rw-p 00000000 00:00 0 
-2b64877c6000-2b64877c7000 ---p 00000000 00:00 0 
-2b64877c7000-2b64879c7000 rw-p 00000000 00:00 0 
-2b64879c7000-2b64879c8000 ---p 00000000 00:00 0 
-2b64879c8000-2b6487bc8000 rw-p 00000000 00:00 0 
-2b6487bc8000-2b6487bc9000 ---p 00000000 00:00 0 
-2b6487bc9000-2b6487dc9000 rw-p 00000000 00:00 0 
-2b6487dc9000-2b6487dca000 ---p 00000000 00:00 0 
-2b6487dca000-2b6487fca000 rw-p 00000000 00:00 0 
-2b6487fca000-2b6487fcb000 ---p 00000000 00:00 0 
-2b6487fcb000-2b64881cb000 rw-p 00000000 00:00 0 
-2b64881cb000-2b64881cc000 ---p 00000000 00:00 0 
-2b64881cc000-2b64883cc000 rw-p 00000000 00:00 0 
-2b64883cc000-2b64883cd000 ---p 00000000 00:00 0 
-2b64883cd000-2b64885cd000 rw-p 00000000 00:00 0 
-2b64885cd000-2b64885ce000 ---p 00000000 00:00 0 
-2b64885ce000-2b64887ce000 rw-p 00000000 00:00 0 
-2b64887ce000-2b64887cf000 ---p 00000000 00:00 0 
-2b64887cf000-2b64889cf000 rw-p 00000000 00:00 0 
-2b64889cf000-2b64889d0000 ---p 00000000 00:00 0 
-2b64889d0000-2b6488bd0000 rw-p 00000000 00:00 0 
-2b6488bd0000-2b6488bd1000 ---p 00000000 00:00 0 
-2b6488bd1000-2b6488dd1000 rw-p 00000000 00:00 0 
-2b648c000000-2b648c030000 rw-p 00000000 00:00 0 
-2b648c030000-2b6490000000 ---p 00000000 00:00 0 
-2b6490000000-2b649004c000 rw-p 00000000 00:00 0 
-2b649004c000-2b6494000000 ---p 00000000 00:00 0 
-2b6494000000-2b6494052000 rw-p 00000000 00:00 0 
-2b6494052000-2b6498000000 ---p 00000000 00:00 0 
-2b6498000000-2b6498021000 rw-p 00000000 00:00 0 
-2b6498021000-2b649c000000 ---p 00000000 00:00 0 
-2b649c000000-2b649c02e000 rw-p 00000000 00:00 0 
-2b649c02e000-2b64a0000000 ---p 00000000 00:00 0 
-2b64a0000000-2b64a003f000 rw-p 00000000 00:00 0 
-2b64a003f000-2b64a4000000 ---p 00000000 00:00 0 
-7fff0367e000-7fff0369f000 rw-p 00000000 00:00 0                          [stack]
-7fff036eb000-7fff036ec000 r-xp 00000000 00:00 0                          [vdso]
+00e07000-03a6b000 rw-p 00000000 00:00 0                                  [heap]
+2abc5c29d000-2abc5c2bc000 r-xp 00000000 08:01 4415501                    /lib/x86_64-linux-gnu/ld-2.13.so
+2abc5c2bc000-2abc5c2be000 rw-p 00000000 00:00 0 
+2abc5c4bc000-2abc5c4bd000 r--p 0001f000 08:01 4415501                    /lib/x86_64-linux-gnu/ld-2.13.so
+2abc5c4bd000-2abc5c4be000 rw-p 00020000 08:01 4415501                    /lib/x86_64-linux-gnu/ld-2.13.so
+2abc5c4be000-2abc5c4bf000 rw-p 00000000 00:00 0 
+2abc5c4bf000-2abc5cb2f000 r-xp 00000000 08:01 524390                     /usr/local/lib/libipopt.so.1.8.1
+2abc5cb2f000-2abc5cd2f000 ---p 00670000 08:01 524390                     /usr/local/lib/libipopt.so.1.8.1
+2abc5cd2f000-2abc5cdfc000 rw-p 00670000 08:01 524390                     /usr/local/lib/libipopt.so.1.8.1
+2abc5cdfc000-2abc5cfd9000 rw-p 00000000 00:00 0 
+2abc5cffb000-2abc5cffc000 rw-p 00000000 00:00 0 
+2abc5cffc000-2abc5d11d000 r-xp 00000000 08:01 2697829                    /usr/lib/libdmumps_seq-4.9.2.so
+2abc5d11d000-2abc5d11f000 rw-p 00120000 08:01 2697829                    /usr/lib/libdmumps_seq-4.9.2.so
+2abc5d11f000-2abc5d121000 rw-p 00000000 00:00 0 
+2abc5d121000-2abc5d15e000 r-xp 00000000 08:01 524380                     /usr/local/lib/libcoinhsl.so.1.3.1
+2abc5d15e000-2abc5d35d000 ---p 0003d000 08:01 524380                     /usr/local/lib/libcoinhsl.so.1.3.1
+2abc5d35d000-2abc5d35e000 rw-p 0003c000 08:01 524380                     /usr/local/lib/libcoinhsl.so.1.3.1
+2abc5d35e000-2abc5d4f1000 r-xp 00000000 08:01 524385                     /usr/local/lib/libcoinmumps.so.1.4.0
+2abc5d4f1000-2abc5d6f0000 ---p 00193000 08:01 524385                     /usr/local/lib/libcoinmumps.so.1.4.0
+2abc5d6f0000-2abc5d6f3000 rw-p 00192000 08:01 524385                     /usr/local/lib/libcoinmumps.so.1.4.0
+2abc5d6f3000-2abc5d6f7000 rw-p 00000000 00:00 0 
+2abc5d6f7000-2abc5d740000 r-xp 00000000 08:01 7709399                    /usr/local/lib/libcoinmetis.so.1.2.1
+2abc5d740000-2abc5d93f000 ---p 00049000 08:01 7709399                    /usr/local/lib/libcoinmetis.so.1.2.1
+2abc5d93f000-2abc5d940000 rw-p 00048000 08:01 7709399                    /usr/local/lib/libcoinmetis.so.1.2.1
+2abc5d940000-2abc5e249000 r-xp 00000000 08:01 7848705                    /usr/lib/atlas-base/atlas/liblapack.so.3gf.0
+2abc5e249000-2abc5e448000 ---p 00909000 08:01 7848705                    /usr/lib/atlas-base/atlas/liblapack.so.3gf.0
+2abc5e448000-2abc5e44d000 rw-p 00908000 08:01 7848705                    /usr/lib/atlas-base/atlas/liblapack.so.3gf.0
+2abc5e44d000-2abc5e55a000 rw-p 00000000 00:00 0 
+2abc5e55a000-2abc5e872000 r-xp 00000000 08:01 7848712                    /usr/lib/atlas-base/atlas/libblas.so.3gf.0
+2abc5e872000-2abc5ea72000 ---p 00318000 08:01 7848712                    /usr/lib/atlas-base/atlas/libblas.so.3gf.0
+2abc5ea72000-2abc5ea7a000 rw-p 00318000 08:01 7848712                    /usr/lib/atlas-base/atlas/libblas.so.3gf.0
+2abc5ea7a000-2abc5ea7b000 rw-p 00000000 00:00 0 
+2abc5ea7b000-2abc5ea7d000 r-xp 00000000 08:01 4415502                    /lib/x86_64-linux-gnu/libdl-2.13.so
+2abc5ea7d000-2abc5ec7d000 ---p 00002000 08:01 4415502                    /lib/x86_64-linux-gnu/libdl-2.13.so
+2abc5ec7d000-2abc5ec7e000 r--p 00002000 08:01 4415502                    /lib/x86_64-linux-gnu/libdl-2.13.so
+2abc5ec7e000-2abc5ec7f000 rw-p 00003000 08:01 4415502                    /lib/x86_64-linux-gnu/libdl-2.13.so
+2abc5ec7f000-2abc5ec96000 r-xp 00000000 08:01 4415497                    /lib/x86_64-linux-gnu/libpthread-2.13.so
+2abc5ec96000-2abc5ee95000 ---p 00017000 08:01 4415497                    /lib/x86_64-linux-gnu/libpthread-2.13.so
+2abc5ee95000-2abc5ee96000 r--p 00016000 08:01 4415497                    /lib/x86_64-linux-gnu/libpthread-2.13.so
+2abc5ee96000-2abc5ee97000 rw-p 00017000 08:01 4415497                    /lib/x86_64-linux-gnu/libpthread-2.13.so
+2abc5ee97000-2abc5ee9b000 rw-p 00000000 00:00 0 
+2abc5ee9b000-2abc5ef86000 r-xp 00000000 08:01 7972393                    /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.16
+2abc5ef86000-2abc5f186000 ---p 000eb000 08:01 7972393                    /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.16
+2abc5f186000-2abc5f18e000 r--p 000eb000 08:01 7972393                    /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.16
+2abc5f18e000-2abc5f190000 rw-p 000f3000 08:01 7972393                    /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.16
+2abc5f190000-2abc5f1a6000 rw-p 00000000 00:00 0 
+2abc5f1a6000-2abc5f227000 r-xp 00000000 08:01 4415499                    /lib/x86_64-linux-gnu/libm-2.13.so
+2abc5f227000-2abc5f426000 ---p 00081000 08:01 4415499                    /lib/x86_64-linux-gnu/libm-2.13.so
+2abc5f426000-2abc5f427000 r--p 00080000 08:01 4415499                    /lib/x86_64-linux-gnu/libm-2.13.so
+2abc5f427000-2abc5f428000 rw-p 00081000 08:01 4415499                    /lib/x86_64-linux-gnu/libm-2.13.so
+2abc5f428000-2abc5f435000 r-xp 00000000 08:01 7972380                    /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0
+2abc5f435000-2abc5f634000 ---p 0000d000 08:01 7972380                    /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0
+2abc5f634000-2abc5f635000 rw-p 0000c000 08:01 7972380                    /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0
+2abc5f635000-2abc5f64a000 r-xp 00000000 08:01 4415517                    /lib/x86_64-linux-gnu/libgcc_s.so.1
+2abc5f64a000-2abc5f84a000 ---p 00015000 08:01 4415517                    /lib/x86_64-linux-gnu/libgcc_s.so.1
+2abc5f84a000-2abc5f84b000 rw-p 00015000 08:01 4415517                    /lib/x86_64-linux-gnu/libgcc_s.so.1
+2abc5f84b000-2abc5f84c000 rw-p 00000000 00:00 0 
+2abc5f84c000-2abc5f9c6000 r-xp 00000000 08:01 4415492                    /lib/x86_64-linux-gnu/libc-2.13.so
+2abc5f9c6000-2abc5fbc6000 ---p 0017a000 08:01 4415492                    /lib/x86_64-linux-gnu/libc-2.13.so
+2abc5fbc6000-2abc5fbca000 r--p 0017a000 08:01 4415492                    /lib/x86_64-linux-gnu/libc-2.13.so
+2abc5fbca000-2abc5fbcb000 rw-p 0017e000 08:01 4415492                    /lib/x86_64-linux-gnu/libc-2.13.so
+2abc5fbcb000-2abc5fbd0000 rw-p 00000000 00:00 0 
+2abc5fbd0000-2abc5fc0b000 r-xp 00000000 08:01 7697996                    /usr/lib/libmumps_common_seq-4.9.2.so
+2abc5fc0b000-2abc5fc0c000 rw-p 0003b000 08:01 7697996                    /usr/lib/libmumps_common_seq-4.9.2.so
+2abc5fc0c000-2abc5fc0d000 rw-p 00000000 00:00 0 
+2abc5fc0d000-2abc5fc22000 r-xp 00000000 08:01 3088386                    /usr/lib/libpord_seq-4.9.2.so
+2abc5fc22000-2abc5fc23000 rw-p 00014000 08:01 3088386                    /usr/lib/libpord_seq-4.9.2.so
+2abc5fc23000-2abc5fc24000 rw-p 00000000 00:00 0 
+2abc5fc24000-2abc5fc2c000 r-xp 00000000 08:01 7698296                    /usr/lib/libmpiseq_seq-4.9.2.so
+2abc5fc2c000-2abc5fc2d000 rw-p 00007000 08:01 7698296                    /usr/lib/libmpiseq_seq-4.9.2.so
+2abc5fc2d000-2abc5fd43000 r-xp 00000000 08:01 7972385                    /usr/lib/x86_64-linux-gnu/libgfortran.so.3.0.0
+2abc5fd43000-2abc5ff42000 ---p 00116000 08:01 7972385                    /usr/lib/x86_64-linux-gnu/libgfortran.so.3.0.0
+2abc5ff42000-2abc5ff44000 rw-p 00115000 08:01 7972385                    /usr/lib/x86_64-linux-gnu/libgfortran.so.3.0.0
+2abc5ff44000-2abc5ff45000 rw-p 00000000 00:00 0 
+2abc5ff45000-2abc5ff7a000 r-xp 00000000 08:01 7972389                    /usr/lib/x86_64-linux-gnu/libquadmath.so.0.0.0
+2abc5ff7a000-2abc6017a000 ---p 00035000 08:01 7972389                    /usr/lib/x86_64-linux-gnu/libquadmath.so.0.0.0
+2abc6017a000-2abc6017b000 rw-p 00035000 08:01 7972389                    /usr/lib/x86_64-linux-gnu/libquadmath.so.0.0.0
+2abc6017b000-2abc6017c000 rw-p 00000000 00:00 0 
+2abc6017c000-2abc60183000 r-xp 00000000 08:01 4415511                    /lib/x86_64-linux-gnu/librt-2.13.so
+2abc60183000-2abc60382000 ---p 00007000 08:01 4415511                    /lib/x86_64-linux-gnu/librt-2.13.so
+2abc60382000-2abc60383000 r--p 00006000 08:01 4415511                    /lib/x86_64-linux-gnu/librt-2.13.so
+2abc60383000-2abc60384000 rw-p 00007000 08:01 4415511                    /lib/x86_64-linux-gnu/librt-2.13.so
+2abc60384000-2abc60389000 rw-p 00000000 00:00 0 
+2abc604c3000-2abc604c4000 ---p 00000000 00:00 0 
+2abc604c4000-2abc606c4000 rw-p 00000000 00:00 0 
+2abc606c4000-2abc606c5000 ---p 00000000 00:00 0 
+2abc606c5000-2abc608c5000 rw-p 00000000 00:00 0 
+2abc608c5000-2abc608c6000 ---p 00000000 00:00 0 
+2abc608c6000-2abc60ac6000 rw-p 00000000 00:00 0 
+2abc60ac6000-2abc60ac7000 ---p 00000000 00:00 0 
+2abc60ac7000-2abc60cc7000 rw-p 00000000 00:00 0 
+2abc60cc7000-2abc60cc8000 ---p 00000000 00:00 0 
+2abc60cc8000-2abc60ec8000 rw-p 00000000 00:00 0 
+2abc60ec8000-2abc60ec9000 ---p 00000000 00:00 0 
+2abc60ec9000-2abc610c9000 rw-p 00000000 00:00 0 
+2abc610c9000-2abc610ca000 ---p 00000000 00:00 0 
+2abc610ca000-2abc612ca000 rw-p 00000000 00:00 0 
+2abc612ca000-2abc612cb000 ---p 00000000 00:00 0 
+2abc612cb000-2abc614cb000 rw-p 00000000 00:00 0 
+2abc614cb000-2abc614cc000 ---p 00000000 00:00 0 
+2abc614cc000-2abc616cc000 rw-p 00000000 00:00 0 
+2abc616cc000-2abc616cd000 ---p 00000000 00:00 0 
+2abc616cd000-2abc618cd000 rw-p 00000000 00:00 0 
+2abc618cd000-2abc618ce000 ---p 00000000 00:00 0 
+2abc618ce000-2abc61ace000 rw-p 00000000 00:00 0 
+2abc61ace000-2abc61acf000 ---p 00000000 00:00 0 
+2abc61acf000-2abc61ccf000 rw-p 00000000 00:00 0 
+2abc61ccf000-2abc61cd0000 ---p 00000000 00:00 0 
+2abc61cd0000-2abc61ed0000 rw-p 00000000 00:00 0 
+2abc61ed0000-2abc61ed1000 ---p 00000000 00:00 0 
+2abc61ed1000-2abc620d1000 rw-p 00000000 00:00 0 
+2abc620d1000-2abc620d2000 ---p 00000000 00:00 0 
+2abc620d2000-2abc622d2000 rw-p 00000000 00:00 0 
+2abc64000000-2abc64035000 rw-p 00000000 00:00 0 
+2abc64035000-2abc68000000 ---p 00000000 00:00 0 
+2abc68000000-2abc68021000 rw-p 00000000 00:00 0 
+2abc68021000-2abc6c000000 ---p 00000000 00:00 0 
+2abc6c000000-2abc6c021000 rw-p 00000000 00:00 0 
+2abc6c021000-2abc70000000 ---p 00000000 00:00 0 
+2abc70000000-2abc70042000 rw-p 00000000 00:00 0 
+2abc70042000-2abc74000000 ---p 00000000 00:00 0 
+2abc74000000-2abc74040000 rw-p 00000000 00:00 0 
+2abc74040000-2abc78000000 ---p 00000000 00:00 0 
+2abc78000000-2abc78050000 rw-p 00000000 00:00 0 
+2abc78050000-2abc7c000000 ---p 00000000 00:00 0 
+7fff651d1000-7fff651f2000 rw-p 00000000 00:00 0                          [stack]
+7fff651ff000-7fff65200000 r-xp 00000000 00:00 0                          [vdso]
 ffffffffff600000-ffffffffff601000 r-xp 00000000 00:00 0                  [vsyscall]
 
 ==============================
@@ -452,14 +452,14 @@ Number of inequality constraint evaluations          = 0
 Number of equality constraint Jacobian evaluations   = 11
 Number of inequality constraint Jacobian evaluations = 0
 Number of Lagrangian Hessian evaluations             = 0
-Total CPU secs in IPOPT (w/o function evaluations)   =      0.256
-Total CPU secs in NLP function evaluations           =      1.252
+Total CPU secs in IPOPT (w/o function evaluations)   =      0.120
+Total CPU secs in NLP function evaluations           =      1.176
 
 EXIT: Optimal Solution Found.
 time spent in eval_f: 0 s.
-time spent in eval_grad_f: 0.01 s.
-time spent in eval_g: 0.34 s.
-time spent in eval_jac_g: 1.22 s.
+time spent in eval_grad_f: 0 s.
+time spent in eval_g: 0.38 s.
+time spent in eval_jac_g: 1.37 s.
 time spent in eval_h: 0 s.
 time spent in callback function: 0 s.
 time spent in callback preparation: 0 s.
@@ -472,12 +472,12 @@ Matrix<double>(
 [[-0.188201,  0.223018,  0.549534,  0.788946,  0.943343,  0.999999,  1,  0.991294,  0.915101,  0.816517,  0.70662,  0.594013,  0.484993,  0.38384,  0.293192,  0.214401,  0.147854,  0.0932346,  0.0497499,  0.0163007,  -0.00837765,  -0.025608,  -0.036692,  -0.042854,  -0.0452043,  -0.0447191,  -0.0422315,  -0.0384327,  -0.0338794,  -0.0290055,  -0.0241363,  -0.0195039,  -0.0152629,  -0.0115046,  -0.00827138,  -0.00556801,  -0.00337246,  -0.00164445,  -0.000332599,  0.000620046,  0.00127172,  0.00167886,  0.00189393,  0.00196414,  0.00193065,  0.0018284,  0.00168615,  0.00152684,  0.001368,  0.00122231 ]]
 )
 
-*** glibc detected *** ./bin/vdp_multiple_shooting: corrupted double-linked list: 0x00000000029bdd70 ***
+*** glibc detected *** ./bin/vdp_multiple_shooting: corrupted double-linked list: 0x00000000029d1d70 ***
 ======= Backtrace: =========
-/lib/x86_64-linux-gnu/libc.so.6(+0x72606)[0x2b16bdb37606]
-/lib/x86_64-linux-gnu/libc.so.6(+0x72a3d)[0x2b16bdb37a3d]
-/lib/x86_64-linux-gnu/libc.so.6(+0x73f38)[0x2b16bdb38f38]
-/lib/x86_64-linux-gnu/libc.so.6(cfree+0x6c)[0x2b16bdb3c33c]
+/lib/x86_64-linux-gnu/libc.so.6(+0x72606)[0x2b50c4770606]
+/lib/x86_64-linux-gnu/libc.so.6(+0x72a3d)[0x2b50c4770a3d]
+/lib/x86_64-linux-gnu/libc.so.6(+0x73f38)[0x2b50c4771f38]
+/lib/x86_64-linux-gnu/libc.so.6(cfree+0x6c)[0x2b50c477533c]
 ./bin/vdp_multiple_shooting(_ZN6CasADi19CRSSparsityInternalD0Ev+0x2e)[0x4b74fe]
 ./bin/vdp_multiple_shooting(_ZN6CasADi12SharedObject10count_downEv+0x20)[0x48c470]
 ./bin/vdp_multiple_shooting(_ZNSt6vectorIS_IN6CasADi11CRSSparsityESaIS1_EESaIS3_EED2Ev+0x4b)[0x47ef4b]
@@ -488,137 +488,137 @@ Matrix<double>(
 ./bin/vdp_multiple_shooting(_ZN6CasADi14OptimalControl24MultipleShootingInternalD0Ev+0x9)[0x483d89]
 ./bin/vdp_multiple_shooting(_ZN6CasADi12SharedObject10count_downEv+0x20)[0x48c470]
 ./bin/vdp_multiple_shooting(main+0x17e8)[0x446c78]
-/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xfd)[0x2b16bdae3ead]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0xfd)[0x2b50c471cead]
 ./bin/vdp_multiple_shooting[0x448a15]
 ======= Memory map: ========
 00400000-0063c000 r-xp 00000000 08:03 7061934                            /home/casadibot/slaves/trunktesterbot/full/source/build/bin/vdp_multiple_shooting
 0083c000-00843000 rw-p 0023c000 08:03 7061934                            /home/casadibot/slaves/trunktesterbot/full/source/build/bin/vdp_multiple_shooting
-01fe0000-031d9000 rw-p 00000000 00:00 0                                  [heap]
-2b16ba516000-2b16ba535000 r-xp 00000000 08:01 4415501                    /lib/x86_64-linux-gnu/ld-2.13.so
-2b16ba535000-2b16ba537000 rw-p 00000000 00:00 0 
-2b16ba735000-2b16ba736000 r--p 0001f000 08:01 4415501                    /lib/x86_64-linux-gnu/ld-2.13.so
-2b16ba736000-2b16ba737000 rw-p 00020000 08:01 4415501                    /lib/x86_64-linux-gnu/ld-2.13.so
-2b16ba737000-2b16ba738000 rw-p 00000000 00:00 0 
-2b16ba738000-2b16bada8000 r-xp 00000000 08:01 524390                     /usr/local/lib/libipopt.so.1.8.1
-2b16bada8000-2b16bafa8000 ---p 00670000 08:01 524390                     /usr/local/lib/libipopt.so.1.8.1
-2b16bafa8000-2b16bb075000 rw-p 00670000 08:01 524390                     /usr/local/lib/libipopt.so.1.8.1
-2b16bb075000-2b16bb251000 rw-p 00000000 00:00 0 
-2b16bb274000-2b16bb275000 rw-p 00000000 00:00 0 
-2b16bb275000-2b16bb396000 r-xp 00000000 08:01 2697829                    /usr/lib/libdmumps_seq-4.9.2.so
-2b16bb396000-2b16bb398000 rw-p 00120000 08:01 2697829                    /usr/lib/libdmumps_seq-4.9.2.so
-2b16bb398000-2b16bb39a000 rw-p 00000000 00:00 0 
-2b16bb39a000-2b16bb3d7000 r-xp 00000000 08:01 524380                     /usr/local/lib/libcoinhsl.so.1.3.1
-2b16bb3d7000-2b16bb5d6000 ---p 0003d000 08:01 524380                     /usr/local/lib/libcoinhsl.so.1.3.1
-2b16bb5d6000-2b16bb5d7000 rw-p 0003c000 08:01 524380                     /usr/local/lib/libcoinhsl.so.1.3.1
-2b16bb5d7000-2b16bb76a000 r-xp 00000000 08:01 524385                     /usr/local/lib/libcoinmumps.so.1.4.0
-2b16bb76a000-2b16bb969000 ---p 00193000 08:01 524385                     /usr/local/lib/libcoinmumps.so.1.4.0
-2b16bb969000-2b16bb96c000 rw-p 00192000 08:01 524385                     /usr/local/lib/libcoinmumps.so.1.4.0
-2b16bb96c000-2b16bb970000 rw-p 00000000 00:00 0 
-2b16bb970000-2b16bb9b9000 r-xp 00000000 08:01 7709399                    /usr/local/lib/libcoinmetis.so.1.2.1
-2b16bb9b9000-2b16bbbb8000 ---p 00049000 08:01 7709399                    /usr/local/lib/libcoinmetis.so.1.2.1
-2b16bbbb8000-2b16bbbb9000 rw-p 00048000 08:01 7709399                    /usr/local/lib/libcoinmetis.so.1.2.1
-2b16bbbb9000-2b16bc4c2000 r-xp 00000000 08:01 7848705                    /usr/lib/atlas-base/atlas/liblapack.so.3gf.0
-2b16bc4c2000-2b16bc6c1000 ---p 00909000 08:01 7848705                    /usr/lib/atlas-base/atlas/liblapack.so.3gf.0
-2b16bc6c1000-2b16bc6c6000 rw-p 00908000 08:01 7848705                    /usr/lib/atlas-base/atlas/liblapack.so.3gf.0
-2b16bc6c6000-2b16bc7d3000 rw-p 00000000 00:00 0 
-2b16bc7d3000-2b16bcaeb000 r-xp 00000000 08:01 7848712                    /usr/lib/atlas-base/atlas/libblas.so.3gf.0
-2b16bcaeb000-2b16bcceb000 ---p 00318000 08:01 7848712                    /usr/lib/atlas-base/atlas/libblas.so.3gf.0
-2b16bcceb000-2b16bccf3000 rw-p 00318000 08:01 7848712                    /usr/lib/atlas-base/atlas/libblas.so.3gf.0
-2b16bccf3000-2b16bccf4000 rw-p 00000000 00:00 0 
-2b16bccf4000-2b16bccf6000 r-xp 00000000 08:01 4415502                    /lib/x86_64-linux-gnu/libdl-2.13.so
-2b16bccf6000-2b16bcef6000 ---p 00002000 08:01 4415502                    /lib/x86_64-linux-gnu/libdl-2.13.so
-2b16bcef6000-2b16bcef7000 r--p 00002000 08:01 4415502                    /lib/x86_64-linux-gnu/libdl-2.13.so
-2b16bcef7000-2b16bcef8000 rw-p 00003000 08:01 4415502                    /lib/x86_64-linux-gnu/libdl-2.13.so
-2b16bcef8000-2b16bcf0f000 r-xp 00000000 08:01 4415497                    /lib/x86_64-linux-gnu/libpthread-2.13.so
-2b16bcf0f000-2b16bd10e000 ---p 00017000 08:01 4415497                    /lib/x86_64-linux-gnu/libpthread-2.13.so
-2b16bd10e000-2b16bd10f000 r--p 00016000 08:01 4415497                    /lib/x86_64-linux-gnu/libpthread-2.13.so
-2b16bd10f000-2b16bd110000 rw-p 00017000 08:01 4415497                    /lib/x86_64-linux-gnu/libpthread-2.13.so
-2b16bd110000-2b16bd114000 rw-p 00000000 00:00 0 
-2b16bd114000-2b16bd1ff000 r-xp 00000000 08:01 7972393                    /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.16
-2b16bd1ff000-2b16bd3ff000 ---p 000eb000 08:01 7972393                    /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.16
-2b16bd3ff000-2b16bd407000 r--p 000eb000 08:01 7972393                    /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.16
-2b16bd407000-2b16bd409000 rw-p 000f3000 08:01 7972393                    /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.16
-2b16bd409000-2b16bd41f000 rw-p 00000000 00:00 0 
-2b16bd41f000-2b16bd4a0000 r-xp 00000000 08:01 4415499                    /lib/x86_64-linux-gnu/libm-2.13.so
-2b16bd4a0000-2b16bd69f000 ---p 00081000 08:01 4415499                    /lib/x86_64-linux-gnu/libm-2.13.so
-2b16bd69f000-2b16bd6a0000 r--p 00080000 08:01 4415499                    /lib/x86_64-linux-gnu/libm-2.13.so
-2b16bd6a0000-2b16bd6a1000 rw-p 00081000 08:01 4415499                    /lib/x86_64-linux-gnu/libm-2.13.so
-2b16bd6a1000-2b16bd6ae000 r-xp 00000000 08:01 7972380                    /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0
-2b16bd6ae000-2b16bd8ad000 ---p 0000d000 08:01 7972380                    /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0
-2b16bd8ad000-2b16bd8ae000 rw-p 0000c000 08:01 7972380                    /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0
-2b16bd8ae000-2b16bd8c3000 r-xp 00000000 08:01 4415517                    /lib/x86_64-linux-gnu/libgcc_s.so.1
-2b16bd8c3000-2b16bdac3000 ---p 00015000 08:01 4415517                    /lib/x86_64-linux-gnu/libgcc_s.so.1
-2b16bdac3000-2b16bdac4000 rw-p 00015000 08:01 4415517                    /lib/x86_64-linux-gnu/libgcc_s.so.1
-2b16bdac4000-2b16bdac5000 rw-p 00000000 00:00 0 
-2b16bdac5000-2b16bdc3f000 r-xp 00000000 08:01 4415492                    /lib/x86_64-linux-gnu/libc-2.13.so
-2b16bdc3f000-2b16bde3f000 ---p 0017a000 08:01 4415492                    /lib/x86_64-linux-gnu/libc-2.13.so
-2b16bde3f000-2b16bde43000 r--p 0017a000 08:01 4415492                    /lib/x86_64-linux-gnu/libc-2.13.so
-2b16bde43000-2b16bde44000 rw-p 0017e000 08:01 4415492                    /lib/x86_64-linux-gnu/libc-2.13.so
-2b16bde44000-2b16bde49000 rw-p 00000000 00:00 0 
-2b16bde49000-2b16bde84000 r-xp 00000000 08:01 7697996                    /usr/lib/libmumps_common_seq-4.9.2.so
-2b16bde84000-2b16bde85000 rw-p 0003b000 08:01 7697996                    /usr/lib/libmumps_common_seq-4.9.2.so
-2b16bde85000-2b16bde86000 rw-p 00000000 00:00 0 
-2b16bde86000-2b16bde9b000 r-xp 00000000 08:01 3088386                    /usr/lib/libpord_seq-4.9.2.so
-2b16bde9b000-2b16bde9c000 rw-p 00014000 08:01 3088386                    /usr/lib/libpord_seq-4.9.2.so
-2b16bde9c000-2b16bde9d000 rw-p 00000000 00:00 0 
-2b16bde9d000-2b16bdea5000 r-xp 00000000 08:01 7698296                    /usr/lib/libmpiseq_seq-4.9.2.so
-2b16bdea5000-2b16bdea6000 rw-p 00007000 08:01 7698296                    /usr/lib/libmpiseq_seq-4.9.2.so
-2b16bdea6000-2b16bdfbc000 r-xp 00000000 08:01 7972385                    /usr/lib/x86_64-linux-gnu/libgfortran.so.3.0.0
-2b16bdfbc000-2b16be1bb000 ---p 00116000 08:01 7972385                    /usr/lib/x86_64-linux-gnu/libgfortran.so.3.0.0
-2b16be1bb000-2b16be1bd000 rw-p 00115000 08:01 7972385                    /usr/lib/x86_64-linux-gnu/libgfortran.so.3.0.0
-2b16be1bd000-2b16be1be000 rw-p 00000000 00:00 0 
-2b16be1be000-2b16be1f3000 r-xp 00000000 08:01 7972389                    /usr/lib/x86_64-linux-gnu/libquadmath.so.0.0.0
-2b16be1f3000-2b16be3f3000 ---p 00035000 08:01 7972389                    /usr/lib/x86_64-linux-gnu/libquadmath.so.0.0.0
-2b16be3f3000-2b16be3f4000 rw-p 00035000 08:01 7972389                    /usr/lib/x86_64-linux-gnu/libquadmath.so.0.0.0
-2b16be3f4000-2b16be3f5000 rw-p 00000000 00:00 0 
-2b16be3f5000-2b16be3fc000 r-xp 00000000 08:01 4415511                    /lib/x86_64-linux-gnu/librt-2.13.so
-2b16be3fc000-2b16be5fb000 ---p 00007000 08:01 4415511                    /lib/x86_64-linux-gnu/librt-2.13.so
-2b16be5fb000-2b16be5fc000 r--p 00006000 08:01 4415511                    /lib/x86_64-linux-gnu/librt-2.13.so
-2b16be5fc000-2b16be5fd000 rw-p 00007000 08:01 4415511                    /lib/x86_64-linux-gnu/librt-2.13.so
-2b16be5fd000-2b16be602000 rw-p 00000000 00:00 0 
-2b16be6a0000-2b16be6a1000 rw-p 00000000 00:00 0 
-2b16be6a1000-2b16be6a2000 ---p 00000000 00:00 0 
-2b16be6a2000-2b16be8a2000 rw-p 00000000 00:00 0 
-2b16be8a2000-2b16be8a3000 ---p 00000000 00:00 0 
-2b16be8a3000-2b16beaa3000 rw-p 00000000 00:00 0 
-2b16beaa3000-2b16beaa4000 ---p 00000000 00:00 0 
-2b16beaa4000-2b16beca4000 rw-p 00000000 00:00 0 
-2b16beca4000-2b16beca5000 ---p 00000000 00:00 0 
-2b16beca5000-2b16beea5000 rw-p 00000000 00:00 0 
-2b16beea5000-2b16beea6000 ---p 00000000 00:00 0 
-2b16beea6000-2b16bf0a6000 rw-p 00000000 00:00 0 
-2b16bf0a6000-2b16bf0a7000 ---p 00000000 00:00 0 
-2b16bf0a7000-2b16bf2a7000 rw-p 00000000 00:00 0 
-2b16bf2a7000-2b16bf2a8000 ---p 00000000 00:00 0 
-2b16bf2a8000-2b16bf4a8000 rw-p 00000000 00:00 0 
-2b16bf4a8000-2b16bf4a9000 ---p 00000000 00:00 0 
-2b16bf4a9000-2b16bf6a9000 rw-p 00000000 00:00 0 
-2b16bf6a9000-2b16bf6aa000 ---p 00000000 00:00 0 
-2b16bf6aa000-2b16bf8aa000 rw-p 00000000 00:00 0 
-2b16bf8aa000-2b16bf8ab000 ---p 00000000 00:00 0 
-2b16bf8ab000-2b16bfaab000 rw-p 00000000 00:00 0 
-2b16bfaab000-2b16bfaac000 ---p 00000000 00:00 0 
-2b16bfaac000-2b16bfcac000 rw-p 00000000 00:00 0 
-2b16bfcac000-2b16bfcad000 ---p 00000000 00:00 0 
-2b16bfcad000-2b16bfead000 rw-p 00000000 00:00 0 
-2b16bfead000-2b16bfeae000 ---p 00000000 00:00 0 
-2b16bfeae000-2b16c00ae000 rw-p 00000000 00:00 0 
-2b16c00ae000-2b16c00af000 ---p 00000000 00:00 0 
-2b16c00af000-2b16c02af000 rw-p 00000000 00:00 0 
-2b16c02af000-2b16c02b0000 ---p 00000000 00:00 0 
-2b16c02b0000-2b16c04b0000 rw-p 00000000 00:00 0 
-2b16c4000000-2b16c4021000 rw-p 00000000 00:00 0 
-2b16c4021000-2b16c8000000 ---p 00000000 00:00 0 
-2b16c8000000-2b16c8027000 rw-p 00000000 00:00 0 
-2b16c8027000-2b16cc000000 ---p 00000000 00:00 0 
-2b16cc000000-2b16cc021000 rw-p 00000000 00:00 0 
-2b16cc021000-2b16d0000000 ---p 00000000 00:00 0 
-2b16d0000000-2b16d004b000 rw-p 00000000 00:00 0 
-2b16d004b000-2b16d4000000 ---p 00000000 00:00 0 
-2b16d4000000-2b16d4021000 rw-p 00000000 00:00 0 
-2b16d4021000-2b16d8000000 ---p 00000000 00:00 0 
-7fffb6dbf000-7fffb6de0000 rw-p 00000000 00:00 0                          [stack]
-7fffb6dff000-7fffb6e00000 r-xp 00000000 00:00 0                          [vdso]
+01ff4000-031ed000 rw-p 00000000 00:00 0                                  [heap]
+2b50c114f000-2b50c116e000 r-xp 00000000 08:01 4415501                    /lib/x86_64-linux-gnu/ld-2.13.so
+2b50c116e000-2b50c1170000 rw-p 00000000 00:00 0 
+2b50c136e000-2b50c136f000 r--p 0001f000 08:01 4415501                    /lib/x86_64-linux-gnu/ld-2.13.so
+2b50c136f000-2b50c1370000 rw-p 00020000 08:01 4415501                    /lib/x86_64-linux-gnu/ld-2.13.so
+2b50c1370000-2b50c1371000 rw-p 00000000 00:00 0 
+2b50c1371000-2b50c19e1000 r-xp 00000000 08:01 524390                     /usr/local/lib/libipopt.so.1.8.1
+2b50c19e1000-2b50c1be1000 ---p 00670000 08:01 524390                     /usr/local/lib/libipopt.so.1.8.1
+2b50c1be1000-2b50c1cae000 rw-p 00670000 08:01 524390                     /usr/local/lib/libipopt.so.1.8.1
+2b50c1cae000-2b50c1e8a000 rw-p 00000000 00:00 0 
+2b50c1ead000-2b50c1eae000 rw-p 00000000 00:00 0 
+2b50c1eae000-2b50c1fcf000 r-xp 00000000 08:01 2697829                    /usr/lib/libdmumps_seq-4.9.2.so
+2b50c1fcf000-2b50c1fd1000 rw-p 00120000 08:01 2697829                    /usr/lib/libdmumps_seq-4.9.2.so
+2b50c1fd1000-2b50c1fd3000 rw-p 00000000 00:00 0 
+2b50c1fd3000-2b50c2010000 r-xp 00000000 08:01 524380                     /usr/local/lib/libcoinhsl.so.1.3.1
+2b50c2010000-2b50c220f000 ---p 0003d000 08:01 524380                     /usr/local/lib/libcoinhsl.so.1.3.1
+2b50c220f000-2b50c2210000 rw-p 0003c000 08:01 524380                     /usr/local/lib/libcoinhsl.so.1.3.1
+2b50c2210000-2b50c23a3000 r-xp 00000000 08:01 524385                     /usr/local/lib/libcoinmumps.so.1.4.0
+2b50c23a3000-2b50c25a2000 ---p 00193000 08:01 524385                     /usr/local/lib/libcoinmumps.so.1.4.0
+2b50c25a2000-2b50c25a5000 rw-p 00192000 08:01 524385                     /usr/local/lib/libcoinmumps.so.1.4.0
+2b50c25a5000-2b50c25a9000 rw-p 00000000 00:00 0 
+2b50c25a9000-2b50c25f2000 r-xp 00000000 08:01 7709399                    /usr/local/lib/libcoinmetis.so.1.2.1
+2b50c25f2000-2b50c27f1000 ---p 00049000 08:01 7709399                    /usr/local/lib/libcoinmetis.so.1.2.1
+2b50c27f1000-2b50c27f2000 rw-p 00048000 08:01 7709399                    /usr/local/lib/libcoinmetis.so.1.2.1
+2b50c27f2000-2b50c30fb000 r-xp 00000000 08:01 7848705                    /usr/lib/atlas-base/atlas/liblapack.so.3gf.0
+2b50c30fb000-2b50c32fa000 ---p 00909000 08:01 7848705                    /usr/lib/atlas-base/atlas/liblapack.so.3gf.0
+2b50c32fa000-2b50c32ff000 rw-p 00908000 08:01 7848705                    /usr/lib/atlas-base/atlas/liblapack.so.3gf.0
+2b50c32ff000-2b50c340c000 rw-p 00000000 00:00 0 
+2b50c340c000-2b50c3724000 r-xp 00000000 08:01 7848712                    /usr/lib/atlas-base/atlas/libblas.so.3gf.0
+2b50c3724000-2b50c3924000 ---p 00318000 08:01 7848712                    /usr/lib/atlas-base/atlas/libblas.so.3gf.0
+2b50c3924000-2b50c392c000 rw-p 00318000 08:01 7848712                    /usr/lib/atlas-base/atlas/libblas.so.3gf.0
+2b50c392c000-2b50c392d000 rw-p 00000000 00:00 0 
+2b50c392d000-2b50c392f000 r-xp 00000000 08:01 4415502                    /lib/x86_64-linux-gnu/libdl-2.13.so
+2b50c392f000-2b50c3b2f000 ---p 00002000 08:01 4415502                    /lib/x86_64-linux-gnu/libdl-2.13.so
+2b50c3b2f000-2b50c3b30000 r--p 00002000 08:01 4415502                    /lib/x86_64-linux-gnu/libdl-2.13.so
+2b50c3b30000-2b50c3b31000 rw-p 00003000 08:01 4415502                    /lib/x86_64-linux-gnu/libdl-2.13.so
+2b50c3b31000-2b50c3b48000 r-xp 00000000 08:01 4415497                    /lib/x86_64-linux-gnu/libpthread-2.13.so
+2b50c3b48000-2b50c3d47000 ---p 00017000 08:01 4415497                    /lib/x86_64-linux-gnu/libpthread-2.13.so
+2b50c3d47000-2b50c3d48000 r--p 00016000 08:01 4415497                    /lib/x86_64-linux-gnu/libpthread-2.13.so
+2b50c3d48000-2b50c3d49000 rw-p 00017000 08:01 4415497                    /lib/x86_64-linux-gnu/libpthread-2.13.so
+2b50c3d49000-2b50c3d4d000 rw-p 00000000 00:00 0 
+2b50c3d4d000-2b50c3e38000 r-xp 00000000 08:01 7972393                    /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.16
+2b50c3e38000-2b50c4038000 ---p 000eb000 08:01 7972393                    /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.16
+2b50c4038000-2b50c4040000 r--p 000eb000 08:01 7972393                    /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.16
+2b50c4040000-2b50c4042000 rw-p 000f3000 08:01 7972393                    /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.16
+2b50c4042000-2b50c4058000 rw-p 00000000 00:00 0 
+2b50c4058000-2b50c40d9000 r-xp 00000000 08:01 4415499                    /lib/x86_64-linux-gnu/libm-2.13.so
+2b50c40d9000-2b50c42d8000 ---p 00081000 08:01 4415499                    /lib/x86_64-linux-gnu/libm-2.13.so
+2b50c42d8000-2b50c42d9000 r--p 00080000 08:01 4415499                    /lib/x86_64-linux-gnu/libm-2.13.so
+2b50c42d9000-2b50c42da000 rw-p 00081000 08:01 4415499                    /lib/x86_64-linux-gnu/libm-2.13.so
+2b50c42da000-2b50c42e7000 r-xp 00000000 08:01 7972380                    /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0
+2b50c42e7000-2b50c44e6000 ---p 0000d000 08:01 7972380                    /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0
+2b50c44e6000-2b50c44e7000 rw-p 0000c000 08:01 7972380                    /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0
+2b50c44e7000-2b50c44fc000 r-xp 00000000 08:01 4415517                    /lib/x86_64-linux-gnu/libgcc_s.so.1
+2b50c44fc000-2b50c46fc000 ---p 00015000 08:01 4415517                    /lib/x86_64-linux-gnu/libgcc_s.so.1
+2b50c46fc000-2b50c46fd000 rw-p 00015000 08:01 4415517                    /lib/x86_64-linux-gnu/libgcc_s.so.1
+2b50c46fd000-2b50c46fe000 rw-p 00000000 00:00 0 
+2b50c46fe000-2b50c4878000 r-xp 00000000 08:01 4415492                    /lib/x86_64-linux-gnu/libc-2.13.so
+2b50c4878000-2b50c4a78000 ---p 0017a000 08:01 4415492                    /lib/x86_64-linux-gnu/libc-2.13.so
+2b50c4a78000-2b50c4a7c000 r--p 0017a000 08:01 4415492                    /lib/x86_64-linux-gnu/libc-2.13.so
+2b50c4a7c000-2b50c4a7d000 rw-p 0017e000 08:01 4415492                    /lib/x86_64-linux-gnu/libc-2.13.so
+2b50c4a7d000-2b50c4a82000 rw-p 00000000 00:00 0 
+2b50c4a82000-2b50c4abd000 r-xp 00000000 08:01 7697996                    /usr/lib/libmumps_common_seq-4.9.2.so
+2b50c4abd000-2b50c4abe000 rw-p 0003b000 08:01 7697996                    /usr/lib/libmumps_common_seq-4.9.2.so
+2b50c4abe000-2b50c4abf000 rw-p 00000000 00:00 0 
+2b50c4abf000-2b50c4ad4000 r-xp 00000000 08:01 3088386                    /usr/lib/libpord_seq-4.9.2.so
+2b50c4ad4000-2b50c4ad5000 rw-p 00014000 08:01 3088386                    /usr/lib/libpord_seq-4.9.2.so
+2b50c4ad5000-2b50c4ad6000 rw-p 00000000 00:00 0 
+2b50c4ad6000-2b50c4ade000 r-xp 00000000 08:01 7698296                    /usr/lib/libmpiseq_seq-4.9.2.so
+2b50c4ade000-2b50c4adf000 rw-p 00007000 08:01 7698296                    /usr/lib/libmpiseq_seq-4.9.2.so
+2b50c4adf000-2b50c4bf5000 r-xp 00000000 08:01 7972385                    /usr/lib/x86_64-linux-gnu/libgfortran.so.3.0.0
+2b50c4bf5000-2b50c4df4000 ---p 00116000 08:01 7972385                    /usr/lib/x86_64-linux-gnu/libgfortran.so.3.0.0
+2b50c4df4000-2b50c4df6000 rw-p 00115000 08:01 7972385                    /usr/lib/x86_64-linux-gnu/libgfortran.so.3.0.0
+2b50c4df6000-2b50c4df7000 rw-p 00000000 00:00 0 
+2b50c4df7000-2b50c4e2c000 r-xp 00000000 08:01 7972389                    /usr/lib/x86_64-linux-gnu/libquadmath.so.0.0.0
+2b50c4e2c000-2b50c502c000 ---p 00035000 08:01 7972389                    /usr/lib/x86_64-linux-gnu/libquadmath.so.0.0.0
+2b50c502c000-2b50c502d000 rw-p 00035000 08:01 7972389                    /usr/lib/x86_64-linux-gnu/libquadmath.so.0.0.0
+2b50c502d000-2b50c502e000 rw-p 00000000 00:00 0 
+2b50c502e000-2b50c5035000 r-xp 00000000 08:01 4415511                    /lib/x86_64-linux-gnu/librt-2.13.so
+2b50c5035000-2b50c5234000 ---p 00007000 08:01 4415511                    /lib/x86_64-linux-gnu/librt-2.13.so
+2b50c5234000-2b50c5235000 r--p 00006000 08:01 4415511                    /lib/x86_64-linux-gnu/librt-2.13.so
+2b50c5235000-2b50c5236000 rw-p 00007000 08:01 4415511                    /lib/x86_64-linux-gnu/librt-2.13.so
+2b50c5236000-2b50c523b000 rw-p 00000000 00:00 0 
+2b50c52d9000-2b50c52da000 rw-p 00000000 00:00 0 
+2b50c52da000-2b50c52db000 ---p 00000000 00:00 0 
+2b50c52db000-2b50c54db000 rw-p 00000000 00:00 0 
+2b50c54db000-2b50c54dc000 ---p 00000000 00:00 0 
+2b50c54dc000-2b50c56dc000 rw-p 00000000 00:00 0 
+2b50c56dc000-2b50c56dd000 ---p 00000000 00:00 0 
+2b50c56dd000-2b50c58dd000 rw-p 00000000 00:00 0 
+2b50c58dd000-2b50c58de000 ---p 00000000 00:00 0 
+2b50c58de000-2b50c5ade000 rw-p 00000000 00:00 0 
+2b50c5ade000-2b50c5adf000 ---p 00000000 00:00 0 
+2b50c5adf000-2b50c5cdf000 rw-p 00000000 00:00 0 
+2b50c5cdf000-2b50c5ce0000 ---p 00000000 00:00 0 
+2b50c5ce0000-2b50c5ee0000 rw-p 00000000 00:00 0 
+2b50c5ee0000-2b50c5ee1000 ---p 00000000 00:00 0 
+2b50c5ee1000-2b50c60e1000 rw-p 00000000 00:00 0 
+2b50c60e1000-2b50c60e2000 ---p 00000000 00:00 0 
+2b50c60e2000-2b50c62e2000 rw-p 00000000 00:00 0 
+2b50c62e2000-2b50c62e3000 ---p 00000000 00:00 0 
+2b50c62e3000-2b50c64e3000 rw-p 00000000 00:00 0 
+2b50c64e3000-2b50c64e4000 ---p 00000000 00:00 0 
+2b50c64e4000-2b50c66e4000 rw-p 00000000 00:00 0 
+2b50c66e4000-2b50c66e5000 ---p 00000000 00:00 0 
+2b50c66e5000-2b50c68e5000 rw-p 00000000 00:00 0 
+2b50c68e5000-2b50c68e6000 ---p 00000000 00:00 0 
+2b50c68e6000-2b50c6ae6000 rw-p 00000000 00:00 0 
+2b50c6ae6000-2b50c6ae7000 ---p 00000000 00:00 0 
+2b50c6ae7000-2b50c6ce7000 rw-p 00000000 00:00 0 
+2b50c6ce7000-2b50c6ce8000 ---p 00000000 00:00 0 
+2b50c6ce8000-2b50c6ee8000 rw-p 00000000 00:00 0 
+2b50c6ee8000-2b50c6ee9000 ---p 00000000 00:00 0 
+2b50c6ee9000-2b50c70e9000 rw-p 00000000 00:00 0 
+2b50c8000000-2b50c802a000 rw-p 00000000 00:00 0 
+2b50c802a000-2b50cc000000 ---p 00000000 00:00 0 
+2b50cc000000-2b50cc044000 rw-p 00000000 00:00 0 
+2b50cc044000-2b50d0000000 ---p 00000000 00:00 0 
+2b50d0000000-2b50d0021000 rw-p 00000000 00:00 0 
+2b50d0021000-2b50d4000000 ---p 00000000 00:00 0 
+2b50d4000000-2b50d4021000 rw-p 00000000 00:00 0 
+2b50d4021000-2b50d8000000 ---p 00000000 00:00 0 
+2b50d8000000-2b50d8021000 rw-p 00000000 00:00 0 
+2b50d8021000-2b50dc000000 ---p 00000000 00:00 0 
+7fff6e3d7000-7fff6e3f8000 rw-p 00000000 00:00 0                          [stack]
+7fff6e3ff000-7fff6e400000 r-xp 00000000 00:00 0                          [vdso]
 ffffffffff600000-ffffffffff601000 r-xp 00000000 00:00 0                  [vsyscall]
 
 ==============================
@@ -630,3 +630,4 @@ ffffffffff600000-ffffffffff601000 r-xp 00000000 00:00 0                  [vsysca
 Ran 13 tests, 2 fails.
 make: *** [examples_code_cpp] Error 1
 
+```
