@@ -196,4 +196,4 @@ Tested on freshly installed Ubuntus:
  **Note*: In order to obtain full Sundials package (https://computation.llnl.gov/casc/sundials/), one will need to compile and install the whole package.
 
 ## Spyder 
-We recommend using CasADi-Python together with the editor [packages.python.org/spyder Spyder]. If you're working on a Linux system, our advice is installing the latest version of Spyder from sources (at the time of writing, since the Spyder version in the package manager is quite old). If you've installed CasADi-Python on a Windows machine with [Python(x,y)](http://www.pythonxy.com), Spyder should already be installed.
+We recommend using CasADi-Python together with the editor [packages.python.org/spyder Spyder]. If you're working on a Linux system, our advice is installing the latest version of Spyder from sources (at the time of writing, since the Spyder version in the package manager is quite old). You will find installation instructions [here](http://code.google.com/p/spyderlib/wiki/Installation). If you've installed CasADi-Python on a Windows machine with [Python(x,y)](http://www.pythonxy.com), Spyder should already be installed.
