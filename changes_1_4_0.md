@@ -8,3 +8,5 @@
   * Sparse matrices of type CasAD::Matrix<> or CasADi::MX can now be created with the syntax MX::sparse(n,m) instead of MX::zeros(n,m). MX::zeros(n,m) will be used to create dense n-by-m matrices before the next release. The change will give a syntax which should be more familiar to Matlab users.
   * The MultipleShooting now expects continuous time dynamics, rather than discrete time as before.
   * sum(matrix,axis=0) has been dropped in favor of sumRows ad sumCols. Also, sum_all has been renamed to sumAll for better consistency.
+  * vec(MX) was changed to match the behaviour of vec(Matrix)
+  * The CasAD::Integrator class has had its syntax changed. The new DAE syntax is based on a semi-explicit form, although the ODE part of the DAE is allowed to be implicit. The user now supplies one function which contains both the differential right hand side, the algebraic right hand side and the quadrature right hand side. For more information see the API documentation of the CasAD::Integrator class.
