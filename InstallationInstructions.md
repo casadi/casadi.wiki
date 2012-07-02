@@ -141,7 +141,7 @@ Alternatively, you can install the necessary packages independently. You will ne
 
 Once you have a Python installation in place, simply unpack the zip file to somewhere in your Python path (e.g. C:\\Python2.7\\Lib\\site-packages).
 
-Note that releases of [JModelica.org](http://www.jmodelica.org/) are shipped with rather complete Python installations of CasADi.
+Also note that releases of [JModelica.org](http://www.jmodelica.org/) are shipped with rather complete Python installations of CasADi, so an alternative is simply to install JModelica.org.
 
 ## Installation on Windows - compiling from sources 
 
