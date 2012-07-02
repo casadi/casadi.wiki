@@ -2,42 +2,45 @@
 
 *Prerequisites*
 
-CasADi is written in self-contained C++, thus requiring nothing but a C++-compiler with an implementation of the Standard Template Library, STL (meaning any reasonably recent compiler should work). To build the code, we use [CMake](http://www.cmake.org), version 2.6 or later. The Python front-end requires [SWIG](http://swig.org) (version 1.3 and 2.0 tested). It has been written for Python 2.6/2.7, but has also been tested successfully on Python 2.5. The still somewhat rudimentary Octave front-end also requires SWIG.
-
-The interfaces to Sundials, Ipopt, etc. require the respective programs to be installed, preferably as shared libraries. The only exception is CSparse, which source code comes bundled with CasADi.
+CasADi is written in self-contained C++, thus requiring nothing but a C++-compiler with an implementation of the Standard Template Library, STL (meaning any reasonably recent compiler should work). To build the code, we use [CMake](http://www.cmake.org), version 2.6 or later. The Python front-end requires [SWIG](http://swig.org) (version 1.3 and 2.0 tested). It has been written for Python 2.6/2.7, but has also been tested successfully on Python 2.5. The still somewhat rudimentary Octave front-end also requires SWIG. We show below how to get these dependencies and then to compile CasADi from sources. 
 
 *Installation on LINUX*
 
-To get started quickly, start off by grabbing as many dependencies as possible from repositories. For Ubuntu, this means:
-```
-sudo apt-get install gcc gfortran subversion cmake liblapack-dev --install-recommends
-```
+To get started quickly, start off by grabbing as many dependencies as possible from repositories.
+
+Ubuntu:  sudo apt-get install gcc gfortran subversion cmake liblapack-dev --install-recommends 
+Fedora:  sudo yum install gcc gfortran subversion cmake lapack-dev 
 
 To compile the Python interface, you need SWIG and a decent Python installation:
-```
-sudo apt-get install swig ipython python-dev python-numpy python-scipy python-matplotlib --install-recommends
-```
+Ubuntu:  sudo apt-get install swig ipython python-dev python-numpy python-scipy python-matplotlib --install-recommends
+Fedora:  sudo yum install swig ipython python-devel numpy scipy python-matplotlib
 
-We then also recommend you to get a good Python IDE such as Spyder:
-```
-sudo apt-get install spyder
-```
+We then also recommend you to get a good Python IDE such as Spyder which gives you a Matlab-like environment:
+Ubuntu:  sudo apt-get install spyder 
+Fedora:  sudo yum install spyder 
 
-A newer (better) version of Spyder can be downloaded and installed via easy_install.
+If you are new to Python, our recommendation is for you to use Spyder for editing and running Python scripts. 
 
 For the Octave interface:
-```
-sudo apt-get install swig octave3.2-headers
-```
+Ubuntu: sudo apt-get install swig octave3.2-headers 
+Fedora: sudo yum install swig octave-devel 
 
-Point environment variables to the installations of external software to be interfaced (this is in fact only necessary if they have been installed to nonstandard locations):
-```
-export SUNDIALS=/usr/local
-export IPOPT=/usr/local
-export KNITRO=/usr/local
-```
-If you wish to compile the ACADO interface, make sure to build it with the included CMake script and install it. Note that we try to keep the interface in synch with ACADO toolkit's trunk.
+## Installing Sundials (optional) 
 
+While Sundials can also be grabbed from repositories as above, we recommend you to download and install it from sources. Download Sundials (currently versions 2.4 and 2.5 are supported) from [website](https://computation.llnl.gov/casc/sundials/main.html), and unpack it to some directory:
+```
+mkdir build
+cd build
+../configure CFLAGS=-fPIC --prefix=/usr/local ..
+make
+sudo make install
+```
+For more details, see the Sundials documentation. If you choose to install Sundials in a nonstandard location, you can add the line export SUNDIALS=<path_to_sundials_installation> to your .bashrc file. If you install in a standard location (e.g. /usr/local) this is not needed.
+
+## Installing Ipopt (optional) 
+As with Sundials above, Ipopt can be downloaded and installed from repositories. We do recommend you, however, to download and compile Ipopt from sources. You will find instructions on how to do this on their [www.coin-or.org/Ipopt website]. Our experience is that installing Ipopt is very easy if you follow the installation instructions on website carefully, but very hard if you try to improvise... As for Sundials, if you install Ipopt in a non-standard location, you can add an environmental variable that helps CasADi to locate IPOPT later. Normally, this is not needed.
+
+## Installing CasADi 
 Check out CasADi from SVN. We recommend you to use the trunk version for the latest bug fixes:
 ```
 svn co https://casadi.svn.sourceforge.net/svnroot/casadi/trunk casadi
