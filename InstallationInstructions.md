@@ -105,12 +105,33 @@ cd test/python
 python alltests.py
 ```
 
-
 ## Installation on Mac OS X 
 
-The installation on Mac follows the description for Linux above. You can use macports to get the required prerequisites. Dynamic linking with Ipopt appears to cause problems when compiling the Python interface, so make sure that the CasADi Python front-end is linked to a static Ipopt installation. See also https://sourceforge.net/apps/trac/casadi/ticket/201.
+The installation on Mac OS X has proven more delicate that we had expected. What complicates things greatly is that the Python installation must be compatible with whatever library you want to link it with. While it is possible to get the dependencies of CasADi via [macports](http://www.macports.org/), especially if you do not intend to compile CasADi's Python front-end, we do not recommend it as we have never got the installation to work properly.
 
-## Installation on Windows - precompiled binaries 
+Instead, we recommend you to install CasADi, the following way, which has proven to work on Mac OS X Lion (10.7):
+
+     * Install gfortran from http://hpc.sourceforge.net/
+     * Update Xcode to latest version (we have tested 4.3) using App Store
+     * Open the Preferences inside Xcode and install "Command Line Tools" from the Downloads tab
+     * Install CMake from website
+     * Compile Ipopt from sources exactly as described for Linux above.
+     * Compile Sundials from sources exactly as described for Linux above.
+     * Install SWIG from sources (the macports version turned out to be corrupted). When calling "configure", pass the argument --without-pcrc
+     * Check to make sure that Apple's default Python installation works (in our case it was Python 2.7)
+     * Install PySide from the website (needed for Spyder) which in turn needed the installation of QT4
+     * Install easy_install
+     * Install numpy, scipy, ipython, readline, sphinx (needed for spyder) and spyder from easy_install
+     * Installing matplotlib failed using easy_install for us. A safer bet is to follow the installation instructions on matplotlib's website.
+     * Build and install CasADi just as for Linux above. Note the following:
+         - A bug in the build system currently requires you to manually remove `${CMAKE_Fortran_IMPLICIT_LINK_LIBRARIES`} in the file `<CASADI_ROOT>/cmake_modules/FindIPOPT.cmake`.
+         - Use the default generator for cmake and compile from the command line. We never managed to get the XCode project generator to work.
+         - After uploading Xcode, clang should have been chosen as the C/C++ compiler by CMake. If this is not automatic, issuing `export CC=/usr/bin/clang, export CXX=/usr/bin/clang++` before calling CMake should work as well. 
+         - Compiling CasADi with Clang is fast but gives quite a few warnings that you should be able to safely ignore.
+
+See also https://sourceforge.net/apps/trac/casadi/ticket/201.
+
+## Installation on Windows - precompiled binaries for CasADi's Python front-end 
 
 We are currently testing the distribution of precompiled binaries for Windows. In the [files directory](https://sourceforge.net/projects/casadi/files/) you will find a precompiled version of CasADi for Win32 and Python 2.7. The binary includes both Sundials and Ipopt (albeit only with the Mumps linear solver due to license restrictions).
 
@@ -120,64 +141,11 @@ Alternatively, you can install the necessary packages independently. You will ne
 
 Once you have a Python installation in place, simply unpack the zip file to somewhere in your Python path (e.g. C:\\Python2.7\\Lib\\site-packages).
 
-## Installation on Windows - compiling from source 
+Note that releases of [JModelica.org](http://www.jmodelica.org/) are shipped with rather complete Python installations of CasADi.
 
-There are a number of different ways to build CasADi on a Windows machine. The first way is to build it inside [Cygwin](http://www.cygwin.com). You will need an installation of Cygwin with the following packages installed:
+## Installation on Windows - compiling from sources 
 
- * gcc<br>
- * cmake<br>
- * subversion<br>
- * (more?)<br>
-
-After installing Cygwin, you should be able to follow the installation instructions for Linux above. But do note the following caveats:
-
- * For path names in evironmental variables, use a forward slash instead of backslash. And replace 'C:' with '/cygdrive/c'. <br>
-For example, `export ACADO=/cygdrive/c/ACADOToolkit` if your ACADO installation resides in `C:\\ACADOToolkit`.
- * After the `make install_python` step, you may experience a "Permission Denied Error". If so, manually set execute permission to `_casadi.dll` by issueing this command: `chmod +x pathto/_casadi.dll`
-
-This method has been succesfully tested with Ipopt, Sundials installed natively in Windows and python+numpy installed via the Cygwin Installer.
-
-A second way to install CasADi is to use CMake directly from Windows. CMake is platform independent and is be able to generate project files to build with Microsoft Visual C++ (or and in a similar fashion with other compilers).
-
-There are two different ways build CasADi using Visual C++. What we recommend is to generate Visual Studio solution files the following way:
-
-1. Install CMake, Visual C++ and TortoiseSVN<br>
-2. Checkout CasADi from SVN using TortoiseSVN<br>
-3. Start a commando prompt (e.g. by selecting "Run" in the "Start" menu and typing cmd)<br>
-4. Go to the source directory and generate a build directory for an out of source build<br>
-5. Generate a solution file with the command: "cmake -G"Visual Studio 10" .."
-6. Start Visual Studio, import the generated solution file<br>(File -\> Open -\> Project , browse to .sln file in the build directory)
-
-Problems that may arise:
-```
-The C compiler "c:/Program Files (x86)/Microsoft Visual Studio
-9.0/VC/bin/cl.exe" is not able to compile a simple test program.
-
-error MSB4066: The attribute "Label" in element <ItemGroup> is
-unrecognized.
-```
-Try using another generator. "Visual Studio 10" was just an example. Try out the following generators:
-"Visual Studio 10", "Visual Studio 10 Win64", "Visual Studio 6", "Visual Studio 7", "Visual Studio 7 .NET 2003", "Visual Studio 8 2005", "Visual Studio 8 2005 Win64", "Visual Studio 9 2008", "Visual Studio 9 2008 Win64".
-
-```
-The Fortran compiler "ifort" is not able to compile a simple test program.
-
-'C:\work\casadi\build\CMakeFiles\CMakeTmp\cmTryCompileExec.vfproj' cannot
-be opened because its project type (.vfproj) is not supported by this
-version of the application.
-```
-Set the WITH_FORTRAN flag to OFF.
-
-A second way to compile CasADi with Visual C++ is to use nmake:<br>
-
-1. Install CMake, Visual C++ and TortoiseSVN<br>
-2. Checkout CasADi from SVN using TortoiseSVN<br>
-3. Start Visual C++, open the command prompt from inside the program<br> (or launch "Visual Studio 20xx Command Prompt" from the Start Menu)<br>
-5. Start the CMake gui from the command prompt by typing "cmake-gui"<br> (if the command is not recognised, look for cmake-gui in the Start Menu, right click it, select properties and copy the target field. Paste this into the command prompt instead.)<br>
-6. Follow the instructions on the screen to generate an "nmake" makefile<br> (Make sure to select "NMake generator". "Use default native compilers" is okay)<br>
-7. Compile the program by typing "nmake" in the build directory from the VC command prompt<br>
-
-To install external software (Sundials, Ipopt etc.), on your Windows please consult the installation instructions of the program in question.
+There are a number of different ways to build CasADi on a Windows machine. The way we recommend is to compile the tool with the MinGW compiler using MSYS. The easiest way to do this is using [JModelica.org's](http://www.jmodelica.org/) software development kit (SDK), which will automatically download the latest trunk version of CasADi. Follow the instructions on their website.
 
 ## Common problems 
 
@@ -187,4 +155,4 @@ Install libmumps-seq-4.9.2 .
 
 `fatal error: octave/oct.h: No such file or directory`
 
-                                                 We recommend using CasADi-Python together with the editor [packages.python.org/spyder Spyder]. If you're working on a Linux system, our advice is installing the latest version of Spyder from sources (at the time of writing, since the Spyder version in the package manager is quite old). You will find installation instructions [here](http://code.google.com/p/spyderlib/wiki/Installation). If you've installed CasADi-Python on a Windows machine with [Python(x,y)](http://www.pythonxy.com), Spyder should already be installed.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          Install octave3.2-headers
