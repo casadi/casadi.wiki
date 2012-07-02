@@ -38,7 +38,7 @@ sudo make install
 For more details, see the Sundials documentation. If you choose to install Sundials in a nonstandard location, you can add the line export SUNDIALS=<path_to_sundials_installation> to your .bashrc file. If you install in a standard location (e.g. /usr/local) this is not needed.
 
 ## Installing Ipopt (optional) 
-As with Sundials above, Ipopt can be downloaded and installed from repositories. We do recommend you, however, to download and compile Ipopt from sources. You will find instructions on how to do this on their [www.coin-or.org/Ipopt website]. Our experience is that installing Ipopt is very easy if you follow the installation instructions on website carefully, but very hard if you try to improvise... As for Sundials, if you install Ipopt in a non-standard location, you can add an environmental variable that helps CasADi to locate IPOPT later. Normally, this is not needed.
+As with Sundials above, Ipopt can be downloaded and installed from repositories. We do recommend you, however, to download and compile Ipopt from sources. You will find instructions on how to do this on their [website](https://www.coin-or.org/Ipopt). Our experience is that installing Ipopt is very easy if you follow the installation instructions on website carefully, but very hard if you try to improvise... As for Sundials, if you install Ipopt in a non-standard location, you can add an environmental variable that helps CasADi to locate IPOPT later. Normally, this is not needed.
 
 ## Installing CasADi 
 Check out CasADi from SVN. We recommend you to use the trunk version for the latest bug fixes:
@@ -196,3 +196,4 @@ fatal error: octave/oct.h: No such file or directory
 Install octave3.2-headers
 
 ## Spyder 
+end using CasADi-Python together with the editor [packages.python.org/spyder Spyder]. If you're working on a Linux system, our advice is installing the latest version of Spyder from sources (at the time of writing, since the Spyder version in the package manager is quite old). You will find installation instructions [here](http://code.google.com/p/spyderlib/wiki/Installation). If you've installed CasADi-Python on a Windows machine with [Python(x,y)](http://www.pythonxy.com), Spyder should already be installed.
