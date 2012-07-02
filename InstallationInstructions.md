@@ -107,7 +107,7 @@ python alltests.py
 
 ## Installation on Mac OS X 
 
-The installation on Mac OS X has proven more delicate that we had expected. What complicates things greatly is that the Python installation must be compatible with whatever library you want to link it with. While it is possible to get the dependencies of CasADi via [macports](http://www.macports.org/), especially if you do not intend to compile CasADi's Python front-end, we do not recommend it as we have never got the installation to work properly.
+The installation on Mac OS X has proven more delicate that we had expected. What complicates things greatly is that the Python installation must be link compatible with whatever Python module that you want use inside it. While it is possible to get the dependencies of CasADi via [macports](http://www.macports.org/), especially if you do not intend to compile CasADi's Python front-end, we do not recommend it as we have never got the installation to work properly.
 
 Instead, we recommend you to install CasADi, the following way, which has proven to work on Mac OS X Lion (10.7):
 
@@ -155,3 +155,4 @@ Install libmumps-seq-4.9.2 .
 
 `fatal error: octave/oct.h: No such file or directory`
 
+3.2-headers
