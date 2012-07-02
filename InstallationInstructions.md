@@ -145,7 +145,7 @@ Note that releases of [JModelica.org](http://www.jmodelica.org/) are shipped wit
 
 ## Installation on Windows - compiling from sources 
 
-There are a number of different ways to build CasADi on a Windows machine. The way we recommend is to compile the tool with the MinGW compiler using MSYS. The easiest way to do this is using [JModelica.org's](http://www.jmodelica.org/) software development kit (SDK), which will automatically download the latest trunk version of CasADi. Follow the instructions on their website.
+There are a number of different ways to build CasADi on a Windows machine. The way we recommend is to compile the tool with the MinGW compiler using MSYS. The easiest way to do this is using [JModelica.org's](http://www.jmodelica.org/) software development kit (SDK), which will automatically download the latest trunk version of CasADi. Follow the instructions on their website. The JModelica.org SDK will require you to install Python. If you choose to install [Python(x,y)](http://www.pythonxy.com), then you will get a complete Python installation with all the packages that you will need to get started, including the recommended Python IDE Spyder.
 
 ## Common problems 
 
@@ -155,4 +155,3 @@ Install libmumps-seq-4.9.2 .
 
 `fatal error: octave/oct.h: No such file or directory`
 
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          Install octave3.2-headers
