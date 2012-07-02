@@ -76,14 +76,13 @@ The Python interface is built as a separate target:
 make python
 ```
 
-To be able to use the Python interface you can install it using the command (as root or using sudo)
+To be able to use the Python interface you can install it in a place where your Python distribution can find it:
 ```
-make install_python
+sudo make install_python
 ```
-or you need to make sure that the swig interface is in your Python path, e.g. by inserting the following line into your .bashrc file:
-```
-export PYTHONPATH=:${PYTHONPATH}:path-to-casadi-build/swig/python
-```
+
+If you do not wish CasADi to be installed into your Python distribution, you can as an alternative just make sure that CasADi's Python front-end is in your Python path, e.g. by inserting 
+ export PYTHONPATH=:${PYTHONPATH}:path-to-casadi-build/swig/python  into your .bashrc file:
 
 To generate the experimental Octave front-end, type:
 ```
@@ -93,11 +92,6 @@ make octave
 To use the Octave front-end, make sure that the generated Octave module (casadi.oct) is in your Octave path, for example by adding the following lines to ~/.octaverc (create it if it doesn't already exist):
 ```
 addpath('~/dev/casadi/trunk/build/lib');
-```
-
-Change the path to whatever is appropriate on your system. To use the CasADi-Octave front-end, simply start Octave and type:
-```
-casadi
 ```
 
 The html API documentation is built as a separate target:
@@ -196,4 +190,4 @@ fatal error: octave/oct.h: No such file or directory
 Install octave3.2-headers
 
 ## Spyder 
-end using CasADi-Python together with the editor [packages.python.org/spyder Spyder]. If you're working on a Linux system, our advice is installing the latest version of Spyder from sources (at the time of writing, since the Spyder version in the package manager is quite old). You will find installation instructions [here](http://code.google.com/p/spyderlib/wiki/Installation). If you've installed CasADi-Python on a Windows machine with [Python(x,y)](http://www.pythonxy.com), Spyder should already be installed.
+                                                  We recommend using CasADi-Python together with the editor [packages.python.org/spyder Spyder]. If you're working on a Linux system, our advice is installing the latest version of Spyder from sources (at the time of writing, since the Spyder version in the package manager is quite old). You will find installation instructions [here](http://code.google.com/p/spyderlib/wiki/Installation). If you've installed CasADi-Python on a Windows machine with [Python(x,y)](http://www.pythonxy.com), Spyder should already be installed.
