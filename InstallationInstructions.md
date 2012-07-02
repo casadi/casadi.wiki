@@ -2,11 +2,33 @@
 
 *Prerequisites*
 
-CasADi is written in self-contained C++, thus requiring nothing but a C++-compiler with an implementation of the Standard Template Library, STL (meaning any reasonably recent compiler should work). To build the code, we use [CMake](http://www.cmake.org), version 2.6 or later. The Python front-end requires [SWIG](http://swig.org) (version 1.3 and 2.0 tested). It has been written for Python 2.6, but has also been tested successfully on Python 2.5. The still somewhat rudimentary Octave front-end also requires SWIG.
+CasADi is written in self-contained C++, thus requiring nothing but a C++-compiler with an implementation of the Standard Template Library, STL (meaning any reasonably recent compiler should work). To build the code, we use [CMake](http://www.cmake.org), version 2.6 or later. The Python front-end requires [SWIG](http://swig.org) (version 1.3 and 2.0 tested). It has been written for Python 2.6/2.7, but has also been tested successfully on Python 2.5. The still somewhat rudimentary Octave front-end also requires SWIG.
 
 The interfaces to Sundials, Ipopt, etc. require the respective programs to be installed, preferably as shared libraries. The only exception is CSparse, which source code comes bundled with CasADi.
 
 *Installation on LINUX*
+
+To get started quickly, start off by grabbing as many dependencies as possible from repositories. For Ubuntu, this means:
+```
+sudo apt-get install gcc gfortran subversion cmake liblapack-dev --install-recommends
+```
+
+To compile the Python interface, you need SWIG and a decent Python installation:
+```
+sudo apt-get install swig ipython python-dev python-numpy python-scipy python-matplotlib --install-recommends
+```
+
+We then also recommend you to get a good Python IDE such as Spyder:
+```
+sudo apt-get install spyder
+```
+
+A newer (better) version of Spyder can be downloaded and installed via easy_install.
+
+For the Octave interface:
+```
+sudo apt-get install swig octave3.2-headers
+```
 
 Point environment variables to the installations of external software to be interfaced (this is in fact only necessary if they have been installed to nonstandard locations):
 ```
@@ -170,30 +192,4 @@ Install libmumps-seq-4.9.2 .
 
 Install octave3.2-headers
 
-## Installing dependencies in Ubuntu 
-To get started quickly, with a maximum of dependencies grabbed from Ubuntu repositories, try:
-
-CasADi:
-```
-sudo apt-get install subversion cmake liblapack-dev coinor-libipopt-dev libsundials-* mpich-bin libblas-dev libmumps-seq-4.9.2  gfortran python-dev python-numpy swig1.3 python-scipy --install-recommends
-```
-
-Python interface:
-```
-sudo apt-get install python-dev python-numpy python-scipy --install-recommends
-```
-
-Octave interface:
-```
-sudo apt-get install octave3.2-headers
-```
-
-Tested on freshly installed Ubuntus:
- * Natty: works fine.
- * Maverick: coinor-libipopt is (mistakenly?) configured to use ma27 by default. You need to install that manually. Also libsundials-idas is missing. Works fine otherwise.
- * Lucid: coinor-libipopt is (mistakenly?) configured to use ma27 by default. You need to install that manually.  Also libsundials-idas is missing. Works fine otherwise.
- * Karmic:  coinor-libipopt-dev and libmumps-seq-4.9.2 not available from repositories. Do a manual install of ipopt. Also libsundials-idas is missing. Works fine otherwise.
- **Note*: In order to obtain full Sundials package (https://computation.llnl.gov/casc/sundials/), one will need to compile and install the whole package.
-
 ## Spyder 
-We recommend using CasADi-Python together with the editor [packages.python.org/spyder Spyder]. If you're working on a Linux system, our advice is installing the latest version of Spyder from sources (at the time of writing, since the Spyder version in the package manager is quite old). You will find installation instructions [here](http://code.google.com/p/spyderlib/wiki/Installation). If you've installed CasADi-Python on a Windows machine with [Python(x,y)](http://www.pythonxy.com), Spyder should already be installed.
