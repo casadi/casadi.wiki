@@ -1,10 +1,8 @@
-## Instructions to install CasADi 
-
-*Prerequisites*
+## Installing CasADi 
 
 CasADi is written in self-contained C++, thus requiring nothing but a C++-compiler with an implementation of the Standard Template Library, STL (meaning any reasonably recent compiler should work). To build the code, we use [CMake](http://www.cmake.org), version 2.6 or later. The Python front-end requires [SWIG](http://swig.org) (version 1.3 and 2.0 tested). It has been written for Python 2.6/2.7, but has also been tested successfully on Python 2.5. The still somewhat rudimentary Octave front-end also requires SWIG. We show below how to get these dependencies and then to compile CasADi from sources. 
 
-*Installation on LINUX*
+## Installation on LINUX 
 
 To get started quickly, start off by grabbing as many dependencies as possible from repositories.
 
@@ -25,7 +23,7 @@ For the Octave interface:
 Ubuntu: `sudo apt-get install swig octave3.2-headers `
 Fedora: `sudo yum install swig octave-devel `
 
-## Installing Sundials (optional) 
+**Installing Sundials (optional) **
 
 While Sundials can also be grabbed from repositories as above, we recommend you to download and install it from sources. Download Sundials (currently versions 2.4 and 2.5 are supported) from [website](https://computation.llnl.gov/casc/sundials/main.html), and unpack it to some directory:
 ```
@@ -37,10 +35,12 @@ sudo make install
 ```
 For more details, see the Sundials documentation. If you choose to install Sundials in a nonstandard location, you can add the line `export SUNDIALS=<path_to_sundials_installation>` to your .bashrc file. If you install in a standard location (e.g. /usr/local) this is not needed.
 
-## Installing Ipopt (optional) 
+**Installing Ipopt (optional) **
+
 As with Sundials above, Ipopt can be downloaded and installed from repositories. We do recommend you, however, to download and compile Ipopt from sources. You will find instructions on how to do this on their [website](https://www.coin-or.org/Ipopt). Our experience is that installing Ipopt is very easy if you follow the installation instructions on website carefully, but very hard if you try to improvise... As for Sundials, if you install Ipopt in a non-standard location, you can add an environmental variable that helps CasADi to locate IPOPT later. Normally, this is not needed.
 
-## Installing CasADi 
+**Building CasADi from sources **
+
 Check out CasADi from SVN. We recommend you to use the trunk version for the latest bug fixes:
 ```
 svn co https://casadi.svn.sourceforge.net/svnroot/casadi/trunk casadi
@@ -105,10 +105,12 @@ cd test/python
 python alltests.py
 ```
 
-*Installation on Mac*
+
+## Installation on Mac OS X 
+
 The installation on Mac follows the description for Linux above. You can use macports to get the required prerequisites. Dynamic linking with Ipopt appears to cause problems when compiling the Python interface, so make sure that the CasADi Python front-end is linked to a static Ipopt installation. See also https://sourceforge.net/apps/trac/casadi/ticket/201.
 
-*Installation on Windows - precompiled binaries*
+## Installation on Windows - precompiled binaries 
 
 We are currently testing the distribution of precompiled binaries for Windows. In the [files directory](https://sourceforge.net/projects/casadi/files/) you will find a precompiled version of CasADi for Win32 and Python 2.7. The binary includes both Sundials and Ipopt (albeit only with the Mumps linear solver due to license restrictions).
 
@@ -118,7 +120,7 @@ Alternatively, you can install the necessary packages independently. You will ne
 
 Once you have a Python installation in place, simply unpack the zip file to somewhere in your Python path (e.g. C:\\Python2.7\\Lib\\site-packages).
 
-*Installation on Windows - compiling from source*
+## Installation on Windows - compiling from source 
 
 There are a number of different ways to build CasADi on a Windows machine. The first way is to build it inside [Cygwin](http://www.cygwin.com). You will need an installation of Cygwin with the following packages installed:
 
@@ -177,17 +179,12 @@ A second way to compile CasADi with Visual C++ is to use nmake:<br>
 
 To install external software (Sundials, Ipopt etc.), on your Windows please consult the installation instructions of the program in question.
 
-## Common problem resolution 
-
+## Common problems 
 
 `ImportError: /usr/lib/libipopt.so.0: undefined symbol: MPI_Init`
 
 Install libmumps-seq-4.9.2 .
 
-
 `fatal error: octave/oct.h: No such file or directory`
 
-Install octave3.2-headers
-
-## Spyder 
-                                                We recommend using CasADi-Python together with the editor [packages.python.org/spyder Spyder]. If you're working on a Linux system, our advice is installing the latest version of Spyder from sources (at the time of writing, since the Spyder version in the package manager is quite old). You will find installation instructions [here](http://code.google.com/p/spyderlib/wiki/Installation). If you've installed CasADi-Python on a Windows machine with [Python(x,y)](http://www.pythonxy.com), Spyder should already be installed.
+                                                 We recommend using CasADi-Python together with the editor [packages.python.org/spyder Spyder]. If you're working on a Linux system, our advice is installing the latest version of Spyder from sources (at the time of writing, since the Spyder version in the package manager is quite old). You will find installation instructions [here](http://code.google.com/p/spyderlib/wiki/Installation). If you've installed CasADi-Python on a Windows machine with [Python(x,y)](http://www.pythonxy.com), Spyder should already be installed.
