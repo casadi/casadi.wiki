@@ -21,7 +21,8 @@ If you are new to Python, our recommendation is for you to use Spyder for editin
 
 For the Octave interface:
 Ubuntu: `sudo apt-get install swig octave3.2-headers `
-Fedora: `sudo yum install swig octave-devel `
+
+On Fedora there seems to be a [bug](https://sourceforge.net/apps/trac/casadi/ticket/405). Normally, `sudo yum install swig octave-devel ` should work.
 
 **Installing Sundials (optional) **
 
@@ -155,4 +156,3 @@ Install libmumps-seq-4.9.2 .
 
 `fatal error: octave/oct.h: No such file or directory`
 
-3.2-headers
