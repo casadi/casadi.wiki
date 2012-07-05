@@ -49,6 +49,15 @@ Mailing lists:
 ----
 **NEWS**
 
+*6 July 2012:*<br>
+Version 1.4.0beta has now been released. See the [list of changes](wiki/changes_1_4_0) for a list of changes from the previous release. Also see the [changes from the release to the current trunk version](wiki/changes_1_5_0).
+
+New or improved features include:
+ * Extensive bug fixes
+ * Major performance improvements, in particular related to the matrix-valued expression type (CasAD::MX)
+ * Added (still experimental) support for just-in-time compilation using the LLVM framework.
+ * Major changes to the CasAD::Integrator. The new DAE syntax is based on a semi-explicit form, although the ODE part of the DAE is allowed to be implicit.
+
 *10 October 2011:*<br>
 Version 1.3.0beta has now been released. See the [list of changes](wiki/changes_1_3_0) for a list of changes from the previous release. Also see the [changes from the release to the current trunk version](wiki/changes_1_4_0). Check the [documentation for this release](http://casadi.sourceforge.net/v1.3.0beta/api/html/annotated.html).
 
@@ -72,4 +81,3 @@ New or improved features include:
  * An Octave front-end (working but not yet completed)
 
 *8 February 2011:*<br>
-Version 1.1.0beta has now been released, the first completely public release. You will find it in the Sourceforge SVN, where the code is now located. Enjoy!
