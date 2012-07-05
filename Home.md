@@ -59,7 +59,7 @@ New or improved features include:
  * Major changes to the CasAD::Integrator. The new DAE syntax is based on a semi-explicit form, although the ODE part of the DAE is allowed to be implicit.
 
 *10 October 2011:*<br>
-Version 1.3.0beta has now been released. See the [list of changes](wiki/changes_1_3_0) for a list of changes from the previous release. Also see the [changes from the release to the current trunk version](wiki/changes_1_4_0). Check the [documentation for this release](http://casadi.sourceforge.net/v1.3.0beta/api/html/annotated.html).
+Version 1.3.0beta has now been released. See the [list of changes](wiki/changes_1_3_0) for a list of changes from the previous release. Check the [documentation for this release](http://casadi.sourceforge.net/v1.3.0beta/api/html/annotated.html).
 
 New or improved features include:
  * Extensive bug fixes
@@ -71,7 +71,7 @@ New or improved features include:
  * Automatic transformation of certain MX graphs to the (less economical but more efficient) SX graph.
 
 *1 June 2011:*<br>
-Version 1.2.0beta has now been released. See the [list of changes](wiki/changes_1_2_0) for a list of changes from the previous release. Also see the [changes from the release to the current trunk version](wiki/changes_1_3_0).
+Version 1.2.0beta has now been released. See the [list of changes](wiki/changes_1_2_0) for a list of changes from the previous release.
 
 New or improved features include:
  * Extensive bug fixes
