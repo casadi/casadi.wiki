@@ -50,7 +50,7 @@ Mailing lists:
 **NEWS**
 
 *6 July 2012:*<br>
-Version 1.4.0beta has now been released. See the [list of changes](wiki/changes_1_4_0) for a list of changes from the previous release. Also see the [changes from the release to the current trunk version](wiki/changes_1_5_0).
+Version 1.4.0beta has now been released. See the [list of changes](wiki/changes_1_4_0) for a list of changes from the previous release. Also see the [changes from the release to the current trunk version](wiki/changes_1_5_0). Check the [documentation for this release](http://casadi.sourceforge.net/v1.4.0beta/api/html/annotated.html).
 
 New or improved features include:
  * Extensive bug fixes
