@@ -26,7 +26,9 @@ On Fedora there seems to be a [bug](https://sourceforge.net/apps/trac/casadi/tic
 
 **Installing Sundials (optional) **
 
-While Sundials can also be grabbed from repositories as above, we recommend you to download and install it from sources. Download Sundials (currently versions 2.4 and 2.5 are supported) from [website](https://computation.llnl.gov/casc/sundials/main.html), and unpack it to some directory:
+While Sundials can also be grabbed from repositories as above, we recommend you to download and install it from sources. (In particular, the sundials in Debian 6.0 is known to be incompatible.  Cmake will warn "-- Could not find sundials libs", and if you try adding the missing symlink to libsundials_idas.so.0, the build will likely fail with "casadi/interfaces/sundials/cvodes_internal.hpp:112: error: ‘DlsMat’ has not been declared")
+
+Download Sundials (currently versions 2.4 and 2.5 are supported) from [website](https://computation.llnl.gov/casc/sundials/main.html), and unpack it to some directory:
 ```
 mkdir build
 cd build
