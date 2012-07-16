@@ -120,7 +120,7 @@ Instead, we recommend you to install CasADi, the following way, which has proven
      * Install CMake from website
      * Compile Ipopt from sources exactly as described for Linux above.
      * Compile Sundials from sources exactly as described for Linux above.
-     * Install SWIG from sources (the macports version turned out to be corrupted). When calling "configure", pass the argument --without-pcrc
+     * Install SWIG from sources (the macports version turned out to be corrupted). When calling "configure", pass the argument --without-pcre
      * Check to make sure that Apple's default Python installation works (in our case it was Python 2.7)
      * Install PySide from the website (needed for Spyder) which in turn needed the installation of QT4
      * Install easy_install
@@ -158,3 +158,4 @@ Install libmumps-seq-4.9.2 .
 
 `fatal error: octave/oct.h: No such file or directory`
 
+Install octave3.2-headers (Ubuntu) or octave-devel (Fedora). See also the following [bug](https://sourceforge.net/apps/trac/casadi/ticket/405) in CasADi's build system.
