@@ -77,6 +77,8 @@ In Octave, use the native sparse matrix format.
 
 In C++, use a package such as eigen (or uBlas/MTL).
 
+Note: if you are using DMatrix just to store numerical data or perform operations on it outside critical loops, we recommend to make use of DMatrix in your script files. It hosts a variety of indexing/slicing operations designed to make you rlife easier.
+
 ## Convert MXFunction to SXFunction 
 The MXFunction is not yet nearly as efficient as SXFunction, so for small to medium size problems you can achieve speedups of several orders of magnitudes by converting an MXFunction to an SXFunction.
 ```
