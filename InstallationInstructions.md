@@ -32,7 +32,7 @@ Download Sundials (currently versions 2.4 and 2.5 are supported) from [website](
 ```
 mkdir build
 cd build
-../configure CFLAGS=-fPIC --prefix=/usr/local ..
+../configure CFLAGS="-g -o2 -fPIC" --prefix=/usr/local ..
 make
 sudo make install
 ```
@@ -158,4 +158,3 @@ Install libmumps-seq-4.9.2 .
 
 `fatal error: octave/oct.h: No such file or directory`
 
-Install octave3.2-headers (Ubuntu) or octave-devel (Fedora). See also the following [bug](https://sourceforge.net/apps/trac/casadi/ticket/405) in CasADi's build system.
