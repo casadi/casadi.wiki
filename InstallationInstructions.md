@@ -32,7 +32,7 @@ Download Sundials (currently versions 2.4 and 2.5 are supported) from [website](
 ```
 mkdir build
 cd build
-../configure CFLAGS="-g -o2 -fPIC" --prefix=/usr/local ..
+../configure CFLAGS="-g -O2 -fPIC" --prefix=/usr/local ..
 make
 sudo make install
 ```
