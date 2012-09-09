@@ -1,4 +1,4 @@
-The [source:trunk] was found BROKEN by [[trunktesterbot]]. The last checked revision was 127a124f665779a05b58d32ed3946e6480b6c769, 2972, 2976, 2978]. 
+The [source:trunk] was found BROKEN by [[trunktesterbot]]. The last checked revision was 341354ae43faa778bc0c82d6c274e1ae53d5cf05. 
 Here's the log file for step 'trunktesterbot': 
 ```
 python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py" -memcheck
