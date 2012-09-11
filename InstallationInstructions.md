@@ -108,11 +108,29 @@ cd test/python
 python alltests.py
 ```
 
-## Installation on Mac OS X 
+## Installation on Mac OS X via Macports 
 
-The installation on Mac OS X has proven more delicate that we had expected. What complicates things greatly is that the Python installation must be link compatible with whatever Python module that you want use inside it. While it is possible to get the dependencies of CasADi via [macports](http://www.macports.org/), especially if you do not intend to compile CasADi's Python front-end, we do not recommend it as we have never got the installation to work properly.
+    * Install Macports from the website website
+    * Update macports using `sudo port -v selfupdate` and `sudo port upgrade outdated`
+    * Install dependencies (takes a long time!):
+      - `sudo port install python27 py27-ipython gcc45 py27-numpy py27-scipy py27-matplotlib subversion swig cmake py27-spyder`
+    * Select Python and GCC installation:
+      - `sudo port select --set ipython ipython27`
+      - `sudo port select --set python python27`
+      - `sudo port select --set gcc mp-gcc45`
+    * Copy the following lines to ~/.profile in order to get Spyder working
+      - `export LANG=en_US.UTF-8`
+      - `export LC_CTYPE=en_US.UTF-8`
+    * Download and install IPOPT from SVN:
+      - `svn co https://projects.coin-or.org/svn/Ipopt/stable/3.10 CoinIpopt`
+      - `../configure --prefix=/usr/local --disable-shared`
+    * Download and install Sundials
+    * Download and install CasADi from SVN
+      - `svn co https://casadi.svn.sourceforge.net/svnroot/casadi/trunk casadi`
+      - `mkdir build; cd build; cmake ..; make all python; sudo make install_python`
 
-Instead, we recommend you to install CasADi, the following way, which has proven to work on Mac OS X Lion (10.7):
+## Installation on Mac OS X without Macports 
+The following way has proven to work on Mac OS X Lion (10.7):
 
      * Install gfortran from http://hpc.sourceforge.net/
      * Update Xcode to latest version (we have tested 4.3) using App Store
