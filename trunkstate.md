@@ -1,4 +1,4 @@
-The [source:trunk] was found BROKEN by [[trunktesterbot]]. The last checked revision was f6498de82ecbc47db28549b42d1275803a5a7b8a. 
+The [source:trunk] was found BROKEN by [[trunktesterbot]]. The last checked revision was b6ef7342c2564aafd31ec01dbe44cfb077962e6f, 2993]. 
 Here's the log file for step 'trunktesterbot': 
 ```
 python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py" -memcheck
@@ -512,4 +512,3 @@ Inconsistency detected by ld.so: dl-close.c: 736: _dl_close: Assertion `map->l_i
 Ran 2 tests, 1 fails.
 make: *** [unittests_oct] Error 1
 
-```
