@@ -26,7 +26,7 @@ On Fedora there seems to be a [bug](https://sourceforge.net/apps/trac/casadi/tic
 
 **Installing Sundials (optional) **
 
-*NOTE: In the current trunk version and in all releases v1.5.0beta or later, the Sundials source code is included with CasADi and does not need to be installed separately.*
+*NOTE: In the current trunk version and in all releases v1.5.0beta or later, the Sundials source code is included with CasADi and does not need to be installed separately. Follow the instructions below only if you are using an older version (before 30d352b9d4d35fda095707359513df784981a7f1).*
 
 While Sundials can also be grabbed from repositories as above, we recommend you to download and install it from sources. (In particular, the sundials in Debian 6.0 is known to be incompatible.  Cmake will warn "-- Could not find sundials libs", and if you try adding the missing symlink to libsundials_idas.so.0, the build will likely fail with "casadi/interfaces/sundials/cvodes_internal.hpp:112: error: ‘DlsMat’ has not been declared")
 
@@ -42,7 +42,14 @@ For more details, see the Sundials documentation. If you choose to install Sundi
 
 **Installing Ipopt (optional) **
 
-As with Sundials above, Ipopt can be downloaded and installed from repositories. We do recommend you, however, to download and compile Ipopt from sources. You will find instructions on how to do this on their [website](https://www.coin-or.org/Ipopt). Our experience is that installing Ipopt is very easy if you follow the installation instructions on website carefully, but very hard if you try to improvise... As for Sundials, if you install Ipopt in a non-standard location, you can add an environmental variable that helps CasADi to locate IPOPT later. Normally, this is not needed.
+Ipopt can be downloaded and installed from repositories. We do recommend you, however, to download and compile Ipopt from sources. You will find instructions on how to do this on their [website](https://www.coin-or.org/Ipopt). Our experience is that installing Ipopt is very easy if you follow the installation instructions on website carefully, but very hard if you try to improvise... If you install Ipopt in a non-standard location, you can add an environmental variable that helps CasADi to locate IPOPT later. Normally, this is not needed.
+
+To compile support for parametric sensitivities in Ipopt you need to compile sIPOPT:
+```
+cd <ipopt_build_dir>/Ipopt/contrib/sIPOPT
+make
+sudo make install
+```
 
 **Building CasADi from sources **
 
@@ -178,4 +185,3 @@ Install libmumps-seq-4.9.2 .
 
 fatal error: octave/oct.h: No such file or directory
 
- Install octave3.2-headers (Ubuntu) or octave-devel (Fedora). See also the following [bug](https://sourceforge.net/apps/trac/casadi/ticket/405) in CasADi's build system.
