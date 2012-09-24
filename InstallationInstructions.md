@@ -25,7 +25,8 @@ Ubuntu: `sudo apt-get install swig octave3.2-headers `
 On Fedora there seems to be a [bug](https://sourceforge.net/apps/trac/casadi/ticket/405). Normally, `sudo yum install swig octave-devel ` should work.
 
 **Installing Sundials (optional) **
-**NOTE: In the current trunk version and in all releases v1.5.0beta or later, the Sundials source code is included with CasADi and does not need to be installed separately.**
+
+*NOTE: In the current trunk version and in all releases v1.5.0beta or later, the Sundials source code is included with CasADi and does not need to be installed separately.*
 
 While Sundials can also be grabbed from repositories as above, we recommend you to download and install it from sources. (In particular, the sundials in Debian 6.0 is known to be incompatible.  Cmake will warn "-- Could not find sundials libs", and if you try adding the missing symlink to libsundials_idas.so.0, the build will likely fail with "casadi/interfaces/sundials/cvodes_internal.hpp:112: error: ‘DlsMat’ has not been declared")
 
@@ -177,3 +178,4 @@ Install libmumps-seq-4.9.2 .
 
 `fatal error: octave/oct.h: No such file or directory`
 
+ Install octave3.2-headers (Ubuntu) or octave-devel (Fedora). See also the following [bug](https://sourceforge.net/apps/trac/casadi/ticket/405) in CasADi's build system.
