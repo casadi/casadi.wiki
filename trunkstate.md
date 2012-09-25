@@ -3,19 +3,19 @@ Here's the log file for step 'python':
 ```
 [  1%] Built target worhp_interface
 [  4%] Built target nonlinear_programming
-[  5%] Built target integration
-[ 33%] Built target casadi
-[ 37%] Built target optimal_control
+[  7%] Built target optimal_control
+[ 35%] Built target casadi
+[ 37%] Built target integration
 [ 39%] Built target tinyxml
 [ 61%] Built target csparse
-[ 82%] Built target sundials-2.5mod
-[ 88%] Built target qpoases
-[ 89%] Built target lapack_interface
-[ 93%] Built target sundials_interface
-[ 95%] Built target ipopt_interface
-[ 96%] Built target qpoases_interface
-[ 97%] Built target knitro_interface
-[ 98%] Built target cplex_interface
+[ 81%] Built target sundials-2.5mod
+[ 87%] Built target qpoases
+[ 88%] Built target lapack_interface
+[ 92%] Built target sundials_interface
+[ 94%] Built target ipopt_interface
+[ 95%] Built target qpoases_interface
+[ 96%] Built target knitro_interface
+[ 97%] Built target cplex_interface
 [ 98%] Built target csparse_interface
 [100%] Built target ooqp_interface
 [100%] Swig source
@@ -28,3 +28,4 @@ make[2]: *** [swig/CMakeFiles/_casadi.dir/all] Error 2
 make[1]: *** [CMakeFiles/python.dir/rule] Error 2
 make: *** [python] Error 2
 
+```
