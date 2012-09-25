@@ -185,3 +185,7 @@ Install libmumps-seq-4.9.2 .
 
 fatal error: octave/oct.h: No such file or directory
 
+Install octave3.2-headers (Ubuntu) or octave-devel (Fedora). See also the following [bug](https://sourceforge.net/apps/trac/casadi/ticket/405) in CasADi's build system.
+
+/usr/include/coin/IpSmartPtr.hpp:18:4: error: #error "don't have header file for stddef"
+
