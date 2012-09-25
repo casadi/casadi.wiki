@@ -94,7 +94,7 @@ sudo make install_python
 ```
 
 If you do not wish CasADi to be installed into your Python distribution, you can as an alternative just make sure that CasADi's Python front-end is in your Python path, e.g. by inserting 
- export PYTHONPATH=:${PYTHONPATH}:path-to-casadi-build/swig/python  into your .bashrc file:
+ export PYTHONPATH=:${PYTHONPATH}:path-to-casadi-build/swig:path-to-casadi-build/lib  into your .bashrc file:
 
 To generate the experimental Octave front-end, type:
 ```
@@ -189,4 +189,4 @@ Install octave3.2-headers (Ubuntu) or octave-devel (Fedora). See also the follow
 
 /usr/include/coin/IpSmartPtr.hpp:18:4: error: #error "don't have header file for stddef"
 
-You have a broken version of IPOPT ( 3.10.1 ), try updating. If you have installed IPOPT with a package manager, remove it and build it from sources.
+ version](https://projects.coin-or.org/Ipopt/changeset/2005/trunk/Ipopt/src/Common/IpSmartPtr.hpp) of IPOPT ( 3.10.1 ), try updating. If you have installed IPOPT with a package manager, remove it and build it from sources.
