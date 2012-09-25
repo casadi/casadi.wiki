@@ -189,3 +189,4 @@ Install octave3.2-headers (Ubuntu) or octave-devel (Fedora). See also the follow
 
 `/usr/include/coin/IpSmartPtr.hpp:18:4: error: #error "don't have header file for stddef"`
 
+You have a broken version of IPOPT ( 3.10.1 ), try updating. If you have installed IPOPT with a package manager, remove it and build it from sources.
