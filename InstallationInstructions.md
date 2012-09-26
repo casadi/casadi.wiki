@@ -42,7 +42,7 @@ For more details, see the Sundials documentation. If you choose to install Sundi
 
 **Installing Ipopt (optional) **
 
-Ipopt can be downloaded and installed from repositories. We do recommend you, however, to download and compile Ipopt from sources. You will find instructions on how to do this on their [website](https://www.coin-or.org/Ipopt). Our experience is that installing Ipopt is very easy if you follow the installation instructions on website carefully, but very hard if you try to improvise... If you install Ipopt in a non-standard location you should ensure that pkg-config can still find it. If `pkg-config --libs ipopt` does not return any output then you must `export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:pkgconfig_path` where `pkgconfig_path` is the path where `ipopt.pc` of your local installation lives.
+Ipopt can be downloaded and installed from repositories. We do recommend you, however, to download and compile Ipopt from sources. You will find instructions on how to do this on their [website](https://www.coin-or.org/Ipopt). Our experience is that installing Ipopt is very easy if you follow the installation instructions on website carefully, but very hard if you try to improvise... If you install Ipopt in a non-standard location you should ensure that pkg-config can still find it. If "`pkg-config --libs ipopt`" does not return any output then you must "`export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:pkgconfig_path`" where `pkgconfig_path` is the path where `ipopt.pc` of your local installation lives.
 
 To compile support for parametric sensitivities in Ipopt you need to compile sIPOPT:
 ```
@@ -189,3 +189,4 @@ Install octave3.2-headers (Ubuntu) or octave-devel (Fedora). See also the follow
 
 `/usr/include/coin/IpSmartPtr.hpp:18:4: error: #error "don't have header file for stddef"`
 
+have a [broken version](https://projects.coin-or.org/Ipopt/changeset/2005/trunk/Ipopt/src/Common/IpSmartPtr.hpp) of IPOPT ( 3.10.1 ), try updating. If you have installed IPOPT with a package manager, remove it and build it from sources.
