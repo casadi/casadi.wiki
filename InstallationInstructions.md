@@ -1,6 +1,11 @@
 ## Installing CasADi 
 
-CasADi is written in self-contained C++, thus requiring nothing but a C++-compiler with an implementation of the Standard Template Library, STL (meaning any reasonably recent compiler should work). To build the code, we use [CMake](http://www.cmake.org), version 2.6 or later. The Python front-end requires [SWIG](http://swig.org) (version 1.3 and 2.0 tested). It has been written for Python 2.6/2.7, but has also been tested successfully on Python 2.5. The still somewhat rudimentary Octave front-end also requires SWIG. We show below how to get these dependencies and then to compile CasADi from sources. 
+CasADi is written in self-contained C++, thus requiring nothing but a C++-compiler with an implementation of the Standard Template Library, STL (meaning any reasonably recent compiler should work). To build the code, we use [CMake](http://www.cmake.org), version 2.6 or later. The Python front-end requires [SWIG](http://swig.org) (version 2.0 recommended). It has been written for Python 2.7, but has also been tested successfully on earlier Python 2.5 and 2.6. The still somewhat rudimentary Octave front-end also requires SWIG. We show below how to get these dependencies and then to compile CasADi from sources. 
+
+Help and support:
+ * [Installation on Linux](InstallationLinux)
+ * [Installation on Mac OS X](InstallationMac)
+ * [Installation on Windows](InstallationWindows)
 
 ## Installation on LINUX 
 
@@ -189,4 +194,3 @@ Install octave3.2-headers (Ubuntu) or octave-devel (Fedora). See also the follow
 
 `/usr/include/coin/IpSmartPtr.hpp:18:4: error: #error "don't have header file for stddef"`
 
-have a [broken version](https://projects.coin-or.org/Ipopt/changeset/2005/trunk/Ipopt/src/Common/IpSmartPtr.hpp) of IPOPT ( 3.10.1 ), try updating. If you have installed IPOPT with a package manager, remove it and build it from sources.
