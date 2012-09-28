@@ -1,11 +1,11 @@
-The [source:trunk] was found BROKEN by [[trunktesterbot]]. The last checked revision was 9bdbcbc3cd57074c9eaaecf7fd5d6abddfbcd26f, 3087, 3088, 3089, 3090, 3091, 3092, 3093, 3094, 3095, 3096]. 
+The [source:trunk] was found BROKEN by [[trunktesterbot]]. The last checked revision was []. 
 Here's the log file for step 'octave': 
 ```
 [  1%] Built target worhp_interface
 [  4%] Built target optimal_control
-[ 32%] Built target casadi
-[ 33%] Built target integration
-[ 36%] Built target nonlinear_programming
+[  8%] Built target nonlinear_programming
+[  9%] Built target integration
+[ 36%] Built target casadi
 [ 39%] Built target tinyxml
 [ 60%] Built target csparse
 [ 81%] Built target sundials-2.5mod
@@ -110,3 +110,4 @@ make[2]: *** [swig/CMakeFiles/casadi_octave.dir/all] Error 2
 make[1]: *** [CMakeFiles/octave.dir/rule] Error 2
 make: *** [octave] Error 2
 
+                                                                                                   ```
