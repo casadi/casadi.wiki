@@ -35,6 +35,11 @@ make
 sudo make install
 ```
 
+You if the sIPOPT header files are not automatically installed, you can copy them manually to your IPOPT installation:
+```
+cp <ipopt_build_dir>/Ipopt/contrib/sIPOPT/src/*.hpp <ipopt_installation_dir>/include/coin/
+```
+
 **Building CasADi from sources **
 
 Check out CasADi from SVN. We recommend you to use the trunk version for the latest bug fixes:
