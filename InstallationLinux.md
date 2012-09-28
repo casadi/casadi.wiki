@@ -1,0 +1,101 @@
+## Installation on LINUX 
+
+To get started quickly, start off by grabbing as many dependencies as possible from repositories.
+
+Ubuntu:  sudo apt-get install gcc gfortran subversion cmake liblapack-dev --install-recommends 
+Fedora:  sudo yum install gcc gfortran subversion cmake lapack-dev 
+
+To compile the Python interface, you need SWIG and a decent Python installation:
+Ubuntu:  sudo apt-get install swig ipython python-dev python-numpy python-scipy python-matplotlib --install-recommends
+Fedora:  sudo yum install swig ipython python-devel numpy scipy python-matplotlib
+
+We then also recommend you to get a good Python IDE such as Spyder which gives you a Matlab-like environment:
+Ubuntu:  sudo apt-get install spyder 
+Fedora:  sudo yum install spyder 
+
+If you are new to Python, our recommendation is for you to use Spyder for editing and running Python scripts. 
+
+For the Octave interface:
+Ubuntu: sudo apt-get install swig octave3.2-headers 
+
+On Fedora there seems to be a [bug](https://sourceforge.net/apps/trac/casadi/ticket/405). Normally, sudo yum install swig octave-devel  should work.
+
+**Installing Sundials (optional) **
+
+Since release v1.5.0beta, the source code for the Sundials integrator suite version 2.5 is distributed with CasADi and is compiled by default. In case you are using an older release or a trunk revision older than 30d352b9d4d35fda095707359513df784981a7f1, you can find the installation instructions [here](InstallSundials).
+
+**Installing Ipopt (optional) **
+
+Ipopt can be downloaded and installed from repositories. We do recommend you, however, to download and compile Ipopt from sources. You will find instructions on how to do this on their [website](https://www.coin-or.org/Ipopt). Our experience is that installing Ipopt is very easy if you follow the installation instructions on website carefully, but very hard if you try to improvise... If you install Ipopt in a non-standard location you should ensure that pkg-config can still find it. If "pkg-config --libs ipopt" does not return any output then you must "export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:pkgconfig_path" where pkgconfig_path is the path where ipopt.pc of your local installation lives.
+
+To compile support for parametric sensitivities in Ipopt you need to compile sIPOPT:
+```
+cd <ipopt_build_dir>/Ipopt/contrib/sIPOPT
+make
+sudo make install
+```
+
+**Building CasADi from sources **
+
+Check out CasADi from SVN. We recommend you to use the trunk version for the latest bug fixes:
+```
+svn co https://casadi.svn.sourceforge.net/svnroot/casadi/trunk casadi
+```
+(you can check the state of the trunk [here](trunkstate))
+
+Alternatively, you can also check out a release:
+```
+svn co https://casadi.svn.sourceforge.net/svnroot/casadi/tags/v1.4.0beta casadi
+```
+
+Create a build directory for an out-of-source build:
+```
+cd casadi
+mkdir build
+cd build
+```
+
+Generate a makefile and build
+```
+cmake ..
+```
+
+Look at the output and make sure that CMake was able to find the software that you wanted to use together with CasADi. If a certain software was not found correctly, edit the CMakeCache.txt file which should have been generated in your build directory. Note that CasADi will only compile interfaces to software it is able to locate.
+
+Now build CasADi from source:
+```
+make
+```
+
+The Python interface is built as a separate target:
+```
+make python
+```
+
+To be able to use the Python interface you can install it in a place where your Python distribution can find it:
+```
+sudo make install_python
+```
+
+If you do not wish CasADi to be installed into your Python distribution, you can as an alternative just make sure that CasADi's Python front-end is in your Python path, e.g. by inserting 
+ export PYTHONPATH=:${PYTHONPATH}:path-to-casadi-build/python:path-to-casadi-build/lib  into your .bashrc file:
+
+To generate the experimental Octave front-end, type:
+```
+make octave
+```
+
+To use the Octave front-end, make sure that the generated Octave module (casadi.oct) is in your Octave path, for example by adding the following lines to ~/.octaverc (create it if it doesn't already exist):
+```
+addpath('~/dev/casadi/trunk/build/lib');
+```
+
+The html API documentation is built as a separate target:
+```
+make doc
+```
+
+You may run the unittests to see if the installation was successful:
+```
+cd test/python
+python alltests.py
