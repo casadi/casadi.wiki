@@ -37,7 +37,8 @@ sudo make install
 
 You if the sIPOPT header files are not automatically installed, you can copy them manually to your IPOPT installation:
 ```
-cp <ipopt_build_dir>/Ipopt/contrib/sIPOPT/src/*.hpp <ipopt_installation_dir>/include/coin/
+cp <ipopt_source_dir>/Ipopt/contrib/sIPOPT/src/*.hpp <ipopt_installation_dir>/include/coin/
+cp <ipopt_source_dir>/Ipopt/src/Algorithm/*.hpp <ipopt_installation_dir>/include/coin/
 ```
 
 **Building CasADi from sources **
@@ -118,3 +119,4 @@ Install octave3.2-headers (Ubuntu) or octave-devel (Fedora). See also the follow
 
 /usr/include/coin/IpSmartPtr.hpp:18:4: error: #error "don't have header file for stddef"
 
+t/src/Common/IpSmartPtr.hpp) of IPOPT ( 3.10.1 ), try updating. If you have installed IPOPT with a package manager, remove it and build it from sources.
