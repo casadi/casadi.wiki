@@ -99,7 +99,7 @@ File "/home/casadibot/slaves/trunktesterbot/full/source/build/python/casadi/tool
 addDependency(master,slave,dep = dep,invdep = invdep)
 File "/home/casadibot/slaves/trunktesterbot/full/source/build/python/casadi/tools/graph/graph.py", line 49, in addDependency
 if slave in invdep:
-File "/home/casadibot/slaves/trunktesterbot/full/source/build/python/casadi/casadi.py", line 11357, in __nonzero__
+File "/home/casadibot/slaves/trunktesterbot/full/source/build/python/casadi/casadi.py", line 11588, in __nonzero__
 return _casadi.MX___nonzero__(self)
 RuntimeError:  on line 102 of file "/home/casadibot/slaves/trunktesterbot/full/source/symbolic/mx/mx_node.cpp"
 Can only determine truth value of a numeric MX.
