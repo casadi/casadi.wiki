@@ -16,13 +16,12 @@ Running test in python
 11. mx.py
 12. nlp.py
 13. vectortools.py
-14. pylab.py
-15. fx.py
-16. ad.py
-17. sx.py
-18. mx_jacobian_sparsity.py
-Ran 18 tests, 0 fails.
-python internal/test_py.py python -skipfiles="ad.py alltests.py complexity.py fx.py helpers.py integration.py matrix.py misc.py mx.py nlp.py ocp.py pylab.py qpsolver.py simulator.py sparsity.py sx.py tools.py typemaps_futurediv.py typemaps.py vectortools.py complexity.py speed.py mx_jacobian_sparsity.py"
+14. fx.py
+15. ad.py
+16. sx.py
+17. mx_jacobian_sparsity.py
+Ran 17 tests, 0 fails.
+python internal/test_py.py python -skipfiles="ad.py alltests.py complexity.py fx.py helpers.py integration.py matrix.py misc.py mx.py nlp.py ocp.py qpsolver.py simulator.py sparsity.py sx.py tools.py typemaps_futurediv.py typemaps.py vectortools.py complexity.py speed.py mx_jacobian_sparsity.py"
 Running test in python
 01. symbolic.py
 Ran 1 tests, 0 fails.
@@ -67,34 +66,64 @@ Running test in ../documentation/examples
 01. SXFunction_constr_oct.m
 Ran 1 tests, 0 fails.
 python internal/test_cpp.py '../documentation/examples' -memcheck
-Compiling
-make[1]: Entering directory `/home/casadibot/slaves/trunktesterbot/full/source/documentation/examples'
-cd ctemplate && python ctemplate.py && chmod +x compiler.sh linker.sh && cd ..
-/usr/bin/c++ -std=c++0x -fPIC -O3 -DNDEBUG -I/home/casadibot/slaves/trunktesterbot/full/source/.   -D_USE_MATH_DEFINES -D_SCL_SECURE_NO_WARNINGS -D_CRT_SECURE_NO_WARNINGS -DUSE_CXX11 -o "$1.o" -c "$1.cc"
-/usr/bin/c++   -std=c++0x -fPIC -O3 -DNDEBUG    "$1.o"  -o "$1.run" -rdynamic /home/casadibot/slaves/trunktesterbot/full/source/build/lib/libcasadi_sundials_interface.a /home/casadibot/slaves/trunktesterbot/full/source/build/lib/libcasadi_lapack_interface.a /home/casadibot/slaves/trunktesterbot/full/source/build/lib/libcasadi_csparse_interface.a /home/casadibot/slaves/trunktesterbot/full/source/build/lib/libcasadi.a /home/casadibot/slaves/trunktesterbot/full/source/build/lib/libcasadi_sundials.a -llapack -lblas /home/casadibot/slaves/trunktesterbot/full/source/build/lib/libcasadi_csparse.a -lblas 
-
-Done
-cp SX/SXaddition.cc _temp.cc
-ctemplate/compiler.sh _temp
-ctemplate/linker.sh _temp
-rm _temp.cc _temp.o
-mv _temp.run SX/SXaddition.run
-cp misc/all.cc _temp.cc
-ctemplate/compiler.sh _temp
-ctemplate/linker.sh _temp
-rm _temp.cc _temp.o
-mv _temp.run misc/all.run
-cp misc/limitPrinting_c.cc _temp.cc
-ctemplate/compiler.sh _temp
-make[1]: Leaving directory `/home/casadibot/slaves/trunktesterbot/full/source/documentation/examples'
-
-_temp.cc:1:34: fatal error: casadi/sx/sx_tools.hpp: No such file or directory
-compilation terminated.
-make[1]: *** [misc/limitPrinting_c.run] Error 1
+Running test in ../documentation/examples
+01. SXaddition.run
+02. limitPrinting_c.run
+03. range.run
+04. all.run
+Ran 4 tests, 0 fails.
+python internal/test_py.py '../documentation/tutorials/python/src' -memcheck
+Running test in ../documentation/tutorials/python/src
+01. withnumpy.py
+02. matrix.py
+03. mx.py
+04. sxfunction.py
+05. sx_advanced.py
+06. sx.py
+07. sundials.py
+08. ipopt.py
+Ran 8 tests, 0 fails.
+python internal/test_py.py '../examples/python' -skipfiles="c_code_generation.py parametric_sensitivities.py reduced_hessian.py"
+Running test in ../examples/python
+01. sundials_testing.py
+02. accessing_sx_algorithm.py
+03. simple_dae.py
+04. vdp_multiple_shooting.py
+05. vdp_collocation.py
+06. dae_collocation.py
+07. lqr_control.py
+08. ipopt_nl.py
+09. biegler_10_1.py
+10. vdp_indirect_single_shooting.py
+11. vdp_single_shooting.py
+12. thermodynamics_example.py
+In ../examples/python/modelica/fritzson_application_examples, thermodynamics_example.py failed:
+==============================
+returncode:  1
+No jmodelica installation, falling back to precompiled XML-files
+Warning: Skipped TiXmlNode::DECLARATION
+[0,2)
+[0,4)
+[0,2)
+[2,4)
+[4,6)
+[6,8)
+[8,16)
 
 Traceback (most recent call last):
-File "internal/test_cpp.py", line 38, in <module>
-raise Exception("Was unable to compile.")
-Exception: Was unable to compile.
-make: *** [examples_indoc_cpp] Error 1
+File "thermodynamics_example.py", line 75, in <module>
+dae = SXFunction(daeIn(t=ocp.t,x=var(ocp.x),xdot=der(ocp.x),p=vertcat((var(ocp.pi),var(ocp.pf)))),daeOut(ode=ocp.ode))
+File "/home/casadibot/slaves/trunktesterbot/full/source/build/python/casadi/casadi.py", line 13158, in vertcat
+return _casadi.vertcat(*args)
+NotImplementedError: Wrong number or type of arguments for overloaded function 'vertcat'.
+Possible C/C++ prototypes are:
+CasADi::vertcat< int >(std::vector< CasADi::Matrix< int >,std::allocator< CasADi::Matrix< int > > > const &)
+CasADi::vertcat< double >(std::vector< CasADi::Matrix< double >,std::allocator< CasADi::Matrix< double > > > const &)
+CasADi::vertcat< CasADi::SX >(std::vector< CasADi::Matrix< CasADi::SX >,std::allocator< CasADi::Matrix< CasADi::SX > > > const &)
+CasADi::vertcat(std::vector< CasADi::MX,std::allocator< CasADi::MX > > const &)
+
+
+==============================
+Ran 12 tests, 1 fails.
+make: *** [examples_code_py] Error 1
 
