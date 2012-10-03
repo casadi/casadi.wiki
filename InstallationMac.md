@@ -19,4 +19,5 @@ We recommend you to install CasADi using the Macports package handler. Here are 
     * Download and install CasADi from SVN
       - svn co https://casadi.svn.sourceforge.net/svnroot/casadi/trunk casadi
       - mkdir build; cd build; cmake ..; make all python; sudo make install_python
+         **Warning: sudo make install_python will install CasADi into your system Python paths (e.g. /usr/local), #475**
 
