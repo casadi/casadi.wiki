@@ -15,8 +15,7 @@ We recommend you to install CasADi using the Macports package handler. Here are 
       - export LC_CTYPE=en_US.UTF-8
     * Download and install IPOPT from SVN:
       - svn co https://projects.coin-or.org/svn/Ipopt/stable/3.10 CoinIpopt
-      - ../configure --prefix=/usr/local --disable-shared
-    * Download and install Sundials
+      - mkdir build; cd build; ../configure --prefix=/usr/local --disable-shared
     * Download and install CasADi from SVN
       - svn co https://casadi.svn.sourceforge.net/svnroot/casadi/trunk casadi
       - mkdir build; cd build; cmake ..; make all python; sudo make install_python
