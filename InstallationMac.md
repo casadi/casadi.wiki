@@ -28,4 +28,4 @@ We recommend you to install CasADi using the Macports package handler. Here are 
       - mkdir build; cd build; cmake ..; make all python; sudo make install_python
 *Warning: sudo make install_python will install CasADi into your system Python paths (e.g. /usr/local), #475*
 
-allation is also possible [without Macports](InstallationMacWithoutMacports).
+Installation is also possible [without Macports](InstallationMacWithoutMacports).
