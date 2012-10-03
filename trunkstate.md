@@ -77,13 +77,13 @@ Number of inequality constraint evaluations          = 0
 Number of equality constraint Jacobian evaluations   = 10
 Number of inequality constraint Jacobian evaluations = 0
 Number of Lagrangian Hessian evaluations             = 0
-Total CPU secs in IPOPT (w/o function evaluations)   =      0.180
-Total CPU secs in NLP function evaluations           =      0.060
+Total CPU secs in IPOPT (w/o function evaluations)   =      0.176
+Total CPU secs in NLP function evaluations           =      0.056
 
 EXIT: Optimal Solution Found.
 time spent in eval_f: 0 s.
 time spent in eval_grad_f: 0 s.
-time spent in eval_g: 0.25 s.
+time spent in eval_g: 0.21 s.
 time spent in eval_jac_g: 0.02 s.
 time spent in eval_h: 0 s.
 time spent in callback function: 0 s.
@@ -179,7 +179,7 @@ Total CPU secs in NLP function evaluations           =      0.008
 
 EXIT: Optimal Solution Found.
 time spent in eval_f: 0 s.
-time spent in eval_grad_f: 0.02 s.
+time spent in eval_grad_f: 0.01 s.
 time spent in eval_g: 0 s.
 time spent in eval_jac_g: 0 s.
 time spent in eval_h: 0 s.
@@ -213,7 +213,7 @@ CasADi::SXFunction::SXFunction(CasADi::SXFunction const &)
 
 
 ----------------------------------------------------------------------
-Ran 7 tests in 0.477s
+Ran 7 tests in 0.478s
 
 FAILED (errors=1)
 
