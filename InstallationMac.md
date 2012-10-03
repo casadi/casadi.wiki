@@ -21,11 +21,11 @@ We recommend you to install CasADi using the Macports package handler. Here are 
         * `cd Lapack && ./get.Lapack && cd ..`
         * `cd Metis && ./get.Metis && cd ..` (Graph Coloring tool used by e.g. Mumps)
         * `cd Mumps && ./get.Mumps && cd ..` (Sparse direct linear solver with permissive license)
-      - For the MA27 and MA57 linear solvers (strongly recommended), get the `ma27ad.f`, `ma57ad.f` and `mc19ad.f` source files from the [HSL archive](http://www.hsl.rl.ac.uk/archive/index.html) and copy into the CoinIpopt/ThirdParty/HSL directory.
+      - For the MA27 and MA57 linear solvers (strongly recommended), get the `ma27ad.f`, `ma57ad.f` and `mc19ad.f` source files from the [HSL archive](http://www.hsl.rl.ac.uk/archive/index.html) and copy into the `CoinIpopt/ThirdParty/HSL` directory.
       - `mkdir build; cd build; ../configure --prefix=/usr/local --disable-shared`
     * Download and install CasADi from SVN
       - `svn co https://casadi.svn.sourceforge.net/svnroot/casadi/trunk casadi`
       - `mkdir build; cd build; cmake ..; make all python; sudo make install_python`
 *Warning: `sudo make install_python` will install CasADi into your system Python paths (e.g. /usr/local), #475*
 
-allation is also possible [without Macports](InstallationMacWithoutMacports).
+stallation is also possible [without Macports](InstallationMacWithoutMacports).
