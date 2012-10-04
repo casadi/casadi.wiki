@@ -22,7 +22,10 @@ We recommend you to install CasADi using the Macports package handler. Here are 
         * cd Metis && ./get.Metis && cd .. (Graph Coloring tool used by e.g. Mumps)
         * cd Mumps && ./get.Mumps && cd .. (Sparse direct linear solver with permissive license)
       - For the MA27 and MA57 linear solvers (strongly recommended), get the ma27ad.f, ma57ad.f and mc19ad.f source files from the [HSL archive](http://www.hsl.rl.ac.uk/archive/index.html) and copy into the CoinIpopt/ThirdParty/HSL directory.
-      - mkdir build; cd build; ../configure --prefix=/usr/local --disable-shared;make;sudo make install
+      - Compile and install IPOPT. Compiling -fPIC often helps and so does avoiding compiling shared libraries:
+        * cd ..; mkdir build; cd build
+        * ../configure --prefix=/usr/local --disable-shared ADD_FFLAGS=-fPIC ADD_CFLAGS=-fPIC ADD_CXXFLAGS=-fPIC
+        * make; sudo make install
     * Download and install CasADi from SVN
       - svn co https://casadi.svn.sourceforge.net/svnroot/casadi/trunk casadi
       - mkdir build; cd build; cmake ..; make all python; sudo make install_python
