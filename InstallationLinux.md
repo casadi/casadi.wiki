@@ -41,6 +41,9 @@ cp <ipopt_source_dir>/Ipopt/contrib/sIPOPT/src/*.hpp <ipopt_installation_dir>/in
 cp <ipopt_source_dir>/Ipopt/src/Algorithm/*.hpp <ipopt_installation_dir>/include/coin/
 ```
 
+**Installing WORHP (optional) **
+[WORHP](http://worhp.de) is a large-scale SQP method which is free for academic use. To use it point an environment variable towards your WORHP installation (e.g. by adding `export WORHP=<PATH_TO_WORHP>` to your `.bashrc`. 
+
 **Building CasADi from sources **
 
 Check out CasADi from SVN. We recommend you to use the trunk version for the latest bug fixes:
