@@ -119,4 +119,7 @@ Install octave3.2-headers (Ubuntu) or octave-devel (Fedora). See also the follow
 
 /usr/include/coin/IpSmartPtr.hpp:18:4: error: #error "don't have header file for stddef"
 
-t/src/Common/IpSmartPtr.hpp) of IPOPT ( 3.10.1 ), try updating. If you have installed IPOPT with a package manager, remove it and build it from sources.
+You have a [broken version](https://projects.coin-or.org/Ipopt/changeset/2005/trunk/Ipopt/src/Common/IpSmartPtr.hpp) of IPOPT ( 3.10.1 ), try updating. If you have installed IPOPT with a package manager, remove it and build it from sources.
+
+In SWIG compilation: Error: Missing #endif for conditional starting on ...
+
