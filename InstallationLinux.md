@@ -54,7 +54,7 @@ svn co https://casadi.svn.sourceforge.net/svnroot/casadi/trunk casadi
 
 Alternatively, you can also check out a release:
 ```
-svn co https://casadi.svn.sourceforge.net/svnroot/casadi/tags/v1.4.0beta casadi
+svn co https://casadi.svn.sourceforge.net/svnroot/casadi/tags/v1.5.0beta casadi
 ```
 
 Create a build directory for an out-of-source build:
@@ -126,3 +126,6 @@ You have a [broken version](https://projects.coin-or.org/Ipopt/changeset/2005/tr
 
 In SWIG compilation: Error: Missing #endif for conditional starting on ...
 
+You most likely have an old version of SWIG (1.3.29 or earlier). You can check the version with running swig -version in command-line. Try updating to a newer version. If you have installed SWIG with a package manager, remove it and build it from sources.
+
+On using Ipopt: Program received signal SIGSEGV, Segmentation fault in dgemm_()
