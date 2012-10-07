@@ -8,3 +8,4 @@
     * Support for the SuperLU sparse direct linear solver has been discontinued since the code did not meet CasADi quality standards. We recommend to use CSparse (which is included in CasADi source) instead. 
     * Major changes have been made to the build system. If you have used `IPOPT` environmental variable in the past to point CasADi to your custom ipopt build, the new system will not work for you. Check the [installation instructions](InstallationInstructions).
     * All CasADi classes and functions now live in a single `CasADi` namespace in C++. The `CasADi::OptimalControl`, `CasADi::Interfaces` and `CasADi::Sundials` namespaces have been removed.
+    * ` SXFunction([[x,y,z]],[x*y*z]) ` is no longer allowed. `[x,y,z]` will not any longer be interpreted as `vertcat([x,y,z])`, you will have to specify it manually: ` SXFunction([vertcat([x,y,z])],[x*y*z]) ` (#473)
