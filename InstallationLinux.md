@@ -1,28 +1,28 @@
 ## Installation on LINUX 
 
-To get started quickly, start off by grabbing as many dependencies as possible from repositories.
-
-Ubuntu:  sudo apt-get install gcc gfortran subversion cmake liblapack-dev --install-recommends 
-Fedora:  sudo yum install gcc gfortran subversion cmake lapack-dev 
-
-To compile the Python interface, you need SWIG and a decent Python installation:
-Ubuntu:  sudo apt-get install swig ipython python-dev python-numpy python-scipy python-matplotlib --install-recommends
-Fedora:  sudo yum install swig ipython python-devel numpy scipy python-matplotlib
-
-We then also recommend you to get a good Python IDE such as Spyder which gives you a Matlab-like environment:
-Ubuntu:  sudo apt-get install spyder 
-Fedora:  sudo yum install spyder 
-
-If you are new to Python, our recommendation is for you to use Spyder for editing and running Python scripts. 
-
-For the Octave interface:
-Ubuntu: sudo apt-get install swig octave3.2-headers 
-
-On Fedora there seems to be a [bug](https://sourceforge.net/apps/trac/casadi/ticket/405). Normally, sudo yum install swig octave-devel  should work.
-
-**Installing Sundials (optional) **
-
-Since release v1.5.0beta, the source code for the Sundials integrator suite version 2.5 is distributed with CasADi and is compiled by default. In case you are using an older release or a trunk revision older than 30d352b9d4d35fda095707359513df784981a7f1, you can find the installation instructions [here](InstallSundials).
+    * To get started quickly, start off by grabbing as many dependencies as possible from repositories.
+      - Ubuntu:  sudo apt-get install gcc gfortran subversion cmake liblapack-dev --install-recommends 
+      - Fedora:  sudo yum install gcc gfortran subversion cmake lapack-dev 
+    * To compile the Python interface, you also need SWIG and a decent Python installation:
+      - Ubuntu:  sudo apt-get install swig ipython python-dev python-numpy python-scipy python-matplotlib --install-recommends
+      - Fedora:  sudo yum install swig ipython python-devel numpy scipy python-matplotlib
+    * If you want an easy-to-use Python IDE with a Matlab-like usage, we recommend you to install Spyder:
+      - Ubuntu:  sudo apt-get install spyder 
+      - Fedora:  sudo yum install spyder 
+    * If you wish to compile the Octave interface you need Octave with development headers:
+      - Ubuntu: sudo apt-get install swig octave3.2-headers 
+      - Fedora: sudo yum install swig octave-devel  (note this [bug](https://sourceforge.net/apps/trac/casadi/ticket/405) however)
+    * Install Third-party software that you wish to use from CasADi. Note the following:
+      - The QP-solver qpOASES, the sparse direct linear solver CSparse and the integrator suite Sundials are included in CasADi and do not need to be installed separately.
+      - See section on IPOPT below for installing IPOPT, including its sIPOPT extension
+      - See section on WORHP below for instructions on installing WORHP.
+    * Download and install CasADi from SVN (see also the detailed instructions below)
+      - svn co https://casadi.svn.sourceforge.net/svnroot/casadi/trunk casadi
+      - `mkdir build; cd build; cmake ..; make all install'
+    * [optional] Build and (possibly) install the Python front-end.*Warning: sudo make install_python will install CasADi into your system Python paths (e.g. /usr/local), #475*:
+      - make python; sudo make install_python
+    * [optional] Build the Octave front-end
+      - make octave
 
 **Installing Ipopt (optional) **
 
@@ -44,7 +44,7 @@ cp <ipopt_source_dir>/Ipopt/src/Algorithm/*.hpp <ipopt_installation_dir>/include
 **Installing WORHP (optional) **
 [WORHP](http://worhp.de) is a large-scale SQP method which is free for academic use. To use it point an environment variable towards your WORHP installation (e.g. by adding export WORHP=<PATH_TO_WORHP> to your .bashrc. 
 
-**Building CasADi from sources **
+**Building CasADi from sources, detailed instructions **
 
 Check out CasADi from SVN. We recommend you to use the trunk version for the latest bug fixes:
 ```
