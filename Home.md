@@ -56,7 +56,7 @@ New or improved features include:
  * Extensive bug fixes.
  * Major improvements to the build system. In addition to compiling on Linux and Windows, CasADi has now compiles well on Mac OS X.
  * A major update of the support for embedding ODE/DAE integrators into symbolic expressions. Forward and adjoint sensitivities to an arbitrary degree is now supported. The integrator formulation has been extended to contain a DAE with initial conditions coupled to another DAE with terminal constraints.
- * [Sundials (version 2.5.0) and http://www.qpoases.org qpOASES(https://computation.llnl.gov/casc/sundials/main.html) (version 3.0) are now distributed with CasADi.
+ * [Sundials](https://computation.llnl.gov/casc/sundials/main.html) (version 2.5.0) and [qpOASES](http://www.qpoases.org) (version 3.0) are now distributed with CasADi.
  * An interface to the NLP-solver [WORHP](http://worhp.de) has been added.
  * The IPOPT interface has been extended to support calculations of parametric sensitivities using [sIPOPT](https://projects.coin-or.org/Ipopt/wiki/sIpopt).
  * Vast improvements to the CasADi::SQPMethod class, CasADi's in-house NLP solver based on sequential quadratic programming. Thanks to Attila Kozma for these improvements!
