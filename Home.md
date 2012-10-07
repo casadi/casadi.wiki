@@ -59,6 +59,7 @@ New or improved features include:
  * [Sundials (version 2.5.0) and http://www.qpoases.org qpOASES(https://computation.llnl.gov/casc/sundials/main.html) (version 3.0) are now distributed with CasADi.
  * An interface to the NLP-solver [WORHP](http://worhp.de) has been added.
  * The IPOPT interface has been extended to support calculations of parametric sensitivities using [sIPOPT](https://projects.coin-or.org/Ipopt/wiki/sIpopt).
+ * Vast improvements to the CasADi::SQPMethod class, CasADi's in-house NLP solver based on sequential quadratic programming. Thanks to Attila Kozma for these improvements!
 
 *6 July 2012:*<br>
 Version 1.4.0beta has now been released. See the [list of changes](wiki/changes_1_4_0) for a list of changes from the previous release. Also see the [changes from the release to the current trunk version](wiki/changes_1_5_0). Check the [documentation for this release](http://casadi.sourceforge.net/v1.4.0beta/api/html/annotated.html).
