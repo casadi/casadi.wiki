@@ -49,6 +49,17 @@ Mailing lists:
 ----
 **NEWS**
 
+*7 October 2012:*<br>
+Version 1.5.0beta has now been released. See the [list of changes](wiki/changes_1_5_0) for a list of changes from the previous release. Also see the [changes from the release to the current trunk version](wiki/changes_1_6_0). Check the [documentation for this release](http://casadi.sourceforge.net/v1.5.0beta/api/html/annotated.html).
+
+New or improved features include:
+ * Extensive bug fixes.
+ * Major improvements to the build system. In addition to compiling on Linux and Windows, CasADi has now compiles well on Mac OS X.
+ * A major update of the support for embedding ODE/DAE integrators into symbolic expressions. Forward and adjoint sensitivities to an arbitrary degree is now supported. The integrator formulation has been extended to contain a DAE with initial conditions coupled to another DAE with terminal constraints.
+ * [Sundials (version 2.5.0) and http://www.qpoases.org qpOASES(https://computation.llnl.gov/casc/sundials/main.html) (version 3.0) are now distributed with CasADi.
+ * An interface to the NLP-solver [WORHP](http://worhp.de) has been added.
+ * The IPOPT interface has been extended to support calculations of parametric sensitivities using [sIPOPT](https://projects.coin-or.org/Ipopt/wiki/sIpopt).
+
 *6 July 2012:*<br>
 Version 1.4.0beta has now been released. See the [list of changes](wiki/changes_1_4_0) for a list of changes from the previous release. Also see the [changes from the release to the current trunk version](wiki/changes_1_5_0). Check the [documentation for this release](http://casadi.sourceforge.net/v1.4.0beta/api/html/annotated.html).
 
