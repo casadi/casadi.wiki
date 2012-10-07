@@ -6,7 +6,6 @@ The following way has proven to work on Mac OS X Lion (10.7):
      * Open the Preferences inside Xcode and install "Command Line Tools" from the Downloads tab
      * Install CMake from website
      * Compile Ipopt from sources [as described for Linux](InstallationLinux).
-     * Compile Sundials from sources [as described for Linux](InstallationLinux).
      * Install SWIG from sources (the macports version turned out to be corrupted). When calling "configure", pass the argument --without-pcre
      * Check to make sure that Apple's default Python installation works (in our case it was Python 2.7)
      * Install PySide from the website (needed for Spyder) which in turn needed the installation of QT4
