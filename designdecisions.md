@@ -1,8 +1,10 @@
 ### Coding guidelines for CasADi 
 
     * Keep a clear separation between public classes and internal classes. Public classes should be interfaced to Python/Octave.
+    * SX should be avoided in examples and tutorials in favor of SXMatrix too keep the number of new concepts introduced to users low.
     * MX should mirror SXMatrix as close as possible
-      -  This is why indexing into SXMatrix returns a 1x1 matrix, rather than SX. The same holds for DMatrix
+      - This is why indexing into SXMatrix returns a 1x1 matrix, rather than SX. The same holds for DMatrix
+      - When MX becomes as mature and efficient as SXMatrix, it makes sense for users to work only with MX.
     * CasADi core classes should have a limited and stable set of methods
       - [source:trunk/symbolic CasADi core] classes should quickly become stable. Casadi should stay feature minimal, small, easy to maintain. 
       - Extra features should go in the *_tools.{c,h}pp files. These "tools collections" can grow larger and larger, and eventually can be split into multiple files.
@@ -32,4 +34,3 @@ Left argument has shape (2 x 2 = 4 | 4), right has shape (5 x 5 = 25 | 25)
       - Error handling by exceptions not return flags
       - Avoid macros and defines, use typedefs and constants instead
       - Use new/delete instead of malloc/free, or better avoid it altogether and use CasADi's reference counting
-    * SharedObject internal classes must have one constructor only, use of the implicit copy constructor (and hance also operator=) is strongly encouraged
