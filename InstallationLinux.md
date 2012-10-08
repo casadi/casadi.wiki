@@ -28,6 +28,7 @@ cd <ipopt_build_dir>/Ipopt/contrib/sIPOPT
 make
 sudo make install
 ```
+The compilation of sIPOPT is known to fail if the AMPL interface was not compiled. So make sure to include the AMPL Solver Library (ASL) when compiling IPOPT. 
 
 If the sIPOPT header files are not automatically installed, you can copy them manually to your IPOPT installation:
 ```
