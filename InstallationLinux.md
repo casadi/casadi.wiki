@@ -124,3 +124,10 @@ In SWIG compilation: Error: Missing #endif for conditional starting on ...
 You most likely have an old version of SWIG (1.3.29 or earlier). You can check the version with running swig -version in command-line. Try updating to a newer version. If you have installed SWIG with a package manager, remove it and build it from sources.
 
 On using Ipopt: Program received signal SIGSEGV, Segmentation fault in dgemm_()
+Your system's version of Blas is not compatible with Ipopt. Compile coinblas, the version that Ipopt
+'s buildsystem provides: recompile Ipopt version after running ./get.Blas in ipopt/ThirdParty/Blas with the "--with-blas=BUILD" option.
+
+On compiling Ipopt with "--with-blas=BUILD" option: unknown symbol sgemm, stpsv.
+You have obtained HSL libraries with single precision support. Ipopt is not configured to make single precision routines available in coinblas. Two options to resolve this: 1) obtain a double precision copy of ma* . ( A version where grep -i "sgemm" *.f returns nothing) 2) manually edit the Makefile.in in ipopt/ThirdParty/Blas: at the locations were you find dgemm.f or dgemm.lo, add the corresponding single precision symbols: sgemm.f or sgemm.lo. Repeat if other symbols are missing.
+
+
