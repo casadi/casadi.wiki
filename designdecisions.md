@@ -29,8 +29,10 @@ Left argument has shape (2 x 2 = 4 | 4), right has shape (5 x 5 = 25 | 25)
       - Function (member functions and other) have lower-case names
       - Abreviations "QP", "NLP" etc. are written in upper-case
       - Constants are written in `UPPER_CASE`
+      - Options using the `OptionsFunctionality` class are written in lower-case
     * CasADi is a C++ package,  C syntax is not permitted, e.g.
       - No "printf" for printing, use input/output streams
       - Error handling by exceptions not return flags
       - Avoid macros and defines, use typedefs and constants instead
       - Use new/delete instead of malloc/free, or better avoid it altogether and use CasADi's reference counting
+implicit copy constructor (and hence also operator=) is strongly encouraged
