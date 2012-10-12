@@ -1,4 +1,4 @@
-The [source:trunk] was found BROKEN by [[trunktesterbot]]. The last checked revision was d4f6d5fb2d55cff3c206c50c90c27ea569f72e3d, 3212, 3213, 3214, 3215, 3216, 3217, 3218, 3219, 3220, 3221, 3222]. 
+The [source:trunk] was found BROKEN by [[trunktesterbot]]. The last checked revision was []. 
 Here's the log file for step 'trunktesterbot': 
 ```
 python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py symbolic.py" -memcheck
@@ -18,98 +18,715 @@ Running test in python
 13. vectortools.py
 14. fx.py
 15. ad.py
-16. sx.py
-17. mx_jacobian_sparsity.py
-Ran 17 tests, 0 fails.
-python internal/test_py.py python -skipfiles="ad.py alltests.py complexity.py fx.py helpers.py integration.py matrix.py misc.py mx.py nlp.py ocp.py qpsolver.py simulator.py sparsity.py sx.py tools.py typemaps_futurediv.py typemaps.py vectortools.py complexity.py speed.py mx_jacobian_sparsity.py"
-Running test in python
-01. symbolic.py
-Ran 1 tests, 0 fails.
-python internal/test_oct.py octave
-Running test in octave
-01. concat.m
-02. test.m
-Ran 2 tests, 0 fails.
-python internal/test_py.py '../documentation/examples'
-Running test in ../documentation/examples
-01. expand.py
-02. pyfunction.py
-03. parallelizer.py
-04. ssym.py
-05. jacSparsity.py
-06. generateCode.py
-07. SXFunction_constr_py.py
-08. symbolicsubstitution.py
-09. countNodes.py
-10. tolerance.py
-11. simulator.py
-12. controlsimulator.py
-13. monodromy.py
-14. idas.py
-15. jacobian.py
-16. createParent.py
-17. mapping.py
-18. veccat.py
-19. limitPrinting.py
-20. printme.py
-21. dotdraw.py
-22. callback.py
-23. KinsolSolver.py
-24. exacthessian.py
-25. ipopt.py
-26. LinearSolver.py
-27. minmax.py
-28. minmax.py
-Ran 28 tests, 0 fails.
-python internal/test_oct.py '../documentation/examples'
-Running test in ../documentation/examples
-01. SXFunction_constr_oct.m
-Ran 1 tests, 0 fails.
-python internal/test_cpp.py '../documentation/examples' -memcheck
-Running test in ../documentation/examples
-01. SXaddition.run
-02. limitPrinting_c.run
-03. range.run
-04. all.run
-Ran 4 tests, 0 fails.
-python internal/test_py.py '../documentation/tutorials/python/src' -memcheck
-Running test in ../documentation/tutorials/python/src
-01. withnumpy.py
-02. matrix.py
-03. mx.py
-04. sxfunction.py
-05. sx_advanced.py
-06. sx.py
-07. sundials.py
-08. ipopt.py
-Ran 8 tests, 0 fails.
-python internal/test_py.py '../examples/python' -skipfiles="c_code_generation.py parametric_sensitivities.py reduced_hessian.py"
-Running test in ../examples/python
-01. sundials_testing.py
-02. accessing_sx_algorithm.py
-03. simple_dae.py
-04. vdp_multiple_shooting.py
-05. vdp_collocation.py
-06. dae_collocation.py
-07. lqr_control.py
-In ../examples/python, lqr_control.py failed:
+In python, ad.py failed:
 ==============================
 returncode:  1
-Open-loop eigenvalues:  [ 0.10258786+1.37515644j  0.10258786-1.37515644j -0.10517572+0.j        ]
+forward Jacobian on SX. Input dense column, Output dense column
+reverse Jacobian on SX. Input dense column, Output dense column
+forward Jacobian on SX. Input dense column, Output sparse column
+reverse Jacobian on SX. Input dense column, Output sparse column
+forward Jacobian on SX. Input sparse column, Output dense column
+reverse Jacobian on SX. Input sparse column, Output dense column
+forward Jacobian on SX. Input sparse column, Output sparse column
+reverse Jacobian on SX. Input sparse column, Output sparse column
+forward Jacobian on SX. Input dense column, Output dense row
+reverse Jacobian on SX. Input dense column, Output dense row
+forward Jacobian on SX. Input dense column, Output sparse row
+reverse Jacobian on SX. Input dense column, Output sparse row
+forward Jacobian on SX. Input sparse column, Output dense row
+reverse Jacobian on SX. Input sparse column, Output dense row
+forward Jacobian on SX. Input sparse column, Output sparse row
+reverse Jacobian on SX. Input sparse column, Output sparse row
+forward Jacobian on SX. Input dense column, Output dense matrix
+reverse Jacobian on SX. Input dense column, Output dense matrix
+forward Jacobian on SX. Input dense column, Output sparse matrix
+reverse Jacobian on SX. Input dense column, Output sparse matrix
+forward Jacobian on SX. Input sparse column, Output dense matrix
+reverse Jacobian on SX. Input sparse column, Output dense matrix
+forward Jacobian on SX. Input sparse column, Output sparse matrix
+reverse Jacobian on SX. Input sparse column, Output sparse matrix
+forward Jacobian on SX. Input dense row, Output dense column
+reverse Jacobian on SX. Input dense row, Output dense column
+forward Jacobian on SX. Input dense row, Output sparse column
+reverse Jacobian on SX. Input dense row, Output sparse column
+forward Jacobian on SX. Input sparse row, Output dense column
+reverse Jacobian on SX. Input sparse row, Output dense column
+forward Jacobian on SX. Input sparse row, Output sparse column
+reverse Jacobian on SX. Input sparse row, Output sparse column
+forward Jacobian on SX. Input dense row, Output dense row
+reverse Jacobian on SX. Input dense row, Output dense row
+forward Jacobian on SX. Input dense row, Output sparse row
+reverse Jacobian on SX. Input dense row, Output sparse row
+forward Jacobian on SX. Input sparse row, Output dense row
+reverse Jacobian on SX. Input sparse row, Output dense row
+forward Jacobian on SX. Input sparse row, Output sparse row
+reverse Jacobian on SX. Input sparse row, Output sparse row
+forward Jacobian on SX. Input dense row, Output dense matrix
+reverse Jacobian on SX. Input dense row, Output dense matrix
+forward Jacobian on SX. Input dense row, Output sparse matrix
+reverse Jacobian on SX. Input dense row, Output sparse matrix
+forward Jacobian on SX. Input sparse row, Output dense matrix
+reverse Jacobian on SX. Input sparse row, Output dense matrix
+forward Jacobian on SX. Input sparse row, Output sparse matrix
+reverse Jacobian on SX. Input sparse row, Output sparse matrix
+forward Jacobian on SX. Input dense matrix, Output dense column
+reverse Jacobian on SX. Input dense matrix, Output dense column
+forward Jacobian on SX. Input dense matrix, Output sparse column
+reverse Jacobian on SX. Input dense matrix, Output sparse column
+forward Jacobian on SX. Input sparse matrix, Output dense column
+reverse Jacobian on SX. Input sparse matrix, Output dense column
+forward Jacobian on SX. Input sparse matrix, Output sparse column
+reverse Jacobian on SX. Input sparse matrix, Output sparse column
+forward Jacobian on SX. Input dense matrix, Output dense row
+reverse Jacobian on SX. Input dense matrix, Output dense row
+forward Jacobian on SX. Input dense matrix, Output sparse row
+reverse Jacobian on SX. Input dense matrix, Output sparse row
+forward Jacobian on SX. Input sparse matrix, Output dense row
+reverse Jacobian on SX. Input sparse matrix, Output dense row
+forward Jacobian on SX. Input sparse matrix, Output sparse row
+reverse Jacobian on SX. Input sparse matrix, Output sparse row
+forward Jacobian on SX. Input dense matrix, Output dense matrix
+reverse Jacobian on SX. Input dense matrix, Output dense matrix
+forward Jacobian on SX. Input dense matrix, Output sparse matrix
+reverse Jacobian on SX. Input dense matrix, Output sparse matrix
+forward Jacobian on SX. Input sparse matrix, Output dense matrix
+reverse Jacobian on SX. Input sparse matrix, Output dense matrix
+forward Jacobian on SX. Input sparse matrix, Output sparse matrix
+reverse Jacobian on SX. Input sparse matrix, Output sparse matrix
+adj AD on MX. Input dense column, Output dense column
+adj AD on MX. Input dense column, Output dense column
+adj AD on MX. Input dense column, Output sparse column
+adj AD on MX. Input dense column, Output sparse column
+adj AD on MX. Input sparse column, Output dense column
+adj AD on MX. Input sparse column, Output dense column
+adj AD on MX. Input sparse column, Output sparse column
+adj AD on MX. Input sparse column, Output sparse column
+adj AD on MX. Input dense column, Output dense row
+adj AD on MX. Input dense column, Output dense row
+adj AD on MX. Input dense column, Output sparse row
+adj AD on MX. Input dense column, Output sparse row
+adj AD on MX. Input sparse column, Output dense row
+adj AD on MX. Input sparse column, Output dense row
+adj AD on MX. Input sparse column, Output sparse row
+adj AD on MX. Input sparse column, Output sparse row
+adj AD on MX. Input dense column, Output dense matrix
+adj AD on MX. Input dense column, Output dense matrix
+adj AD on MX. Input dense column, Output sparse matrix
+adj AD on MX. Input dense column, Output sparse matrix
+adj AD on MX. Input sparse column, Output dense matrix
+adj AD on MX. Input sparse column, Output dense matrix
+adj AD on MX. Input sparse column, Output sparse matrix
+adj AD on MX. Input sparse column, Output sparse matrix
+adj AD on MX. Input dense row, Output dense column
+adj AD on MX. Input dense row, Output dense column
+adj AD on MX. Input dense row, Output sparse column
+adj AD on MX. Input dense row, Output sparse column
+adj AD on MX. Input sparse row, Output dense column
+adj AD on MX. Input sparse row, Output dense column
+adj AD on MX. Input sparse row, Output sparse column
+adj AD on MX. Input sparse row, Output sparse column
+adj AD on MX. Input dense row, Output dense row
+adj AD on MX. Input dense row, Output dense row
+adj AD on MX. Input dense row, Output sparse row
+adj AD on MX. Input dense row, Output sparse row
+adj AD on MX. Input sparse row, Output dense row
+adj AD on MX. Input sparse row, Output dense row
+adj AD on MX. Input sparse row, Output sparse row
+adj AD on MX. Input sparse row, Output sparse row
+adj AD on MX. Input dense row, Output dense matrix
+adj AD on MX. Input dense row, Output dense matrix
+adj AD on MX. Input dense row, Output sparse matrix
+adj AD on MX. Input dense row, Output sparse matrix
+adj AD on MX. Input sparse row, Output dense matrix
+adj AD on MX. Input sparse row, Output dense matrix
+adj AD on MX. Input sparse row, Output sparse matrix
+adj AD on MX. Input sparse row, Output sparse matrix
+adj AD on MX. Input dense matrix, Output dense column
+adj AD on MX. Input dense matrix, Output dense column
+adj AD on MX. Input dense matrix, Output sparse column
+adj AD on MX. Input dense matrix, Output sparse column
+adj AD on MX. Input sparse matrix, Output dense column
+adj AD on MX. Input sparse matrix, Output dense column
+adj AD on MX. Input sparse matrix, Output sparse column
+adj AD on MX. Input sparse matrix, Output sparse column
+adj AD on MX. Input dense matrix, Output dense row
+adj AD on MX. Input dense matrix, Output dense row
+adj AD on MX. Input dense matrix, Output sparse row
+adj AD on MX. Input dense matrix, Output sparse row
+adj AD on MX. Input sparse matrix, Output dense row
+adj AD on MX. Input sparse matrix, Output dense row
+adj AD on MX. Input sparse matrix, Output sparse row
+adj AD on MX. Input sparse matrix, Output sparse row
+adj AD on MX. Input dense matrix, Output dense matrix
+adj AD on MX. Input dense matrix, Output dense matrix
+adj AD on MX. Input dense matrix, Output sparse matrix
+adj AD on MX. Input dense matrix, Output sparse matrix
+adj AD on MX. Input sparse matrix, Output dense matrix
+adj AD on MX. Input sparse matrix, Output dense matrix
+adj AD on MX. Input sparse matrix, Output sparse matrix
+adj AD on MX. Input sparse matrix, Output sparse matrix
+adj AD on SX. Input sparse column, Output sparse column
+adj AD on SX. Input sparse column, Output dense column
+adj AD on SX. Input dense column, Output sparse column
+adj AD on SX. Input dense column, Output dense column
+adj AD on SX. Input sparse column, Output sparse row
+adj AD on SX. Input sparse column, Output dense row
+adj AD on SX. Input dense column, Output sparse row
+adj AD on SX. Input dense column, Output dense row
+adj AD on SX. Input sparse column, Output sparse matrix
+adj AD on SX. Input sparse column, Output dense matrix
+adj AD on SX. Input dense column, Output sparse matrix
+adj AD on SX. Input dense column, Output dense matrix
+adj AD on SX. Input sparse row, Output sparse column
+adj AD on SX. Input sparse row, Output dense column
+adj AD on SX. Input dense row, Output sparse column
+adj AD on SX. Input dense row, Output dense column
+adj AD on SX. Input sparse row, Output sparse row
+adj AD on SX. Input sparse row, Output dense row
+adj AD on SX. Input dense row, Output sparse row
+adj AD on SX. Input dense row, Output dense row
+adj AD on SX. Input sparse row, Output sparse matrix
+adj AD on SX. Input sparse row, Output dense matrix
+adj AD on SX. Input dense row, Output sparse matrix
+adj AD on SX. Input dense row, Output dense matrix
+adj AD on SX. Input sparse matrix, Output sparse column
+adj AD on SX. Input sparse matrix, Output dense column
+adj AD on SX. Input dense matrix, Output sparse column
+adj AD on SX. Input dense matrix, Output dense column
+adj AD on SX. Input sparse matrix, Output sparse row
+adj AD on SX. Input sparse matrix, Output dense row
+adj AD on SX. Input dense matrix, Output sparse row
+adj AD on SX. Input dense matrix, Output dense row
+adj AD on SX. Input sparse matrix, Output sparse matrix
+adj AD on SX. Input sparse matrix, Output dense matrix
+adj AD on SX. Input dense matrix, Output sparse matrix
+adj AD on SX. Input dense matrix, Output dense matrix
+adj AD on MX. Input dense column, Output dense column
+adj AD on MX. Input dense column, Output sparse column
+adj AD on MX. Input sparse column, Output dense column
+adj AD on MX. Input sparse column, Output sparse column
+adj AD on MX. Input dense column, Output dense row
+adj AD on MX. Input dense column, Output sparse row
+adj AD on MX. Input sparse column, Output dense row
+adj AD on MX. Input sparse column, Output sparse row
+adj AD on MX. Input dense column, Output dense matrix
+adj AD on MX. Input dense column, Output sparse matrix
+adj AD on MX. Input sparse column, Output dense matrix
+adj AD on MX. Input sparse column, Output sparse matrix
+adj AD on MX. Input dense row, Output dense column
+adj AD on MX. Input dense row, Output sparse column
+adj AD on MX. Input sparse row, Output dense column
+adj AD on MX. Input sparse row, Output sparse column
+adj AD on MX. Input dense row, Output dense row
+adj AD on MX. Input dense row, Output sparse row
+adj AD on MX. Input sparse row, Output dense row
+adj AD on MX. Input sparse row, Output sparse row
+adj AD on MX. Input dense row, Output dense matrix
+adj AD on MX. Input dense row, Output sparse matrix
+adj AD on MX. Input sparse row, Output dense matrix
+adj AD on MX. Input sparse row, Output sparse matrix
+adj AD on MX. Input dense matrix, Output dense column
+adj AD on MX. Input dense matrix, Output sparse column
+adj AD on MX. Input sparse matrix, Output dense column
+adj AD on MX. Input sparse matrix, Output sparse column
+adj AD on MX. Input dense matrix, Output dense row
+adj AD on MX. Input dense matrix, Output sparse row
+adj AD on MX. Input sparse matrix, Output dense row
+adj AD on MX. Input sparse matrix, Output sparse row
+adj AD on MX. Input dense matrix, Output dense matrix
+adj AD on MX. Input dense matrix, Output sparse matrix
+adj AD on MX. Input sparse matrix, Output dense matrix
+adj AD on MX. Input sparse matrix, Output sparse matrix
+Code that used to throw a glibc error
+(5, 1)
+shape bug
+fwd AD on SX. Input sparse column, Output sparse column
+fwd AD on SX. Input sparse column, Output dense column
+fwd AD on SX. Input dense column, Output sparse column
+fwd AD on SX. Input dense column, Output dense column
+fwd AD on SX. Input sparse column, Output sparse row
+fwd AD on SX. Input sparse column, Output dense row
+fwd AD on SX. Input dense column, Output sparse row
+fwd AD on SX. Input dense column, Output dense row
+fwd AD on SX. Input sparse column, Output sparse matrix
+fwd AD on SX. Input sparse column, Output dense matrix
+fwd AD on SX. Input dense column, Output sparse matrix
+fwd AD on SX. Input dense column, Output dense matrix
+fwd AD on SX. Input sparse row, Output sparse column
+fwd AD on SX. Input sparse row, Output dense column
+fwd AD on SX. Input dense row, Output sparse column
+fwd AD on SX. Input dense row, Output dense column
+fwd AD on SX. Input sparse row, Output sparse row
+fwd AD on SX. Input sparse row, Output dense row
+fwd AD on SX. Input dense row, Output sparse row
+fwd AD on SX. Input dense row, Output dense row
+fwd AD on SX. Input sparse row, Output sparse matrix
+fwd AD on SX. Input sparse row, Output dense matrix
+fwd AD on SX. Input dense row, Output sparse matrix
+fwd AD on SX. Input dense row, Output dense matrix
+fwd AD on SX. Input sparse matrix, Output sparse column
+fwd AD on SX. Input sparse matrix, Output dense column
+fwd AD on SX. Input dense matrix, Output sparse column
+fwd AD on SX. Input dense matrix, Output dense column
+fwd AD on SX. Input sparse matrix, Output sparse row
+fwd AD on SX. Input sparse matrix, Output dense row
+fwd AD on SX. Input dense matrix, Output sparse row
+fwd AD on SX. Input dense matrix, Output dense row
+fwd AD on SX. Input sparse matrix, Output sparse matrix
+fwd AD on SX. Input sparse matrix, Output dense matrix
+fwd AD on SX. Input dense matrix, Output sparse matrix
+fwd AD on SX. Input dense matrix, Output dense matrix
+fwd AD on MX. Input dense column, Output dense column
+fwd AD on MX. Input dense column, Output sparse column
+fwd AD on MX. Input sparse column, Output dense column
+fwd AD on MX. Input sparse column, Output sparse column
+fwd AD on MX. Input dense column, Output dense row
+fwd AD on MX. Input dense column, Output sparse row
+fwd AD on MX. Input sparse column, Output dense row
+fwd AD on MX. Input sparse column, Output sparse row
+fwd AD on MX. Input dense column, Output dense matrix
+fwd AD on MX. Input dense column, Output sparse matrix
+fwd AD on MX. Input sparse column, Output dense matrix
+fwd AD on MX. Input sparse column, Output sparse matrix
+fwd AD on MX. Input dense row, Output dense column
+fwd AD on MX. Input dense row, Output sparse column
+fwd AD on MX. Input sparse row, Output dense column
+fwd AD on MX. Input sparse row, Output sparse column
+fwd AD on MX. Input dense row, Output dense row
+fwd AD on MX. Input dense row, Output sparse row
+fwd AD on MX. Input sparse row, Output dense row
+fwd AD on MX. Input sparse row, Output sparse row
+fwd AD on MX. Input dense row, Output dense matrix
+fwd AD on MX. Input dense row, Output sparse matrix
+fwd AD on MX. Input sparse row, Output dense matrix
+fwd AD on MX. Input sparse row, Output sparse matrix
+fwd AD on MX. Input dense matrix, Output dense column
+fwd AD on MX. Input dense matrix, Output sparse column
+fwd AD on MX. Input sparse matrix, Output dense column
+fwd AD on MX. Input sparse matrix, Output sparse column
+fwd AD on MX. Input dense matrix, Output dense row
+fwd AD on MX. Input dense matrix, Output sparse row
+fwd AD on MX. Input sparse matrix, Output dense row
+fwd AD on MX. Input sparse matrix, Output sparse row
+fwd AD on MX. Input dense matrix, Output dense matrix
+fwd AD on MX. Input dense matrix, Output sparse matrix
+fwd AD on MX. Input sparse matrix, Output dense matrix
+fwd AD on MX. Input sparse matrix, Output sparse matrix
+Jacobian chaining
+forward jacobian on MX (SCT). Input dense column, Output dense column
+reverse jacobian on MX (SCT). Input dense column, Output dense column
+forward jacobian on MX (SCT). Input dense column, Output sparse column
+reverse jacobian on MX (SCT). Input dense column, Output sparse column
+forward jacobian on MX (SCT). Input sparse column, Output dense column
+reverse jacobian on MX (SCT). Input sparse column, Output dense column
+forward jacobian on MX (SCT). Input sparse column, Output sparse column
+reverse jacobian on MX (SCT). Input sparse column, Output sparse column
+forward jacobian on MX (SCT). Input dense column, Output dense row
+reverse jacobian on MX (SCT). Input dense column, Output dense row
+forward jacobian on MX (SCT). Input dense column, Output sparse row
+reverse jacobian on MX (SCT). Input dense column, Output sparse row
+forward jacobian on MX (SCT). Input sparse column, Output dense row
+reverse jacobian on MX (SCT). Input sparse column, Output dense row
+forward jacobian on MX (SCT). Input sparse column, Output sparse row
+reverse jacobian on MX (SCT). Input sparse column, Output sparse row
+forward jacobian on MX (SCT). Input dense column, Output dense matrix
+reverse jacobian on MX (SCT). Input dense column, Output dense matrix
+forward jacobian on MX (SCT). Input dense column, Output sparse matrix
+reverse jacobian on MX (SCT). Input dense column, Output sparse matrix
+forward jacobian on MX (SCT). Input sparse column, Output dense matrix
+reverse jacobian on MX (SCT). Input sparse column, Output dense matrix
+forward jacobian on MX (SCT). Input sparse column, Output sparse matrix
+reverse jacobian on MX (SCT). Input sparse column, Output sparse matrix
+forward jacobian on MX (SCT). Input dense row, Output dense column
+reverse jacobian on MX (SCT). Input dense row, Output dense column
+forward jacobian on MX (SCT). Input dense row, Output sparse column
+reverse jacobian on MX (SCT). Input dense row, Output sparse column
+forward jacobian on MX (SCT). Input sparse row, Output dense column
+reverse jacobian on MX (SCT). Input sparse row, Output dense column
+forward jacobian on MX (SCT). Input sparse row, Output sparse column
+reverse jacobian on MX (SCT). Input sparse row, Output sparse column
+forward jacobian on MX (SCT). Input dense row, Output dense row
+reverse jacobian on MX (SCT). Input dense row, Output dense row
+forward jacobian on MX (SCT). Input dense row, Output sparse row
+reverse jacobian on MX (SCT). Input dense row, Output sparse row
+forward jacobian on MX (SCT). Input sparse row, Output dense row
+reverse jacobian on MX (SCT). Input sparse row, Output dense row
+forward jacobian on MX (SCT). Input sparse row, Output sparse row
+reverse jacobian on MX (SCT). Input sparse row, Output sparse row
+forward jacobian on MX (SCT). Input dense row, Output dense matrix
+reverse jacobian on MX (SCT). Input dense row, Output dense matrix
+forward jacobian on MX (SCT). Input dense row, Output sparse matrix
+reverse jacobian on MX (SCT). Input dense row, Output sparse matrix
+forward jacobian on MX (SCT). Input sparse row, Output dense matrix
+reverse jacobian on MX (SCT). Input sparse row, Output dense matrix
+forward jacobian on MX (SCT). Input sparse row, Output sparse matrix
+reverse jacobian on MX (SCT). Input sparse row, Output sparse matrix
+forward jacobian on MX (SCT). Input dense matrix, Output dense column
+reverse jacobian on MX (SCT). Input dense matrix, Output dense column
+forward jacobian on MX (SCT). Input dense matrix, Output sparse column
+reverse jacobian on MX (SCT). Input dense matrix, Output sparse column
+forward jacobian on MX (SCT). Input sparse matrix, Output dense column
+reverse jacobian on MX (SCT). Input sparse matrix, Output dense column
+forward jacobian on MX (SCT). Input sparse matrix, Output sparse column
+reverse jacobian on MX (SCT). Input sparse matrix, Output sparse column
+forward jacobian on MX (SCT). Input dense matrix, Output dense row
+reverse jacobian on MX (SCT). Input dense matrix, Output dense row
+forward jacobian on MX (SCT). Input dense matrix, Output sparse row
+reverse jacobian on MX (SCT). Input dense matrix, Output sparse row
+forward jacobian on MX (SCT). Input sparse matrix, Output dense row
+reverse jacobian on MX (SCT). Input sparse matrix, Output dense row
+forward jacobian on MX (SCT). Input sparse matrix, Output sparse row
+reverse jacobian on MX (SCT). Input sparse matrix, Output sparse row
+forward jacobian on MX (SCT). Input dense matrix, Output dense matrix
+reverse jacobian on MX (SCT). Input dense matrix, Output dense matrix
+forward jacobian on MX (SCT). Input dense matrix, Output sparse matrix
+reverse jacobian on MX (SCT). Input dense matrix, Output sparse matrix
+forward jacobian on MX (SCT). Input sparse matrix, Output dense matrix
+reverse jacobian on MX (SCT). Input sparse matrix, Output dense matrix
+forward jacobian on MX (SCT). Input sparse matrix, Output sparse matrix
+reverse jacobian on MX (SCT). Input sparse matrix, Output sparse matrix
+forward jacobian on SX (SCT). Input dense column, Output dense column
+reverse jacobian on SX (SCT). Input dense column, Output dense column
+forward jacobian on SX (SCT). Input dense column, Output sparse column
+reverse jacobian on SX (SCT). Input dense column, Output sparse column
+forward jacobian on SX (SCT). Input sparse column, Output dense column
+reverse jacobian on SX (SCT). Input sparse column, Output dense column
+forward jacobian on SX (SCT). Input sparse column, Output sparse column
+reverse jacobian on SX (SCT). Input sparse column, Output sparse column
+forward jacobian on SX (SCT). Input dense column, Output dense row
+reverse jacobian on SX (SCT). Input dense column, Output dense row
+forward jacobian on SX (SCT). Input dense column, Output sparse row
+reverse jacobian on SX (SCT). Input dense column, Output sparse row
+forward jacobian on SX (SCT). Input sparse column, Output dense row
+reverse jacobian on SX (SCT). Input sparse column, Output dense row
+forward jacobian on SX (SCT). Input sparse column, Output sparse row
+reverse jacobian on SX (SCT). Input sparse column, Output sparse row
+forward jacobian on SX (SCT). Input dense column, Output dense matrix
+reverse jacobian on SX (SCT). Input dense column, Output dense matrix
+forward jacobian on SX (SCT). Input dense column, Output sparse matrix
+reverse jacobian on SX (SCT). Input dense column, Output sparse matrix
+forward jacobian on SX (SCT). Input sparse column, Output dense matrix
+reverse jacobian on SX (SCT). Input sparse column, Output dense matrix
+forward jacobian on SX (SCT). Input sparse column, Output sparse matrix
+reverse jacobian on SX (SCT). Input sparse column, Output sparse matrix
+forward jacobian on SX (SCT). Input dense row, Output dense column
+reverse jacobian on SX (SCT). Input dense row, Output dense column
+forward jacobian on SX (SCT). Input dense row, Output sparse column
+reverse jacobian on SX (SCT). Input dense row, Output sparse column
+forward jacobian on SX (SCT). Input sparse row, Output dense column
+reverse jacobian on SX (SCT). Input sparse row, Output dense column
+forward jacobian on SX (SCT). Input sparse row, Output sparse column
+reverse jacobian on SX (SCT). Input sparse row, Output sparse column
+forward jacobian on SX (SCT). Input dense row, Output dense row
+reverse jacobian on SX (SCT). Input dense row, Output dense row
+forward jacobian on SX (SCT). Input dense row, Output sparse row
+reverse jacobian on SX (SCT). Input dense row, Output sparse row
+forward jacobian on SX (SCT). Input sparse row, Output dense row
+reverse jacobian on SX (SCT). Input sparse row, Output dense row
+forward jacobian on SX (SCT). Input sparse row, Output sparse row
+reverse jacobian on SX (SCT). Input sparse row, Output sparse row
+forward jacobian on SX (SCT). Input dense row, Output dense matrix
+reverse jacobian on SX (SCT). Input dense row, Output dense matrix
+forward jacobian on SX (SCT). Input dense row, Output sparse matrix
+reverse jacobian on SX (SCT). Input dense row, Output sparse matrix
+forward jacobian on SX (SCT). Input sparse row, Output dense matrix
+reverse jacobian on SX (SCT). Input sparse row, Output dense matrix
+forward jacobian on SX (SCT). Input sparse row, Output sparse matrix
+reverse jacobian on SX (SCT). Input sparse row, Output sparse matrix
+forward jacobian on SX (SCT). Input dense matrix, Output dense column
+reverse jacobian on SX (SCT). Input dense matrix, Output dense column
+forward jacobian on SX (SCT). Input dense matrix, Output sparse column
+reverse jacobian on SX (SCT). Input dense matrix, Output sparse column
+forward jacobian on SX (SCT). Input sparse matrix, Output dense column
+reverse jacobian on SX (SCT). Input sparse matrix, Output dense column
+forward jacobian on SX (SCT). Input sparse matrix, Output sparse column
+reverse jacobian on SX (SCT). Input sparse matrix, Output sparse column
+forward jacobian on SX (SCT). Input dense matrix, Output dense row
+reverse jacobian on SX (SCT). Input dense matrix, Output dense row
+forward jacobian on SX (SCT). Input dense matrix, Output sparse row
+reverse jacobian on SX (SCT). Input dense matrix, Output sparse row
+forward jacobian on SX (SCT). Input sparse matrix, Output dense row
+reverse jacobian on SX (SCT). Input sparse matrix, Output dense row
+forward jacobian on SX (SCT). Input sparse matrix, Output sparse row
+reverse jacobian on SX (SCT). Input sparse matrix, Output sparse row
+forward jacobian on SX (SCT). Input dense matrix, Output dense matrix
+reverse jacobian on SX (SCT). Input dense matrix, Output dense matrix
+forward jacobian on SX (SCT). Input dense matrix, Output sparse matrix
+reverse jacobian on SX (SCT). Input dense matrix, Output sparse matrix
+forward jacobian on SX (SCT). Input sparse matrix, Output dense matrix
+reverse jacobian on SX (SCT). Input sparse matrix, Output dense matrix
+forward jacobian on SX (SCT). Input sparse matrix, Output sparse matrix
+reverse jacobian on SX (SCT). Input sparse matrix, Output sparse matrix
+jacobian on SX (SCT). Input dense column, Output dense column
+jacobian on SX (SCT). Input dense column, Output sparse column
+jacobian on SX (SCT). Input sparse column, Output dense column
+jacobian on SX (SCT). Input sparse column, Output sparse column
+jacobian on SX (SCT). Input dense column, Output dense row
+jacobian on SX (SCT). Input dense column, Output sparse row
+jacobian on SX (SCT). Input sparse column, Output dense row
+jacobian on SX (SCT). Input sparse column, Output sparse row
+jacobian on SX (SCT). Input dense column, Output dense matrix
+jacobian on SX (SCT). Input dense column, Output sparse matrix
+jacobian on SX (SCT). Input sparse column, Output dense matrix
+jacobian on SX (SCT). Input sparse column, Output sparse matrix
+jacobian on SX (SCT). Input dense row, Output dense column
+jacobian on SX (SCT). Input dense row, Output sparse column
+jacobian on SX (SCT). Input sparse row, Output dense column
+jacobian on SX (SCT). Input sparse row, Output sparse column
+jacobian on SX (SCT). Input dense row, Output dense row
+jacobian on SX (SCT). Input dense row, Output sparse row
+jacobian on SX (SCT). Input sparse row, Output dense row
+jacobian on SX (SCT). Input sparse row, Output sparse row
+jacobian on SX (SCT). Input dense row, Output dense matrix
+jacobian on SX (SCT). Input dense row, Output sparse matrix
+jacobian on SX (SCT). Input sparse row, Output dense matrix
+jacobian on SX (SCT). Input sparse row, Output sparse matrix
+jacobian on SX (SCT). Input dense matrix, Output dense column
+jacobian on SX (SCT). Input dense matrix, Output sparse column
+jacobian on SX (SCT). Input sparse matrix, Output dense column
+jacobian on SX (SCT). Input sparse matrix, Output sparse column
+jacobian on SX (SCT). Input dense matrix, Output dense row
+jacobian on SX (SCT). Input dense matrix, Output sparse row
+jacobian on SX (SCT). Input sparse matrix, Output dense row
+jacobian on SX (SCT). Input sparse matrix, Output sparse row
+jacobian on SX (SCT). Input dense matrix, Output dense matrix
+jacobian on SX (SCT). Input dense matrix, Output sparse matrix
+jacobian on SX (SCT). Input sparse matrix, Output dense matrix
+jacobian on SX (SCT). Input sparse matrix, Output sparse matrix
+forward jacobian on MX (SCT). Input dense column, Output dense column
+reverse jacobian on MX (SCT). Input dense column, Output dense column
+forward jacobian on MX (SCT). Input dense column, Output sparse column
+reverse jacobian on MX (SCT). Input dense column, Output sparse column
+forward jacobian on MX (SCT). Input sparse column, Output dense column
+reverse jacobian on MX (SCT). Input sparse column, Output dense column
+forward jacobian on MX (SCT). Input sparse column, Output sparse column
+reverse jacobian on MX (SCT). Input sparse column, Output sparse column
+forward jacobian on MX (SCT). Input dense column, Output dense row
+reverse jacobian on MX (SCT). Input dense column, Output dense row
+forward jacobian on MX (SCT). Input dense column, Output sparse row
+reverse jacobian on MX (SCT). Input dense column, Output sparse row
+forward jacobian on MX (SCT). Input sparse column, Output dense row
+reverse jacobian on MX (SCT). Input sparse column, Output dense row
+forward jacobian on MX (SCT). Input sparse column, Output sparse row
+reverse jacobian on MX (SCT). Input sparse column, Output sparse row
+forward jacobian on MX (SCT). Input dense column, Output dense matrix
+reverse jacobian on MX (SCT). Input dense column, Output dense matrix
+forward jacobian on MX (SCT). Input dense column, Output sparse matrix
+reverse jacobian on MX (SCT). Input dense column, Output sparse matrix
+forward jacobian on MX (SCT). Input sparse column, Output dense matrix
+reverse jacobian on MX (SCT). Input sparse column, Output dense matrix
+forward jacobian on MX (SCT). Input sparse column, Output sparse matrix
+reverse jacobian on MX (SCT). Input sparse column, Output sparse matrix
+forward jacobian on MX (SCT). Input dense row, Output dense column
+reverse jacobian on MX (SCT). Input dense row, Output dense column
+forward jacobian on MX (SCT). Input dense row, Output sparse column
+reverse jacobian on MX (SCT). Input dense row, Output sparse column
+forward jacobian on MX (SCT). Input sparse row, Output dense column
+reverse jacobian on MX (SCT). Input sparse row, Output dense column
+forward jacobian on MX (SCT). Input sparse row, Output sparse column
+reverse jacobian on MX (SCT). Input sparse row, Output sparse column
+forward jacobian on MX (SCT). Input dense row, Output dense row
+reverse jacobian on MX (SCT). Input dense row, Output dense row
+forward jacobian on MX (SCT). Input dense row, Output sparse row
+reverse jacobian on MX (SCT). Input dense row, Output sparse row
+forward jacobian on MX (SCT). Input sparse row, Output dense row
+reverse jacobian on MX (SCT). Input sparse row, Output dense row
+forward jacobian on MX (SCT). Input sparse row, Output sparse row
+reverse jacobian on MX (SCT). Input sparse row, Output sparse row
+forward jacobian on MX (SCT). Input dense row, Output dense matrix
+reverse jacobian on MX (SCT). Input dense row, Output dense matrix
+forward jacobian on MX (SCT). Input dense row, Output sparse matrix
+reverse jacobian on MX (SCT). Input dense row, Output sparse matrix
+forward jacobian on MX (SCT). Input sparse row, Output dense matrix
+reverse jacobian on MX (SCT). Input sparse row, Output dense matrix
+forward jacobian on MX (SCT). Input sparse row, Output sparse matrix
+reverse jacobian on MX (SCT). Input sparse row, Output sparse matrix
+forward jacobian on MX (SCT). Input dense matrix, Output dense column
+reverse jacobian on MX (SCT). Input dense matrix, Output dense column
+forward jacobian on MX (SCT). Input dense matrix, Output sparse column
+reverse jacobian on MX (SCT). Input dense matrix, Output sparse column
+forward jacobian on MX (SCT). Input sparse matrix, Output dense column
+reverse jacobian on MX (SCT). Input sparse matrix, Output dense column
+forward jacobian on MX (SCT). Input sparse matrix, Output sparse column
+reverse jacobian on MX (SCT). Input sparse matrix, Output sparse column
+forward jacobian on MX (SCT). Input dense matrix, Output dense row
+reverse jacobian on MX (SCT). Input dense matrix, Output dense row
+forward jacobian on MX (SCT). Input dense matrix, Output sparse row
+reverse jacobian on MX (SCT). Input dense matrix, Output sparse row
+forward jacobian on MX (SCT). Input sparse matrix, Output dense row
+reverse jacobian on MX (SCT). Input sparse matrix, Output dense row
+forward jacobian on MX (SCT). Input sparse matrix, Output sparse row
+reverse jacobian on MX (SCT). Input sparse matrix, Output sparse row
+forward jacobian on MX (SCT). Input dense matrix, Output dense matrix
+reverse jacobian on MX (SCT). Input dense matrix, Output dense matrix
+forward jacobian on MX (SCT). Input dense matrix, Output sparse matrix
+reverse jacobian on MX (SCT). Input dense matrix, Output sparse matrix
+forward jacobian on MX (SCT). Input sparse matrix, Output dense matrix
+reverse jacobian on MX (SCT). Input sparse matrix, Output dense matrix
+forward jacobian on MX (SCT). Input sparse matrix, Output sparse matrix
+reverse jacobian on MX (SCT). Input sparse matrix, Output sparse matrix
+jacobian on SX (SCT). Input dense column, Output dense column
+jacobian on SX (SCT). Input dense column, Output sparse column
+jacobian on SX (SCT). Input sparse column, Output dense column
+jacobian on SX (SCT). Input sparse column, Output sparse column
+jacobian on SX (SCT). Input dense column, Output dense row
+jacobian on SX (SCT). Input dense column, Output sparse row
+jacobian on SX (SCT). Input sparse column, Output dense row
+jacobian on SX (SCT). Input sparse column, Output sparse row
+jacobian on SX (SCT). Input dense column, Output dense matrix
+jacobian on SX (SCT). Input dense column, Output sparse matrix
+jacobian on SX (SCT). Input sparse column, Output dense matrix
+jacobian on SX (SCT). Input sparse column, Output sparse matrix
+jacobian on SX (SCT). Input dense row, Output dense column
+jacobian on SX (SCT). Input dense row, Output sparse column
+jacobian on SX (SCT). Input sparse row, Output dense column
+jacobian on SX (SCT). Input sparse row, Output sparse column
+jacobian on SX (SCT). Input dense row, Output dense row
+jacobian on SX (SCT). Input dense row, Output sparse row
+jacobian on SX (SCT). Input sparse row, Output dense row
+jacobian on SX (SCT). Input sparse row, Output sparse row
+jacobian on SX (SCT). Input dense row, Output dense matrix
+jacobian on SX (SCT). Input dense row, Output sparse matrix
+jacobian on SX (SCT). Input sparse row, Output dense matrix
+jacobian on SX (SCT). Input sparse row, Output sparse matrix
+jacobian on SX (SCT). Input dense matrix, Output dense column
+jacobian on SX (SCT). Input dense matrix, Output sparse column
+jacobian on SX (SCT). Input sparse matrix, Output dense column
+jacobian on SX (SCT). Input sparse matrix, Output sparse column
+jacobian on SX (SCT). Input dense matrix, Output dense row
+jacobian on SX (SCT). Input dense matrix, Output sparse row
+jacobian on SX (SCT). Input sparse matrix, Output dense row
+jacobian on SX (SCT). Input sparse matrix, Output sparse row
+jacobian on SX (SCT). Input dense matrix, Output dense matrix
+jacobian on SX (SCT). Input dense matrix, Output sparse matrix
+jacobian on SX (SCT). Input sparse matrix, Output dense matrix
+jacobian on SX (SCT). Input sparse matrix, Output sparse matrix
+jacsparsity on SX. Input dense column, Output dense column
+jacsparsity on SX. Input dense column, Output sparse column
+jacsparsity on SX. Input sparse column, Output dense column
+jacsparsity on SX. Input sparse column, Output sparse column
+jacsparsity on SX. Input dense column, Output dense row
+jacsparsity on SX. Input dense column, Output sparse row
+jacsparsity on SX. Input sparse column, Output dense row
+jacsparsity on SX. Input sparse column, Output sparse row
+jacsparsity on SX. Input dense column, Output dense matrix
+jacsparsity on SX. Input dense column, Output sparse matrix
+jacsparsity on SX. Input sparse column, Output dense matrix
+jacsparsity on SX. Input sparse column, Output sparse matrix
+jacsparsity on SX. Input dense row, Output dense column
+jacsparsity on SX. Input dense row, Output sparse column
+jacsparsity on SX. Input sparse row, Output dense column
+jacsparsity on SX. Input sparse row, Output sparse column
+jacsparsity on SX. Input dense row, Output dense row
+jacsparsity on SX. Input dense row, Output sparse row
+jacsparsity on SX. Input sparse row, Output dense row
+jacsparsity on SX. Input sparse row, Output sparse row
+jacsparsity on SX. Input dense row, Output dense matrix
+jacsparsity on SX. Input dense row, Output sparse matrix
+jacsparsity on SX. Input sparse row, Output dense matrix
+jacsparsity on SX. Input sparse row, Output sparse matrix
+jacsparsity on SX. Input dense matrix, Output dense column
+jacsparsity on SX. Input dense matrix, Output sparse column
+jacsparsity on SX. Input sparse matrix, Output dense column
+jacsparsity on SX. Input sparse matrix, Output sparse column
+jacsparsity on SX. Input dense matrix, Output dense row
+jacsparsity on SX. Input dense matrix, Output sparse row
+jacsparsity on SX. Input sparse matrix, Output dense row
+jacsparsity on SX. Input sparse matrix, Output sparse row
+jacsparsity on SX. Input dense matrix, Output dense matrix
+jacsparsity on SX. Input dense matrix, Output sparse matrix
+jacsparsity on SX. Input sparse matrix, Output dense matrix
+jacsparsity on SX. Input sparse matrix, Output sparse matrix
+forward jacobian on MX (SCT). Input dense column, Output dense column
+reverse jacobian on MX (SCT). Input dense column, Output dense column
+forward jacobian on MX (SCT). Input dense column, Output sparse column
+reverse jacobian on MX (SCT). Input dense column, Output sparse column
+forward jacobian on MX (SCT). Input sparse column, Output dense column
+reverse jacobian on MX (SCT). Input sparse column, Output dense column
+forward jacobian on MX (SCT). Input sparse column, Output sparse column
+reverse jacobian on MX (SCT). Input sparse column, Output sparse column
+forward jacobian on MX (SCT). Input dense column, Output dense row
+reverse jacobian on MX (SCT). Input dense column, Output dense row
+forward jacobian on MX (SCT). Input dense column, Output sparse row
+reverse jacobian on MX (SCT). Input dense column, Output sparse row
+forward jacobian on MX (SCT). Input sparse column, Output dense row
+reverse jacobian on MX (SCT). Input sparse column, Output dense row
+forward jacobian on MX (SCT). Input sparse column, Output sparse row
+reverse jacobian on MX (SCT). Input sparse column, Output sparse row
+forward jacobian on MX (SCT). Input dense column, Output dense matrix
+reverse jacobian on MX (SCT). Input dense column, Output dense matrix
+forward jacobian on MX (SCT). Input dense column, Output sparse matrix
+reverse jacobian on MX (SCT). Input dense column, Output sparse matrix
+forward jacobian on MX (SCT). Input sparse column, Output dense matrix
+reverse jacobian on MX (SCT). Input sparse column, Output dense matrix
+forward jacobian on MX (SCT). Input sparse column, Output sparse matrix
+reverse jacobian on MX (SCT). Input sparse column, Output sparse matrix
+forward jacobian on MX (SCT). Input dense row, Output dense column
+reverse jacobian on MX (SCT). Input dense row, Output dense column
+forward jacobian on MX (SCT). Input dense row, Output sparse column
+reverse jacobian on MX (SCT). Input dense row, Output sparse column
+forward jacobian on MX (SCT). Input sparse row, Output dense column
+reverse jacobian on MX (SCT). Input sparse row, Output dense column
+forward jacobian on MX (SCT). Input sparse row, Output sparse column
+reverse jacobian on MX (SCT). Input sparse row, Output sparse column
+forward jacobian on MX (SCT). Input dense row, Output dense row
+reverse jacobian on MX (SCT). Input dense row, Output dense row
+forward jacobian on MX (SCT). Input dense row, Output sparse row
+reverse jacobian on MX (SCT). Input dense row, Output sparse row
+forward jacobian on MX (SCT). Input sparse row, Output dense row
+reverse jacobian on MX (SCT). Input sparse row, Output dense row
+forward jacobian on MX (SCT). Input sparse row, Output sparse row
+reverse jacobian on MX (SCT). Input sparse row, Output sparse row
+forward jacobian on MX (SCT). Input dense row, Output dense matrix
+reverse jacobian on MX (SCT). Input dense row, Output dense matrix
+forward jacobian on MX (SCT). Input dense row, Output sparse matrix
+reverse jacobian on MX (SCT). Input dense row, Output sparse matrix
+forward jacobian on MX (SCT). Input sparse row, Output dense matrix
+reverse jacobian on MX (SCT). Input sparse row, Output dense matrix
+forward jacobian on MX (SCT). Input sparse row, Output sparse matrix
+reverse jacobian on MX (SCT). Input sparse row, Output sparse matrix
+forward jacobian on MX (SCT). Input dense matrix, Output dense column
+reverse jacobian on MX (SCT). Input dense matrix, Output dense column
+forward jacobian on MX (SCT). Input dense matrix, Output sparse column
+reverse jacobian on MX (SCT). Input dense matrix, Output sparse column
+forward jacobian on MX (SCT). Input sparse matrix, Output dense column
+reverse jacobian on MX (SCT). Input sparse matrix, Output dense column
+forward jacobian on MX (SCT). Input sparse matrix, Output sparse column
+reverse jacobian on MX (SCT). Input sparse matrix, Output sparse column
+forward jacobian on MX (SCT). Input dense matrix, Output dense row
+reverse jacobian on MX (SCT). Input dense matrix, Output dense row
+forward jacobian on MX (SCT). Input dense matrix, Output sparse row
+reverse jacobian on MX (SCT). Input dense matrix, Output sparse row
+forward jacobian on MX (SCT). Input sparse matrix, Output dense row
+reverse jacobian on MX (SCT). Input sparse matrix, Output dense row
+forward jacobian on MX (SCT). Input sparse matrix, Output sparse row
+reverse jacobian on MX (SCT). Input sparse matrix, Output sparse row
+forward jacobian on MX (SCT). Input dense matrix, Output dense matrix
+reverse jacobian on MX (SCT). Input dense matrix, Output dense matrix
+forward jacobian on MX (SCT). Input dense matrix, Output sparse matrix
+reverse jacobian on MX (SCT). Input dense matrix, Output sparse matrix
+forward jacobian on MX (SCT). Input sparse matrix, Output dense matrix
+reverse jacobian on MX (SCT). Input sparse matrix, Output dense matrix
+forward jacobian on MX (SCT). Input sparse matrix, Output sparse matrix
+reverse jacobian on MX (SCT). Input sparse matrix, Output sparse matrix
 
+........E.......
+======================================================================
+ERROR: test_hessian (__main__.ADtests)
+----------------------------------------------------------------------
 Traceback (most recent call last):
-File "lqr_control.py", line 121, in <module>
-jacsim = Jacobian(sim,CONTROLSIMULATOR_X0,0)
-NameError: name 'Jacobian' is not defined
+File "ad.py", line 400, in test_hessian
+JT,_ = J.call([m])
+ValueError: need more than 1 value to unpack
+
+----------------------------------------------------------------------
+Ran 16 tests in 3.582s
+
+FAILED (errors=1)
 
 ==============================
-08. simple_nlp.py
-09. ipopt_nl.py
-10. rosenbrock.py
-11. biegler_10_1.py
-12. vdp_indirect_single_shooting.py
-13. vdp_single_shooting.py
-14. thermodynamics_example.py
-Ran 14 tests, 1 fails.
-make: *** [examples_code_py] Error 1
+16. sx.py
+17. mx_jacobian_sparsity.py
+Ran 17 tests, 1 fails.
+make: *** [unittests_py] Error 1
 
