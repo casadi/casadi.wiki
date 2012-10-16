@@ -20,7 +20,22 @@
 
 **Installing Ipopt (optional) **
 
-Ipopt can be downloaded and installed from repositories. We do recommend you, however, to download and compile Ipopt from sources. You will find instructions on how to do this on their [website](https://www.coin-or.org/Ipopt). Our experience is that installing Ipopt is very easy if you follow the installation instructions on website carefully, but very hard if you try to improvise... If you install Ipopt in a non-standard location you should ensure that pkg-config can still find it. If "pkg-config --libs ipopt" does not return any output then you must "export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:pkgconfig_path" where pkgconfig_path is the path where ipopt.pc of your local installation lives.
+Ipopt can be downloaded and installed from repositories. We do recommend you, however, to download and compile Ipopt from sources. You will find instructions on how to do this on their [website](https://www.coin-or.org/Ipopt). Our experience is that installing Ipopt is very easy if you follow the installation instructions on website carefully, but very hard if you try to improvise. Here is a condensed version of the installation instructions:
+      - Download the latest version from SVN:
+        * svn co https://projects.coin-or.org/svn/Ipopt/stable/3.10 CoinIpopt
+      - Get third-party dependencies via the provided script:
+        * cd CoinIpopt/ThirdParty
+        * cd Blas && ./get.Blas && cd ..
+        * cd Lapack && ./get.Lapack && cd ..
+        * cd Metis && ./get.Metis && cd .. (Graph Coloring tool used by e.g. Mumps)
+        * cd Mumps && ./get.Mumps && cd .. (Sparse direct linear solver with permissive license)
+      - For the MA27 and MA57 linear solvers (strongly recommended), get the ma27ad.f, ma57ad.f and mc19ad.f source files from the [HSL archive](http://www.hsl.rl.ac.uk/archive/index.html) and copy into the CoinIpopt/ThirdParty/HSL directory.
+      - Compile and install IPOPT. Compiling -fPIC often helps and so does avoiding compiling shared libraries:
+        * cd ..; mkdir build; cd build
+        * ../configure --prefix=/usr/local --disable-shared ADD_FFLAGS=-fPIC ADD_CFLAGS=-fPIC ADD_CXXFLAGS=-fPIC
+        * make; sudo make install
+
+If you install Ipopt in a non-standard location you should ensure that pkg-config can still find it. If "pkg-config --libs ipopt" does not return any output then you must "export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:pkgconfig_path" where pkgconfig_path is the path where ipopt.pc of your local installation lives.
 
 To compile support for parametric sensitivities in Ipopt you need to compile sIPOPT:
 ```
