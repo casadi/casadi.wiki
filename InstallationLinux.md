@@ -35,7 +35,7 @@ Ipopt can be downloaded and installed from repositories. We do recommend you, ho
         * ../configure --prefix=/usr/local --disable-shared ADD_FFLAGS=-fPIC ADD_CFLAGS=-fPIC ADD_CXXFLAGS=-fPIC
         * make; sudo make install
 
-If you install Ipopt in a non-standard location you should ensure that pkg-config can still find it. If "pkg-config --libs ipopt" does not return any output then you must "export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:pkgconfig_path" where pkgconfig_path is the path where ipopt.pc of your local installation lives.
+If you install Ipopt in a non-standard location you should ensure that pkg-config can still find it. If "pkg-config --libs ipopt" does not return any output then you must "export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:pkgconfig_path" where pkgconfig_path is the path where ipopt.pc of your local installation lives (typically <ipopt_install_dir>/lib/pkgconfig).
 
 To compile support for parametric sensitivities in Ipopt you need to compile sIPOPT:
 ```
