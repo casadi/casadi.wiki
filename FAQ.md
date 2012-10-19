@@ -7,7 +7,7 @@ A: No, but you can use CasADi from Octave, which uses syntax almost identical to
 
 **Q: What makes CasADi different from other CAS systems?**
 
-CasADi makes no attept of being a complete CAS in terms of the types of operations supported. There is only a limited support for operations such as symbolic simplifications, integrals, limits etc. On the other hand, CasADi contains state-of-the-art implementations of several flavors of [automatic differentiation](http://en.wikipedia.org/wiki/Automatic_differentiation) and uses a memory efficient way of representing symbolic expressions, inspired from this field. This makes it possible to represent very large expressions that conventional computer algebra systems fail to handle. This includes expressions defined by recursions that cannot be simplified, for example:
+CasADi makes no attempt to be a complete CAS in terms of the types of operations supported. There is only a limited support for operations such as symbolic simplifications, integrals, limits etc. On the other hand, CasADi contains state-of-the-art implementations of several flavors of [automatic differentiation](http://en.wikipedia.org/wiki/Automatic_differentiation) and uses a memory efficient way of representing symbolic expressions, inspired from this field. This makes it possible to manipulate very large expressions that conventional computer algebra systems fail to handle. This includes expressions defined by recursions that cannot be simplified, for example:
 
 ```py
 from casadi import *
@@ -222,4 +222,4 @@ Strangely, animated plotting does not seem to work in Spyder.
 
 **... capture the output (stdout) generated from casadi in python**
 
-                  A: You can't.
+ A: You can't.
