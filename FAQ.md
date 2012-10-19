@@ -11,8 +11,7 @@ CasADi makes no attept of being a complete CAS in terms of the types of operatio
 
 ```py
 from casadi import *
-from numpy import *
-x=SX("x")
+x=ssym("x")
 y=x
 for i in range(100):
 y = sin(y)*y
@@ -223,3 +222,4 @@ Strangely, animated plotting does not seem to work in Spyder.
 
 **... capture the output (stdout) generated from casadi in python**
 
+                  A: You can't.
