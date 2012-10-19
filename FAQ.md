@@ -104,26 +104,9 @@ A: This could indicate that you should provide (better) initial conditions. Use 
 
 A: Note that copies in Python are shallow by default and fx.output() gives a reference/pointer to an internal data structure. So if you want save fx.output(), you need to make a deep copy using for example DMatrix(fx.output()) before doing the next evaluation.
 
-**Q: Using the IPOPT solver on a simple system with an obvious solution, I get reports of "infeasibility" unless I specifify bounds**
-
-A: Beware that the inputs NLP_UBX and NLP_LBX to the ipoptsolver are both identically zero by default, such that the only feasibly point is all-zero. In fact any inputs in Casadi are always default zero. Just pick some reasonable bounds for your problem.
-
-**Q: I keep getting this weird error when I try simple MX multiplication in python**
-```
-Possible C/C++ prototypes are:
-prod(CasADi::MX *,CasADi::MX const &)
-prod(CasADi::MX *,double)
-```
-A: You have probably done a from numpy import * after the casadi import. This overwrote casadi.prod.
-Solution: import casadi as C and use C.prod instead of prod.
-
 **Q: ExternalFunction doesn't find my library, though it is in the working directory**
 
 A: On linux, try prefixing the library name with "./"
-
-**Q: In python, I cannot even do basic operations like sqrt: I get a NameError: name 'sqrt' is not defined**
-
-A: You should do a from numpy import * before you can use this functionality.
 
 **Q: In using the IdasIntegrator, I get error Module "IDASolve" returned flag -3 ("IDA_ERR_FAIL"). Consult Idas documentation.**
 
@@ -222,4 +205,4 @@ Strangely, animated plotting does not seem to work in Spyder.
 
 **... capture the output (stdout) generated from casadi in python**
 
- A: You can't.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   A: You can't.
