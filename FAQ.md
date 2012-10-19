@@ -95,7 +95,7 @@ valgrind python example_name.py
 If you have compiled CasADi using either Visual C++ or Eclipse, use the debugging facilities available in these tools.
 
 If the segmentation fault took place inside CasADi, please notify the developers.
- 
+
 **Q: My attempts to use KINSol solver always result in "The linear solver's setup function failed in an unrecoverable manner." **
 
 A: This could indicate that you should provide (better) initial conditions. Use output(0) to set them.
