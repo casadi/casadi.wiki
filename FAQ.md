@@ -96,16 +96,6 @@ valgrind python example_name.py
 If you have compiled CasADi using either Visual C++ or Eclipse, use the debugging facilities available in these tools.
 
 If the segmentation fault took place inside CasADi, please notify the developers.
-
-**Q:  My segmentation fault was caused in CVAdataStore... **
-
-A: There is something wrong with the checkpointing in Sundials. Increasing the number of steps per checkpoint (so that no checkpoints are created at all) is a workaround fix:
-```py
-integrator.setOption("steps_per_checkpoint",1000)
-```
-
-A better option to patch CVodes using the [following instructions](checkpointingbug). The same error also appears in IDAS.
-
  
 **Q: My attempts to use KINSol solver always result in "The linear solver's setup function failed in an unrecoverable manner." **
 
