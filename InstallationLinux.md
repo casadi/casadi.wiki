@@ -154,3 +154,4 @@ On compiling Ipopt with "--with-blas=BUILD" option: `unknown symbol sgemm, stpsv
 You have obtained HSL libraries with single precision support. Ipopt is not configured to make single precision routines available in coinblas. Two options to resolve this: 1) obtain a double precision copy of ma* . ( A version where `grep -i "sgemm" *.f` returns nothing) 2) manually edit the `Makefile.in` in `ipopt/ThirdParty/Blas`: at the locations were you find `dgemm.f` or `dgemm.lo`, add the corresponding single precision symbols: `sgemm.f` or `sgemm.lo`. Repeat if other symbols are missing.
 
 
+ 
