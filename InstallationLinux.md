@@ -29,13 +29,15 @@ Ipopt can be downloaded and installed from repositories. We do recommend you, ho
         * cd Lapack && ./get.Lapack && cd ..
         * cd Metis && ./get.Metis && cd .. (Graph Coloring tool used by e.g. Mumps)
         * cd Mumps && ./get.Mumps && cd .. (Sparse direct linear solver with permissive license)
-      - For the MA27 and MA57 linear solvers (strongly recommended), get the ma27ad.f, ma57ad.f and mc19ad.f source files from the [HSL archive](http://www.hsl.rl.ac.uk/archive/index.html) and copy into the CoinIpopt/ThirdParty/HSL directory.
+      - For the MA27 and MA57 linear solvers (strongly recommended), get the ma27ad.f, ma57ad.f and mc19ad.f source files from the [HSL archive](http://www.hsl.rl.ac.uk/archive/index.html) and copy into the CoinIpopt/ThirdParty/HSL directory. You might need to rename the files.
       - Compile and install IPOPT. Compiling -fPIC often helps and so does avoiding compiling shared libraries:
         * cd ..; mkdir build; cd build
         * ../configure --prefix=/usr/local --disable-shared ADD_FFLAGS=-fPIC ADD_CFLAGS=-fPIC ADD_CXXFLAGS=-fPIC
         * make; sudo make install
-
-If you install Ipopt in a non-standard location you should ensure that pkg-config can still find it. If "pkg-config --libs ipopt" does not return any output then you must "export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:pkgconfig_path" where pkgconfig_path is the path where ipopt.pc of your local installation lives (typically <ipopt_install_dir>/lib/pkgconfig).
+      - Test if pkg-config is able to find your Ipopt installation:
+        * pkg-config --libs ipopt
+      
+If this last test does not return your installed Ipopt libraries, you must "export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:pkgconfig_path" where pkgconfig_path is the path where ipopt.pc of your local installation lives (typically <ipopt_install_dir>/lib/pkgconfig).
 
 To compile support for parametric sensitivities in Ipopt you need to compile sIPOPT:
 ```
