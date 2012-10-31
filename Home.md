@@ -2,7 +2,7 @@
 
 # Welcome to the CasADi wiki!
 
-In the following pages, you will find instructions on how to install and use [CasADi](casadi.org), as well as pointers to how to get more help.
+In the following pages, you will find instructions on how to install and use [CasADi](http://casadi.org), as well as pointers to how to get more help.
 
 Help and support:
  * [Installation instructions](wiki/InstallationInstructions)
