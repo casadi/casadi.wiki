@@ -18,7 +18,7 @@
  - See section on WORHP below for instructions on installing WORHP.
 * Download and install CasADi from SVN, see below.
 
-**Installing Ipopt (optional) **
+### Installing Ipopt (optional)
 
 Ipopt can be downloaded and installed from repositories. We do recommend you, however, to download and compile Ipopt from sources. You will find instructions on how to do this on their [website](https://www.coin-or.org/Ipopt). Our experience is that installing Ipopt is very easy if you follow the installation instructions on website carefully, but very hard if you try to improvise. Here is a condensed version of the installation instructions:
 - Download the latest version from SVN:
@@ -59,10 +59,10 @@ cd <ipopt_source_dir>
 patch -p0 < path-to-get_reduced_hessian.patch
 ```
 
-**Installing WORHP (optional) **
+### Installing WORHP (optional)
 [WORHP](http://worhp.de) is a large-scale SQP method which is free for academic use. To use it point an environment variable towards your WORHP installation (e.g. by adding `export WORHP=<PATH_TO_WORHP>` to your `.bashrc`. 
 
-**Building CasADi from sources **
+### Building CasADi from sources
 
 Check out CasADi from SVN. We recommend you to use the trunk version for the latest bug fixes:
 ```
@@ -128,7 +128,7 @@ cd test/python
 python alltests.py
 ```
 
-## Common problems 
+### Common problems 
 
 `ImportError: /usr/lib/libipopt.so.0: undefined symbol: MPI_Init`
 
