@@ -64,11 +64,15 @@ patch -p0 < path-to-get_reduced_hessian.patch
 
 ### Building CasADi from sources
 
-Check out CasADi from GitHub. We recommend you to use the trunk version for the latest bug fixes:
+Check out CasADi from GitHub. We recommend you to use the `tested` branch for the latest bug fixes:
+```
+git clone https://github.com/casadi/casadi.git -b tested casadi
+```
+you can also have the (untested) bleeding edge by checking out the `develop` branch:
 ```
 git clone https://github.com/casadi/casadi.git -b develop casadi
 ```
-(you can check the state of the trunk [here](trunkstate))
+(you can check the state of the develop branch [here](trunkstate))
 
 After the initial clone, you can update with:
 ```
