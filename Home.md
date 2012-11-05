@@ -33,7 +33,7 @@ Mailing lists:
  * [Developers](https://lists.sourceforge.net/mailman/listinfo/casadi-developers)
  * No*users* mailing list, please use the [forum](http://sourceforge.net/projects/casadi/forums/forum/1271244)
 
-[Admin howto](wiki/adminhowto)
+[Admin howto](wiki/adminhowto) | [Repo structure](wiki/repostructure)
 
 ----
 **NEWS**
