@@ -1,7 +1,7 @@
 We basically follow the model in http://nvie.com/posts/a-successful-git-branching-model/, with one adaption:
 
-There is an additional perpetual branch 'tested'.
-Release branches come with a non-automated testerbot.
+There is an additional perpetual branch `tested`, which receives automatic merges from `develop`.
+Release branches come are treated separately by the testerbot.
 
 Other resources that explain the model:
 http://vimeo.com/16018419
