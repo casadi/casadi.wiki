@@ -7,3 +7,4 @@ Other resources that explain the model:
 http://vimeo.com/16018419
 http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow/
 
+Delopers are enouraged to ues `git flow init` as explained here http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow/
