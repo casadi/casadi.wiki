@@ -1,8 +1,8 @@
 ## Installation on LINUX 
 
 * To get started quickly, start off by grabbing as many dependencies as possible from repositories.
- - Ubuntu: ` sudo apt-get install gcc gfortran subversion cmake liblapack-dev --install-recommends `
- - Fedora: ` sudo yum install gcc gfortran subversion cmake lapack-dev `
+ - Ubuntu: ` sudo apt-get install gcc gfortran git cmake liblapack-dev --install-recommends `
+ - Fedora: ` sudo yum install gcc gfortran git cmake lapack-dev `
 * To compile the Python interface, you also need SWIG and a decent Python installation:
  - Ubuntu: ` sudo apt-get install swig ipython python-dev python-numpy python-scipy python-matplotlib --install-recommends`
  - Fedora: ` sudo yum install swig ipython python-devel numpy scipy python-matplotlib`
@@ -16,7 +16,7 @@
  - The QP-solver qpOASES, the sparse direct linear solver CSparse and the integrator suite Sundials are included in CasADi and do not need to be installed separately.
  - See section on IPOPT below for installing IPOPT, including its sIPOPT extension
  - See section on WORHP below for instructions on installing WORHP.
-* Download and install CasADi from SVN, see below.
+* Download and install CasADi from GitHub, see below.
 
 ### Installing Ipopt (optional)
 
@@ -64,15 +64,20 @@ patch -p0 < path-to-get_reduced_hessian.patch
 
 ### Building CasADi from sources
 
-Check out CasADi from SVN. We recommend you to use the trunk version for the latest bug fixes:
+Check out CasADi from GitHub. We recommend you to use the trunk version for the latest bug fixes:
 ```
-svn co https://casadi.svn.sourceforge.net/svnroot/casadi/trunk casadi
+git clone https://github.com/casadi/casadi.git -b develop casadi
 ```
 (you can check the state of the trunk [here](trunkstate))
 
+After the initial clone, you can update with:
+```
+git pull
+```
+
 Alternatively, you can also check out a release:
 ```
-svn co https://casadi.svn.sourceforge.net/svnroot/casadi/tags/v1.5.0beta casadi
+git clone https://github.com/casadi/casadi.git -b 1.5.1 casadi
 ```
 
 Create a build directory for an out-of-source build:
