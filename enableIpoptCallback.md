@@ -4,3 +4,4 @@ This snippet might be handy to achieve the copying on a linix system:
 
 ```
 find src -name *.hpp | xargs -I '{}' cp '{}' myipoptincludedir/coin
+```
