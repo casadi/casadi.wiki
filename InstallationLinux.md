@@ -81,7 +81,7 @@ git pull
 
 Alternatively, you can also check out a release:
 ```
-git clone https://github.com/casadi/casadi.git -b 1.5.1 casadi
+git clone https://github.com/casadi/casadi.git casadi && cd casadi && git checkout 1.5.1
 ```
 
 Create a build directory for an out-of-source build:
