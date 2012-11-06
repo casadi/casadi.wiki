@@ -6,5 +6,6 @@ Instructions on how to compile CasADi from sources:
  * [Installation on Linux](InstallationLinux)
  * [Installation on Mac OS X](InstallationMac)
  * [Installation on Windows](InstallationWindows)
+
 Instructions on how to use the pre-built binaries (currently only for Windows):
  * [Binary installation on Windows](BinaryInstallationWindows)
