@@ -16,7 +16,8 @@ In the following pages, you will find instructions on how to install and use [Ca
 Help and support:
  * [Installation instructions](wiki/InstallationInstructions)
  * [[FAQ]]
- * [Forum](http://sourceforge.net/projects/casadi/forums/forum/1271244)
+ * [Forum](https://groups.google.com/forum/?fromgroups=#!forum/casadi-users)
+ * [Old forum on Sourceforge](http://sourceforge.net/projects/casadi/forums/forum/1271244)
  * [IRC #casadi on freenode](http://webchat.freenode.net/?channels=casadi)
  * [Known issues](wiki/knownissues)
  * [Additional support](wiki/support)
@@ -36,11 +37,6 @@ References:
  * [List of interfaces](wiki/interfaces)
  * [[Publications]]
  * [Design decisions](wiki/designdecisions)
-
-Mailing lists:
- * [Announcements](https://lists.sourceforge.net/mailman/listinfo/casadi-announcements) for new releases of CasADi and other major events (few mails per year)
- * [Developers](https://lists.sourceforge.net/mailman/listinfo/casadi-developers)
- * No*users* mailing list, please use the [forum](http://sourceforge.net/projects/casadi/forums/forum/1271244)
 
 [Admin howto](wiki/adminhowto) | [Repo structure](wiki/repostructure)
 
