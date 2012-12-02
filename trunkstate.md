@@ -1,4 +1,4 @@
-The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was 39b715a, 14474d1. 
+The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was 4f78c3c. 
  Here's the log file for step 'trunktesterbot': 
 ```
 python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py symbolic.py" -memcheck
@@ -382,7 +382,7 @@ AssertionError: In : IdasIntegrator: {'x': x, 't': t} => {'ode': (x*t)}, {} => {
  at elem(0,0):  9.8012476721076325e+01 <-> 9.8012476869065509e+01
 
 ----------------------------------------------------------------------
-Ran 22 tests in 2.086s
+Ran 22 tests in 2.302s
 
 FAILED (failures=1)
 
