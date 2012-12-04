@@ -53,7 +53,7 @@ cp <ipopt_source_dir>/Ipopt/contrib/sIPOPT/src/*.hpp <ipopt_installation_dir>/in
 cp <ipopt_source_dir>/Ipopt/src/Algorithm/*.hpp <ipopt_installation_dir>/include/coin/
 ```
 
-The reduced Hessian calculator in sIPOPT only prints out the calculated reduced Hessian to screen. If you want to be able to retrieve it, you need to download and apply the [attachment:get_reduced_hessian.patch following patch] to sIPOPT:
+The reduced Hessian calculator in sIPOPT only prints out the calculated reduced Hessian to screen. If you want to be able to retrieve it, you need to download and apply the [following patch](https://github.com/casadi/casadi/blob/master/misc/get_reduced_hessian.patch) to sIPOPT:
 ```
 cd <ipopt_source_dir>
 patch -p0 < path-to-get_reduced_hessian.patch
