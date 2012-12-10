@@ -1,4 +1,4 @@
-The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was a1af090072f562cba9129f99493c418e3df9ac60, changelist . 
+The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was 8538a162a547bb880ceea7598f418f5f0105fe54, changelist . 
  Here's the log file for step 'trunktesterbot': 
 ```
 python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py symbolic.py" -memcheck
@@ -20,6 +20,6 @@ Traceback (most recent call last):
     if kill_tree:
 NameError: global name 'kill_tree' is not defined
 make: *** [unittests_py] Error 1
-grep: write error: Broken pipe
+grep: write error
 
 ```
