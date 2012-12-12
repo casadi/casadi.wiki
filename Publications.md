@@ -1,15 +1,19 @@
 ### Citing CasADi 
 To cite CasADi, please use the following bibtex entry:
 ```
-@INPROCEEDINGS{Andersson2012,
-author = {Joel Andersson and Johan {\AA}kesson and Moritz Diehl},
+@incollection{Andersson2012,
+author={Joel Andersson  and Johan {\AA}kesson  and Moritz Diehl},
 title = {{CasADi} -- {A} symbolic package for automatic differentiation and optimal control},
-booktitle = {Recent Advances in Algorithmic Differentiation},
-year = {2012},
-editor={S. Forth and P. Hovland and E. Phipps and J. Utke and A. Walther},
-series={{L}ecture {N}otes in {C}omputational {S}cience and {E}ngineering},
-publisher = {Springer},
-address = {Berlin},
+year={2012},
+isbn={978-3-642-30022-6},
+booktitle={Recent Advances in Algorithmic Differentiation},
+volume={87},
+series={Lecture Notes in Computational Science and Engineering},
+editor={Forth, Shaun and Hovland, Paul and Phipps, Eric and Utke, Jean and Walther, Andrea},
+doi={10.1007/978-3-642-30023-3_27},
+url={http://dx.doi.org/10.1007/978-3-642-30023-3_27},
+publisher={Springer Berlin Heidelberg},
+pages={297-307},
 }
 ```
 
@@ -20,4 +24,3 @@ address = {Berlin},
  * [CasADi presentation](http://www.vehicular.isy.liu.se/Edu/Courses/NumericalOptimalControl/Slides/20110616LinkopingCasadi.pdf), Joel Andersson, Moritz Diehl, Linköping, june 2011
  * CasADi - A symbolic package for automatic differentiation and optimal control, Joel Andersson; Johan Åkesson; Moritz Diehl, Proc. 6th International Conference on Automatic Differentiation, 2012,
  * Dynamic optimization with CasADi, Joel Andersson; Johan Åkesson; Moritz Diehl, Technical report, 2012
-
