@@ -4,16 +4,13 @@ To cite CasADi, please use the following bibtex entry:
 @incollection{Andersson2012,
 author={Joel Andersson  and Johan {\AA}kesson  and Moritz Diehl},
 title = {{CasADi} -- {A} symbolic package for automatic differentiation and optimal control},
-year={2012},
-isbn={978-3-642-30022-6},
 booktitle={Recent Advances in Algorithmic Differentiation},
-volume={87},
 series={Lecture Notes in Computational Science and Engineering},
-editor={Forth, Shaun and Hovland, Paul and Phipps, Eric and Utke, Jean and Walther, Andrea},
-doi={10.1007/978-3-642-30023-3_27},
-url={http://dx.doi.org/10.1007/978-3-642-30023-3_27},
-publisher={Springer Berlin Heidelberg},
+volume={87},
 pages={297-307},
+editor={Forth, Shaun and Hovland, Paul and Phipps, Eric and Utke, Jean and Walther, Andrea},
+publisher={Springer Berlin Heidelberg},
+year={2012},
 }
 ```
 
