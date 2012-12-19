@@ -13,6 +13,7 @@ We recommend you to install CasADi using the Macports package handler. Here are 
     * Copy the following lines to ~/.profile in order to get Spyder working
       - `export LANG=en_US.UTF-8`
       - `export LC_CTYPE=en_US.UTF-8`
+    * Close the terminal and open up a new one
     * Download and install IPOPT and other third party (optional) dependencies exactly as for [InstallationLinux Linux].
     * Download and install CasADi from GitHub:
       - `git clone https://github.com/casadi/casadi.git -b tested casadi`
