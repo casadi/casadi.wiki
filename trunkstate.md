@@ -1,12 +1,1 @@
-The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was None, changelist 94a9b33. 
- Here's the log file for step 'git': 
-```
-fatal: Could not parse object '94a9b338a39e84878fd64ada3dcab83b9739d028'.
-ERROR: GitHub is offline for maintenance. See http://status.github.com for more info.
-fatal: The remote end hung up unexpectedly
-Initialized empty Git repository in /home/casadibot/slaves/trunktesterbot/full/source/.git/
-fatal: Could not parse object '94a9b338a39e84878fd64ada3dcab83b9739d028'.
-ERROR: GitHub is offline for maintenance. See http://status.github.com for more info.
-fatal: The remote end hung up unexpectedly
-
-```
+The [develop branch](/casadi/casadi/tree/develop) was found WORKING by [[trunktesterbot]]. The last checked revision was 23c9991762abe83cdff79a3459322fe424a4f09e, changelist 2456841, 6d6eace, e658236, f481f78, 800dc26, c866322, a56923a, c716468, 23c9991
