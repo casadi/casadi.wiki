@@ -17,6 +17,6 @@ We recommend you to install CasADi using the Macports package handler. Here are 
     * Download and install IPOPT and other third party (optional) dependencies exactly as for [InstallationLinux Linux].
     * Download and install CasADi from GitHub:
       - `git clone https://github.com/casadi/casadi.git -b tested casadi`
-      - `mkdir build; cd build; cmake ..; make all python; sudo make install_python`
-*Warning: `sudo make install_python` will install CasADi into your system Python paths (e.g. /usr/local), #475*
-
+      - `cd casadi; mkdir build; cd build;`
+      - `cmake ..; make all python; sudo make install_python` (installs into your Python paths)
+      - or `cmake -DPYTHON_PREFIX=<where-to-put-casadi-module>  ; make all python; make install_python` (custom location)
