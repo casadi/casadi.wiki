@@ -19,4 +19,4 @@ We recommend you to install CasADi using the Macports package handler. Here are 
       - `git clone https://github.com/casadi/casadi.git -b tested casadi`
       - `cd casadi; mkdir build; cd build;`
       - `cmake ..; make all python; sudo make install_python` (installs into your Python paths)
-      - or `cmake -DPYTHON_PREFIX=<where-to-put-casadi-module>  ; make all python; make install_python` (custom location)
+      - or `cmake -DPYTHON_PREFIX=<where-to-put-casadi-module>  ..; make all python; make install_python` (custom location)
