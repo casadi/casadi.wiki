@@ -96,7 +96,7 @@ Generate a makefile and build
 cmake ..
 ```
 
-Look at the output and make sure that CMake was able to find the software that you wanted to use together with CasADi. If a certain software was not found correctly, edit the CMakeCache.txt file which should have been generated in your build directory. Note that CasADi will only compile interfaces to software it is able to locate.
+Look at the output and make sure that CMake was able to find the software that you wanted to use together with CasADi. If a certain software was not found correctly, edit the CMakeCache.txt file which should have been generated in your build directory. Note that CasADi will only compile interfaces to software it is able to locate. In particular, you might want to change `PYTHON_PREFIX` if you do not wish CasADi to be installed into your Python distribution.
 
 Now build CasADi from source:
 ```
@@ -113,8 +113,8 @@ To be able to use the Python interface you can install it in a place where your 
 sudo make install_python
 ```
 
-If you do not wish CasADi to be installed into your Python distribution, you can as an alternative just make sure that CasADi's Python front-end is in your Python path, e.g. by inserting 
-` export PYTHONPATH=:${PYTHONPATH}:path-to-casadi-build/python:path-to-casadi-build/lib ` into your .bashrc file:
+If you installed CasADi's Python front-end into a non-standard location (by setting the flag `PYTHON_PREFIX`, see above), make sure that the module is in your Python path, e.g. by inserting 
+` export PYTHONPATH=:${PYTHONPATH}:<python_prefix>` into your .bashrc file:
 
 To generate the experimental Octave front-end, type:
 ```
