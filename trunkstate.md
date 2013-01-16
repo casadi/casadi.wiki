@@ -1,4 +1,4 @@
-The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was c552527b02e22c4ed21921537b6fc3988977a0e2, changelist . 
+The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was 6a10b6692b2f6836c99b930a892ea70d608afeba, changelist . 
  Here's the log file for step 'trunktesterbot': 
 ```
 python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py" # No memory checks
@@ -42,12 +42,12 @@ vec SXFunction
 ERROR: test_scc_blkdiag_sparse (__main__.Sparsitytests)
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "sparsity.py", line 443, in test_scc_blkdiag_sparse
-    Ai = [self.randDMatrix(d,d,0.6,symm=True) for i,d in enumerate ([random.randint(1,10) for j in range(10)])]
-TypeError: randDMatrix() got an unexpected keyword argument 'symm'
+  File "sparsity.py", line 461, in test_scc_blkdiag_sparse
+    n = AP.sparsity().stronglyConnectedComponents(p,r)
+TypeError: stronglyConnectedComponents() takes exactly 1 argument (3 given)
 
 ----------------------------------------------------------------------
-Ran 17 tests in 0.087s
+Ran 17 tests in 0.085s
 
 FAILED (errors=1)
 
