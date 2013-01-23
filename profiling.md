@@ -17,5 +17,6 @@ Note that python profiling stops at the SWIG boundary. To really get profiling o
 ```
 perf record -- python myscript.py
 perf report -n --comm=python
+```
 
 Note that perf can possibly disrupt your system permanently.
