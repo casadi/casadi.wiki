@@ -7,7 +7,7 @@ You can check whether such hot-fix commits resolve the issue without waiting for
 git stash && git cherry-pick << hash(es) of the fixing commits >> && git stash pop
 ```
 
-Go ahead, check if the hotfix helps and provide feedback to the CasADi developers.
+Go ahead, check if the hot-fix helps and provide feedback to the CasADi developers.
 
 
 
