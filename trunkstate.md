@@ -1,4 +1,4 @@
-The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was 401a5907d29f8ea3569dda861b9b14482d8816ac, changelist 6793e4c, 2ad8ad7, 0cb3aa2, 97a0d27, 8da4124, 3d07201, 401a590. 
+The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was 3b8e23de9e5d54a570961f52459809dc5d731d6d, changelist . 
  Here's the log file for step 'python': 
 ```
 [  0%] Built target casadi_ooqp_interface
@@ -18,7 +18,6 @@ The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktes
 [ 98%] Built target casadi_csparse_interface
 [100%] Built target casadi_dsdp_interface
 [100%] Swig source
-Scanning dependencies of target _casadi
 [100%] Building CXX object swig/CMakeFiles/_casadi.dir/casadiPYTHON_wrap.o
 /home/casadibot/slaves/trunktesterbot/full/source/build/swig/casadiPYTHON_wrap.cxx: In function ‘PyObject* _wrap_FX_setInputScheme(PyObject*, PyObject*)’:
 /home/casadibot/slaves/trunktesterbot/full/source/build/swig/casadiPYTHON_wrap.cxx:190571:3: error: ‘InputOutputScheme’ was not declared in this scope
