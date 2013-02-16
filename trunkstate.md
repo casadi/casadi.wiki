@@ -1,4 +1,4 @@
-The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was 61f2d63449ce20992a92af1214372a7b3d352e42, changelist 2772755, d66e691, 07743a8, 904eaaf, 29d20ed, 9d63c11, bc4da78, 4487584, 617dac3, 4d49018, 9401eea, 61f2d63. 
+The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was f58f58e3ecbdcab1fdfd9179ded22ef0b6fbc436, changelist . 
  Here's the log file for step 'trunktesterbot': 
 ```
 python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py" # No memory checks
