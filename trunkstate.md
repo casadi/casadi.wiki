@@ -1,4 +1,4 @@
-The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was efb295271a814748f61e3d6814acdce2ba1f3f30, changelist e918f94, cf54d04, f8634a1, 047930c, aad04d2, 5b33a44, 72b31db, ab513f8, 4d62de3, f8989d3, 9647803, 4d9140a, f44e77a, ad06bef, cced52a, 9c7db18, b78faae, c2a2662, ee70e88, 4f8cb63, e054180, ec87594, c7fb624, 8f19923, 7aa6724, e231d20, 5c06b6f, 17cfa81, c6f0b24, 698be0a, ac21d48, eb33d7a, 043eb4e, 90e363e, 03fe376, 5b47276, 8d9361b, 825c308, f33d992, 22f2c69, d401ddb, ec7b607, a478cc1, d20d01e, ff2af40, 99373a8, 6fe1f0a, bfd6852, 5d0d458, 49de896, 455fbdd, 156d225, 42ffe5f, 9160400, 5cc40f3, 6790838, 3ac50fb, 471c639, c5a6d12, 856e1da, 71b9d64, 475f160, 7bcfcf5, 02f83b4, 20f8929, e34d21f, a68a958, 3f36049, efb2952. 
+The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was c0de026c57bca905626d4130b0b97c50e98a157e, changelist c0de026. 
  Here's the log file for step 'trunktesterbot': 
 ```
 python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py" # No memory checks
@@ -87,7 +87,7 @@ C.mapping() =
 Traceback (most recent call last):
   File "mapping.py", line 39, in <module>
     print "C.mapping() = ", C.mapping()
-  File "/home/casadibot/slaves/trunktesterbot/full/source/build/python/casadi/casadi.py", line 12923, in mapping
+  File "/home/casadibot/slaves/trunktesterbot/full/source/build/python/casadi/casadi.py", line 12935, in mapping
     return _casadi.MX_mapping(self, iind)
 RuntimeError: The assertion "m!=0" on line 990 of file "/home/casadibot/slaves/trunktesterbot/full/source/symbolic/mx/mx.cpp" failed. 
 mapping: argument MX should point to a Mapping node
