@@ -42,6 +42,10 @@ References:
 
 # News
 
+
+*7 March 2013:*<br>
+Version 1.6.0 has now been released. See the [list of changes](wiki/changes_1_6_0) for a list of changes from the previous release. Also see the [changes from the release to the current trunk version](wiki/changes_1_7_0). Check the [documentation for this release](http://casadi.sourceforge.net/v1.6.0/api/html/annotated.html).
+
 *7 October 2012:*<br>
 Version 1.5.0beta has now been released. See the [list of changes](wiki/changes_1_5_0) for a list of changes from the previous release. Also see the [changes from the release to the current trunk version](wiki/changes_1_6_0). Check the [documentation for this release](http://casadi.sourceforge.net/v1.5.0beta/api/html/annotated.html).
 
