@@ -2,6 +2,7 @@
 ----
  * NLP solvers
    * [IPOPT](http://www.coin-or.org/Ipopt/) (primal-dual interior point) [Ipopt tips](ipopttips)
+   * [WORHP](http://www.worhp.de/) (SQP)
    * [KNITRO](http://www.ziena.com/knitro.htm) (interior point or SQP)
    * [LiftOpt](http://www.iwr.uni-heidelberg.de/~Jan.Albersmeyer/liftopt/) (lifted Newton)
 
