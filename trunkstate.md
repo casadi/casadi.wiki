@@ -1,4 +1,4 @@
-The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was 7b88f93061205fcdd950ac71133df7c9082f57c4, changelist . 
+The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was 99e18aed9808a893e5d2e157fc450dd15be15b44, changelist . 
  Here's the log file for step 'trunktesterbot': 
 ```
 python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py" # No memory checks
@@ -121,9 +121,9 @@ In ../examples/python, vdp_collocation2.py failed:
 returncode:  1
 
 Traceback (most recent call last):
-  File "vdp_collocation2.py", line 133, in <module>
-    V = msymStruct([
-NameError: name 'msymStruct' is not defined
+  File "vdp_collocation2.py", line 152, in <module>
+    vars_init["X",:,:] = repeat(repeat(x_init))
+NameError: name 'repeat' is not defined
 
 ==============================
 06. sensitivity_analysis.py
