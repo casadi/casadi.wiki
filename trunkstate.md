@@ -1,1 +1,1 @@
-The [develop branch](/casadi/casadi/tree/develop) was found WORKING by [[trunktesterbot]]. The last checked revision was d8611b2cf9739f4cac71dae1ff776c4ab761ce99, changelist 7e8cd9d, 465fa27, cb40807, 42399e8, 7e09a11, 6b11540, f29960d, a98052b, 6bd8500, c2fa27a, b7ea420, 77182bc, d8611b2
+The [develop branch](/casadi/casadi/tree/develop) was found WORKING by [[trunktesterbot]]. The last checked revision was c0e3486656040cff926fb3651292b15227d3efdd, changelist c0e3486
