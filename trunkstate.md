@@ -1,4 +1,4 @@
-The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was b7505f92d5706a9ec358f41788bc1f2e8411f0dc, changelist . 
+The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was ba7bd9ee93c662db170bf49adc39dd2fc40f4c19, changelist . 
  Here's the log file for step 'trunktesterbot': 
 ```
 python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py" # No memory checks
@@ -115,76 +115,6 @@ Running test in ../examples/python
 03. vdp_collocation.py
 04. dae_collocation.py
 05. mhe_spring_damper.py
-In ../examples/python, mhe_spring_damper.py failed:
-==============================
-returncode:  1
-
-******************************************************************************
-This program contains Ipopt, a library for large-scale nonlinear optimization.
- Ipopt is released as open source code under the Eclipse Public License (EPL).
-         For more information visit http://projects.coin-or.org/Ipopt
-******************************************************************************
-
-This is Ipopt version 3.10.1, running with linear solver ma57.
-
-Number of nonzeros in equality constraint Jacobian...:       72
-Number of nonzeros in inequality constraint Jacobian.:        0
-Number of nonzeros in Lagrangian Hessian.............:       21
-
-Total number of variables............................:       29
-                     variables with only lower bounds:        0
-                variables with lower and upper bounds:        0
-                     variables with only upper bounds:        0
-Total number of equality constraints.................:       18
-Total number of inequality constraints...............:        0
-        inequality constraints with only lower bounds:        0
-   inequality constraints with lower and upper bounds:        0
-        inequality constraints with only upper bounds:        0
-
-iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
-   0  9.9571735e+00 7.08e-03 1.80e+01  -1.0 0.00e+00    -  0.00e+00 0.00e+00   0
-   1  8.4259366e+00 1.11e-16 6.31e-13  -1.0 3.52e-02    -  1.00e+00 1.00e+00f  1
-
-Number of Iterations....: 1
-
-                                   (scaled)                 (unscaled)
-Objective...............:   1.3249126993759643e+00    8.4259365951277960e+00
-Dual infeasibility......:   6.3060667798708891e-13    4.0104166015512010e-12
-Constraint violation....:   1.1102230246251565e-16    1.1102230246251565e-16
-Complementarity.........:   0.0000000000000000e+00    0.0000000000000000e+00
-Overall NLP error.......:   6.3060667798708891e-13    4.0104166015512010e-12
-
-
-Number of objective function evaluations             = 2
-Number of objective gradient evaluations             = 2
-Number of equality constraint evaluations            = 2
-Number of inequality constraint evaluations          = 0
-Number of equality constraint Jacobian evaluations   = 2
-Number of inequality constraint Jacobian evaluations = 0
-Number of Lagrangian Hessian evaluations             = 1
-Total CPU secs in IPOPT (w/o function evaluations)   =      0.000
-Total CPU secs in NLP function evaluations           =      0.000
-
-EXIT: Optimal Solution Found.
-time spent in eval_f: 0 s.
-time spent in eval_grad_f: 0 s.
-time spent in eval_g: 0 s.
-time spent in eval_jac_g: 0 s.
-time spent in eval_h: 0 s.
-time spent in main loop: 0 s.
-time spent in callback function: 0 s.
-time spent in callback preparation: 0 s.
-
-Traceback (most recent call last):
-  File "mhe_spring_damper.py", line 178, in <module>
-    solution = shooting(nlp_solver.output("x_opt"))
-  File "/home/casadibot/slaves/trunktesterbot/full/source/build/python/casadi/casadi.py", line 15591, in output
-    return _casadi.IOInterfaceFX_output(self, *args)
-RuntimeError:  on line 268 of file "/home/casadibot/slaves/trunktesterbot/full/source/./symbolic/fx/io_interface.hpp"
-FXInternal::schemeEntry: could not find entry 'x_opt' in NLPOutput. Available names are: x, f, g, lam_x, lam_g, lam_p.
-
-
-==============================
 06. vdp_collocation2.py
 07. sensitivity_analysis.py
 08. lqr_control.py
@@ -199,7 +129,155 @@ FXInternal::schemeEntry: could not find entry 'x_opt' in NLPOutput. Available na
 17. dae_acado.py
 18. dae_single_shooting_in_30_lines.py
 19. thermodynamics_example.py
-Ran 19 tests, 1 fails.
-make: *** [examples_code_py] Error 1
+Ran 19 tests, 0 fails.
+python internal/test_cppcmake.py '../examples/cplusplus' -skipfiles="test_liftopt.cpp casadi_error_handling.cpp parametric_sensitivities.cpp reduced_hessian.cpp test_opencl.cpp nlp_codegen.cpp codegen_usage.cpp"
+Running test in ../examples/cplusplus
+01. parametric_nlp.cpp
+In ../examples/cplusplus, parametric_nlp.cpp failed:
+==============================
+returncode:  -6
+
+******************************************************************************
+This program contains Ipopt, a library for large-scale nonlinear optimization.
+ Ipopt is released as open source code under the Eclipse Public License (EPL).
+         For more information visit http://projects.coin-or.org/Ipopt
+******************************************************************************
+
+This is Ipopt version 3.10.1, running with linear solver ma27.
+
+Number of nonzeros in equality constraint Jacobian...:        6
+Number of nonzeros in inequality constraint Jacobian.:        0
+Number of nonzeros in Lagrangian Hessian.............:        0
+
+Total number of variables............................:        3
+                     variables with only lower bounds:        3
+                variables with lower and upper bounds:        0
+                     variables with only upper bounds:        0
+Total number of equality constraints.................:        2
+Total number of inequality constraints...............:        0
+        inequality constraints with only lower bounds:        0
+   inequality constraints with lower and upper bounds:        0
+        inequality constraints with only upper bounds:        0
+
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+   0  4.5100000e-02 3.63e+00 4.11e-01   0.0 0.00e+00    -  0.00e+00 0.00e+00   0
+   1  5.8528190e-01 8.88e-16 9.03e-02  -1.0 3.89e-01    -  3.33e-01 1.00e+00h  1
+   2  5.5929965e-01 8.88e-16 2.83e-09  -3.2 7.61e-02    -  1.00e+00 1.00e+00f  1
+   3  5.5212238e-01 0.00e+00 3.94e-10  -4.1 4.67e-02    -  1.00e+00 1.00e+00f  1
+   4  5.5108921e-01 0.00e+00 9.10e-11  -4.7 2.01e-02    -  1.00e+00 1.00e+00f  1
+   5  5.5102112e-01 0.00e+00 1.70e-11  -5.5 6.02e-03    -  1.00e+00 1.00e+00f  1
+   6  5.5102041e-01 8.88e-16 1.03e-06 -10.4 6.71e-04    -  9.99e-01 1.00e+00f  1
+   7  5.5102041e-01 8.88e-16 2.13e-16 -11.0 8.26e-06    -  1.00e+00 1.00e+00h  1
+
+Number of Iterations....: 7
+
+                                   (scaled)                 (unscaled)
+Objective...............:   5.5102040816326536e-01    5.5102040816326536e-01
+Dual infeasibility......:   2.1323374608061069e-16    2.1323374608061069e-16
+Constraint violation....:   8.8817841970012523e-16    8.8817841970012523e-16
+Complementarity.........:   2.3167546862298841e-10    2.3167546862298841e-10
+Overall NLP error.......:   2.3167546862298841e-10    2.3167546862298841e-10
+
+
+Number of objective function evaluations             = 8
+Number of objective gradient evaluations             = 8
+Number of equality constraint evaluations            = 8
+Number of inequality constraint evaluations          = 0
+Number of equality constraint Jacobian evaluations   = 8
+Number of inequality constraint Jacobian evaluations = 0
+Number of Lagrangian Hessian evaluations             = 0
+Total CPU secs in IPOPT (w/o function evaluations)   =      0.008
+Total CPU secs in NLP function evaluations           =      0.000
+
+EXIT: Optimal Solution Found.
+time spent in eval_f: 0 s.
+time spent in eval_grad_f: 0 s.
+time spent in eval_g: 0 s.
+time spent in eval_jac_g: 0 s.
+time spent in eval_h: 0 s.
+time spent in main loop: 0.01 s.
+time spent in callback function: 0 s.
+time spent in callback preparation: 0 s.
+-----
+Optimal solution for p = [5,1]:
+                   Objective: 0.55102
+             Primal solution: [0.632653,0.387755,0.0204082]
+           Dual solution (x): [-1.58016e-11,-2.63145e-11,-1.13521e-08]
+           Dual solution (g): [-0.163265,-0.285714]
+This is Ipopt version 3.10.1, running with linear solver ma27.
+
+Number of nonzeros in equality constraint Jacobian...:        6
+Number of nonzeros in inequality constraint Jacobian.:        0
+Number of nonzeros in Lagrangian Hessian.............:        0
+
+Total number of variables............................:        3
+                     variables with only lower bounds:        3
+                variables with lower and upper bounds:        0
+                     variables with only upper bounds:        0
+Total number of equality constraints.................:        2
+Total number of inequality constraints...............:        0
+        inequality constraints with only lower bounds:        0
+   inequality constraints with lower and upper bounds:        0
+        inequality constraints with only upper bounds:        0
+
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+   0  4.5100000e-02 3.13e+00 4.11e-01   0.0 0.00e+00    -  0.00e+00 0.00e+00   0
+   1  5.0035920e-01 0.00e+00 1.42e-01  -1.7 3.51e-01    -  3.08e-01 1.00e+00h  1
+   2  5.0018529e-01 0.00e+00 4.18e-10  -4.1 4.61e-04    -  1.00e+00 1.00e+00f  1
+   3  5.0000069e-01 1.11e-16 7.84e-07  -9.9 4.91e-04    -  9.99e-01 1.00e+00f  1
+   4  4.9999999e-01 8.88e-16 4.72e-17 -11.0 1.87e-06    -  1.00e+00 1.00e+00f  1
+
+Number of Iterations....: 4
+
+                                   (scaled)                 (unscaled)
+Objective...............:   4.9999999002239143e-01    4.9999999002239143e-01
+Dual infeasibility......:   4.7243944229933345e-17    4.7243944229933345e-17
+Constraint violation....:   8.8817841970012523e-16    8.8817841970012523e-16
+Complementarity.........:   2.2390289229738654e-11    2.2390289229738654e-11
+Overall NLP error.......:   2.2390289229738654e-11    2.2390289229738654e-11
+
+
+Number of objective function evaluations             = 5
+Number of objective gradient evaluations             = 5
+Number of equality constraint evaluations            = 5
+Number of inequality constraint evaluations          = 0
+Number of equality constraint Jacobian evaluations   = 5
+Number of inequality constraint Jacobian evaluations = 0
+Number of Lagrangian Hessian evaluations             = 0
+Total CPU secs in IPOPT (w/o function evaluations)   =      0.004
+Total CPU secs in NLP function evaluations           =      0.000
+
+EXIT: Optimal Solution Found.
+time spent in eval_f: 0 s.
+time spent in eval_grad_f: 0 s.
+time spent in eval_g: 0 s.
+time spent in eval_jac_g: 0 s.
+time spent in eval_h: 0 s.
+time spent in main loop: 0.01 s.
+time spent in callback function: 0 s.
+time spent in callback preparation: 0 s.
+-----
+Optimal solution for p = [4.5,1]:
+                   Objective: 0.5
+
+terminate called after throwing an instance of 'CasADi::CasadiException'
+  what():   on line 268 of file "/home/casadibot/slaves/trunktesterbot/full/source/./symbolic/fx/io_interface.hpp"
+FXInternal::schemeEntry: could not find entry 'x_opt' in NLPOutput. Available names are: x, f, g, lam_x, lam_g, lam_p.
+
+
+==============================
+02. rocket_single_shooting.cpp
+03. rocket_mx_and_sx.cpp
+04. cstr.cpp
+05. multiple_shooting_from_scratch.cpp
+06. sensitivity_analysis.cpp
+07. test_csparse_casadi.cpp
+08. vdp_multiple_shooting.cpp
+09. ipopt_nl.cpp
+10. propagating_sparsity.cpp
+11. rocket_ipopt.cpp
+12. det_minor_mx.cpp
+Ran 12 tests, 1 fails.
+make: *** [examples_code_cpp] Error 1
 
 ```
