@@ -1,5 +1,5 @@
 ## Changes from version 1.6.0beta to trunk
-* A python tool was added that facilitates the creation of structured data. If you find yourself pondering over indices and ordering far too often, and writing code with magic numbers and interleaving slices, consider adopting the 'structure' tool: [tutorial](http://casadi.sourceforge.net/tutorials/tools/structure.pdf) [example](https://github.com/casadi/casadi/blob/develop/examples/python/vdp_collocation2.py)
+* A python tool was added that facilitates the creation of structured data. If you find yourself pondering over indices and ordering far too often, and writing code with magic numbers and interleaving slices, consider adopting the 'structure' tool: [tutorial](http://casadi.sourceforge.net/tutorials/tools/structure.pdf), [example](https://github.com/casadi/casadi/blob/develop/examples/python/vdp_collocation2.py)
 
 * The input/output signature of NLPSolver and derived classes has changed, see [#566](https://github.com/casadi/casadi/issues/566), you can use the conversion script located at `misc/update_nlp_solver_signature.sh` to update your existing code. To run it, issue `sh <path_to_casadi>/misc/update_nlp_solver_signature.sh` in the root of the directory that needs to be updated.
 
