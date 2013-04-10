@@ -1,2 +1,3 @@
 ## Installation on Windows - compiling from sources 
 
+There are a number of different ways to build CasADi on a Windows machine. The way we recommend is to compile the tool with the MinGW compiler using MSYS. The easiest way to do this is using JModelica.org's(http://www.jmodelica.org/) software development kit (SDK), which will automatically download the latest trunk version of CasADi. Follow the instructions on their website. The JModelica.org SDK will require you to install Python. If you choose to install [Python(x,y)](http://www.pythonxy.com), then you will get a complete Python installation with all the packages that you will need to get started, including the recommended Python IDE Spyder.
