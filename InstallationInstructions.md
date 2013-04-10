@@ -1,8 +1,9 @@
 ## Installing CasADi 
 
 ### Quick install (binary)
- * [Windows](BinaryInstallationWindows)
- * [Linux](BinaryInstallationLinux)
+[Download](http://sourceforge.net/projects/casadi/files/CasADi/)
+ * [Windows instructions](BinaryInstallationWindows)
+ * [Linux instructions](BinaryInstallationLinux)
 
 ### Build from sources
 
