@@ -64,25 +64,26 @@ patch -p0 < path-to-get_reduced_hessian.patch
 
 ### Building CasADi from sources
 
-Check out CasADi from GitHub. We recommend you to use the `tested` branch for the latest bug fixes:
+Check out CasADi from GitHub. Since CasADi is still rapidly evolving, you must make a choice about what version to use. 
+
+***
+Option 1: Use the `tested` branch for the latest bug fixes:
 ```
 git clone https://github.com/casadi/casadi.git -b tested casadi
 ```
-you can also have the (untested) bleeding edge by checking out the `develop` branch:
+Option 2: Check out an official release:
 ```
-git clone https://github.com/casadi/casadi.git -b develop casadi
+git clone https://github.com/casadi/casadi.git casadi && cd casadi && git checkout 1.6.x
 ```
-(you can check the state of the develop branch [here](trunkstate))
 
-After the initial clone, you can update with:
+After the initial clone, you can in both cases update with:
 ```
 git pull
 ```
 
-Alternatively, you can also check out a release:
-```
-git clone https://github.com/casadi/casadi.git casadi && cd casadi && git checkout 1.5.1
-```
+When using the official release tag (option 2), any updates will be backwards compatible.
+***
+
 
 Create a build directory for an out-of-source build:
 ```
