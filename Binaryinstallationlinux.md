@@ -4,5 +4,5 @@ We are currently testing the distribution installers for Linux, precompiled for 
 
 Prerequisites: `sudo apt-get install libgfortran3 python-numpy`
 
-Download the file with `.deb` extension [from here](https://sourceforge.net/projects/casadi/files/CasADi) and run the following command in the directory where you downloaded it:
+Download the file with `.deb` extension [from here](http://docs.casadi.org) and run the following command in the directory where you downloaded it:
 `sudo dpkg -i <casadi*.deb>`
