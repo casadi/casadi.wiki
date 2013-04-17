@@ -12,5 +12,5 @@ f.init()
 f.setInput(x_value,"x") # instead of "f.setInput(x_value,DAE_X)"
 f.setInput(p_value,"p") # instead of "f.setInput(p_value,DAE_P)"
 ```
-Although the old syntax will continue to work, we changing to the new syntax will hopefully make your code more readable. You can use the conversion script located at `misc/update_ioscheme_names.sh` to update your existing code. To run it, issue `sh <path_to_casadi>/misc/update_ioscheme_names.sh` in the root of the directory that needs to be updated. Note that the signature of the NLP solver will only be updated if the script `update_nlp_solver_signature.sh` above already has been applied.
+Although the old syntax will continue to work, changing to the new syntax will hopefully make your code more readable. You can use the conversion script located at `misc/update_ioscheme_names.sh` to update your existing code. To run it, issue `sh <path_to_casadi>/misc/update_ioscheme_names.sh` in the root of the directory that needs to be updated. Note that the signature of the NLP solver will only be updated if the script `update_nlp_solver_signature.sh` above already has been applied.
 
