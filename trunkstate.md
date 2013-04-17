@@ -1,1 +1,1 @@
-The [develop branch](/casadi/casadi/tree/develop) failed to be tested by [[trunktesterbot]], it is experiencing internal problems. The last checked revision was dfec5079df22704d2b8db79a234bc86803520acd, changelist 
+The [develop branch](/casadi/casadi/tree/develop) was found WORKING by [[trunktesterbot]]. The last checked revision was 1a190a9f72ad80c69a5ef7c0b3389724ac72df57, changelist 
