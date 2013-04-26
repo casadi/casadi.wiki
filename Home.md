@@ -17,7 +17,6 @@ Help and support:
  * [Installation instructions](wiki/InstallationInstructions)
  * [[FAQ]]
  * [Forum](https://groups.google.com/forum/?fromgroups=#!forum/casadi-users)
- * [Old forum on Sourceforge](http://sourceforge.net/projects/casadi/forums/forum/1271244)
  * [IRC #casadi on freenode](http://webchat.freenode.net/?channels=casadi)
  * [Known issues](wiki/knownissues)
  * [Additional support](wiki/support)
