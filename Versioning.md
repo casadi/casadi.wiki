@@ -5,7 +5,8 @@ When a z.y.0 is released, the external API is frozen. Subsequent z.y.x releases 
 An indication z.y.x+ is used for versions inbetween official releases. It denotes that the version is more recent than z.y.x, and might in fact also be more recent that z.y.w with w>x.
 
 Obtain the version number: `CasadiMeta.getVersion()` or `casadi.__version__` in python.
+
 One can get additional finer-grained information with:
-`CasadiMeta.getGitRevision()`
-`CasadiMeta.getGitDescribe()`
+ * `CasadiMeta.getGitRevision()`  e.g. 
+ * `CasadiMeta.getGitDescribe()`  e.g. `1.6.0+-551-g637c5dc`   indicates that this build is ahead of 1.6.0 by 551 commits, and that the git revision is '637c5dc'.
 
