@@ -14,7 +14,7 @@ CasADi is an open-source tool, written in self-contained C++ code, depending onl
 In the following pages, you will find instructions on how to install and use [CasADi](http://casadi.org), as well as pointers to how to get more help.
 
 Help and support:
- * [Installation instructions](wiki/InstallationInstructions)
+ * [Download/Installation instructions](wiki/InstallationInstructions)
  * [[FAQ]]
  * [Forum](https://groups.google.com/forum/?fromgroups=#!forum/casadi-users)
  * [IRC #casadi on freenode](http://webchat.freenode.net/?channels=casadi)
