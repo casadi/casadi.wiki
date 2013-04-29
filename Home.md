@@ -36,6 +36,7 @@ References:
  * [List of interfaces](wiki/interfaces)
  * [[Publications]]
  * [Design decisions](wiki/designdecisions)
+ * [Versioning](wiki/versioning)
 
 [Admin howto](wiki/adminhowto) | [Repo structure](wiki/repostructure)
 
