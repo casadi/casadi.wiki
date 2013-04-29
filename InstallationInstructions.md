@@ -1,7 +1,7 @@
 ## Installing CasADi 
 
 ### Quick install (binary)
-Do you want to give CasADi a try?
+Do you want to give CasADi a try in python?
 Are you happy without interface to commercial solvers?
 Then browse the [download section](http://files.casadi.org) and follow instructions for [Linux](BinaryInstallationLinux) or [Windows](BinaryInstallationWindows).
 
