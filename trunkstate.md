@@ -1,4 +1,4 @@
-The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was 72d6617522d50867380df2e2072fe7977b926c6b, changelist 16a05e4, 773ad80, 9c2ee81, 0d0c508, d1466bd, f1a5a5e, 592c19b, 72d6617. 
+The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was 9647186a96f5c808f76b1a8089359530d55d384e, changelist ca13977, 9647186. 
  Here's the log file for step 'trunktesterbot': 
 ```
 python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py" -passoptions="--ignore_memory_light"
@@ -12,7 +12,7 @@ Running test in python
 In python, symbolic.py failed:
 ==============================
 returncode:  1
-<function test_in_place_simplification at 0x267e668>
+<function test_in_place_simplification at 0x252f668>
 In place simplification
 <class 'casadi.casadi.SXFunction'>
 <class 'casadi.casadi.MXFunction'>
@@ -28,7 +28,7 @@ Traceback (most recent call last):
 AssertionError: False is not true
 
 ----------------------------------------------------------------------
-Ran 1 test in 62.880s
+Ran 1 test in 62.888s
 
 FAILED (failures=1)
 
