@@ -1,4 +1,4 @@
-The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was 9647186a96f5c808f76b1a8089359530d55d384e, changelist ca13977, 9647186. 
+The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was 637c5dc24c7f78a9fdce14a7883a3c2d0de1fbfd, changelist . 
  Here's the log file for step 'trunktesterbot': 
 ```
 python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py" -passoptions="--ignore_memory_light"
@@ -9,30 +9,6 @@ Running test in python
 04. typemaps.py
 05. sparsity.py
 06. symbolic.py
-In python, symbolic.py failed:
-==============================
-returncode:  1
-<function test_in_place_simplification at 0x252f668>
-In place simplification
-<class 'casadi.casadi.SXFunction'>
-<class 'casadi.casadi.MXFunction'>
-
-test_in_place_simplification (__main__.Symbolictests) ... FAIL
-
-======================================================================
-FAIL: test_in_place_simplification (__main__.Symbolictests)
-----------------------------------------------------------------------
-Traceback (most recent call last):
-  File "symbolic.py", line 72, in test_in_place_simplification
-    self.assertTrue(numpy.isnan(r.at(0)) or numpy.isinf(r.at(0)))
-AssertionError: False is not true
-
-----------------------------------------------------------------------
-Ran 1 test in 62.888s
-
-FAILED (failures=1)
-
-==============================
 07. sdp.py
 08. implicitfunction.py
 09. integration.py
@@ -47,7 +23,20 @@ FAILED (failures=1)
 18. ad.py
 19. sx.py
 20. mx_jacobian_sparsity.py
-Ran 20 tests, 1 fails.
+Ran 20 tests, 0 fails.
+python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py" -memcheck -passoptions="--ignore_memory_heavy"
+Running test in python
+01. tools.py
+Traceback (most recent call last):
+  File "internal/test_py.py", line 55, in <module>
+    t.run()
+  File "/home/casadibot/slaves/linuxbot/full/source/test/internal/testsuite.py", line 205, in run
+    self.test(root,name,self.command)
+  File "/home/casadibot/slaves/linuxbot/full/source/test/internal/testsuite.py", line 230, in test
+    killProcess(p.pid)
+  File "/home/casadibot/slaves/linuxbot/full/source/test/internal/testsuite.py", line 89, in killProcess
+    if kill_tree:
+NameError: global name 'kill_tree' is not defined
 make: *** [unittests_py] Error 1
 
 ```
