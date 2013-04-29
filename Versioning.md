@@ -6,7 +6,10 @@ An indication z.y.x+ is used for versions inbetween official releases. It denote
 
 Obtain the version number: `CasadiMeta.getVersion()` or `casadi.__version__` in python.
 
+_These functions are always available._
+
 One can get additional finer-grained information with:
  * `CasadiMeta.getGitRevision()`  e.g. 
  * `CasadiMeta.getGitDescribe()`  e.g. `1.6.0+-551-g637c5dc`   indicates that this build is ahead of 1.6.0 by 551 commits, and that the git revision is '637c5dc'.
 
+_These functions might be unavailable if you built CasADi from sources obtained without git._
