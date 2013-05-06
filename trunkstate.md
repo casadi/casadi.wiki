@@ -1,114 +1,117 @@
-The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [da903272018310d10477c2ce6b156fc7d9444439](https://github.com/casadi/casadi/commit/da903272018310d10477c2ce6b156fc7d9444439), changelist . 
- Here's the log file for step 'trunktesterbot': 
+The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [b22b3c8a9e9393e36f771b5449c94ad8172d17dc](https://github.com/casadi/casadi/commit/b22b3c8a9e9393e36f771b5449c94ad8172d17dc), changelist . 
+ Here's the log file for step 'octave': 
 ```
-python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py" -passoptions="--ignore_memory_light"
-Running test in python
-01. tools.py
-02. misc.py
-03. qpsolver.py
-04. typemaps.py
-05. sparsity.py
-06. symbolic.py
-07. sdp.py
-08. implicitfunction.py
-09. integration.py
-10. simulator.py
-11. typemaps_futurediv.py
-12. matrix.py
-13. ocp.py
-14. mx.py
-15. nlp.py
-16. vectortools.py
-17. fx.py
-18. ad.py
-19. sx.py
-20. mx_jacobian_sparsity.py
-Ran 20 tests, 0 fails.
-python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py" -memcheck -passoptions="--ignore_memory_heavy"
-Running test in python
-01. tools.py
-02. misc.py
-03. qpsolver.py
-04. typemaps.py
-05. sparsity.py
-06. symbolic.py
-07. sdp.py
-08. implicitfunction.py
-09. integration.py
-10. simulator.py
-11. typemaps_futurediv.py
-12. matrix.py
-13. ocp.py
-14. mx.py
-15. nlp.py
-16. vectortools.py
-17. fx.py
-18. ad.py
-19. sx.py
-20. mx_jacobian_sparsity.py
-Ran 20 tests, 0 fails.
-python internal/test_oct.py octave
-Running test in octave
-01. concat.m
-02. test.m
-Ran 2 tests, 0 fails.
-python internal/test_py.py '../documentation/examples'
-Running test in ../documentation/examples
-01. expand.py
-02. pyfunction.py
-03. parallelizer.py
-04. ssym.py
-05. jacSparsity.py
-06. generateCode.py
-07. SXFunction_constr_py.py
-08. symbolicsubstitution.py
-09. countNodes.py
-10. tolerance.py
-11. simulator.py
-12. controlsimulator.py
-13. monodromy.py
-14. idas.py
-15. jacobian.py
-16. dulmageMendelsohn.py
-17. coloring.py
-18. stronglyConnectedComponents.py
-19. createParent.py
-20. veccat.py
-21. limitPrinting.py
-22. printme.py
-23. dotdraw.py
-24. callback.py
-25. KinsolSolver.py
-26. exacthessian.py
-27. ipopt.py
-28. LinearSolver.py
-29. minmax.py
-30. minmax.py
-Ran 30 tests, 0 fails.
-python internal/test_oct.py '../documentation/examples'
-Running test in ../documentation/examples
-01. SXFunction_constr_oct.m
-Ran 1 tests, 0 fails.
-python internal/test_cpp.py '../documentation/examples' -memcheck
-Compiling
-make[1]: Entering directory `/home/casadibot/slaves/linuxbot/full/source/documentation/examples'
-cd ctemplate && python ctemplate.py && chmod +x compiler.sh linker.sh && cd ..
-/usr/bin/c++ -std=gnu++11 -fPIC -O3 -DNDEBUG -I/home/casadibot/slaves/linuxbot/full/source/.   -D_USE_MATH_DEFINES -D_SCL_SECURE_NO_WARNINGS -DWITH_DL -DUSE_CXX11 -o "$1.o" -c "$1.cc"
-/usr/bin/c++   -std=gnu++11 -fPIC -O3 -DNDEBUG    CMakeFiles/ctemplate.dir/ctemplate.cpp.o  -o "$1.run" -rdynamic /home/casadibot/slaves/linuxbot/full/source/build/lib/libcasadi_sundials_interface.a /home/casadibot/slaves/linuxbot/full/source/build/lib/libcasadi_lapack_interface.a /home/casadibot/slaves/linuxbot/full/source/build/lib/libcasadi_csparse_interface.a /home/casadibot/slaves/linuxbot/full/source/build/lib/libcasadi.a /home/casadibot/slaves/linuxbot/full/source/build/lib/libcasadi_sundials.a -llapack -lf77blas -latlas /home/casadibot/slaves/linuxbot/full/source/build/lib/libcasadi_csparse.a -lf77blas -latlas -ldl 
-
-Done
-cp SX/SXaddition.cc _temp.cc
-ctemplate/compiler.sh _temp
-ctemplate/linker.sh _temp
-make[1]: Leaving directory `/home/casadibot/slaves/linuxbot/full/source/documentation/examples'
-
-c++: error: CMakeFiles/ctemplate.dir/ctemplate.cpp.o: No such file or directory
-make[1]: *** [SX/SXaddition.run] Error 1
-
-Traceback (most recent call last):
-  File "internal/test_cpp.py", line 38, in <module>
-    raise Exception("Was unable to compile.")
-Exception: Was unable to compile.
-make: *** [examples_indoc_cpp] Error 1
+[  1%] Built target casadi_ooqp_interface
+[  4%] Built target casadi_optimal_control
+[  4%] Built target casadi_runtime_embedded
+[ 27%] Built target casadi
+[ 32%] Built target casadi_nonlinear_programming
+[ 34%] Built target casadi_integration
+[ 35%] Built target casadi_tinyxml
+[ 52%] Built target casadi_csparse
+[ 68%] Built target casadi_sundials
+[ 73%] Built target casadi_qpoases
+[ 93%] Built target casadi_dsdp
+[ 93%] Built target casadi_lapack_interface
+[ 95%] Built target casadi_sundials_interface
+[ 96%] Built target casadi_ipopt_interface
+[ 97%] Built target casadi_qpoases_interface
+[ 97%] Built target casadi_csparse_interface
+[ 98%] Built target casadi_dsdp_interface
+[100%] Swig source
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:140: Warning 302: Identifier 'acadoIn' redefined (ignored) (Renamed from 'acadoIn< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:139: Warning 302: previous definition of 'acadoIn' (Renamed from 'acadoIn< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:140: Warning 302: Identifier 'acadoIn' redefined (ignored) (Renamed from 'acadoIn< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:139: Warning 302: previous definition of 'acadoIn' (Renamed from 'acadoIn< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:185: Warning 302: Identifier 'acadoOut' redefined (ignored) (Renamed from 'acadoOut< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:184: Warning 302: previous definition of 'acadoOut' (Renamed from 'acadoOut< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:185: Warning 302: Identifier 'acadoOut' redefined (ignored) (Renamed from 'acadoOut< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:184: Warning 302: previous definition of 'acadoOut' (Renamed from 'acadoOut< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:238: Warning 302: Identifier 'acadofcnIn' redefined (ignored) (Renamed from 'acadofcnIn< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:237: Warning 302: previous definition of 'acadofcnIn' (Renamed from 'acadofcnIn< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:238: Warning 302: Identifier 'acadofcnIn' redefined (ignored) (Renamed from 'acadofcnIn< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:237: Warning 302: previous definition of 'acadofcnIn' (Renamed from 'acadofcnIn< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:303: Warning 302: Identifier 'controldaeIn' redefined (ignored) (Renamed from 'controldaeIn< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:302: Warning 302: previous definition of 'controldaeIn' (Renamed from 'controldaeIn< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:303: Warning 302: Identifier 'controldaeIn' redefined (ignored) (Renamed from 'controldaeIn< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:302: Warning 302: previous definition of 'controldaeIn' (Renamed from 'controldaeIn< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:344: Warning 302: Identifier 'controlsimulatorIn' redefined (ignored) (Renamed from 'controlsimulatorIn< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:343: Warning 302: previous definition of 'controlsimulatorIn' (Renamed from 'controlsimulatorIn< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:344: Warning 302: Identifier 'controlsimulatorIn' redefined (ignored) (Renamed from 'controlsimulatorIn< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:343: Warning 302: previous definition of 'controlsimulatorIn' (Renamed from 'controlsimulatorIn< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:389: Warning 302: Identifier 'daeIn' redefined (ignored) (Renamed from 'daeIn< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:388: Warning 302: previous definition of 'daeIn' (Renamed from 'daeIn< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:389: Warning 302: Identifier 'daeIn' redefined (ignored) (Renamed from 'daeIn< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:388: Warning 302: previous definition of 'daeIn' (Renamed from 'daeIn< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:430: Warning 302: Identifier 'daeOut' redefined (ignored) (Renamed from 'daeOut< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:429: Warning 302: previous definition of 'daeOut' (Renamed from 'daeOut< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:430: Warning 302: Identifier 'daeOut' redefined (ignored) (Renamed from 'daeOut< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:429: Warning 302: previous definition of 'daeOut' (Renamed from 'daeOut< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:487: Warning 302: Identifier 'rdaeIn' redefined (ignored) (Renamed from 'rdaeIn< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:486: Warning 302: previous definition of 'rdaeIn' (Renamed from 'rdaeIn< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:487: Warning 302: Identifier 'rdaeIn' redefined (ignored) (Renamed from 'rdaeIn< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:486: Warning 302: previous definition of 'rdaeIn' (Renamed from 'rdaeIn< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:528: Warning 302: Identifier 'rdaeOut' redefined (ignored) (Renamed from 'rdaeOut< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:527: Warning 302: previous definition of 'rdaeOut' (Renamed from 'rdaeOut< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:528: Warning 302: Identifier 'rdaeOut' redefined (ignored) (Renamed from 'rdaeOut< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:527: Warning 302: previous definition of 'rdaeOut' (Renamed from 'rdaeOut< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:573: Warning 302: Identifier 'integratorIn' redefined (ignored) (Renamed from 'integratorIn< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:572: Warning 302: previous definition of 'integratorIn' (Renamed from 'integratorIn< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:573: Warning 302: Identifier 'integratorIn' redefined (ignored) (Renamed from 'integratorIn< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:572: Warning 302: previous definition of 'integratorIn' (Renamed from 'integratorIn< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:618: Warning 302: Identifier 'integratorOut' redefined (ignored) (Renamed from 'integratorOut< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:617: Warning 302: previous definition of 'integratorOut' (Renamed from 'integratorOut< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:618: Warning 302: Identifier 'integratorOut' redefined (ignored) (Renamed from 'integratorOut< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:617: Warning 302: previous definition of 'integratorOut' (Renamed from 'integratorOut< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:655: Warning 302: Identifier 'nlIn' redefined (ignored) (Renamed from 'nlIn< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:654: Warning 302: previous definition of 'nlIn' (Renamed from 'nlIn< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:655: Warning 302: Identifier 'nlIn' redefined (ignored) (Renamed from 'nlIn< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:654: Warning 302: previous definition of 'nlIn' (Renamed from 'nlIn< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:692: Warning 302: Identifier 'nlOut' redefined (ignored) (Renamed from 'nlOut< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:691: Warning 302: previous definition of 'nlOut' (Renamed from 'nlOut< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:692: Warning 302: Identifier 'nlOut' redefined (ignored) (Renamed from 'nlOut< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:691: Warning 302: previous definition of 'nlOut' (Renamed from 'nlOut< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:753: Warning 302: Identifier 'nlpsolverIn' redefined (ignored) (Renamed from 'nlpsolverIn< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:752: Warning 302: previous definition of 'nlpsolverIn' (Renamed from 'nlpsolverIn< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:753: Warning 302: Identifier 'nlpsolverIn' redefined (ignored) (Renamed from 'nlpsolverIn< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:752: Warning 302: previous definition of 'nlpsolverIn' (Renamed from 'nlpsolverIn< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:806: Warning 302: Identifier 'nlpsolverOut' redefined (ignored) (Renamed from 'nlpsolverOut< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:805: Warning 302: previous definition of 'nlpsolverOut' (Renamed from 'nlpsolverOut< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:806: Warning 302: Identifier 'nlpsolverOut' redefined (ignored) (Renamed from 'nlpsolverOut< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:805: Warning 302: previous definition of 'nlpsolverOut' (Renamed from 'nlpsolverOut< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:845: Warning 302: Identifier 'mayerIn' redefined (ignored) (Renamed from 'mayerIn< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:844: Warning 302: previous definition of 'mayerIn' (Renamed from 'mayerIn< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:845: Warning 302: Identifier 'mayerIn' redefined (ignored) (Renamed from 'mayerIn< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:844: Warning 302: previous definition of 'mayerIn' (Renamed from 'mayerIn< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:932: Warning 302: Identifier 'ocpIn' redefined (ignored) (Renamed from 'ocpIn< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:931: Warning 302: previous definition of 'ocpIn' (Renamed from 'ocpIn< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:932: Warning 302: Identifier 'ocpIn' redefined (ignored) (Renamed from 'ocpIn< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:931: Warning 302: previous definition of 'ocpIn' (Renamed from 'ocpIn< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:977: Warning 302: Identifier 'ocpOut' redefined (ignored) (Renamed from 'ocpOut< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:976: Warning 302: previous definition of 'ocpOut' (Renamed from 'ocpOut< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:977: Warning 302: Identifier 'ocpOut' redefined (ignored) (Renamed from 'ocpOut< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:976: Warning 302: previous definition of 'ocpOut' (Renamed from 'ocpOut< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:1042: Warning 302: Identifier 'qpIn' redefined (ignored) (Renamed from 'qpIn< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:1041: Warning 302: previous definition of 'qpIn' (Renamed from 'qpIn< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:1042: Warning 302: Identifier 'qpIn' redefined (ignored) (Renamed from 'qpIn< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:1041: Warning 302: previous definition of 'qpIn' (Renamed from 'qpIn< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:1087: Warning 302: Identifier 'qpOut' redefined (ignored) (Renamed from 'qpOut< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:1086: Warning 302: previous definition of 'qpOut' (Renamed from 'qpOut< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:1087: Warning 302: Identifier 'qpOut' redefined (ignored) (Renamed from 'qpOut< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:1086: Warning 302: previous definition of 'qpOut' (Renamed from 'qpOut< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:1128: Warning 302: Identifier 'sdpIn' redefined (ignored) (Renamed from 'sdpIn< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:1127: Warning 302: previous definition of 'sdpIn' (Renamed from 'sdpIn< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:1128: Warning 302: Identifier 'sdpIn' redefined (ignored) (Renamed from 'sdpIn< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:1127: Warning 302: previous definition of 'sdpIn' (Renamed from 'sdpIn< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:1177: Warning 302: Identifier 'sdpOut' redefined (ignored) (Renamed from 'sdpOut< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:1176: Warning 302: previous definition of 'sdpOut' (Renamed from 'sdpOut< CasADi::SXMatrix >').
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:1177: Warning 302: Identifier 'sdpOut' redefined (ignored) (Renamed from 'sdpOut< CasADi::MX >'),
+/home/casadibot/slaves/linuxbot/full/source/swig/autogenerated.i:1176: Warning 302: previous definition of 'sdpOut' (Renamed from 'sdpOut< CasADi::SXMatrix >').
+Scanning dependencies of target casadi_octave
+[100%] Building CXX object swig/CMakeFiles/casadi_octave.dir/casadiOCTAVE_wrap.o
+/home/casadibot/slaves/linuxbot/full/source/build/swig/casadiOCTAVE_wrap.cxx: In function ‘octave_value CasADi_Matrix_Sl_double_Sg__toSparse(CasADi::Matrix<double>*)’:
+/home/casadibot/slaves/linuxbot/full/source/build/swig/casadiOCTAVE_wrap.cxx:5471:19: warning: ‘Array<T>::Array(octave_idx_type) [with T = int; octave_idx_type = int]’ is deprecated (declared at /usr/include/octave-3.6.2/octave/Array.h:179) [-Wdeprecated-declarations]
+/home/casadibot/slaves/linuxbot/full/source/build/swig/casadiOCTAVE_wrap.cxx:5472:19: warning: ‘Array<T>::Array(octave_idx_type) [with T = int; octave_idx_type = int]’ is deprecated (declared at /usr/include/octave-3.6.2/octave/Array.h:179) [-Wdeprecated-declarations]
+/home/casadibot/slaves/linuxbot/full/source/build/swig/casadiOCTAVE_wrap.cxx:5475:26: warning: ‘Array<T>::Array(octave_idx_type) [with T = double; octave_idx_type = int]’ is deprecated (declared at /usr/include/octave-3.6.2/octave/Array.h:179) [-Wdeprecated-declarations]
 
 ```
