@@ -1,4 +1,4 @@
-The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [e3e3984f01ea72d4f50305c9f07b57a3843d168f](https://github.com/casadi/casadi/commit/e3e3984f01ea72d4f50305c9f07b57a3843d168f), changelist 1a25427, 9578b48, 8e7550d, e5e1282, 0b56d1c, 66b25d2, 549840d, da90327, e3e3984. 
+The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [ce2a79702e5b6fd930bd6982bbbd2d06f73f4b0a](https://github.com/casadi/casadi/commit/ce2a79702e5b6fd930bd6982bbbd2d06f73f4b0a), changelist . 
  Here's the log file for step 'trunktesterbot': 
 ```
 python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py" -passoptions="--ignore_memory_light"
@@ -19,12 +19,11 @@ Running test in python
 14. mx.py
 15. nlp.py
 16. vectortools.py
-17. pylab.py
-18. fx.py
-19. ad.py
-20. sx.py
-21. mx_jacobian_sparsity.py
-Ran 21 tests, 0 fails.
+17. fx.py
+18. ad.py
+19. sx.py
+20. mx_jacobian_sparsity.py
+Ran 20 tests, 0 fails.
 python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py" -memcheck -passoptions="--ignore_memory_heavy"
 Running test in python
 01. tools.py
