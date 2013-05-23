@@ -67,7 +67,7 @@ patch -p0 < path-to-get_reduced_hessian.patch
 Check out CasADi from GitHub. Since CasADi is still rapidly evolving, you must make a choice about what version to use. 
 
 ***
-Option 1: Use the `tested` branch for the latest bug fixes:
+Option 1: Use the `tested` branch for the latest bug fixes (this is a snapshot of the latest develop version that has undergone and passed nightly testing):
 ```
 git clone https://github.com/casadi/casadi.git -b tested casadi
 ```
@@ -75,7 +75,7 @@ Option 2: Check out an official release:
 ```
 git clone https://github.com/casadi/casadi.git casadi && cd casadi && git checkout 1.6.x
 ```
-Option 3: Check out the develop branch, mainly if you are a developer or plan to submit pull requests:
+Option 3: Check out the untested develop branch, mainly if you are a developer or plan to submit pull requests:
 ```
 git clone https://github.com/casadi/casadi.git -b develop casadi
 ```
