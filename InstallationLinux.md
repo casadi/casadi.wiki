@@ -2,7 +2,7 @@
 
 * To get started quickly, start off by grabbing as many dependencies as possible from repositories.
  - Ubuntu: ` sudo apt-get install gcc gfortran git cmake liblapack-dev --install-recommends `
- - Fedora: ` sudo yum install gcc gfortran git cmake lapack-dev `
+ - Fedora: ` sudo yum install gcc gcc-c++ gcc-gfortran git cmake lapack-devel `
 * To compile the Python interface, you also need SWIG and a decent Python installation:
  - Ubuntu: ` sudo apt-get install swig ipython python-dev python-numpy python-scipy python-matplotlib --install-recommends`
  - Fedora: ` sudo yum install swig ipython python-devel numpy scipy python-matplotlib`
@@ -67,13 +67,17 @@ patch -p0 < path-to-get_reduced_hessian.patch
 Check out CasADi from GitHub. Since CasADi is still rapidly evolving, you must make a choice about what version to use. 
 
 ***
-Option 1: Use the `tested` branch for the latest bug fixes:
+Option 1: Use the `tested` branch for the latest bug fixes (this is a snapshot of the latest develop version that has undergone and passed nightly testing):
 ```
 git clone https://github.com/casadi/casadi.git -b tested casadi
 ```
 Option 2: Check out an official release:
 ```
 git clone https://github.com/casadi/casadi.git casadi && cd casadi && git checkout 1.6.x
+```
+Option 3: Check out the untested develop branch, mainly if you are a developer or plan to submit pull requests:
+```
+git clone https://github.com/casadi/casadi.git -b develop casadi
 ```
 
 After the initial clone, you can in both cases update with:
