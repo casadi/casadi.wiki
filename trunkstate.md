@@ -1,2 +1,354 @@
-The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [73ba9e22d2629fc8b328b10f14d860d9f1f01c83](https://github.com/casadi/casadi/commit/73ba9e22d2629fc8b328b10f14d860d9f1f01c83), changelist bb816e7, 8cefe71, c5b8782, e7c6afd, 86577ef, 902d32a, 6413ea8, 5ea5c0e, a67a999, 46b2117, 5edadca, 53b79aa, 07a3618, e58202a, 5a9464b, 9e188c6, 161943b, 20a19e3, 27a29af, cc88861, 7c982f8, a7cacb4, 3477479, 3d39b28, aec383b, 816374a, 5a94bad, 209f0d4, de6f3a9, 920d1a0, a182194, bb016a0, 85d2696, f98551c, febd937, 9d5c8cb, 7b737c3, dfa6359, 1cea65a, d9b6d38, ec975ff, 9392e15, 592b61a, 2732a35, 204dda7, 7c75f76, 7cf3847, b2203a2, 26fc149, 6975580, d12f307, 674afee, a6ddf8c, 8c8fa11, c78fd98, a41eb10, fb302bb, 709ddb0, c82c1a6, fe3f512, e11881d, f15c55b, 56a821b, 110cb24, 1760317, bd6224c, 10ad836, 393649c, 05b68cf, ffd004b, 405e766, 88eb2a9, 01565db, 2bf158a, 80b057d, 522969d, 602ac48, d95e9d5, f7e393a, ac5c763, d304de4, 1417d23, 594e2f5, bbee327, d9bba72, 449012f, 7d90274, a4aa32f, e50263c, e42de6e, e23485c, 5899e34, 9d4baae, 68a2e4c, 5cd7691, 9eda487, 66c50f2, 1fefa87, ecbed31, 73ba9e2. 
- 
+The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [17bcee08fc4a4b9463e5770e3acfc3f90d5aba7e](https://github.com/casadi/casadi/commit/17bcee08fc4a4b9463e5770e3acfc3f90d5aba7e), changelist a26e2fb, c99c18c, 264f3b1, e540e89, 813434c, 631d72d, 50c4e26, b5cf4f5, b07f2a3, 17bcee0. 
+ Here's the log file for step 'trunktesterbot': 
+```
+python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py" -passoptions="--ignore_memory_light"
+Running test in python
+01. tools.py
+02. misc.py
+03. qpsolver.py
+04. typemaps.py
+05. sparsity.py
+06. symbolic.py
+07. sdp.py
+08. implicitfunction.py
+09. integration.py
+10. simulator.py
+11. typemaps_futurediv.py
+12. matrix.py
+13. ocp.py
+14. mx.py
+15. nlp.py
+16. vectortools.py
+17. fx.py
+18. ad.py
+19. sx.py
+20. mx_jacobian_sparsity.py
+Ran 20 tests, 0 fails.
+python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py" -memcheck -passoptions="--ignore_memory_heavy"
+Running test in python
+01. tools.py
+02. misc.py
+03. qpsolver.py
+04. typemaps.py
+05. sparsity.py
+06. symbolic.py
+07. sdp.py
+08. implicitfunction.py
+09. integration.py
+10. simulator.py
+11. typemaps_futurediv.py
+12. matrix.py
+13. ocp.py
+14. mx.py
+15. nlp.py
+16. vectortools.py
+17. fx.py
+18. ad.py
+19. sx.py
+20. mx_jacobian_sparsity.py
+Ran 20 tests, 0 fails.
+python internal/test_oct.py octave
+Running test in octave
+01. concat.m
+02. test.m
+stderr_trigger 'error' was raised.
+In octave, test.m failed:
+==============================
+returncode:  1
+GNU Octave, version 3.6.2
+Copyright (C) 2012 John W. Eaton and others.
+This is free software; see the source code for copying conditions.
+There is ABSOLUTELY NO WARRANTY; not even for MERCHANTABILITY or
+FITNESS FOR A PARTICULAR PURPOSE.  For details, type `warranty'.
+
+Octave was configured for "x86_64-pc-linux-gnu".
+
+Additional information about Octave is available at http://www.octave.org.
+
+Please contribute if you find this software useful.
+For more information, visit http://www.octave.org/help-wanted.html
+
+Read http://www.octave.org/bugs.html to learn how to submit bug reports.
+
+For information about changes from previous versions, type `news'.
+
+operators on SX
+x =
+
+x
+ans =
+
+sq(x)
+ans =
+
+sin(x)
+ans =
+
+acos(x)
+operators on SXMatrix
+x =
+
+x
+ans =
+
+sq(x)
+ans =
+
+sin(x)
+ans =
+
+acos(x)
+SX typemaps
+x =
+
+x
+ans =
+
+(sq(sq(x))+(x*((sq(x)+sq(x))*(x+x))))
+ans =
+
+(sq(sq(x))+(x*((sq(x)+sq(x))*(x+x))))
+ans =
+
+Matrix<SX>(rows = 1, cols = 1, nnz = 0)
+y =
+
+y
+ans =
+
+(sq(sq(y))+(y*((sq(y)+sq(y))*(y+y))))
+ans =
+
+ Input: 1-by-1 (dense)
+ Output: 1-by-1 (dense)
+Function not initialized
+
+ans =
+
+ Input: 1-by-1 (dense)
+ Output: 1-by-1 (dense)
+Function not initialized
+
+ans =
+
+ Input: 1-by-1 (dense)
+ Output: 1-by-2 (dense)
+Function not initialized
+
+ans =
+
+ Input: 1-by-1 (dense)
+ Output: 2-by-1 (dense)
+Function not initialized
+
+ans =
+
+ Input: 1-by-1 (dense)
+ Output: 1-by-2 (dense)
+Function not initialized
+
+ans =
+
+ Input: 1-by-1 (dense)
+ Output: 2-by-2 (dense)
+Function not initialized
+
+ans =
+
+ Input: 1-by-1 (dense)
+ Output: 1-by-1 (dense)
+Function not initialized
+
+ans =
+
+ Inputs (2):
+  0. 1-by-1 (dense)
+  1. 1-by-1 (dense)
+ Outputs (2):
+  0. 1-by-1 (dense)
+  1. 1-by-1 (dense)
+Function not initialized
+
+MX typemaps
+x =
+
+x
+ans =
+
+ Input: 1-by-1 (dense)
+ Outputs (2):
+  0. 1-by-1 (dense)
+  1. 1-by-1 (dense)
+
+ans =
+
+ Input: 1-by-1 (dense)
+ Outputs (2):
+  0. 1-by-1 (dense)
+  1. 1-by-1 (dense)
+
+function usage
+x =
+
+x
+f =
+
+ Input: 1-by-1 (dense)
+ Outputs (2):
+  0. 1-by-1 (dense)
+  1. 1-by-1 (dense)
+Function not initialized
+
+ans =
+
+0
+ans =
+
+sq(x)
+ans =
+
+5.29
+ans =
+
+0.745705
+sq(x)f =
+
+ Input: 1-by-1 (dense)
+ Output: 2-by-1 (dense)
+Function not initialized
+
+ans =
+
+0
+ans =
+
+[5.29,0.745705]
+y =
+
+Matrix<SX>(rows = 2, cols = 2):
+[[y_0,  y_1 ]
+ [y_2,  y_3 ]]
+
+f =
+
+ Input: 2-by-2 (dense)
+ Output: 2-by-2 (dense)
+Function not initialized
+
+ans =
+
+Matrix<double>(rows = 2, cols = 2):
+[[0,  0 ]
+ [0,  0 ]]
+
+ans =
+
+Matrix<double>(rows = 2, cols = 2):
+[[1,  4 ]
+ [9,  16 ]]
+
+dense arrays
+s =
+
+Matrix<double>(rows = 2, cols = 2):
+[[5,  6 ]
+ [4,  9 ]]
+
+ans =
+
+Matrix<double>(rows = 2, cols = 2):
+[[5,  6 ]
+ [4,  9 ]]
+
+sparse arrays
+s =
+
+Matrix<double>(rows = 3, cols = 4, nnz = 3):
+[0,1] -> 0.738
+[0,2] -> 0.1
+[2,1] -> 0.99
+
+bar
+ans =
+
+Compressed Column Sparse (rows = 3, cols = 4, nnz = 3 [25%])
+
+  (1, 2) ->  0.73800
+  (3, 2) ->  0.99000
+  (1, 3) ->  0.10000
+
+foo
+slicing
+s =
+
+Matrix<double>(rows = 2, cols = 2):
+[[5,  6 ]
+ [4,  9 ]]
+
+q =
+
+[5,6]
+q =
+
+Matrix<double>(rows = 2, cols = 2):
+[[5,  6 ]
+ [4,  9 ]]
+
+q =
+
+[6,9]
+q =
+
+Matrix<double>(rows = 2, cols = 2):
+[[5,  6 ]
+ [4,  9 ]]
+
+q =
+
+[5,4]
+q =
+
+Matrix<double>(rows = 1, cols = 2):
+[[5,  6 ]]
+
+slicing assigment
+s =
+
+Matrix<double>(rows = 2, cols = 2):
+[[5,  6 ]
+ [4,  9 ]]
+
+MX indexing
+x =
+
+x
+q =
+
+x[:24]
+overloaded methods
+X =
+
+Matrix<double>(rows = 2, cols = 2):
+[[2,  1 ]
+ [1,  4 ]]
+
+ans =
+
+Matrix<double>(rows = 2, cols = 2):
+[[0.571429,  -0.142857 ]
+ [-0.142857,  0.285714 ]]
+
+
+warning: X11 DISPLAY environment variable not set
+warning: function ./test.m shadows a core library function
+warning: dispatch is obsolete and will be removed from a future version of Octave; please use classes instead
+error: assert (all (full (result) == full (eye (2)))) failed
+error: called from:
+error:   /usr/share/octave/3.6.2/m/testfun/assert.m at line 72, column 1
+error:   /home/casadibot/slaves/linuxbot/full/source/test/octave/test.m at line 203, column 1
+
+==============================
+Ran 2 tests, 1 fails.
+make: *** [unittests_oct] Error 1
+
+```
