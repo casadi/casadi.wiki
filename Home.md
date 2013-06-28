@@ -45,9 +45,18 @@ References:
 
 # News
 
+*28 June 2013:*<br>
+Version 1.7.0beta has now been released. See the [list of changes](wiki/changes_1_7_0) for a list of changes from the previous release. Also see the [changes from the release to the current trunk version](wiki/changes_1_8_0). Check the [documentation for this release](http://casadi.sourceforge.net/v1.7.0/api/html/annotated.html).
+
+New or improved features include:
+ * Extensive bug fixes.
+ * Nightly builds and binary distribution of the code for Windows and Linux.
+ * AD with matrix-valued atomic operations (`MX`) has reached a stable state. Vast improvements in speed over older previous versions of the code.
+ * C-code generation has now been extended to expressions with matrix-valued atomic operations (`MX`).
+ * Major, non-backwards compatible update to the NLP solver syntax. See the [list of changes](wiki/changes_1_7_0) for details on conversion from previous versions
 
 *7 March 2013:*<br>
-Version 1.6.0 has now been released. See the [list of changes](wiki/changes_1_6_0) for a list of changes from the previous release. Also see the [changes from the release to the current trunk version](wiki/changes_1_7_0). Check the [documentation for this release](http://casadi.sourceforge.net/v1.6.0/api/html/annotated.html).
+Version 1.6.0beta has now been released. See the [list of changes](wiki/changes_1_6_0) for a list of changes from the previous release. Check the [documentation for this release](http://casadi.sourceforge.net/v1.6.0/api/html/annotated.html).
 
 *7 October 2012:*<br>
 Version 1.5.0beta has now been released. See the [list of changes](wiki/changes_1_5_0) for a list of changes from the previous release. Check the [documentation for this release](http://casadi.sourceforge.net/v1.5.0beta/api/html/annotated.html).
