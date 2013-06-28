@@ -1,4 +1,4 @@
-## Changes from version 1.6.0beta to trunk
+## Changes from version 1.6.0beta to 1.7.0beta
 * A python tool was added that facilitates the creation of structured data. If you find yourself pondering over indices and ordering far too often, and writing code with magic numbers and interleaving slices, consider adopting the _structure_ tool: [tutorial](http://casadi.sourceforge.net/tutorials/tools/structure.pdf), [example](https://github.com/casadi/casadi/blob/develop/examples/python/vdp_collocation2.py).
 
 * It is required now that the MX inputs to MXFunctions be symbolic primitives. Mappings of symbolics (such as obtained with vertcat) are no longer allowed. The 'structure' tool from the above bullet makes it easy to do it correct.
