@@ -28,3 +28,4 @@ The old syntax is still valid, but internally it will just reformulate to the ab
 * User provided objective gradient functions, Lagrangian Hessians and constraint Jacobians are no longer provided via the constructor, but via options: `solver.setOption("hess_lag",h)`. But typically you want to rely on the automatic generation of Jacobians and Hessians.
 
 * The default options for the NLP solvers have changed. The default options are now the default options for the corresponding NLP solvers. In particular, the default option for "hessian_approximation" in IPOPT is "exact", therefore the IPOPT interface will now use exact Hessian if you don't explicitly set "hessian_approximation" to "limited-memory". The option "generate_hessian" is also gone and should throw a warning. The logic is now that if the NLP solver (e.g. IPOPT) requests an exact Hessian, one will be generated.
+* Major update to the WORHP NLP solver interface
