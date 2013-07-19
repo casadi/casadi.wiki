@@ -45,6 +45,9 @@ References:
 
 # News
 
+*19 July 2013:*<br>
+Version 1.7.1beta has now been released. This is a maintenance release zith various bugfixes. Check the [documentation for this release](http://casadi.sourceforge.net/v1.7.1/api/html/annotated.html).
+
 *28 June 2013:*<br>
 Version 1.7.0beta has now been released. See the [list of changes](wiki/changes_1_7_0) for a list of changes from the previous release. Also see the [changes from the release to the current trunk version](wiki/changes_1_8_0). Check the [documentation for this release](http://casadi.sourceforge.net/v1.7.0/api/html/annotated.html).
 
