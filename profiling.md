@@ -16,8 +16,9 @@ Note that python profiling stops at the SWIG boundary. To really get profiling o
 
 ```
 perf record -g -- python myscript.py
-perf report -n -g graph,0.5,caller --comm=python  #  Press E / C
-perf annotate
+perf report -n -g graph,0.5,caller --comm=python
 ```
+Things to try: pressing E/C. Right arrow twice to see timings on source code
+
 
 Note that perf can possibly disrupt your system permanently.
