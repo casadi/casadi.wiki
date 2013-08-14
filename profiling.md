@@ -22,3 +22,14 @@ Things to try: pressing E/C. Right arrow twice to see timings on source code
 
 
 Note that perf can possibly disrupt your system permanently.
+
+## How to profile CasADi virtual machines
+
+In your CasADi script, do:
+`CasadiOptions.startProfiling('prof.log')`
+
+On the terminal, run
+
+`python -mcasadi.tools.profilereport -o prof.html prof.log`
+
+This will generate a local web page with statistics.
