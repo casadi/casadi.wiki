@@ -17,6 +17,6 @@ year={2012},
 ### Publications about CasADi 
  * Joel Andersson, Johan Åkesson and Moritz Diehl, [CasADi - A Symbolic Package for Automatic Differentiation and Optimal Control](http://link.springer.com/chapter/10.1007%2F978-3-642-30023-3_27). In _Recent Advances in Algorithmic Differentiation_, S. Forth et al. Eds. Berlin, 2012.
  * Joel Andersson, Johan Åkesson and Moritz Diehl, [Dynamic optimization with CasADi](ftp://ftp.esat.kuleuven.be/SISTA/janderss/cdc2012/cdc2012.pdf‎). In _Proceedings of the 51st IEEE Conference on Decision and Control_, Maui (2012)
- * [Integration of CasADi and JModelica.org](http://www.control.lth.se/Publication/and+11mod11.html), Joel Andersson; Johan Åkesson; Fracesco Casella; Moritz Diehl, 8th International Modelica Conference, March 2011
+ * [Integration of CasADi and JModelica.org](http://www.control.lth.se/Publication/and+11mod11.html), Joel Andersson; Johan Åkesson; Francesco Casella; Moritz Diehl, 8th International Modelica Conference, March 2011
  * [CasADi presentation](http://www.vehicular.isy.liu.se/Edu/Courses/NumericalOptimalControl/Slides/20110616LinkopingCasadi.pdf), Joel Andersson, Moritz Diehl, Linköping, june 2011
  * [Towards a Computer Algebra System with Automatic Differentiation for use with Object-Oriented modelling languages](http://www.ep.liu.se/ecp/047/011/ecp4710011.pdf), Joel Andersson; Boris Houska; Moritz Diehl, 3rd International Workshop on Equation-Based Object-Oriented Modeling Languages and Tools, Oslo, Norway, October 2010
