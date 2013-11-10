@@ -73,7 +73,7 @@ git clone https://github.com/casadi/casadi.git -b tested casadi
 ```
 Option 2: Check out an official release:
 ```
-git clone https://github.com/casadi/casadi.git casadi && cd casadi && git checkout 1.6.x
+git clone https://github.com/casadi/casadi.git casadi && cd casadi && git checkout 1.7.x
 ```
 Option 3: Check out the untested develop branch, mainly if you are a developer or plan to submit pull requests:
 ```
