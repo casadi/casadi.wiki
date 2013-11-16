@@ -17,7 +17,7 @@ In C++, `solver.setOption("iteration_callback",c)` with `c` a function pointer:
 `typedef int (*CallbackCPtr)(FX &f, void* user_data);`
 
 `CFunction` is replaced by `CustomFunction`. `PyFunction` is dropped but its functionality is preserved as follows:
-```
+```python
 @pyevaluate
 def sq(f,nfwd,nadj):
   x = f.getInput()
