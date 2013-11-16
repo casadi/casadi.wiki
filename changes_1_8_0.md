@@ -30,4 +30,4 @@ In C++, `CustomFunction` takes a function pointer as first argument:
 
 By default, CustomFunction will return an error if derivatives are requested. To enable derivatives, set the `max_number_of_fwd_dir` and/or `max_number_of_adj_dir` option to a non-zero value.
 
-Check the [docs.casadi.org/api/html/examples.html in-doc example section] for examples.
+Check the [in-doc examples](docs.casadi.org/api/html/examples.html).
