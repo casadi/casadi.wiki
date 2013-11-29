@@ -23,6 +23,51 @@ Things to try: pressing E/C. Right arrow twice to see timings on source code
 
 Note that perf can possibly disrupt your system permanently.
 
+Profiling the memory life in a python program:
+```python
+import psutil
+
+import os
+from casadi import *
+
+pid = os.getpid()
+
+p = psutil.Process(pid)
+
+def getinfo(p):
+  ret = []
+  ret.append(p.get_memory_info())
+  ret.append(p.get_ext_memory_info())
+  ret+= [i for i in p.get_memory_maps() if "casadi" in i.path]
+  return ret
+
+pre = getinfo(p)
+print pre
+
+n = 1000
+s = sp_dense(n,n)
+
+expected = ((n+1)+n*n)*4
+# Assuming int32
+print "expected [bytes]:", expected
+
+post = getinfo(p)
+print post
+
+
+def showdiff(pre,post):
+  for k in pre.__dict__.keys():
+    pre_ = getattr(pre,k)
+    post_= getattr(post,k)
+    if isinstance(pre_,int):
+      print "%20s: %10d -> %10d | delta = %10d  (%0.2f %%)" % (k,pre_,post_, post_ - pre_,100*float(post_ - pre_)/expected)
+
+for pre_,post_ in zip(pre,post):
+  print "-"*80
+  showdiff(pre_,post_)
+```
+
+
 ## How to profile CasADi virtual machines
 
 In your CasADi script, do:
