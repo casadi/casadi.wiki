@@ -1,4 +1,7 @@
 The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [ce88940941a563227c762c2c2870cb464bdf3559](https://github.com/casadi/casadi/commit/ce88940941a563227c762c2c2870cb464bdf3559), changelist ffc239b, d1ba1c2, 3aeb551, b1a0788, e29c711, ce88940. 
+
+Note: numpy/scipy was upgraded on moinette -- checking if i can resolve these..
+
  Here's the log file for step 'trunktesterbot': 
 ```
 python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py" -passoptions="--ignore_memory_light"
