@@ -205,4 +205,31 @@ Strangely, animated plotting does not seem to work in Spyder.
 
 **... capture the output (stdout) generated from casadi in python**
 
-A: You can't.
+A: This is tricky
+
+```python
+from casadi import *
+import sys
+import os
+import fcntl
+
+x = ssym("x")
+(r,w) = os.pipe()
+
+# Linux only
+fcntl.fcntl(r, fcntl.F_SETFL, os.O_NONBLOCK) # Make nonblocking
+
+backup = os.dup(1)
+
+os.dup2(w, 1)
+
+print "foo"
+x.sparsity().spy()
+
+os.dup2(backup,1)
+
+print "captured"
+print os.read(r,10)
+os.close(r)
+os.close(w)
+```
