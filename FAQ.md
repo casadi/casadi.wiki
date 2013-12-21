@@ -217,6 +217,6 @@ and the following is needed to do the same for swig output:
 
 ```python
 with capture_stdout() as out:
-  with nice_stdout()"
+  with nice_stdout():
      nlp.solve()
 ```
