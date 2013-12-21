@@ -205,31 +205,18 @@ Strangely, animated plotting does not seem to work in Spyder.
 
 **... capture the output (stdout) generated from casadi in python**
 
-A: This is tricky
+A: `casadi.tools.io` provides functionality to do this
+
+The following context manager can be used to capture stdout generated in python:
 
 ```python
-from casadi import *
-import sys
-import os
-import fcntl
+with capture_stdout() as out:
+  print "foo"
+```
+and the following is needed to do the same for swig output:
 
-x = ssym("x")
-(r,w) = os.pipe()
-
-# Linux only
-fcntl.fcntl(r, fcntl.F_SETFL, os.O_NONBLOCK) # Make nonblocking
-
-backup = os.dup(1)
-
-os.dup2(w, 1)
-
-print "foo"
-x.sparsity().spy()
-
-os.dup2(backup,1)
-
-print "captured"
-print os.read(r,10)
-os.close(r)
-os.close(w)
+```python
+with capture_stdout() as out:
+  with nice_stdout()"
+     nlp.solve()
 ```
