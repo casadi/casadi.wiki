@@ -1,6 +1,6 @@
 ## Changes from version 1.7.0beta to trunk
 
-- Safer callback mechanism (#883)
+### Safer callback mechanism (#883)
 
 Callbacks for nlps are now made as follows in Python:
 ```python
@@ -31,7 +31,7 @@ In C++, `CustomFunction` takes a function pointer as first argument:
 By default, CustomFunction will return an error if derivatives are requested. To enable derivatives, set the `max_number_of_fwd_dir` and/or `max_number_of_adj_dir` option to a non-zero value.
 
 Check the [in-doc examples](docs.casadi.org/api/html/examples.html).
-- Call/eval arguments are more strict now. Previously, one could call `call` or `eval` on `FX` with a vector of size smaller than the number of inputs of the function. This has been removed. You are strongly encouraged to use IOScheme helpers syntax in all cases.
+### Call/eval arguments are more strict now. Previously, one could call `call` or `eval` on `FX` with a vector of size smaller than the number of inputs of the function. This has been removed. You are strongly encouraged to use IOScheme helpers syntax in all cases.
 
 e.g.
 
@@ -43,7 +43,7 @@ But use:
 ```python
 integrator.call(integratorIn(x0=x0,p=p))
 ```
-- Custom IOscheme helpers, improved
+### Custom IOscheme helpers, improved
 There is now a cleaner mechanism to define your own IOScheme helpers:
 ```python
 from casadi import *
