@@ -43,3 +43,18 @@ But use:
 ```python
 integrator.call(integratorIn(x0=x0,p=p))
 ```
+- Custom IOscheme helpers, improved
+There is now a cleaner mechanism to define your own IOScheme helpers:
+```python
+from casadi import *
+farmIn = IOScheme(["sheep","wolves"])
+
+x = ssym("x")
+y = ssym("y")
+
+f = SXFunction(farmIn(sheep=x,wolves=y),[x/y])
+f.init()
+
+f.setInput(12,"sheep")
+
+```
