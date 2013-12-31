@@ -57,3 +57,46 @@ f.init()
 f.setInput(12,"sheep")
 
 ```
+
+### AD by operator overloading no longer supported (#884)
+In the past, there have been two different ways of calculating derivatives in CasADi:
+ * Calculating directional derivatives during the numerical evaluation using the syntax, using the "operator overloading" (OO) approach in AD literature:
+```python
+f.setInput(...)
+f.setFwdSeed(...)
+f.setAdjSeed(...)
+f.evaluate(nfdir, nadir)
+f.getOutput(...)
+f.getFwdSens(...)
+f.getAdjSens(...)
+```
+ * Generating new expression for the derivatives, using the "source code transformation (SCT)" approach in AD literature:
+```python
+f.jacobian()
+f.hessian()
+f.derivative(3,4)
+f.gradient()
+```
+
+The support for the former approach has now been dropped, which means that henceforth, *only* the SCT will be possible. The main reasons for this move are as follows. Firstly, the SCT approach in CasADi has now reached a mature state and gradually replaced the OO approach, rendering the OO approach of limited usefulness. Secondly, dropping support for OO improves the maintainability of the code.
+
+Apart from no longer being able to access the operator overloading mode directly (as above), certain functions that are only relevant for the OO mode has been removed:
+```python
+f.updateNumSens()
+f.requestNumSens(...)
+f.numAllocFwd()
+f.numAllocAdj()
+f.evaluateCompressed(...)
+```
+as well as some options:
+```python
+f.setOption("number_of_fwd_dir",...)
+f.setOption("number_of_adj_dir",...)
+f.setOption("max_number_of_fwd_dir",...)
+f.setOption("max_number_of_adj_dir",...)
+f.setOption("store_jacobians",...)
+f.setOption("numeric_jacobian",...)
+f.setOption("numeric_hessian",...)
+```
+
+For two classes, Simulator and ControlSimulator, OO was the only supported way of calculating derivative information. The drop of support means that AD for these two classes are no longer possible. Plans exist to address this, cf. #929.
