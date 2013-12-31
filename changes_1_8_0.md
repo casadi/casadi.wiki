@@ -2,7 +2,7 @@
 
 ### Safer callback mechanism (#883)
 
-Callbacks for nlps are now made as follows in Python:
+Callbacks for NLPs are now made as follows in Python:
 ```python
 @pycallback
 def simplecallback(f):
@@ -19,16 +19,14 @@ In C++, `solver.setOption("iteration_callback",c)` with `c` a function pointer:
 `CFunction` is replaced by `CustomFunction`. `PyFunction` is dropped but its functionality is preserved as follows:
 ```python
 @pyevaluate
-def sq(f,nfwd,nadj):
+def sq(f):
   x = f.getInput()
   f.setOutput(x**2)
 
 c = CustomFunction( sq, [sp_dense(1,1)], [sp_dense(1,1)] )
 ```
 In C++, `CustomFunction` takes a function pointer as first argument:
-`typedef void (*CustomEvaluateCPtr)(CustomFunction &f, int nfdir, int nadir, void* user_data);`
-
-By default, CustomFunction will return an error if derivatives are requested. To enable derivatives, set the `max_number_of_fwd_dir` and/or `max_number_of_adj_dir` option to a non-zero value.
+`typedef void (*CustomEvaluateCPtr)(CustomFunction &f, void* user_data);`
 
 Check the [in-doc examples](docs.casadi.org/api/html/examples.html).
 ### Call/eval arguments are more strict now.
