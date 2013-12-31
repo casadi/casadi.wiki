@@ -1,6 +1,6 @@
 ## Changes from version 1.7.0beta to trunk
 
-### Safer callback mechanism (#883)
+### Safer callback mechanism ([#882](https://github.com/casadi/casadi/pull/882))
 
 Callbacks for NLPs are now made as follows in Python:
 ```python
@@ -58,7 +58,7 @@ f.setInput(12,"sheep")
 
 ```
 
-### AD by operator overloading no longer supported (#884)
+### AD by operator overloading no longer supported ([#884](https://github.com/casadi/casadi/issues/884))
 In the past, there have been two different ways of calculating derivatives in CasADi:
  * Calculating directional derivatives during the numerical evaluation using the syntax, using the "operator overloading" (OO) approach in AD literature:
 ```python
@@ -99,4 +99,4 @@ f.setOption("numeric_jacobian",...)
 f.setOption("numeric_hessian",...)
 ```
 
-For two classes, Simulator and ControlSimulator, OO was the only supported way of calculating derivative information. The drop of support means that AD for these two classes are no longer possible. Plans exist to address this, cf. #929.
+For two classes, Simulator and ControlSimulator, OO was the only supported way of calculating derivative information. The drop of support means that AD for these two classes are no longer possible. Plans exist to address this, cf. [#929](https://github.com/casadi/casadi/issues/929).
