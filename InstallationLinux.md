@@ -138,6 +138,7 @@ make doc
 
 You may run the unittests to see if the installation was successful:
 ```
+cd .. # Go back to the main casadi source directory
 cd test/python
 python alltests.py
 ```
