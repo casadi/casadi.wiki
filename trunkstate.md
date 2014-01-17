@@ -1,4 +1,4 @@
-The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [2df42f396b86d63550ba91ce11f480dd6c01a1f7](https://github.com/casadi/casadi/commit/2df42f396b86d63550ba91ce11f480dd6c01a1f7), changelist 1e3545c, d5ca1c7, 8e64286, 1c9cac9, 2df42f3. 
+The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [d07f17454b3a7bfb7022166b17854fbd309444d4](https://github.com/casadi/casadi/commit/d07f17454b3a7bfb7022166b17854fbd309444d4), changelist ee03b2c, eda640a, ac9c1a0, 3409b4d, de4c18d, 60946f3, f710a4a, c3353b3, 8152a16, 254c498, afd38b1, 984c212, 6d01941, 95a7d16, e09cb72, eabef31, d07f174. 
  Here's the log file for step 'haskell': 
 ```
 [  0%] Swig source
