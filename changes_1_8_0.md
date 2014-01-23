@@ -104,7 +104,7 @@ For two classes, Simulator and ControlSimulator, OO was the only supported way o
 ### Changes to linear solvers ([#889](https://github.com/casadi/casadi/issues/889))
 The input scheme of linear solver no longer accepts a "transpose" argument. You can still solve transposed linear solver by calling the `LinearSolver::solve` methods or by creating a linear solver for the transposed system. Linear solvers can now be embedded more efficiently into symbolic expressions (better sparsity propagation).
 
-### Changes to nonlinear solvers ([#823](https://github.com/casadi/casadi/issues/823))
+### Changes to nonlinear solvers ([#823](https://github.com/casadi/casadi/issues/823), [#952](https://github.com/casadi/casadi/issues/952))
 The nonlinear root-finding solvers (ImplicitFunction and derived classes) have been generalized to support auxiliary outputs. The input signature has also change to include an initial solution guess (earlier, the user had to "set the output"). Nonlinear solvers can now be embedded more efficiently into symbolic expressions (better sparsity propagation).
 
 ### Major update of the ODE/DAE integrator classes ([#794](https://github.com/casadi/casadi/issues/794))
