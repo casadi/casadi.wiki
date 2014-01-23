@@ -100,3 +100,8 @@ f.setOption("numeric_hessian",...)
 ```
 
 For two classes, Simulator and ControlSimulator, OO was the only supported way of calculating derivative information. The drop of support means that AD for these two classes are no longer possible. Plans exist to address this, cf. [#929](https://github.com/casadi/casadi/issues/929).
+
+### Major update of the ODE/DAE integrator classes ([#794](https://github.com/casadi/casadi/issues/794)
+A major update of the ODE/DAE integrator classes have taken place. The changes include:
+ * Major refactoring of the RKIntegrator class, which implements a classical fixed-step Runge-Kutta method (RK4). It should be mature enough for use.
+ * Reimplementation of the CollocationIntegrator class, which implements a fixed-step collocation method (a type of implicit Runge-Kutta schemes). The new implementation replaces a previous "all-time-points-at-once" implementation, which is still available, but has been renamed OldCollocationIntegrator.
