@@ -101,7 +101,13 @@ f.setOption("numeric_hessian",...)
 
 For two classes, Simulator and ControlSimulator, OO was the only supported way of calculating derivative information. The drop of support means that AD for these two classes are no longer possible. Plans exist to address this, cf. [#929](https://github.com/casadi/casadi/issues/929).
 
-### Major update of the ODE/DAE integrator classes ([#794](https://github.com/casadi/casadi/issues/794)
+### Changes to linear solvers ([#889](https://github.com/casadi/casadi/issues/889))
+The input scheme of linear solver no longer accepts a "transpose" argument. You can still solve transposed linear solver by calling the `LinearSolver::solve` methods or by creating a linear solver for the transposed system. Linear solvers can now be embedded more efficiently into symbolic expressions (better sparsity propagation).
+
+### Changes to nonlinear solvers ([#823](https://github.com/casadi/casadi/issues/823))
+The nonlinear root-finding solvers (ImplicitFunction and derived classes) have been generalized to support auxiliary outputs. The input signature has also change to include an initial solution guess (earlier, the user had to "set the output"). Nonlinear solvers can now be embedded more efficiently into symbolic expressions (better sparsity propagation).
+
+### Major update of the ODE/DAE integrator classes ([#794](https://github.com/casadi/casadi/issues/794))
 A major update of the ODE/DAE integrator classes have taken place. The changes include:
  * Major refactoring of the RKIntegrator class, which implements a classical fixed-step Runge-Kutta method (RK4). It should be mature enough for use.
  * Reimplementation of the CollocationIntegrator class, which implements a fixed-step collocation method (a type of implicit Runge-Kutta schemes). The new implementation replaces a previous "all-time-points-at-once" implementation, which is still available, but has been renamed OldCollocationIntegrator.
