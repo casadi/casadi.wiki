@@ -1,4 +1,4 @@
-The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [db794cbca9086f8e9201a8e569a5e53181a93ad5](https://github.com/casadi/casadi/commit/db794cbca9086f8e9201a8e569a5e53181a93ad5), changelist 81d21d8, 9c06376, db794cb. 
+The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [6ba0aa527e823311fe654b7ef7c4ea65b3f5e505](https://github.com/casadi/casadi/commit/6ba0aa527e823311fe654b7ef7c4ea65b3f5e505), changelist 0c28447, a34ca54, 3f70956, 381973d, ce6d1f3, 9aff7a8, fcdd0b8, 6ba0aa5. 
  Here's the log file for step 'trunktesterbot': 
 ```
 python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py" -passoptions="--ignore_memory_light"
@@ -78,6 +78,38 @@ Running test in ../documentation/examples
 12. controlsimulator.py
 13. monodromy.py
 14. idas.py
+In ../documentation/examples/integrators, idas.py failed:
+==============================
+returncode:  1
+[-0.333333,4.77917,0.25,16.3722]
+0
+Matrix<SX>(rows = 1, cols = 1, nnz = 0)
+
+Traceback (most recent call last):
+  File "idas.py", line 91, in <module>
+    I.setOption("init_z",Z_)
+  File "/home/casadibot/slaves/linuxbot/full/source/python_install/casadi/casadi.py", line 5483, in setOption
+    return _casadi.OptionsFunctionality_setOption(self, *args)
+RuntimeError:  on line 198 of file "/home/casadibot/slaves/linuxbot/full/source/symbolic/options_functionality.cpp"
+Unknown option: init_z
+
+Did you mean one of the following?
+> "monitor"          [OT_STRINGVECTOR] (not set)
+     "Monitors to be activated"
+     Allowed values:  'inputs' 'outputs' 'correctInitialConditions' 'res' 'resS' 'resB' 'rhsQB' 'bjacB' 'jtimesB' 'psetupB' 'psolveB' 'psetup'
+> "abstol"          [OT_REAL] = 1e-08
+     "Absolute tolerence  for the IVP solution"
+> "tf"          [OT_REAL] = 1
+     "End of the time horizon"
+> "t0"          [OT_REAL] = 0
+     "Beginning of the time horizon"
+> "reltol"          [OT_REAL] = 1e-06
+     "Relative tolerence for the IVP solution"
+Use printOptions() to get a full list of options.
+
+
+
+==============================
 15. jacobian.py
 16. dulmageMendelsohn.py
 17. coloring.py
@@ -96,65 +128,7 @@ Running test in ../documentation/examples
 30. exacthessian.py
 31. ipopt.py
 32. LinearSolver.py
-Ran 32 tests, 0 fails.
-python internal/test_oct.py '../documentation/examples'
-Running test in ../documentation/examples
-01. SXFunction_constr_oct.m
-Ran 1 tests, 0 fails.
-python internal/test_cpp.py '../documentation/examples' -memcheck
-Running test in ../documentation/examples
-01. customfunction_c.run
-02. SXaddition.run
-03. limitPrinting_c.run
-04. range.run
-05. all.run
-Ran 5 tests, 0 fails.
-python internal/test_py.py '../documentation/tutorials/python/src' -memcheck
-Running test in ../documentation/tutorials/python/src
-01. withnumpy.py
-02. matrix.py
-03. mx.py
-04. sxfunction.py
-05. sx_advanced.py
-06. sx.py
-07. sundials.py
-08. structure.py
-09. ipopt.py
-stdout_trigger 'deprecated' was raised.
-Ran 9 tests, 0 fails.
-python internal/test_py.py '../examples/python' -skipfiles="c_code_generation.py parametric_sensitivities.py reduced_hessian.py"
-Running test in ../examples/python
-01. accessing_sx_algorithm.py
-02. vdp_multiple_shooting.py
-03. vdp_collocation.py
-04. dae_collocation.py
-05. mhe_spring_damper.py
-06. simulation.py
-07. vdp_collocation2.py
-08. sensitivity_analysis.py
-09. lqr_control.py
-10. simple_nlp.py
-11. ipopt_nl.py
-12. rosenbrock.py
-13. implicit_runge-kutta.py
-14. biegler_10_1.py
-15. vdp_indirect_single_shooting.py
-16. vdp_indirect_multiple_shooting.py
-17. vdp_single_shooting.py
-18. rocket.py
-19. dae_single_shooting_in_30_lines.py
-In ../examples/python, dae_single_shooting_in_30_lines.py failed:
-==============================
-returncode:  1
-
-Traceback (most recent call last):
-  File "dae_single_shooting_in_30_lines.py", line 64, in <module>
-    (X,Q,_,_) = I.call( integratorIn(x0=X,p=U[k]) )   # Call the integrator
-ValueError: too many values to unpack
-
-==============================
-20. thermodynamics_example.py
-Ran 20 tests, 1 fails.
-make: *** [examples_code_py] Error 1
+Ran 32 tests, 1 fails.
+make: *** [examples_indoc_py] Error 1
 
 ```
