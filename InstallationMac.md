@@ -1,5 +1,7 @@
 ## Installation on Mac OS X 
 
+**NOTE: An attractive alternative to the below is to use Homebrew. The instructions have yet to be updated, but you can find some pointers on [https://github.com/casadi/casadi/issues/875](https://github.com/casadi/casadi/issues/875).**
+
 We recommend you to install CasADi using the Macports package handler. Here are the instructions:
 
     * Install Macports from the website website
