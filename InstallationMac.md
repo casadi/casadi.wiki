@@ -13,7 +13,7 @@ Start out by installing all the dependencies using a package handler. We strongl
  * For the Octave front-end, brew Octave (this includes development headers):
    - `brew install octave`
  * Other useful development tools:
-   - `brew install gcc48 valgrind homebrew/dupes/gdb
+   - `brew install gcc48 valgrind homebrew/dupes/gdb`
    - If gdb does not work out-of-the-box, you might need to "codesign" gdb as described in in e.g. appendix 1 of the GNAT User’s Guide (http://gcc.gnu.org/onlinedocs/gnat_ugn_unw.pdf).
 
 ### Getting the dependencies via Macports
