@@ -6,6 +6,7 @@ Start out by installing all the dependencies using a package handler. We strongl
 
 ### Getting the dependencies via Macports
 As an alternative you can use Macports to get the dependencies. This can be an option if you already have Macports on your system. Instructions:
+
     * Install Macports from the website website
     * Update macports using `sudo port -v selfupdate` and `sudo port upgrade outdated`
     * Install dependencies (takes a long time!):
