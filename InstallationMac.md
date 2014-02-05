@@ -21,4 +21,4 @@ As an alternative you can use Macports to get the dependencies. This can be an o
     * Close the terminal and open up a new one
 
 ### Compiling CasADi
-Once the dependencies are in place, third party (optional) dependencies such as IPOPT and CasADi can be downloaded and installed exactly as for [InstallationLinux Linux].
+Once the dependencies are in place, third party (optional) dependencies such as IPOPT and CasADi can be downloaded and installed exactly as for [Linux](InstallationLinux).
