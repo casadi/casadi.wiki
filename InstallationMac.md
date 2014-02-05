@@ -15,6 +15,9 @@ Start out by installing all the dependencies using a package handler. We strongl
  * Other useful development tools:
    - `brew install gcc48 valgrind homebrew/dupes/gdb`
    - If gdb does not work out-of-the-box, you might need to "codesign" gdb as described in in e.g. appendix 1 of the GNAT User’s Guide (http://gcc.gnu.org/onlinedocs/gnat_ugn_unw.pdf).
+ * Run `brew doctor` to make sure that your installation was successful and if there are some name conflicts that need to be resolved.
+ * Homebrew relies on standard Python packaging management. We recommend you to use pip:
+   - `pip install ipython matplotlib numpy scipy`
 
 ### Getting the dependencies via Macports
 As an alternative you can use Macports to get the dependencies. This can be an option if you already have Macports on your system. Instructions:
