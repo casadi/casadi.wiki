@@ -1,9 +1,11 @@
 ## Installation on Mac OS X 
+Start out by installing all the dependencies using a package handler. We strongly recommend you to use Homebrew, especially if you have OS X 10.9 or newer. We also provide instructions for Macports.
 
-**NOTE: An attractive alternative to the below is to use Homebrew. The instructions have yet to be updated, but you can find some pointers on [https://github.com/casadi/casadi/issues/875](https://github.com/casadi/casadi/issues/875).**
+### Getting the dependencies via Homebrew (recommended option)
+(to be written)
 
-We recommend you to install CasADi using the Macports package handler. Here are the instructions:
-
+### Getting the dependencies via Macports
+As an alternative you can use Macports to get the dependencies. This can be an option if you already have Macports on your system. Instructions:
     * Install Macports from the website website
     * Update macports using `sudo port -v selfupdate` and `sudo port upgrade outdated`
     * Install dependencies (takes a long time!):
@@ -16,9 +18,6 @@ We recommend you to install CasADi using the Macports package handler. Here are 
       - `export LANG=en_US.UTF-8`
       - `export LC_CTYPE=en_US.UTF-8`
     * Close the terminal and open up a new one
-    * Download and install IPOPT and other third party (optional) dependencies exactly as for [InstallationLinux Linux].
-    * Download and install CasADi from GitHub:
-      - `git clone https://github.com/casadi/casadi.git -b tested casadi`
-      - `cd casadi; mkdir build; cd build;`
-      - `cmake ..; make all python; sudo make install_python` (installs into your Python paths)
-      - or `cmake -DPYTHON_PREFIX=<where-to-put-casadi-module>  ..; make all python; make install_python` (custom location)
+
+### Compiling CasADi
+Once the dependencies are in place, third party (optional) dependencies such as IPOPT and CasADi can be downloaded and installed exactly as for [InstallationLinux Linux].
