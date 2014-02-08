@@ -1,7 +1,1 @@
-The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [d4ac615cb13341e27f455070da6424c530ccd01c](https://github.com/casadi/casadi/commit/d4ac615cb13341e27f455070da6424c530ccd01c), changelist 69c0e0d, d4ac615. 
- Here's the log file for step 'push': 
-```
-error: src refspec develop does not match any.
-error: failed to push some refs to 'git@github.com:casadi/casadi.git'
-
-```
+The [develop branch](/casadi/casadi/tree/develop) was found WORKING by [[trunktesterbot]]. The last checked revision was [f98e7f8965d25145e76952b2fa09a8558396ee47](https://github.com/casadi/casadi/commit/f98e7f8965d25145e76952b2fa09a8558396ee47), changelist fd6187a, 1960791, dfa145d, f98e7f8
