@@ -18,12 +18,23 @@ In C++, `solver.setOption("iteration_callback",c)` with `c` a function pointer:
 
 `CFunction` is replaced by `CustomFunction`. `PyFunction` is dropped but its functionality is preserved as follows:
 ```python
-@pyevaluate
-def sq(f):
-  x = f.getInput()
-  f.setOutput(x**2)
+class Fun:
+  def evaluate(self,(x,y),(z,)): 
+    z0 = 3*y
+    z1 = x+z0
+    z2 = sin(z1)
+    z.set(z2)
 
-c = CustomFunction( sq, [sp_dense(1,1)], [sp_dense(1,1)] )
+c = PyFunction(Fun(), [sp_dense(1,1),sp_dense(1,1)], [sp_dense(1,1)] )
+c.init()
+```
+There is also an alternative simpler syntax:
+```python
+@pyfunction([sp_dense(1,1)], [sp_dense(1,1)])
+def fun((x,y)):
+  return [sin(x+3*y)]
+
+sq.init()
 ```
 In C++, `CustomFunction` takes a function pointer as first argument:
 `typedef void (*CustomEvaluateCPtr)(CustomFunction &f, void* user_data);`
