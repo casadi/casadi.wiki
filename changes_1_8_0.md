@@ -1,4 +1,4 @@
-## Changes from version 1.7.0beta to trunk
+## Changes from version 1.7.0beta to 1.8.0beta.
 
 ### Safer callback mechanism ([#882](https://github.com/casadi/casadi/pull/882))
 
