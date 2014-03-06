@@ -1,1 +1,1 @@
-* An interface to Snopt was created
+* An interface to [SNOPT](http://www.sbsi-sol-optimize.com/asp/sol_product_snopt.htm) was created
