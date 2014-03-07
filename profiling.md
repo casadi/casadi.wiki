@@ -78,3 +78,4 @@ On the terminal, run
 `python -mcasadi.tools.profilereport -o prof.html prof.log`
 
 This will generate a local web page with statistics.
+ This requires CasADi to be built with `ENABLE_PROFILING` options set to `ON`
