@@ -14,4 +14,6 @@ CasADi has undergone a major update when it comes to syntax. While we know that 
  * The fast way of building up a matrix element-by-element is to add them column-by-column, not row-by-row as earlier.
  * The class used to be called SX corresponding to a symbolic scalar has been renamed SXElement. It is mainly intended to be an internal class. The class which used to be called SXMatrix is now called SX.
  * The way to create symbolic primitives is via the static function "sym", e.g. SX::sym("x"), MX::sym("x") in C++ and SX.sym("x"), MX.sym("x") in Python, replacing ssym("x"), msym("x").
- * To create a sparse matrix from vectors in sparse triplet form, use SX::triplet(rows,columns,nonzeros).
+ * To create a sparse matrix from vectors in sparse triplet form, use SX.triplet(rows,columns,nonzeros).
+ * Use MATLAB/OCTAVE like syntax for creating new matrices, e.g. MX.sparse(nrow,ncol) instead of MX(nrow,ncol) and MX.zeros(nrow,ncol) instead of MX(nrow,ncol,0).
+ * Sparsity patterns are created via static creator functions, e.g. Sparsity.dense(nrow,ncol) instead of sp_dense(nrow,ncol).
