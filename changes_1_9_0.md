@@ -1,1 +1,17 @@
+# New interfaces
 * An interface to [SNOPT](http://www.sbsi-sol-optimize.com/asp/sol_product_snopt.htm) was created
+* The interface to OOQP has been rewritten and should now handle equality constraints much more efficiently.
+
+# Major syntax changes to CasADi ([#554](https://github.com/casadi/casadi/issues/554), [#983](https://github.com/casadi/casadi/issues/983), [#982](https://github.com/casadi/casadi/issues/982))
+
+CasADi has undergone a major update when it comes to syntax. While we know that this is not unproblematic for existing users, we believe that it is necessary for future maintainability of the project and making CasADi more accessible to new users. The most important of these changes is a transition from row-major to column-major storage of all sparse matrices of CasADi. While this probably has a limited impact on existing user code, it affects almost every core class of CasADi. Concrete changes that can affect user code include:
+ * CasADi::CRSSparsity, which holds the reference-counted sparsity patterns, has been replaced by the class CasADi::Sparsity with a similar, but not entirely equivalent syntax.
+ * Element access (i.e. A[i]) is now column-major
+ * Reshape now works as in Matlab, consistent with the column major order, i.e. old_reshape(A,n,m) = new_reshape(A.T,m,n).T
+ * LinearSolver now solves mul(A,x) = B or mul(A.T,x) = B instead of the weird old mul(x,A) = B or mul(x,A.T) = B
+ * vec(X) is now the same as reshape(X,n,1) and not vec(X.T,n,1). flatten(X) has been removed.
+ * The "natural" way to represent a symmetric matrix is to store the upper triangular part, not the lower triangular part as earlier.
+ * The fast way of building up a matrix element-by-element is to add them column-by-column, not row-by-row as earlier.
+ * The class used to be called SX corresponding to a symbolic scalar has been renamed SXElement. It is mainly intended to be an internal class. The class which used to be called SXMatrix is now called SX.
+ * The way to create symbolic primitives is via the static function "sym", e.g. SX::sym("x"), MX::sym("x") in C++ and SX.sym("x"), MX.sym("x") in Python, replacing ssym("x"), msym("x").
+ * To create a sparse matrix from vectors in sparse triplet form, use SX::triplet(rows,columns,nonzeros).
