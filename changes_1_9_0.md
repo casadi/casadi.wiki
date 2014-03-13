@@ -18,3 +18,4 @@ CasADi has undergone a major update when it comes to syntax. While we know that 
  * Use MATLAB/OCTAVE like syntax for creating new matrices, e.g. MX.sparse(nrow,ncol) instead of MX(nrow,ncol) and MX.zeros(nrow,ncol) instead of MX(nrow,ncol,0).
  * Sparsity patterns are created via static creator functions, e.g. Sparsity.dense(nrow,ncol) instead of sp_dense(nrow,ncol).
  * All the queries for checking if a matrix has a particular property are now prefixed with "is" e.g. my_matrix.isDense() instead of my_matrix.dense(), my_matrix.isVector() instead of my_matrix.vector() etc.
+ * Transposing is now done using transpose(A) or A.T in Python and transpose(A) or A.T() in C++.
