@@ -21,4 +21,4 @@ CasADi has undergone a major update when it comes to syntax. While we know that 
  * Transposing is now done using transpose(A) or A.T in Python and transpose(A) or A.T() in C++.
  * FX::call and FX::callDerivative have received the extra boolean arguments "always_inline" and "never_inline". Both are false by default. To achieve the old FX::eval (now deprecated), you can set the always_inline argument to true. SX arguments are always inlined since function calls are not supported in the graph so the "always_inline" argument is ignored. This syntax will also allow future versions of CasADi to decide when to inline functions and when not.
  * Evaluation with directional derivatives is now handled by the separate function FX::callDerivative
- * Parallel evaluation is handled by the separate function FX::callParallel
+ * Parallel evaluation (still experimental) is handled by the separate function FX::callParallel
