@@ -2,7 +2,8 @@
 * An interface to [SNOPT](http://www.sbsi-sol-optimize.com/asp/sol_product_snopt.htm) was created
 * The interface to OOQP has been rewritten and should now handle equality constraints much more efficiently.
 
-# Major syntax changes to CasADi ([#554](https://github.com/casadi/casadi/issues/554), [#983](https://github.com/casadi/casadi/issues/983), [#982](https://github.com/casadi/casadi/issues/982))
+# Major syntax changes to CasADi ([#554](https://github.com/casadi/casadi/issues/554), [#983](https://github.com/casadi/casadi/issues/983), [#982](https://github.com/casadi/casadi/issues/982),
+[#982](https://github.com/casadi/casadi/issues/994))
 
 CasADi has undergone a major update when it comes to syntax. While we know that this is not unproblematic for existing users, we believe that it is necessary for future maintainability of the project and making CasADi more accessible to new users. The most important of these changes is a transition from row-major to column-major storage of all sparse matrices of CasADi. While this probably has a limited impact on existing user code, it affects almost every core class of CasADi. Concrete changes that can affect user code include:
  * CasADi::CRSSparsity, which holds the reference-counted sparsity patterns, has been replaced by the class CasADi::Sparsity with a similar, but not entirely equivalent syntax.
@@ -19,3 +20,6 @@ CasADi has undergone a major update when it comes to syntax. While we know that 
  * Sparsity patterns are created via static creator functions, e.g. Sparsity.dense(nrow,ncol) instead of sp_dense(nrow,ncol).
  * All the queries for checking if a matrix has a particular property are now prefixed with "is" e.g. my_matrix.isDense() instead of my_matrix.dense(), my_matrix.isVector() instead of my_matrix.vector() etc.
  * Transposing is now done using transpose(A) or A.T in Python and transpose(A) or A.T() in C++.
+ * FX::call and FX::callDerivative have received the extra boolean arguments "always_inline" and "never_inline". Both are false by default. To achieve the old FX::eval (now deprecated), you can set the always_inline argument to true. SX arguments are always inlined since function calls are not supported in the graph so the "always_inline" argument is ignored. This syntax will also allow future versions of CasADi to decide when to inline functions and when not.
+ * Evaluation with directional derivatives is now handled by the separate function FX::callDerivative
+ * Parallel evaluation is handled by the separate function FX::callParallel
