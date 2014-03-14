@@ -2,8 +2,7 @@
 * An interface to [SNOPT](http://www.sbsi-sol-optimize.com/asp/sol_product_snopt.htm) was created
 * The interface to OOQP has been rewritten and should now handle equality constraints much more efficiently.
 
-# Major syntax changes to CasADi ([#554](https://github.com/casadi/casadi/issues/554), [#983](https://github.com/casadi/casadi/issues/983), [#982](https://github.com/casadi/casadi/issues/982),
-[#982](https://github.com/casadi/casadi/issues/994))
+# Major syntax changes to CasADi ([#554](https://github.com/casadi/casadi/issues/554), [#983](https://github.com/casadi/casadi/issues/983), [#982](https://github.com/casadi/casadi/issues/982),[#994](https://github.com/casadi/casadi/issues/994))
 
 CasADi has undergone a major update when it comes to syntax. While we know that this is not unproblematic for existing users, we believe that it is necessary for future maintainability of the project and making CasADi more accessible to new users. The most important of these changes is a transition from row-major to column-major storage of all sparse matrices of CasADi. While this probably has a limited impact on existing user code, it affects almost every core class of CasADi. Concrete changes that can affect user code include:
  * CasADi::CRSSparsity, which holds the reference-counted sparsity patterns, has been replaced by the class CasADi::Sparsity with a similar, but not entirely equivalent syntax.
