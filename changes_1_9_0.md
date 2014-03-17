@@ -25,4 +25,4 @@ CasADi has undergone a major update when it comes to syntax. While we know that 
  * Parallel evaluation (still experimental) is handled by the separate function FX::callParallel
  * The output of the Simulator class has been transposed. It is now _number of states_-by-_number of time points_.
  * The functions `var`, `der`, `highest` and `binding` used in connection with the SymbolicOCP (Modelica) framework now return an `SX` instance instead of a vector of symbolic scalars (now `SXElement`).
- * Non-zero access and assignment for matrices is now done using the syntax `A.nz[i]` instead of `A[i]` in Python and A{i}` instead of `A(i)` in Octave. The syntax remains unchanged in C++, `A[i]`. As before, element access and assignment is done using the syntax `A[i,j]` in Python, `A(i,j)` in Octave and `A(i,j)` C++.
+ * Non-zero access and assignment for matrices is now done using the syntax `A.nz[i]` instead of `A[i]` in Python and `A{i}` instead of `A(i)` in Octave. The syntax remains unchanged in C++, `A[i]`. As before, element access and assignment is done using the syntax `A[i,j]` in Python, `A(i,j)` in Octave and `A(i,j)` C++.
