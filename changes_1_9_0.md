@@ -2,7 +2,7 @@
 * An interface to [SNOPT](http://www.sbsi-sol-optimize.com/asp/sol_product_snopt.htm) was created
 * The interface to OOQP has been rewritten and should now handle equality constraints much more efficiently.
 
-# Major syntax changes to CasADi ([#554](https://github.com/casadi/casadi/issues/554), [#983](https://github.com/casadi/casadi/issues/983), [#982](https://github.com/casadi/casadi/issues/982),[#994](https://github.com/casadi/casadi/issues/994),[#380](https://github.com/casadi/casadi/issues/380))
+# Major syntax changes to CasADi ([#554](https://github.com/casadi/casadi/issues/554), [#983](https://github.com/casadi/casadi/issues/983), [#982](https://github.com/casadi/casadi/issues/982),[#994](https://github.com/casadi/casadi/issues/994),[#380](https://github.com/casadi/casadi/issues/380),[#995](https://github.com/casadi/casadi/issues/995))
 
 CasADi has undergone a major update when it comes to syntax. While we know that this is not unproblematic for existing users, we believe that it is necessary for future maintainability of the project and making CasADi more accessible to new users. The most important of these changes is a transition from row-major to column-major storage of all sparse matrices of CasADi. While this probably has a limited impact on existing user code, it affects almost every core class of CasADi. Concrete changes that can affect user code include:
  * CasADi::CRSSparsity, which holds the reference-counted sparsity patterns, has been replaced by the class CasADi::Sparsity with a similar, but not entirely equivalent syntax.
@@ -25,3 +25,4 @@ CasADi has undergone a major update when it comes to syntax. While we know that 
  * Parallel evaluation (still experimental) is handled by the separate function FX::callParallel
  * The output of the Simulator class has been transposed. It is now _number of states_-by-_number of time points_.
  * The functions `var`, `der`, `highest` and `binding` used in connection with the SymbolicOCP (Modelica) framework now return an `SX` instance instead of a vector of symbolic scalars (now `SXElement`).
+ * Non-zero access and assignment for matrices is now done using the syntax `A.nz[i]` instead of `A[i]` in Python and A{i}` instead of `A(i)` in Octave. The syntax remains unchanged in C++, `A[i]`. As before, element access and assignment is done using the syntax `A[i,j]` in Python, `A(i,j)` in Octave and `A(i,j)` C++.
