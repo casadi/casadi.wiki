@@ -22,4 +22,4 @@ CasADi has undergone a major update when it comes to syntax. While we know that 
  * FX::call and FX::callDerivative have received the extra boolean arguments "always_inline" and "never_inline". Both are false by default. To achieve the old FX::eval (now deprecated), you can set the always_inline argument to true. SX arguments are always inlined since function calls are not supported in the graph so the "always_inline" argument is ignored. This syntax will also allow future versions of CasADi to decide when to inline functions and when not.
  * Evaluation with directional derivatives is now handled by the separate function FX::callDerivative
  * Parallel evaluation (still experimental) is handled by the separate function FX::callParallel
- * The output of the Simulator class has been transposed. It is now _number_of_states_-by-_number_of_time_points.
+ * The output of the Simulator class has been transposed. It is now _number of states_-by-_number of time points_.
