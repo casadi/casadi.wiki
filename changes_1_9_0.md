@@ -24,3 +24,4 @@ CasADi has undergone a major update when it comes to syntax. While we know that 
  * Evaluation with directional derivatives is now handled by the separate function FX::callDerivative
  * Parallel evaluation (still experimental) is handled by the separate function FX::callParallel
  * The output of the Simulator class has been transposed. It is now _number of states_-by-_number of time points_.
+ * The functions `var`, `der`, `highest` and `binding` used in connection with the SymbolicOCP (Modelica) framework now return an `SX` instance instead of a vector of symbolic scalars (now `SXElement`).
