@@ -23,7 +23,7 @@ CasADi has undergone a major update when it comes to syntax. While we know that 
  * FX::call and FX::callDerivative have received the extra boolean arguments "always_inline" and "never_inline". Both are false by default. To achieve the old FX::eval (now deprecated), you can set the always_inline argument to true. SX arguments are always inlined since function calls are not supported in the graph so the "always_inline" argument is ignored. This syntax will also allow future versions of CasADi to decide when to inline functions and when not.
  * Evaluation with directional derivatives is now handled by the separate function FX::callDerivative
  * Parallel evaluation (still experimental) is handled by the separate function FX::callParallel
- * The output of the Simulator class has been transposed. It is now _number of states_-by-_number of time points_.
+ * The output of the Simulator class has been transposed. It is now _number of states_-by-_number of time points_. The output of ControlSimulator, as wel as its control input has been transposed.
  * The functions `var`, `der`, `highest` and `binding` used in connection with the SymbolicOCP (Modelica) framework now return an `SX` instance instead of a vector of symbolic scalars (now `SXElement`).
  * Non-zero access and assignment for matrices is now done using the syntax `A.nz[i]` instead of `A[i]` in Python and `A{i}` instead of `A(i)` in Octave. The syntax remains unchanged in C++, `A[i]`. As before, element access and assignment is done using the syntax `A[i,j]` in Python, `A(i,j)` in Octave and `A(i,j)` C++.
  * The SymbolicOCP class, which can be used to import optimal control problems from Modelica, has been refactored grounds up.
