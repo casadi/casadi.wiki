@@ -1,6 +1,7 @@
 # New interfaces
 * An interface to [SNOPT](http://www.sbsi-sol-optimize.com/asp/sol_product_snopt.htm) was created
 * The interface to OOQP has been rewritten and should now handle equality constraints much more efficiently.
+* The Worhp interface was updated to version 1.6.1
 
 # Major syntax changes to CasADi ([#554](https://github.com/casadi/casadi/issues/554), [#983](https://github.com/casadi/casadi/issues/983), [#982](https://github.com/casadi/casadi/issues/982),[#994](https://github.com/casadi/casadi/issues/994),[#380](https://github.com/casadi/casadi/issues/380),[#995](https://github.com/casadi/casadi/issues/995),[#1024](https://github.com/casadi/casadi/issues/1024))
 
@@ -24,6 +25,7 @@ CasADi has undergone a major update when it comes to syntax. While we know that 
  * Evaluation with directional derivatives is now handled by the separate function FX::callDerivative
  * Parallel evaluation (still experimental) is handled by the separate function FX::callParallel
  * The output of the Simulator class has been transposed. It is now _number of states_-by-_number of time points_. The output of ControlSimulator, as wel as its control input has been transposed.
+ * tools.structure repeated and matrix_repeated have been transposed.
  * The functions `var`, `der`, `highest` and `binding` used in connection with the SymbolicOCP (Modelica) framework now return an `SX` instance instead of a vector of symbolic scalars (now `SXElement`).
  * Non-zero access and assignment for matrices is now done using the syntax `A.nz[i]` instead of `A[i]` in Python and `A{i}` instead of `A(i)` in Octave. The syntax remains unchanged in C++, `A[i]`. As before, element access and assignment is done using the syntax `A[i,j]` in Python, `A(i,j)` in Octave and `A(i,j)` C++.
  * The SymbolicOCP class, which can be used to import optimal control problems from Modelica, has been refactored grounds up.
