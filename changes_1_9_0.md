@@ -29,3 +29,4 @@ CasADi has undergone a major update when it comes to syntax. While we know that 
  * The functions `var`, `der`, `highest` and `binding` used in connection with the SymbolicOCP (Modelica) framework now return an `SX` instance instead of a vector of symbolic scalars (now `SXElement`).
  * Non-zero access and assignment for matrices is now done using the syntax `A.nz[i]` instead of `A[i]` in Python and `A{i}` instead of `A(i)` in Octave. The syntax remains unchanged in C++, `A[i]`. As before, element access and assignment is done using the syntax `A[i,j]` in Python, `A(i,j)` in Octave and `A(i,j)` C++.
  * The SymbolicOCP class, which can be used to import optimal control problems from Modelica, has been refactored grounds up.
+ * making a matrix dense is now done by `dense` instead of `full` or `makeDense`, making a matrix sparse is now done by `sparse` instead `makeSparse`. 
