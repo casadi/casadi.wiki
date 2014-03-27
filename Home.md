@@ -33,7 +33,7 @@ Getting Started::
  * [Tips and tricks](wiki/tipsandtricks)
 
 References:
- * [C++ API docs](http://docs.casadi.org/api/html/index.html) A good reference when using CasADi. The Python and Octave APIs, being automatically generated, follow the C++ API very closely. For developers, there is an [internal API](http://docs.casadi.org/api/internal).
+ * [C++ API docs](http://docs.casadi.org) A good reference when using CasADi. The Python and Octave APIs, being automatically generated, follow the C++ API very closely. For developers, there is an [internal API](http://docs.casadi.org/api/internal).
  * [Class Diagram](http://casadi.sourceforge.net/api/html/d5/d01/classCasADi_1_1FX.html#diagram)
  * [List of concepts](wiki/listofconcepts)
  * [List of interfaces](wiki/interfaces)
