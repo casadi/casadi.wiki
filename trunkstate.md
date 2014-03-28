@@ -1,367 +1,235 @@
-The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [a3496e4b8ad46feb2944b3a0bcd42c994f250068](https://github.com/casadi/casadi/commit/a3496e4b8ad46feb2944b3a0bcd42c994f250068), changelist 9a9aa89, abd42a5, 53b14d9, 7e02799, 3236dbc, 6cade68, 666db37, 2a0252e, 99028b9, 9bc2f43, 77435e4, c16f5b9, fab3dd1, 619c455, a3496e4. 
- Here's the log file for step 'trunktesterbot': 
+The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [37241eaa269543411b102d3eee19e17034b83a13](https://github.com/casadi/casadi/commit/37241eaa269543411b102d3eee19e17034b83a13), changelist 84478bd, b507685, 73dc4a5, c78c735, f546cbe, 4ae2170, 0ddb19f, c8fc125, fddd9d1, 9aee1d1, 4a1fc09, 9b9294b, ee3a01a, 83de271, 1a97a17, 1b642ba, c56313b, 5ac13c3, 86b0c6a, c019e9c, b34a2b3, 7a5f2e4, 37241ea. 
+ Here's the log file for step 'coverage report harvest': 
 ```
-python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py" -passoptions="--ignore_memory_light --run_slow"
-Running test in python
-01. tools.py
-02. qcqpsolver.py
-03. linearsolver.py
-04. control.py
-05. misc.py
-06. qpsolver.py
-07. typemaps.py
-08. sparsity.py
-09. symbolic.py
-10. sdp.py
-11. implicitfunction.py
-12. integration.py
-13. simulator.py
-14. typemaps_futurediv.py
-15. matrix.py
-16. ocp.py
-17. mx.py
-18. nlp.py
-19. vectortools.py
-20. fx.py
-21. lpsolver.py
-22. ad.py
-23. socpsolver.py
-24. sx.py
-25. mx_jacobian_sparsity.py
-Ran 25 tests, 0 fails.
-python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py" -memcheck -passoptions="--ignore_memory_heavy --run_slow"
-Running test in python
-01. tools.py
-02. qcqpsolver.py
-03. linearsolver.py
-In python, linearsolver.py failed:
-==============================
-returncode:  1
-[(<class 'casadi.casadi.CSparse'>, {}), (<class 'casadi.casadi.LapackLUDense'>, {}), (<class 'casadi.casadi.LapackQRDense'>, {}), (<class 'casadi.casadi.SymbolicQR'>, {})]
-slow <function test_simple_solve_node at 0x2eef410>
-slow <function test_simple_solve_node_sparseA at 0x2eef488>
-slow <function test_simple_solve_node_sparseB at 0x2eef500>
-**********
-**********
-**********
-**********
-**********
-**********
-**********
-**********
-**********
-**********
-
-[[1.5,00,00,00,00,00,00,00,00,00],
- [0,3,00,00,00,00,00,00,00,00],
- [0,0,4.5,00,00,00,00,00,00,00],
- [0,0,0,6,00,00,00,00,00,00],
- [0,-1.16515,-1.53624,1.89589,7.5,00,00,00,00,00],
- [0,0.900826,0,0,0,10.0545,00,00,00,00],
- [0,0.465662,1.48825,0,0,0,10.5,00,00,00],
- [0,0,0,0,-0.179925,0,0.356366,13.7859,00,00],
- [0,0,0,0,0,0,0,0,13.5,00],
- [0,0,0,0,0,0,0.706573,0.126912,0,13.8269]]
-*.........
-**........
-***.......
-****......
-*****.....
-******....
-*******...
-********..
-*********.
-**********
-
-[[1,00,00,00,00,00,00,00,00,00],
- [00,2,00,00,00,00,00,00,00,00],
- [00,00,3,00,00,00,00,00,00,00],
- [00,00,00,4,00,00,00,00,00,00],
- [00,00,00,00,5,00,00,00,00,00],
- [00,00,00,00,00,6,00,00,00,00],
- [00,00,00,00,00,00,7,00,00,00],
- [00,00,00,00,00,00,00,8,00,00],
- [00,00,00,00,00,00,00,00,9,00],
- [00,00,00,00,00,00,00,00,00,10]]
-*.........
-.*........
-..*.......
-...*......
-....*.....
-.....*....
-......*...
-.......*..
-........*.
-.........*
-<built-in function CSparse_creator>
-[[ 0.35239251  0.46306042]
- [ 0.46306042  1.61898138]]
-here: 
-[[-3.74344e-07,2.23518e-07,-1.56552e-07,-1.44823e-07],
- [2.23518e-07,-4.49047e-08,1.52182e-08,-6.51982e-08],
- [-1.56552e-07,1.52182e-08,-1.00917e-07,9.57701e-08],
- [-1.44823e-07,-6.51982e-08,9.57701e-08,2.03413e-07]]
-[[ 0.10781854]]
-here: 
-[[-2.87816e-08,2.22946e-10,4.47002e-09],
- [2.22946e-10,1.06208e-09,2.42602e-09],
- [4.47002e-09,2.42602e-09,4.99735e-09]]
-[[ 1.34157758  0.86168529  1.00402212]
- [ 0.86168529  0.80295917  0.74763122]
- [ 1.00402212  0.74763122  1.94760416]]
-here: 
-[[-5.75857e-07,-7.85156e-08,2.41648e-07,3.6836e-07,5.94819e-07],
- [-7.85156e-08,-1.9977e-07,3.94148e-07,3.63819e-07,6.45664e-07],
- [2.41648e-07,3.94148e-07,-4.70701e-08,-3.52815e-07,-9.56064e-07],
- [3.6836e-07,3.63819e-07,-3.52815e-07,-5.3654e-07,-1.13309e-06],
- [5.94819e-07,6.45664e-07,-9.56064e-07,-1.13309e-06,-1.97284e-06]]
-[[ 1.18502374  1.22857539]
- [ 1.22857539  1.81927105]]
-here: 
-[[0,9.97664e-08,0,1.53723e-07],
- [9.97664e-08,-1.78305e-06,3.10732e-07,4.24168e-07],
- [0,3.10732e-07,0,-3.01564e-08],
- [1.53723e-07,4.24168e-07,-3.01564e-08,1.27422e-06]]
-[[ 1.59923052]]
-here: 
-[[-5.74813e-23,-2.37003e-24,-1.3513e-07,5.00481e-07,-3.18488e-07],
- [-2.37003e-24,-6.93391e-26,-2.56899e-09,9.51477e-09,-6.05485e-09],
- [-1.3513e-07,-2.56899e-09,-4.28891e-07,8.05736e-07,-4.32074e-07],
- [5.00481e-07,9.51477e-09,8.05736e-07,-8.51382e-08,-2.44586e-07],
- [-3.18488e-07,-6.05485e-09,-4.32074e-07,-2.44586e-07,3.45769e-07]]
-<built-in function CSparse_creator>
-<built-in function LapackLUDense_creator>
-<built-in function LapackQRDense_creator>
-<built-in function SymbolicQR_creator>
-<built-in function CSparse_creator>
-<built-in function LapackLUDense_creator>
-<built-in function LapackQRDense_creator>
-<built-in function SymbolicQR_creator>
-<class 'casadi.casadi.CSparse'>
-<class 'casadi.casadi.LapackLUDense'>
-<class 'casadi.casadi.LapackQRDense'>
-<class 'casadi.casadi.SymbolicQR'>
-<class 'casadi.casadi.CSparse'>
-<class 'casadi.casadi.LapackLUDense'>
-<class 'casadi.casadi.LapackQRDense'>
-<class 'casadi.casadi.SymbolicQR'>
-<class 'casadi.casadi.CSparse'>
-<class 'casadi.casadi.LapackLUDense'>
-<class 'casadi.casadi.LapackQRDense'>
-<class 'casadi.casadi.SymbolicQR'>
-<built-in function CSparse_creator>
-<built-in function LapackLUDense_creator>
-<built-in function LapackQRDense_creator>
-<built-in function SymbolicQR_creator>
-<built-in function CSparse_creator>
-<class 'casadi.casadi.CSparse'>
-<class 'casadi.casadi.LapackLUDense'>
-<class 'casadi.casadi.LapackQRDense'>
-<class 'casadi.casadi.SymbolicQR'>
-3 3
-<class 'casadi.casadi.CSparse'>
-<class 'casadi.casadi.LapackLUDense'>
-<class 'casadi.casadi.LapackQRDense'>
-<class 'casadi.casadi.SymbolicQR'>
-<class 'casadi.casadi.CSparse'>
-<class 'casadi.casadi.LapackLUDense'>
-<class 'casadi.casadi.LapackQRDense'>
-<class 'casadi.casadi.SymbolicQR'>
-
-test_cholesky (__main__.LinearSolverTests) ... FAIL
-test_cholesky2 (__main__.LinearSolverTests) ... ok
-test_large_sparse (__main__.LinearSolverTests) ... FAIL
-test_nullspace (__main__.LinearSolverTests) ... ok
-test_pseudo_inverse (__main__.LinearSolverTests) ... ok
-test_simple (__main__.LinearSolverTests) ... ok
-test_simple_fx_direct (__main__.LinearSolverTests) ... ok
-test_simple_fx_indirect (__main__.LinearSolverTests) ... ok
-test_simple_solve (__main__.LinearSolverTests) ... ok
-test_simple_solve_dmatrix (__main__.LinearSolverTests) ... FAIL
-test_simple_solve_node (__main__.LinearSolverTests) ... ok
-test_simple_solve_node_sparseA (__main__.LinearSolverTests) ... ok
-test_simple_solve_node_sparseB (__main__.LinearSolverTests) ... ok
-test_simple_trans (__main__.LinearSolverTests) ... ok
-
-======================================================================
-FAIL: test_cholesky (__main__.LinearSolverTests)
-----------------------------------------------------------------------
-Traceback (most recent call last):
-  File "linearsolver.py", line 502, in test_cholesky
-    self.checkarray(mul(M,C),b)
-  File "/home/casadibot/slaves/linuxbot/full/source/test/python/helpers.py", line 186, in checkarray
-    self.assertTrue(isEqual(zt[i,j],zr[i,j]),"Expressions (%s,%s) are not equal \n %s <-> \n %s at elem(%d,%d): %s <-> %s" % (type(zt),type(zr),str(zt),str(zr),i,j,str(zt[i,j]),str(zr[i,j])))
-AssertionError: Expressions (<class 'casadi.casadi.DMatrix'>,<class 'casadi.casadi.MX'>) are not equal 
- [1.94362,-0.413619,-0.747455,1.92294,1.48051,1.86756,0.906045,-0.861226,1.91006,-0.268003] <-> 
- (Const<0>(10x1: dense)+mul(
-[[2.25,0,0,0,0,0,0,0,0,0],
- [0,9,0,0,-3.49545,2.70248,1.39699,0,0,0],
- [0,0,20.25,0,-6.9131,0,6.69713,0,0,0],
- [0,0,0,36,11.3753,0,0,0,0,0],
- [0,-3.49545,-6.9131,11.3753,63.562,-1.0496,-2.82888,-1.34944,0,0],
- [0,2.70248,0,0,-1.0496,101.903,0.419481,0,0,0],
- [0,1.39699,6.69713,0,-2.82888,0.419481,112.682,3.74185,0,7.41902],
- [0,0,0,0,-1.34944,0,3.74185,190.21,0,2.00139],
- [0,0,0,0,0,0,0,0,182.25,0],
- [0,0,0,0,0,0,7.41902,2.00139,0,191.698]]'',(
-[[2.25,0,0,0,0,0,0,0,0,0],
- [0,9,0,0,-3.49545,2.70248,1.39699,0,0,0],
- [0,0,20.25,0,-6.9131,0,6.69713,0,0,0],
- [0,0,0,36,11.3753,0,0,0,0,0],
- [0,-3.49545,-6.9131,11.3753,63.562,-1.0496,-2.82888,-1.34944,0,0],
- [0,2.70248,0,0,-1.0496,101.903,0.419481,0,0,0],
- [0,1.39699,6.69713,0,-2.82888,0.419481,112.682,3.74185,0,7.41902],
- [0,0,0,0,-1.34944,0,3.74185,190.21,0,2.00139],
- [0,0,0,0,0,0,0,0,182.25,0],
- [0,0,0,0,0,0,7.41902,2.00139,0,191.698]]\[1.94362,-0.413619,-0.747455,1.92294,1.48051,1.86756,0.906045,-0.861226,1.91006,-0.268003]))) at elem(0,0): 1.94362 <-> (Const<0>(10x1: dense)+mul(
-[[2.25,0,0,0,0,0,0,0,0,0],
- [0,9,0,0,-3.49545,2.70248,1.39699,0,0,0],
- [0,0,20.25,0,-6.9131,0,6.69713,0,0,0],
- [0,0,0,36,11.3753,0,0,0,0,0],
- [0,-3.49545,-6.9131,11.3753,63.562,-1.0496,-2.82888,-1.34944,0,0],
- [0,2.70248,0,0,-1.0496,101.903,0.419481,0,0,0],
- [0,1.39699,6.69713,0,-2.82888,0.419481,112.682,3.74185,0,7.41902],
- [0,0,0,0,-1.34944,0,3.74185,190.21,0,2.00139],
- [0,0,0,0,0,0,0,0,182.25,0],
- [0,0,0,0,0,0,7.41902,2.00139,0,191.698]]'',(
-[[2.25,0,0,0,0,0,0,0,0,0],
- [0,9,0,0,-3.49545,2.70248,1.39699,0,0,0],
- [0,0,20.25,0,-6.9131,0,6.69713,0,0,0],
- [0,0,0,36,11.3753,0,0,0,0,0],
- [0,-3.49545,-6.9131,11.3753,63.562,-1.0496,-2.82888,-1.34944,0,0],
- [0,2.70248,0,0,-1.0496,101.903,0.419481,0,0,0],
- [0,1.39699,6.69713,0,-2.82888,0.419481,112.682,3.74185,0,7.41902],
- [0,0,0,0,-1.34944,0,3.74185,190.21,0,2.00139],
- [0,0,0,0,0,0,0,0,182.25,0],
- [0,0,0,0,0,0,7.41902,2.00139,0,191.698]]\[1.94362,-0.413619,-0.747455,1.92294,1.48051,1.86756,0.906045,-0.861226,1.91006,-0.268003])))[0]
-
-======================================================================
-FAIL: test_large_sparse (__main__.LinearSolverTests)
-----------------------------------------------------------------------
-Traceback (most recent call last):
-  File "linearsolver.py", line 558, in test_large_sparse
-    self.checkarray(mul(A,C),b)
-  File "/home/casadibot/slaves/linuxbot/full/source/test/python/helpers.py", line 186, in checkarray
-    self.assertTrue(isEqual(zt[i,j],zr[i,j]),"Expressions (%s,%s) are not equal \n %s <-> \n %s at elem(%d,%d): %s <-> %s" % (type(zt),type(zr),str(zt),str(zr),i,j,str(zt[i,j]),str(zr[i,j])))
-AssertionError: Expressions (<class 'casadi.casadi.DMatrix'>,<class 'casadi.casadi.MX'>) are not equal 
- 
-[[1.23616,-0.623531,0.137701],
- [1.62765,0.520576,0.0778211],
- [0.338012,-1.14434,0.61838],
- [-1.19927,0.801861,0.232495],
- [0.863345,0.0465673,0.682551],
- [-0.18092,-0.18657,-0.310117],
- [-0.603921,-0.101746,-2.43484],
- [-1.23006,0.868886,1.03882],
- [0.550537,0.750412,2.18698],
- [0.792807,0.529465,0.441364]] <-> 
- (Const<0>(10x3: dense)+mul(
-[[0.315635,0.186561,00,-0.375285,00,0.403492,-0.266219,00,00,-0.024617],
- [00,00,00,-0.63873,00,00,0.0326145,0.846161,00,00],
- [-2.0222,0.410052,0.121821,00,-0.343854,0.593579,00,-0.859516,00,-0.775162],
- [-0.306204,00,00,00,00,-1.09491,-1.37312,00,-1.61577,00],
- [0.827975,0.1983,00,00,0.0435969,0.169382,0.315159,0.350546,1.12142,1.27376],
- [0.230095,00,00,0.423494,-0.620001,0.740556,00,-1.31228,00,1.9671],
- [0.762011,0.119009,1.12948,00,00,00,00,00,0.408901,00],
- [-0.222328,00,1.19892,00,0.698032,-0.953701,00,-0.0386955,00,00],
- [-0.200758,-0.670662,0.185156,0.0773401,-0.447129,00,00,00,00,-1.85798],
- [00,0.377564,00,00,1.22451,00,00,00,00,00]]'',(
-[[0.315635,0.186561,00,-0.375285,00,0.403492,-0.266219,00,00,-0.024617],
- [00,00,00,-0.63873,00,00,0.0326145,0.846161,00,00],
- [-2.0222,0.410052,0.121821,00,-0.343854,0.593579,00,-0.859516,00,-0.775162],
- [-0.306204,00,00,00,00,-1.09491,-1.37312,00,-1.61577,00],
- [0.827975,0.1983,00,00,0.0435969,0.169382,0.315159,0.350546,1.12142,1.27376],
- [0.230095,00,00,0.423494,-0.620001,0.740556,00,-1.31228,00,1.9671],
- [0.762011,0.119009,1.12948,00,00,00,00,00,0.408901,00],
- [-0.222328,00,1.19892,00,0.698032,-0.953701,00,-0.0386955,00,00],
- [-0.200758,-0.670662,0.185156,0.0773401,-0.447129,00,00,00,00,-1.85798],
- [00,0.377564,00,00,1.22451,00,00,00,00,00]]\
-[[1.23616,-0.623531,0.137701],
- [1.62765,0.520576,0.0778211],
- [0.338012,-1.14434,0.61838],
- [-1.19927,0.801861,0.232495],
- [0.863345,0.0465673,0.682551],
- [-0.18092,-0.18657,-0.310117],
- [-0.603921,-0.101746,-2.43484],
- [-1.23006,0.868886,1.03882],
- [0.550537,0.750412,2.18698],
- [0.792807,0.529465,0.441364]]))) at elem(0,0): 1.23616 <-> (Const<0>(10x3: dense)+mul(
-[[0.315635,0.186561,00,-0.375285,00,0.403492,-0.266219,00,00,-0.024617],
- [00,00,00,-0.63873,00,00,0.0326145,0.846161,00,00],
- [-2.0222,0.410052,0.121821,00,-0.343854,0.593579,00,-0.859516,00,-0.775162],
- [-0.306204,00,00,00,00,-1.09491,-1.37312,00,-1.61577,00],
- [0.827975,0.1983,00,00,0.0435969,0.169382,0.315159,0.350546,1.12142,1.27376],
- [0.230095,00,00,0.423494,-0.620001,0.740556,00,-1.31228,00,1.9671],
- [0.762011,0.119009,1.12948,00,00,00,00,00,0.408901,00],
- [-0.222328,00,1.19892,00,0.698032,-0.953701,00,-0.0386955,00,00],
- [-0.200758,-0.670662,0.185156,0.0773401,-0.447129,00,00,00,00,-1.85798],
- [00,0.377564,00,00,1.22451,00,00,00,00,00]]'',(
-[[0.315635,0.186561,00,-0.375285,00,0.403492,-0.266219,00,00,-0.024617],
- [00,00,00,-0.63873,00,00,0.0326145,0.846161,00,00],
- [-2.0222,0.410052,0.121821,00,-0.343854,0.593579,00,-0.859516,00,-0.775162],
- [-0.306204,00,00,00,00,-1.09491,-1.37312,00,-1.61577,00],
- [0.827975,0.1983,00,00,0.0435969,0.169382,0.315159,0.350546,1.12142,1.27376],
- [0.230095,00,00,0.423494,-0.620001,0.740556,00,-1.31228,00,1.9671],
- [0.762011,0.119009,1.12948,00,00,00,00,00,0.408901,00],
- [-0.222328,00,1.19892,00,0.698032,-0.953701,00,-0.0386955,00,00],
- [-0.200758,-0.670662,0.185156,0.0773401,-0.447129,00,00,00,00,-1.85798],
- [00,0.377564,00,00,1.22451,00,00,00,00,00]]\
-[[1.23616,-0.623531,0.137701],
- [1.62765,0.520576,0.0778211],
- [0.338012,-1.14434,0.61838],
- [-1.19927,0.801861,0.232495],
- [0.863345,0.0465673,0.682551],
- [-0.18092,-0.18657,-0.310117],
- [-0.603921,-0.101746,-2.43484],
- [-1.23006,0.868886,1.03882],
- [0.550537,0.750412,2.18698],
- [0.792807,0.529465,0.441364]])))[0]
-
-======================================================================
-FAIL: test_simple_solve_dmatrix (__main__.LinearSolverTests)
-----------------------------------------------------------------------
-Traceback (most recent call last):
-  File "linearsolver.py", line 240, in test_simple_solve_dmatrix
-    self.checkarray(C,DMatrix([1.5,-0.5]))
-  File "/home/casadibot/slaves/linuxbot/full/source/test/python/helpers.py", line 186, in checkarray
-    self.assertTrue(isEqual(zt[i,j],zr[i,j]),"Expressions (%s,%s) are not equal \n %s <-> \n %s at elem(%d,%d): %s <-> %s" % (type(zt),type(zr),str(zt),str(zr),i,j,str(zt[i,j]),str(zr[i,j])))
-AssertionError: Expressions (<class 'casadi.casadi.DMatrix'>,<class 'casadi.casadi.MX'>) are not equal 
- [1.5,-0.5] <-> 
- (
-[[3,7],
- [1,2]]\[1,0.5]) at elem(0,0): 1.5 <-> (
-[[3,7],
- [1,2]]\[1,0.5])[0]
-
-----------------------------------------------------------------------
-Ran 14 tests in 2.164s
-
-FAILED (failures=3)
-
-==============================
-04. control.py
-05. misc.py
-06. qpsolver.py
-07. typemaps.py
-08. sparsity.py
-09. symbolic.py
-10. sdp.py
-11. implicitfunction.py
-12. integration.py
-13. simulator.py
-14. typemaps_futurediv.py
-15. matrix.py
-16. ocp.py
-17. mx.py
-18. nlp.py
-19. vectortools.py
-20. fx.py
-21. lpsolver.py
-22. ad.py
-23. socpsolver.py
-24. sx.py
-25. mx_jacobian_sparsity.py
-Ran 25 tests, 1 fails.
-make: *** [unittests_py] Error 1
+Capturing coverage data from .
+Found gcov version: 4.7.2
+Scanning . for .gcda files ...
+Found 359 data files in .
+Processing external_packages/qpOASES/CMakeFiles/casadi_qpoases.dir/src/Bounds.cpp.gcda
+geninfo: WARNING: no data found for /home/casadibot/slaves/linuxbot/full/source/external_packages/qpOASES/include/qpOASES/Indexlist.ipp
+Processing external_packages/qpOASES/CMakeFiles/casadi_qpoases.dir/src/Constraints.cpp.gcda
+geninfo: WARNING: no data found for /home/casadibot/slaves/linuxbot/full/source/external_packages/qpOASES/include/qpOASES/Indexlist.ipp
+Processing external_packages/qpOASES/CMakeFiles/casadi_qpoases.dir/src/QProblem.cpp.gcda
+Processing external_packages/qpOASES/CMakeFiles/casadi_qpoases.dir/src/Matrices.cpp.gcda
+Processing external_packages/qpOASES/CMakeFiles/casadi_qpoases.dir/src/SubjectTo.cpp.gcda
+Processing external_packages/qpOASES/CMakeFiles/casadi_qpoases.dir/src/Options.cpp.gcda
+Processing external_packages/qpOASES/CMakeFiles/casadi_qpoases.dir/src/SQProblem.cpp.gcda
+geninfo: WARNING: no data found for /home/casadibot/slaves/linuxbot/full/source/external_packages/qpOASES/include/qpOASES/Constraints.ipp
+geninfo: WARNING: no data found for /home/casadibot/slaves/linuxbot/full/source/external_packages/qpOASES/include/qpOASES/Bounds.ipp
+Processing external_packages/qpOASES/CMakeFiles/casadi_qpoases.dir/src/Utils.cpp.gcda
+geninfo: WARNING: no data found for /home/casadibot/slaves/linuxbot/full/source/external_packages/qpOASES/include/qpOASES/MessageHandling.ipp
+Processing external_packages/qpOASES/CMakeFiles/casadi_qpoases.dir/src/Indexlist.cpp.gcda
+Processing external_packages/qpOASES/CMakeFiles/casadi_qpoases.dir/src/MessageHandling.cpp.gcda
+Processing external_packages/qpOASES/CMakeFiles/casadi_qpoases.dir/src/QProblemB.cpp.gcda
+geninfo: WARNING: no data found for /home/casadibot/slaves/linuxbot/full/source/external_packages/qpOASES/include/qpOASES/Indexlist.ipp
+Processing external_packages/qpOASES/CMakeFiles/casadi_qpoases.dir/src/Flipper.cpp.gcda
+Processing external_packages/tinyxml/CMakeFiles/casadi_tinyxml.dir/tinystr.cpp.gcda
+Processing external_packages/tinyxml/CMakeFiles/casadi_tinyxml.dir/tinyxmlerror.cpp.gcda
+Processing external_packages/tinyxml/CMakeFiles/casadi_tinyxml.dir/tinyxml.cpp.gcda
+Processing external_packages/tinyxml/CMakeFiles/casadi_tinyxml.dir/tinyxmlparser.cpp.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/vecmat/vech.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/vecmat/sdpxlist.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/vecmat/dufull.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/vecmat/vechu.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/vecmat/diag.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/vecmat/cholmat.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/vecmat/dtrsm2.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/vecmat/sdpdvct.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/vecmat/sdpalloc.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/vecmat/sdporder.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/vecmat/identity.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/vecmat/sdpvec.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/vecmat/sdpexit.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/vecmat/spds.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/vecmat/cholmat2.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/vecmat/sdpnfac.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/vecmat/dlpack.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/vecmat/sdpsymb.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/vecmat/zeromat.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/vecmat/rmmat.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/vecmat/onemat.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/vecmat/sdpmatx.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/solver/dsdpcg.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/solver/dsdprescone.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/solver/dsdpx.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/solver/dsdpconverge.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/solver/dsdpcone.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/solver/dualimpl.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/solver/dsdpsetup.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/solver/dsdpschurmat.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/solver/dsdpsetdata.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/solver/dsdpschurmatadd.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/solver/dsdpprintout.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/solver/dualalg.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/solver/dsdpcops.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/bounds/allbounds.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/bounds/dbounds.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/lp/dsdplp.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/sdp/dsdpstep.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/sdp/sdpkcone.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/sdp/sdpcompute.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/sdp/sdpconesetup.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/sdp/dsdpadddata.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/sdp/dsdpdatamat.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/sdp/sdpconevec.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/sdp/dsdpxmat.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/sdp/dsdpadddatamat.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/sdp/dsdpdualmat.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/sdp/dsdpdsmat.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/sdp/sdpsss.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/sdp/sdpcone.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/sdp/dsdpblock.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/sys/dsdplog.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/sys/dsdploginfo.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/sys/dsdptime.c.gcda
+Processing external_packages/DSDP/CMakeFiles/casadi_dsdp.dir/src/sys/dsdperror.c.gcda
+Processing external_packages/CSparse/CMakeFiles/casadi_csparse.dir/Source/cs_ltsolve.c.gcda
+Processing external_packages/CSparse/CMakeFiles/casadi_csparse.dir/Source/cs_util.c.gcda
+Processing external_packages/CSparse/CMakeFiles/casadi_csparse.dir/Source/cs_ipvec.c.gcda
+Processing external_packages/CSparse/CMakeFiles/casadi_csparse.dir/Source/cs_spsolve.c.gcda
+Processing external_packages/CSparse/CMakeFiles/casadi_csparse.dir/Source/cs_transpose.c.gcda
+Processing external_packages/CSparse/CMakeFiles/casadi_csparse.dir/Source/cs_symperm.c.gcda
+Processing external_packages/CSparse/CMakeFiles/casadi_csparse.dir/Source/cs_schol.c.gcda
+Processing external_packages/CSparse/CMakeFiles/casadi_csparse.dir/Source/cs_leaf.c.gcda
+Processing external_packages/CSparse/CMakeFiles/casadi_csparse.dir/Source/cs_fkeep.c.gcda
+Processing external_packages/CSparse/CMakeFiles/casadi_csparse.dir/Source/cs_ereach.c.gcda
+Processing external_packages/CSparse/CMakeFiles/casadi_csparse.dir/Source/cs_cumsum.c.gcda
+Processing external_packages/CSparse/CMakeFiles/casadi_csparse.dir/Source/cs_usolve.c.gcda
+Processing external_packages/CSparse/CMakeFiles/casadi_csparse.dir/Source/cs_malloc.c.gcda
+Processing external_packages/CSparse/CMakeFiles/casadi_csparse.dir/Source/cs_pvec.c.gcda
+Processing external_packages/CSparse/CMakeFiles/casadi_csparse.dir/Source/cs_lsolve.c.gcda
+Processing external_packages/CSparse/CMakeFiles/casadi_csparse.dir/Source/cs_permute.c.gcda
+Processing external_packages/CSparse/CMakeFiles/casadi_csparse.dir/Source/cs_etree.c.gcda
+Processing external_packages/CSparse/CMakeFiles/casadi_csparse.dir/Source/cs_scatter.c.gcda
+Processing external_packages/CSparse/CMakeFiles/casadi_csparse.dir/Source/cs_post.c.gcda
+Processing external_packages/CSparse/CMakeFiles/casadi_csparse.dir/Source/cs_dfs.c.gcda
+Processing external_packages/CSparse/CMakeFiles/casadi_csparse.dir/Source/cs_pinv.c.gcda
+Processing external_packages/CSparse/CMakeFiles/casadi_csparse.dir/Source/cs_lu.c.gcda
+Processing external_packages/CSparse/CMakeFiles/casadi_csparse.dir/Source/cs_multiply.c.gcda
+Processing external_packages/CSparse/CMakeFiles/casadi_csparse.dir/Source/cs_utsolve.c.gcda
+Processing external_packages/CSparse/CMakeFiles/casadi_csparse.dir/Source/cs_reach.c.gcda
+Processing external_packages/CSparse/CMakeFiles/casadi_csparse.dir/Source/cs_counts.c.gcda
+Processing external_packages/CSparse/CMakeFiles/casadi_csparse.dir/Source/cs_chol.c.gcda
+Processing external_packages/CSparse/CMakeFiles/casadi_csparse.dir/Source/cs_add.c.gcda
+Processing external_packages/CSparse/CMakeFiles/casadi_csparse.dir/Source/cs_amd.c.gcda
+Processing external_packages/CSparse/CMakeFiles/casadi_csparse.dir/Source/cs_tdfs.c.gcda
+Processing external_packages/CSparse/CMakeFiles/casadi_csparse.dir/Source/cs_sqr.c.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/nvector/nvector_serial.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/cvodes/cvodes_dense.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/cvodes/cvodea.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/cvodes/cvodes_io.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/cvodes/cvodea_io.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/cvodes/cvodes_sptfqmr.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/cvodes/cvodes_spgmr.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/cvodes/cvodes_spbcgs.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/cvodes/cvodes_spils.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/cvodes/cvodes.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/cvodes/cvodes_band.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/cvodes/cvodes_direct.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/idas/idas.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/idas/idaa.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/idas/idas_ic.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/idas/idas_direct.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/idas/idas_spils.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/idas/idas_io.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/idas/idaa_io.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/idas/idas_dense.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/idas/idas_sptfqmr.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/idas/idas_spbcgs.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/idas/idas_spgmr.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/idas/idas_band.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/sundials/sundials_nvector.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/sundials/sundials_band.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/sundials/sundials_direct.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/sundials/sundials_iterative.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/sundials/sundials_spgmr.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/sundials/sundials_math.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/sundials/sundials_sptfqmr.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/sundials/sundials_dense.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/sundials/sundials_spbcgs.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/kinsol/kinsol_direct.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/kinsol/kinsol_spbcgs.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/kinsol/kinsol_band.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/kinsol/kinsol.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/kinsol/kinsol_spils.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/kinsol/kinsol_io.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/kinsol/kinsol_sptfqmr.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/kinsol/kinsol_dense.gcda
+Processing external_packages/sundials-2.5mod/CMakeFiles/casadi_sundials.dir/kinsol/kinsol_spgmr.gcda
+Processing symbolic/CMakeFiles/casadi.dir/std_vector_tools.cpp.gcda
+geninfo: WARNING: no data found for /usr/include/c++/4.7/istream
+geninfo: WARNING: no data found for /usr/include/c++/4.7/bits/ios_base.h
+geninfo: WARNING: no data found for /usr/include/c++/4.7/new
+geninfo: WARNING: no data found for /usr/include/c++/4.7/bits/allocator.h
+geninfo: WARNING: no data found for /usr/include/c++/4.7/bits/stl_iterator_base_types.h
+geninfo: WARNING: no data found for /usr/include/c++/4.7/streambuf
+Processing symbolic/CMakeFiles/casadi.dir/generic_type.cpp.gcda
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: WARNING: no data found for /usr/include/c++/4.7/istream
+geninfo: WARNING: no data found for /usr/include/c++/4.7/new
+geninfo: WARNING: no data found for /home/casadibot/slaves/linuxbot/full/source/symbolic/sx/sx_node.hpp
+geninfo: WARNING: no data found for /usr/include/c++/4.7/bits/allocator.h
+geninfo: WARNING: no data found for /usr/include/c++/4.7/bits/stl_iterator_base_types.h
+geninfo: WARNING: no data found for /usr/include/c++/4.7/streambuf
+Processing symbolic/CMakeFiles/casadi.dir/options_functionality.cpp.gcda
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: WARNING: no data found for /usr/include/c++/4.7/istream
+geninfo: WARNING: no data found for /usr/include/c++/4.7/new
+geninfo: WARNING: no data found for /usr/include/c++/4.7/bits/allocator.h
+geninfo: WARNING: no data found for /usr/include/c++/4.7/bits/stl_iterator_base_types.h
+geninfo: WARNING: no data found for /usr/include/c++/4.7/streambuf
+Processing symbolic/CMakeFiles/casadi.dir/matrix/matrix_tools.cpp.gcda
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: Argument "=====" isn't numeric in numeric gt (>) at /usr/bin/geninfo line 1281.
+geninfo: WARNING: no data found for /usr/include/c++/4.7/istream
+geninfo: WARNING: no data found for /home/casadibot/slaves/linuxbot/full/source/symbolic/sx/sx_node.hpp
+geninfo: WARNING: no data found for /usr/include/c++/4.7/bits/allocator.h
+geninfo: WARNING: no data found for /usr/include/c++/4.7/bits/stl_iterator_base_types.h
+geninfo: WARNING: no data found for /home/casadibot/slaves/linuxbot/full/source/symbolic/casadi_limits.hpp
+geninfo: WARNING: no data found for /usr/include/c++/4.7/streambuf
+geninfo: ERROR: /home/casadibot/slaves/linuxbot/full/source/build/symbolic/CMakeFiles/casadi.dir/matrix/slice.cpp.gcno: reached unexpected end of file
+Processing symbolic/CMakeFiles/casadi.dir/matrix/slice.cpp.gcda
 
 ```
