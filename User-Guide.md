@@ -1,0 +1,3 @@
+CasADi's User Guide is a good starting point if you want get an overview of the software. The guide still in preparation and you can find the latest version of the guide in [pdf](http://casadi.sourceforge.net/users_guide/casadi-users_guide.pdf) as well as in [html](http://casadi.sourceforge.net/users_guide/html/) format.
+
+We most appreciate corrections of errors and suggestions for improving the document.
