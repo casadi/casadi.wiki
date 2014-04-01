@@ -3,8 +3,9 @@
 * The interface to OOQP has been rewritten and should now handle equality constraints much more efficiently.
 * The Worhp interface was updated to version 1.6.1
 
-# Updated user guide
-The [user guide](https://github.com/casadi/casadi/wiki/User-guide) as undergone a major update.
+# Updated documentation
+ * The [user guide](https://github.com/casadi/casadi/wiki/User-guide) as undergone a major update.
+ * The API docs come in two flavors now [public](http://docs.casadi.org/api/html) and [internal](http://docs.casadi.org/api/internal) and should be much easier to read and search.
 
 # Major syntax changes to CasADi ([#554](https://github.com/casadi/casadi/issues/554), [#983](https://github.com/casadi/casadi/issues/983), [#982](https://github.com/casadi/casadi/issues/982),[#994](https://github.com/casadi/casadi/issues/994),[#380](https://github.com/casadi/casadi/issues/380),[#995](https://github.com/casadi/casadi/issues/995),[#1024](https://github.com/casadi/casadi/issues/1024),[#1036](https://github.com/casadi/casadi/issues/1036))
 
