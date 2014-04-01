@@ -1,16 +1,15 @@
 ### Citing CasADi 
 To cite CasADi, please use the following bibtex entry:
 ```
-@incollection{Andersson2012,
-author={Joel Andersson  and Johan {\AA}kesson  and Moritz Diehl},
-title = {{CasADi} -- {A} {S}ymbolic {P}ackage for {A}utomatic {D}ifferentiation and {O}ptimal {C}ontrol},
-booktitle={Recent Advances in Algorithmic Differentiation},
-series={Lecture Notes in Computational Science and Engineering},
-volume={87},
-pages={297-307},
-editor={Forth, Shaun and Hovland, Paul and Phipps, Eric and Utke, Jean and Walther, Andrea},
-publisher={Springer Berlin Heidelberg},
-year={2012},
+@PHDTHESIS{Andersson2013b,
+  author = {Joel Andersson},
+  title = {{A} {G}eneral-{P}urpose {S}oftware {F}ramework for {D}ynamic {O}ptimization},
+  school = {Arenberg Doctoral School, KU Leuven},
+  year = {2013},
+  type = {{P}h{D} thesis},
+  address = {Department of Electrical Engineering (ESAT/SCD) and Optimization in Engineering Center,
+             Kasteelpark Arenberg 10, 3001-Heverlee, Belgium},
+  month = {October}
 }
 ```
 
