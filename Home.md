@@ -24,7 +24,7 @@ Help and support:
  * [Additional support](wiki/support)
  
 Getting Started:: 
- * [Users' guide](wiki/users_guide)
+ * [User guide](wiki/user_guide)
  * [Tutorials](wiki/tutorials)
  * [Examples](wiki/examples)
  * [Workshops](wiki/workshops)
