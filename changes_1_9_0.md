@@ -3,6 +3,9 @@
 * The interface to OOQP has been rewritten and should now handle equality constraints much more efficiently.
 * The Worhp interface was updated to version 1.6.1
 
+# Updated user guide
+The [user guide](https://github.com/casadi/casadi/wiki/User-guide) as undegone a major update.
+
 # Major syntax changes to CasADi ([#554](https://github.com/casadi/casadi/issues/554), [#983](https://github.com/casadi/casadi/issues/983), [#982](https://github.com/casadi/casadi/issues/982),[#994](https://github.com/casadi/casadi/issues/994),[#380](https://github.com/casadi/casadi/issues/380),[#995](https://github.com/casadi/casadi/issues/995),[#1024](https://github.com/casadi/casadi/issues/1024),[#1036](https://github.com/casadi/casadi/issues/1036))
 
 CasADi has undergone a major update when it comes to syntax. While we know that this is not unproblematic for existing users, we believe that it is necessary for future maintainability of the project and making CasADi more accessible to new users. The most important of these changes is a transition from row-major to column-major storage of all sparse matrices of CasADi. While this probably has a limited impact on existing user code, it affects almost every core class of CasADi. Concrete changes that can affect user code include:
