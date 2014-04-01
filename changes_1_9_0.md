@@ -4,7 +4,7 @@
 * The Worhp interface was updated to version 1.6.1
 
 # Updated user guide
-The [user guide](https://github.com/casadi/casadi/wiki/User-guide) as undegone a major update.
+The [user guide](https://github.com/casadi/casadi/wiki/User-guide) as undergone a major update.
 
 # Major syntax changes to CasADi ([#554](https://github.com/casadi/casadi/issues/554), [#983](https://github.com/casadi/casadi/issues/983), [#982](https://github.com/casadi/casadi/issues/982),[#994](https://github.com/casadi/casadi/issues/994),[#380](https://github.com/casadi/casadi/issues/380),[#995](https://github.com/casadi/casadi/issues/995),[#1024](https://github.com/casadi/casadi/issues/1024),[#1036](https://github.com/casadi/casadi/issues/1036))
 
