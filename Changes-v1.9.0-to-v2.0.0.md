@@ -1,1 +1,3 @@
-No changes reported.
+- the `CasADi` namespace is now `casadi` (#1080)
+- the directory structure has been cleaned up, and imports in examples and source have been changed for instance from "#include "symbolic/blah.hpp" to "#include "casadi/symbolic/blah.hpp" (#1051)
+- Support for ipopt from apt-get has been implemented (1012, 1074, 1075, 1077)
