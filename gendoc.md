@@ -21,6 +21,12 @@ void myfun()
 
 Latex formulas: `\\f$a+b\\f$` or `\\f[multiline expression\\f]`
 
+Referencing arguments is doen as such:
+```cpp
+/*! \fn int close(int fd)
+\brief Closes the file descriptor \a fd.
+```
+
 To avoid duplication of documentation, try to use copydoc where possible:
 
 ```cpp
