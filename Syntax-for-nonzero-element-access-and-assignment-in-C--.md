@@ -1,0 +1,3 @@
+We've changed the syntax for nonzero element access and assignment in Python from `A[i]` to `A.nz[i]`. I propose to use this syntax in C++ also, i.e. `A(i)` will be used in element access/assignment (as now) and `A.nz(i)` will mean nonzero element access/assignment. That would free up `A[i]` in C++, but I think it is best left undefined. Alternatively, `A[i]` could be a shorthand for `A(i%nrow,i/nrow)`.
+
+In the (upcoming) MATLAB interface, the syntax would be `A(i)` for element access/assignment and `A.nz(i)` for nonzero element/assignment, as in C++. `A{i}` could potentially be defined to mean whatever `A[i]` means in C++, but I am hesitant on this.
