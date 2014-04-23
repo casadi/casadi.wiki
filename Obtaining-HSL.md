@@ -1,7 +1,7 @@
 The IPOPT solver comes with a feature to detect the presence of 'libhsl.so' at runtime.
 Here is a report on how to obtain this 'libhsl.so'. Once you have it you should just append the directory where it resides to the LD_LIBRARY_PATH environment variable.
 
- # Obtain the proprietary source coinhsl package from http://www.hsl.rl.ac.uk/ipopt/
+# Obtain the proprietary source coinhsl package from http://www.hsl.rl.ac.uk/ipopt/
  # Download a recent IPOPT. We'll need it to obtain coinmetis.so
  # unpack and navigate to ThirdParty/Metis
  # configure, make and install coinmetis.so
