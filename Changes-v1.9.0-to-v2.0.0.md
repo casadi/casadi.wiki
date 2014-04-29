@@ -2,5 +2,5 @@
 - the directory structure has been cleaned up and imports in examples and source have been changed, for instance from `#include "symbolic/blah.hpp"` to `#include "casadi/symbolic/blah.hpp"` (#1051)
 - Support for ipopt from apt-get has been implemented (#1012, #1074, #1075, #1077) but is not perfect (#1077, #1102)
 - the `symbolic` module has been renamed `core` (#1098)
-- shared libraries are fully supported, static libraries are unsupported (except on windows?)
+- shared libraries are fully supported, static libraries are unsupported (except with MS Visual Studio?)
 - pkg-config support was added (#424)
