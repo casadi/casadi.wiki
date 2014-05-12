@@ -4,3 +4,4 @@
 - the `symbolic` module has been renamed `core` (#1098)
 - shared libraries are fully supported, static libraries are unsupported (except with MS Visual Studio)
 - pkg-config support was added (#424)
+- `solve` is no longer an alias for `evaluate` (#1097)
