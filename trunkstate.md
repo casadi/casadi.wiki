@@ -1,4 +1,4 @@
-The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [f4c6dd5db5f07d78cad25c85d3b6373a6502b757](https://github.com/casadi/casadi/commit/f4c6dd5db5f07d78cad25c85d3b6373a6502b757), changelist cb9eeba, ee74885, cf188b9, f4c6dd5. 
+The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [fbeab7b20a9dc739eda691d9cf40f11ff088bb91](https://github.com/casadi/casadi/commit/fbeab7b20a9dc739eda691d9cf40f11ff088bb91), changelist fbeab7b. 
  Here's the log file for step 'trunktesterbot': 
 ```
 python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py" -passoptions="--ignore_memory_light --run_slow"
@@ -275,7 +275,7 @@ Traceback (most recent call last):
 AttributeError: solve
 
 ----------------------------------------------------------------------
-Ran 14 tests in 0.250s
+Ran 14 tests in 0.144s
 
 FAILED (errors=12)
 
@@ -362,7 +362,7 @@ Traceback (most recent call last):
 AttributeError: solve
 
 ----------------------------------------------------------------------
-Ran 7 tests in 0.649s
+Ran 7 tests in 0.264s
 
 FAILED (errors=4)
 
@@ -574,7 +574,7 @@ Using exact Hessian
 time spent in eval_grad_f         0.000 s. (   30 calls,    0.01 ms average)
 time spent in eval_jac_g          0.000 s. (   30 calls,    0.00 ms average)
 time spent in callback function   0.000 s.
-time spent in main loop           0.001 s.
+time spent in main loop           0.002 s.
 
  ==============================
  S N O P T  7.2-12.2 (Jul 2013)
@@ -24432,7 +24432,7 @@ Traceback (most recent call last):
 AttributeError: solve
 
 ----------------------------------------------------------------------
-Ran 44 tests in 2.747s
+Ran 44 tests in 2.728s
 
 FAILED (errors=34)
 
@@ -24446,9 +24446,9 @@ returncode:  1
 lpsolver: <class 'casadi.casadi_convex_programming.QPLPSolver'>
 lpsolver: <class 'casadi.casadi_convex_programming.QPLPSolver'>
 lpsolver: <class 'casadi.casadi_convex_programming.QPLPSolver'>
-lpsolver: <function SDPLPSolver at 0x2b7f1b2cee60>
+lpsolver: <function SDPLPSolver at 0x2aad8e47ee60>
 lpsolver: <class 'casadi.casadi_convex_programming.QPLPSolver'>
-lpsolver: <function SDPLPSolver at 0x2b7f1b2cee60>
+lpsolver: <function SDPLPSolver at 0x2aad8e47ee60>
 
 test_all (__main__.LPSolverTests) ... ERROR
 test_bounds (__main__.LPSolverTests) ... ERROR
@@ -24479,7 +24479,7 @@ Traceback (most recent call last):
 AttributeError: solve
 
 ----------------------------------------------------------------------
-Ran 3 tests in 0.072s
+Ran 3 tests in 0.006s
 
 FAILED (errors=2)
 
@@ -24566,7 +24566,7 @@ Traceback (most recent call last):
 AttributeError: solve
 
 ----------------------------------------------------------------------
-Ran 5 tests in 0.012s
+Ran 5 tests in 0.013s
 
 FAILED (errors=4)
 
