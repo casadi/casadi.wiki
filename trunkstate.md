@@ -1,4 +1,4 @@
-The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [fbeab7b20a9dc739eda691d9cf40f11ff088bb91](https://github.com/casadi/casadi/commit/fbeab7b20a9dc739eda691d9cf40f11ff088bb91), changelist fbeab7b. 
+The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [6c5383d6985ec35b88840c5bff7b52e2acf71a11](https://github.com/casadi/casadi/commit/6c5383d6985ec35b88840c5bff7b52e2acf71a11), changelist 6c5383d. 
  Here's the log file for step 'trunktesterbot': 
 ```
 python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py" -passoptions="--ignore_memory_light --run_slow"
@@ -275,7 +275,7 @@ Traceback (most recent call last):
 AttributeError: solve
 
 ----------------------------------------------------------------------
-Ran 14 tests in 0.144s
+Ran 14 tests in 0.101s
 
 FAILED (errors=12)
 
@@ -362,7 +362,7 @@ Traceback (most recent call last):
 AttributeError: solve
 
 ----------------------------------------------------------------------
-Ran 7 tests in 0.264s
+Ran 7 tests in 0.338s
 
 FAILED (errors=4)
 
@@ -574,455 +574,455 @@ Using exact Hessian
 time spent in eval_grad_f         0.000 s. (   30 calls,    0.01 ms average)
 time spent in eval_jac_g          0.000 s. (   30 calls,    0.00 ms average)
 time spent in callback function   0.000 s.
+time spent in main loop           0.001 s.
+
+ ==============================
+ S N O P T  7.2-12.2 (Jul 2013)
+ ==============================
+ 
+
+ Nonlinear constraints       2     Linear constraints       2
+ Nonlinear variables         3     Linear variables         1
+ Jacobian  variables         2     Objective variables      3
+ Total constraints           4     Total variables          4
+ 
+
+ 
+ The user has defined       3   out of       3   constraint gradients.
+ The user has defined       3   out of       3   objective  gradients.
+ 
+
+ Major Minors     Step   nCon Feasible  Optimal  MeritFunction    nS Penalty
+     0      1               1  1.6E-02  1.5E-03  1.8951000E+00     1           r
+     1      1  2.3E-01      3  1.2E-02  2.0E-03  1.9003164E+00     1 1.4E+01 n r
+     2      1  2.1E-01      5  9.6E-03  2.6E-03  1.9002595E+00     1 1.4E+01 s
+     3      1  1.0E+00      6  1.3E-05  2.5E-03  1.9001422E+00     1 1.4E+01
+     4      1  1.0E+00      7 (1.4E-09) 1.8E-03  1.9001407E+00     1 3.8E+00
+     5      1  1.0E+00      8 (4.5E-07) 5.9E-06  1.9001250E+00     1 3.8E+00
+     6      1  1.0E+00      9 (5.0E-12) 3.6E-10  1.9001250E+00     1 2.7E+03
+     6      2              15 (5.0E-12) 3.6E-10  1.9001250E+00     1           r
+     6      2              20 (5.0E-12) 3.6E-10  1.9001250E+00     1           r
+ 
+ SNOPTC EXIT  40 -- terminated after numerical difficulties
+ SNOPTC INFO  41 -- current point cannot be improved
+
+ Problem name                   CasADi
+ No. of iterations                   8   Objective value      1.9001249991E+00
+ No. of major iterations             6   Linear objective     9.9625005800E-02
+ Penalty parameter           1.313E+10   Nonlinear objective  1.8004999933E+00
+ No. of calls to funobj             29   No. of calls to funcon             29
+ No. of superbasics                  1   No. of basic nonlinears             1
+ No. of degenerate steps             0   Percentage                       0.00
+ Max x       (scaled)        2 1.4E+00   Max pi      (scaled)        1 1.9E+01
+ Max x                       2 1.4E+00   Max pi                      1 1.9E+01
+ Max Prim inf(scaled)        0 0.0E+00   Max Dual inf(scaled)        1 7.1E-09
+ Max Primal infeas           0 0.0E+00   Max Dual infeas             1 7.1E-09
+ Nonlinear constraint violn    8.7E-12
+
+ Solution not printed
+ 
+ Time for MPS input                             0.00 seconds
+ Time for solving problem                       0.00 seconds
+ Time for solution output                       0.00 seconds
+ Time for constraint functions                  0.00 seconds
+ Time for objective function                    0.00 seconds
+
+time spent in eval_grad_f         0.000 s. (   30 calls,    0.01 ms average)
+time spent in eval_jac_g          0.000 s. (   30 calls,    0.00 ms average)
+time spent in callback function   0.000 s.
+time spent in main loop           0.001 s.
+
+ ==============================
+ S N O P T  7.2-12.2 (Jul 2013)
+ ==============================
+ 
+
+ Nonlinear constraints       2     Linear constraints       2
+ Nonlinear variables         3     Linear variables         1
+ Jacobian  variables         2     Objective variables      3
+ Total constraints           4     Total variables          4
+ 
+
+ 
+ The user has defined       3   out of       3   constraint gradients.
+ The user has defined       3   out of       3   objective  gradients.
+ 
+
+ Major Minors     Step   nCon Feasible  Optimal  MeritFunction    nS Penalty
+     0      1               1  1.6E-02  1.5E-03  1.8951000E+00     1           r
+     1      1  2.3E-01      3  1.2E-02  2.0E-03  1.9003164E+00     1 1.4E+01 n r
+     2      1  2.1E-01      5  9.6E-03  2.6E-03  1.9002595E+00     1 1.4E+01 s
+     3      1  1.0E+00      6  1.3E-05  2.5E-03  1.9001422E+00     1 1.4E+01
+     4      1  1.0E+00      7 (1.4E-09) 1.8E-03  1.9001407E+00     1 3.8E+00
+     5      1  1.0E+00      8 (4.5E-07) 5.9E-06  1.9001250E+00     1 3.8E+00
+     6      1  1.0E+00      9 (5.0E-12) 3.6E-10  1.9001250E+00     1 2.7E+03
+     6      2              15 (5.0E-12) 3.6E-10  1.9001250E+00     1           r
+     6      2              20 (5.0E-12) 3.6E-10  1.9001250E+00     1           r
+ 
+ SNOPTC EXIT  40 -- terminated after numerical difficulties
+ SNOPTC INFO  41 -- current point cannot be improved
+
+ Problem name                   CasADi
+ No. of iterations                   8   Objective value      1.9001249991E+00
+ No. of major iterations             6   Linear objective     9.9625005800E-02
+ Penalty parameter           1.313E+10   Nonlinear objective  1.8004999933E+00
+ No. of calls to funobj             29   No. of calls to funcon             29
+ No. of superbasics                  1   No. of basic nonlinears             1
+ No. of degenerate steps             0   Percentage                       0.00
+ Max x       (scaled)        2 1.4E+00   Max pi      (scaled)        1 1.9E+01
+ Max x                       2 1.4E+00   Max pi                      1 1.9E+01
+ Max Prim inf(scaled)        0 0.0E+00   Max Dual inf(scaled)        1 7.1E-09
+ Max Primal infeas           0 0.0E+00   Max Dual infeas             1 7.1E-09
+ Nonlinear constraint violn    8.7E-12
+
+ Solution not printed
+ 
+ Time for MPS input                             0.00 seconds
+ Time for solving problem                       0.00 seconds
+ Time for solution output                       0.00 seconds
+ Time for constraint functions                  0.00 seconds
+ Time for objective function                    0.00 seconds
+
+time spent in eval_grad_f         0.000 s. (   30 calls,    0.01 ms average)
+time spent in eval_jac_g          0.000 s. (   30 calls,    0.00 ms average)
+time spent in callback function   0.000 s.
+time spent in main loop           0.001 s.
+
+ ==============================
+ S N O P T  7.2-12.2 (Jul 2013)
+ ==============================
+ 
+
+ Nonlinear constraints       2     Linear constraints       2
+ Nonlinear variables         3     Linear variables         1
+ Jacobian  variables         2     Objective variables      3
+ Total constraints           4     Total variables          4
+ 
+
+ 
+ The user has defined       3   out of       3   constraint gradients.
+ The user has defined       3   out of       3   objective  gradients.
+ 
+
+ Major Minors     Step   nCon Feasible  Optimal  MeritFunction    nS Penalty
+     0      1               1  1.6E-02  1.5E-03  1.8951000E+00     1           r
+     1      1  2.3E-01      3  1.2E-02  2.0E-03  1.9003164E+00     1 1.4E+01 n r
+     2      1  2.1E-01      5  9.6E-03  2.6E-03  1.9002595E+00     1 1.4E+01 s
+     3      1  1.0E+00      6  1.3E-05  2.5E-03  1.9001422E+00     1 1.4E+01
+     4      1  1.0E+00      7 (1.4E-09) 1.8E-03  1.9001407E+00     1 3.8E+00
+     5      1  1.0E+00      8 (4.5E-07) 5.9E-06  1.9001250E+00     1 3.8E+00
+     6      1  1.0E+00      9 (5.0E-12) 3.6E-10  1.9001250E+00     1 2.7E+03
+     6      2              15 (5.0E-12) 3.6E-10  1.9001250E+00     1           r
+     6      2              20 (5.0E-12) 3.6E-10  1.9001250E+00     1           r
+ 
+ SNOPTC EXIT  40 -- terminated after numerical difficulties
+ SNOPTC INFO  41 -- current point cannot be improved
+
+ Problem name                   CasADi
+ No. of iterations                   8   Objective value      1.9001249991E+00
+ No. of major iterations             6   Linear objective     9.9625005800E-02
+ Penalty parameter           1.313E+10   Nonlinear objective  1.8004999933E+00
+ No. of calls to funobj             29   No. of calls to funcon             29
+ No. of superbasics                  1   No. of basic nonlinears             1
+ No. of degenerate steps             0   Percentage                       0.00
+ Max x       (scaled)        2 1.4E+00   Max pi      (scaled)        1 1.9E+01
+ Max x                       2 1.4E+00   Max pi                      1 1.9E+01
+ Max Prim inf(scaled)        0 0.0E+00   Max Dual inf(scaled)        1 7.1E-09
+ Max Primal infeas           0 0.0E+00   Max Dual infeas             1 7.1E-09
+ Nonlinear constraint violn    8.7E-12
+
+ Solution not printed
+ 
+ Time for MPS input                             0.00 seconds
+ Time for solving problem                       0.00 seconds
+ Time for solution output                       0.00 seconds
+ Time for constraint functions                  0.00 seconds
+ Time for objective function                    0.00 seconds
+
+time spent in eval_grad_f         0.000 s. (   30 calls,    0.01 ms average)
+time spent in eval_jac_g          0.000 s. (   30 calls,    0.00 ms average)
+time spent in callback function   0.000 s.
+time spent in main loop           0.001 s.
+
+ ==============================
+ S N O P T  7.2-12.2 (Jul 2013)
+ ==============================
+ 
+
+ Nonlinear constraints       2     Linear constraints       2
+ Nonlinear variables         3     Linear variables         1
+ Jacobian  variables         2     Objective variables      3
+ Total constraints           4     Total variables          4
+ 
+
+ 
+ The user has defined       3   out of       3   constraint gradients.
+ The user has defined       3   out of       3   objective  gradients.
+ 
+
+ Major Minors     Step   nCon Feasible  Optimal  MeritFunction    nS Penalty
+     0      1               1  1.6E-02  1.5E-03  1.8951000E+00     1           r
+     1      1  2.3E-01      3  1.2E-02  2.0E-03  1.9003164E+00     1 1.4E+01 n r
+     2      1  2.1E-01      5  9.6E-03  2.6E-03  1.9002595E+00     1 1.4E+01 s
+     3      1  1.0E+00      6  1.3E-05  2.5E-03  1.9001422E+00     1 1.4E+01
+     4      1  1.0E+00      7 (1.4E-09) 1.8E-03  1.9001407E+00     1 3.8E+00
+     5      1  1.0E+00      8 (4.5E-07) 5.9E-06  1.9001250E+00     1 3.8E+00
+     6      1  1.0E+00      9 (5.0E-12) 3.6E-10  1.9001250E+00     1 2.7E+03
+     6      2              15 (5.0E-12) 3.6E-10  1.9001250E+00     1           r
+     6      2              20 (5.0E-12) 3.6E-10  1.9001250E+00     1           r
+ 
+ SNOPTC EXIT  40 -- terminated after numerical difficulties
+ SNOPTC INFO  41 -- current point cannot be improved
+
+ Problem name                   CasADi
+ No. of iterations                   8   Objective value      1.9001249991E+00
+ No. of major iterations             6   Linear objective     9.9625005800E-02
+ Penalty parameter           1.313E+10   Nonlinear objective  1.8004999933E+00
+ No. of calls to funobj             29   No. of calls to funcon             29
+ No. of superbasics                  1   No. of basic nonlinears             1
+ No. of degenerate steps             0   Percentage                       0.00
+ Max x       (scaled)        2 1.4E+00   Max pi      (scaled)        1 1.9E+01
+ Max x                       2 1.4E+00   Max pi                      1 1.9E+01
+ Max Prim inf(scaled)        0 0.0E+00   Max Dual inf(scaled)        1 7.1E-09
+ Max Primal infeas           0 0.0E+00   Max Dual infeas             1 7.1E-09
+ Nonlinear constraint violn    8.7E-12
+
+ Solution not printed
+ 
+ Time for MPS input                             0.00 seconds
+ Time for solving problem                       0.00 seconds
+ Time for solution output                       0.00 seconds
+ Time for constraint functions                  0.00 seconds
+ Time for objective function                    0.00 seconds
+
+time spent in eval_grad_f         0.000 s. (   30 calls,    0.01 ms average)
+time spent in eval_jac_g          0.000 s. (   30 calls,    0.00 ms average)
+time spent in callback function   0.000 s.
+time spent in main loop           0.001 s.
+
+ ==============================
+ S N O P T  7.2-12.2 (Jul 2013)
+ ==============================
+ 
+
+ Nonlinear constraints       2     Linear constraints       2
+ Nonlinear variables         3     Linear variables         1
+ Jacobian  variables         2     Objective variables      3
+ Total constraints           4     Total variables          4
+ 
+
+ 
+ The user has defined       3   out of       3   constraint gradients.
+ The user has defined       3   out of       3   objective  gradients.
+ 
+
+ Major Minors     Step   nCon Feasible  Optimal  MeritFunction    nS Penalty
+     0      1               1  1.6E-02  1.5E-03  1.8951000E+00     1           r
+     1      1  2.3E-01      3  1.2E-02  2.0E-03  1.9003164E+00     1 1.4E+01 n r
+     2      1  2.1E-01      5  9.6E-03  2.6E-03  1.9002595E+00     1 1.4E+01 s
+     3      1  1.0E+00      6  1.3E-05  2.5E-03  1.9001422E+00     1 1.4E+01
+     4      1  1.0E+00      7 (1.4E-09) 1.8E-03  1.9001407E+00     1 3.8E+00
+     5      1  1.0E+00      8 (4.5E-07) 5.9E-06  1.9001250E+00     1 3.8E+00
+     6      1  1.0E+00      9 (5.0E-12) 3.6E-10  1.9001250E+00     1 2.7E+03
+     6      2              15 (5.0E-12) 3.6E-10  1.9001250E+00     1           r
+     6      2              20 (5.0E-12) 3.6E-10  1.9001250E+00     1           r
+ 
+ SNOPTC EXIT  40 -- terminated after numerical difficulties
+ SNOPTC INFO  41 -- current point cannot be improved
+
+ Problem name                   CasADi
+ No. of iterations                   8   Objective value      1.9001249991E+00
+ No. of major iterations             6   Linear objective     9.9625005800E-02
+ Penalty parameter           1.313E+10   Nonlinear objective  1.8004999933E+00
+ No. of calls to funobj             29   No. of calls to funcon             29
+ No. of superbasics                  1   No. of basic nonlinears             1
+ No. of degenerate steps             0   Percentage                       0.00
+ Max x       (scaled)        2 1.4E+00   Max pi      (scaled)        1 1.9E+01
+ Max x                       2 1.4E+00   Max pi                      1 1.9E+01
+ Max Prim inf(scaled)        0 0.0E+00   Max Dual inf(scaled)        1 7.1E-09
+ Max Primal infeas           0 0.0E+00   Max Dual infeas             1 7.1E-09
+ Nonlinear constraint violn    8.7E-12
+
+ Solution not printed
+ 
+ Time for MPS input                             0.00 seconds
+ Time for solving problem                       0.00 seconds
+ Time for solution output                       0.00 seconds
+ Time for constraint functions                  0.00 seconds
+ Time for objective function                    0.00 seconds
+
+time spent in eval_grad_f         0.000 s. (   30 calls,    0.01 ms average)
+time spent in eval_jac_g          0.000 s. (   30 calls,    0.00 ms average)
+time spent in callback function   0.000 s.
+time spent in main loop           0.001 s.
+
+ ==============================
+ S N O P T  7.2-12.2 (Jul 2013)
+ ==============================
+ 
+
+ Nonlinear constraints       2     Linear constraints       2
+ Nonlinear variables         3     Linear variables         1
+ Jacobian  variables         2     Objective variables      3
+ Total constraints           4     Total variables          4
+ 
+
+ 
+ The user has defined       3   out of       3   constraint gradients.
+ The user has defined       3   out of       3   objective  gradients.
+ 
+
+ Major Minors     Step   nCon Feasible  Optimal  MeritFunction    nS Penalty
+     0      1               1  1.6E-02  1.5E-03  1.8951000E+00     1           r
+     1      1  2.3E-01      3  1.2E-02  2.0E-03  1.9003164E+00     1 1.4E+01 n r
+     2      1  2.1E-01      5  9.6E-03  2.6E-03  1.9002595E+00     1 1.4E+01 s
+     3      1  1.0E+00      6  1.3E-05  2.5E-03  1.9001422E+00     1 1.4E+01
+     4      1  1.0E+00      7 (1.4E-09) 1.8E-03  1.9001407E+00     1 3.8E+00
+     5      1  1.0E+00      8 (4.5E-07) 5.9E-06  1.9001250E+00     1 3.8E+00
+     6      1  1.0E+00      9 (5.0E-12) 3.6E-10  1.9001250E+00     1 2.7E+03
+     6      2              15 (5.0E-12) 3.6E-10  1.9001250E+00     1           r
+     6      2              20 (5.0E-12) 3.6E-10  1.9001250E+00     1           r
+ 
+ SNOPTC EXIT  40 -- terminated after numerical difficulties
+ SNOPTC INFO  41 -- current point cannot be improved
+
+ Problem name                   CasADi
+ No. of iterations                   8   Objective value      1.9001249991E+00
+ No. of major iterations             6   Linear objective     9.9625005800E-02
+ Penalty parameter           1.307E+10   Nonlinear objective  1.8004999933E+00
+ No. of calls to funobj             29   No. of calls to funcon             29
+ No. of superbasics                  1   No. of basic nonlinears             1
+ No. of degenerate steps             0   Percentage                       0.00
+ Max x       (scaled)        1 1.4E+00   Max pi      (scaled)        1 1.9E+01
+ Max x                       1 1.4E+00   Max pi                      1 1.9E+01
+ Max Prim inf(scaled)        0 0.0E+00   Max Dual inf(scaled)        2 7.1E-09
+ Max Primal infeas           0 0.0E+00   Max Dual infeas             2 7.1E-09
+ Nonlinear constraint violn    8.7E-12
+
+ Solution not printed
+ 
+ Time for MPS input                             0.00 seconds
+ Time for solving problem                       0.00 seconds
+ Time for solution output                       0.00 seconds
+ Time for constraint functions                  0.00 seconds
+ Time for objective function                    0.00 seconds
+
+time spent in eval_grad_f         0.000 s. (   30 calls,    0.01 ms average)
+time spent in eval_jac_g          0.000 s. (   30 calls,    0.00 ms average)
+time spent in callback function   0.000 s.
+time spent in main loop           0.001 s.
+
+ ==============================
+ S N O P T  7.2-12.2 (Jul 2013)
+ ==============================
+ 
+
+ Nonlinear constraints       2     Linear constraints       2
+ Nonlinear variables         3     Linear variables         1
+ Jacobian  variables         2     Objective variables      3
+ Total constraints           4     Total variables          4
+ 
+
+ 
+ The user has defined       3   out of       3   constraint gradients.
+ The user has defined       3   out of       3   objective  gradients.
+ 
+
+ Major Minors     Step   nCon Feasible  Optimal  MeritFunction    nS Penalty
+     0      1               1  1.6E-02  1.5E-03  1.8951000E+00     1           r
+     1      1  2.3E-01      3  1.2E-02  2.0E-03  1.9003164E+00     1 1.4E+01 n r
+     2      1  2.1E-01      5  9.6E-03  2.6E-03  1.9002595E+00     1 1.4E+01 s
+     3      1  1.0E+00      6  1.3E-05  2.5E-03  1.9001422E+00     1 1.4E+01
+     4      1  1.0E+00      7 (1.4E-09) 1.8E-03  1.9001407E+00     1 3.8E+00
+     5      1  1.0E+00      8 (4.5E-07) 5.9E-06  1.9001250E+00     1 3.8E+00
+     6      1  1.0E+00      9 (5.0E-12) 3.6E-10  1.9001250E+00     1 2.7E+03
+     6      2              15 (5.0E-12) 3.6E-10  1.9001250E+00     1           r
+     6      2              20 (5.0E-12) 3.6E-10  1.9001250E+00     1           r
+ 
+ SNOPTC EXIT  40 -- terminated after numerical difficulties
+ SNOPTC INFO  41 -- current point cannot be improved
+
+ Problem name                   CasADi
+ No. of iterations                   8   Objective value      1.9001249991E+00
+ No. of major iterations             6   Linear objective     9.9625005800E-02
+ Penalty parameter           1.307E+10   Nonlinear objective  1.8004999933E+00
+ No. of calls to funobj             29   No. of calls to funcon             29
+ No. of superbasics                  1   No. of basic nonlinears             1
+ No. of degenerate steps             0   Percentage                       0.00
+ Max x       (scaled)        1 1.4E+00   Max pi      (scaled)        1 1.9E+01
+ Max x                       1 1.4E+00   Max pi                      1 1.9E+01
+ Max Prim inf(scaled)        0 0.0E+00   Max Dual inf(scaled)        2 7.1E-09
+ Max Primal infeas           0 0.0E+00   Max Dual infeas             2 7.1E-09
+ Nonlinear constraint violn    8.7E-12
+
+ Solution not printed
+ 
+ Time for MPS input                             0.00 seconds
+ Time for solving problem                       0.00 seconds
+ Time for solution output                       0.00 seconds
+ Time for constraint functions                  0.00 seconds
+ Time for objective function                    0.00 seconds
+
+time spent in eval_grad_f         0.000 s. (   30 calls,    0.01 ms average)
+time spent in eval_jac_g          0.000 s. (   30 calls,    0.00 ms average)
+time spent in callback function   0.000 s.
+time spent in main loop           0.001 s.
+
+ ==============================
+ S N O P T  7.2-12.2 (Jul 2013)
+ ==============================
+ 
+
+ Nonlinear constraints       2     Linear constraints       2
+ Nonlinear variables         3     Linear variables         1
+ Jacobian  variables         2     Objective variables      3
+ Total constraints           4     Total variables          4
+ 
+
+ 
+ The user has defined       3   out of       3   constraint gradients.
+ The user has defined       3   out of       3   objective  gradients.
+ 
+
+ Major Minors     Step   nCon Feasible  Optimal  MeritFunction    nS Penalty
+     0      1               1  1.6E-02  1.5E-03  1.8951000E+00     1           r
+     1      1  2.3E-01      3  1.2E-02  2.0E-03  1.9003164E+00     1 1.4E+01 n r
+     2      1  2.1E-01      5  9.6E-03  2.6E-03  1.9002595E+00     1 1.4E+01 s
+     3      1  1.0E+00      6  1.3E-05  2.5E-03  1.9001422E+00     1 1.4E+01
+     4      1  1.0E+00      7 (1.4E-09) 1.8E-03  1.9001407E+00     1 3.8E+00
+     5      1  1.0E+00      8 (4.5E-07) 5.9E-06  1.9001250E+00     1 3.8E+00
+     6      1  1.0E+00      9 (5.0E-12) 3.6E-10  1.9001250E+00     1 2.7E+03
+     6      2              15 (5.0E-12) 3.6E-10  1.9001250E+00     1           r
+     6      2              20 (5.0E-12) 3.6E-10  1.9001250E+00     1           r
+ 
+ SNOPTC EXIT  40 -- terminated after numerical difficulties
+ SNOPTC INFO  41 -- current point cannot be improved
+
+ Problem name                   CasADi
+ No. of iterations                   8   Objective value      1.9001249991E+00
+ No. of major iterations             6   Linear objective     9.9625005800E-02
+ Penalty parameter           1.313E+10   Nonlinear objective  1.8004999933E+00
+ No. of calls to funobj             29   No. of calls to funcon             29
+ No. of superbasics                  1   No. of basic nonlinears             1
+ No. of degenerate steps             0   Percentage                       0.00
+ Max x       (scaled)        2 1.4E+00   Max pi      (scaled)        1 1.9E+01
+ Max x                       2 1.4E+00   Max pi                      1 1.9E+01
+ Max Prim inf(scaled)        0 0.0E+00   Max Dual inf(scaled)        1 7.1E-09
+ Max Primal infeas           0 0.0E+00   Max Dual infeas             1 7.1E-09
+ Nonlinear constraint violn    8.7E-12
+
+ Solution not printed
+ 
+ Time for MPS input                             0.00 seconds
+ Time for solving problem                       0.00 seconds
+ Time for solution output                       0.00 seconds
+ Time for constraint functions                  0.00 seconds
+ Time for objective function                    0.00 seconds
+
+time spent in eval_grad_f         0.000 s. (   30 calls,    0.01 ms average)
+time spent in eval_jac_g          0.000 s. (   30 calls,    0.00 ms average)
+time spent in callback function   0.000 s.
 time spent in main loop           0.002 s.
-
- ==============================
- S N O P T  7.2-12.2 (Jul 2013)
- ==============================
- 
-
- Nonlinear constraints       2     Linear constraints       2
- Nonlinear variables         3     Linear variables         1
- Jacobian  variables         2     Objective variables      3
- Total constraints           4     Total variables          4
- 
-
- 
- The user has defined       3   out of       3   constraint gradients.
- The user has defined       3   out of       3   objective  gradients.
- 
-
- Major Minors     Step   nCon Feasible  Optimal  MeritFunction    nS Penalty
-     0      1               1  1.6E-02  1.5E-03  1.8951000E+00     1           r
-     1      1  2.3E-01      3  1.2E-02  2.0E-03  1.9003164E+00     1 1.4E+01 n r
-     2      1  2.1E-01      5  9.6E-03  2.6E-03  1.9002595E+00     1 1.4E+01 s
-     3      1  1.0E+00      6  1.3E-05  2.5E-03  1.9001422E+00     1 1.4E+01
-     4      1  1.0E+00      7 (1.4E-09) 1.8E-03  1.9001407E+00     1 3.8E+00
-     5      1  1.0E+00      8 (4.5E-07) 5.9E-06  1.9001250E+00     1 3.8E+00
-     6      1  1.0E+00      9 (5.0E-12) 3.6E-10  1.9001250E+00     1 2.7E+03
-     6      2              15 (5.0E-12) 3.6E-10  1.9001250E+00     1           r
-     6      2              20 (5.0E-12) 3.6E-10  1.9001250E+00     1           r
- 
- SNOPTC EXIT  40 -- terminated after numerical difficulties
- SNOPTC INFO  41 -- current point cannot be improved
-
- Problem name                   CasADi
- No. of iterations                   8   Objective value      1.9001249991E+00
- No. of major iterations             6   Linear objective     9.9625005800E-02
- Penalty parameter           1.313E+10   Nonlinear objective  1.8004999933E+00
- No. of calls to funobj             29   No. of calls to funcon             29
- No. of superbasics                  1   No. of basic nonlinears             1
- No. of degenerate steps             0   Percentage                       0.00
- Max x       (scaled)        2 1.4E+00   Max pi      (scaled)        1 1.9E+01
- Max x                       2 1.4E+00   Max pi                      1 1.9E+01
- Max Prim inf(scaled)        0 0.0E+00   Max Dual inf(scaled)        1 7.1E-09
- Max Primal infeas           0 0.0E+00   Max Dual infeas             1 7.1E-09
- Nonlinear constraint violn    8.7E-12
-
- Solution not printed
- 
- Time for MPS input                             0.00 seconds
- Time for solving problem                       0.00 seconds
- Time for solution output                       0.00 seconds
- Time for constraint functions                  0.00 seconds
- Time for objective function                    0.00 seconds
-
-time spent in eval_grad_f         0.000 s. (   30 calls,    0.01 ms average)
-time spent in eval_jac_g          0.000 s. (   30 calls,    0.00 ms average)
-time spent in callback function   0.000 s.
-time spent in main loop           0.001 s.
-
- ==============================
- S N O P T  7.2-12.2 (Jul 2013)
- ==============================
- 
-
- Nonlinear constraints       2     Linear constraints       2
- Nonlinear variables         3     Linear variables         1
- Jacobian  variables         2     Objective variables      3
- Total constraints           4     Total variables          4
- 
-
- 
- The user has defined       3   out of       3   constraint gradients.
- The user has defined       3   out of       3   objective  gradients.
- 
-
- Major Minors     Step   nCon Feasible  Optimal  MeritFunction    nS Penalty
-     0      1               1  1.6E-02  1.5E-03  1.8951000E+00     1           r
-     1      1  2.3E-01      3  1.2E-02  2.0E-03  1.9003164E+00     1 1.4E+01 n r
-     2      1  2.1E-01      5  9.6E-03  2.6E-03  1.9002595E+00     1 1.4E+01 s
-     3      1  1.0E+00      6  1.3E-05  2.5E-03  1.9001422E+00     1 1.4E+01
-     4      1  1.0E+00      7 (1.4E-09) 1.8E-03  1.9001407E+00     1 3.8E+00
-     5      1  1.0E+00      8 (4.5E-07) 5.9E-06  1.9001250E+00     1 3.8E+00
-     6      1  1.0E+00      9 (5.0E-12) 3.6E-10  1.9001250E+00     1 2.7E+03
-     6      2              15 (5.0E-12) 3.6E-10  1.9001250E+00     1           r
-     6      2              20 (5.0E-12) 3.6E-10  1.9001250E+00     1           r
- 
- SNOPTC EXIT  40 -- terminated after numerical difficulties
- SNOPTC INFO  41 -- current point cannot be improved
-
- Problem name                   CasADi
- No. of iterations                   8   Objective value      1.9001249991E+00
- No. of major iterations             6   Linear objective     9.9625005800E-02
- Penalty parameter           1.313E+10   Nonlinear objective  1.8004999933E+00
- No. of calls to funobj             29   No. of calls to funcon             29
- No. of superbasics                  1   No. of basic nonlinears             1
- No. of degenerate steps             0   Percentage                       0.00
- Max x       (scaled)        2 1.4E+00   Max pi      (scaled)        1 1.9E+01
- Max x                       2 1.4E+00   Max pi                      1 1.9E+01
- Max Prim inf(scaled)        0 0.0E+00   Max Dual inf(scaled)        1 7.1E-09
- Max Primal infeas           0 0.0E+00   Max Dual infeas             1 7.1E-09
- Nonlinear constraint violn    8.7E-12
-
- Solution not printed
- 
- Time for MPS input                             0.00 seconds
- Time for solving problem                       0.00 seconds
- Time for solution output                       0.00 seconds
- Time for constraint functions                  0.00 seconds
- Time for objective function                    0.00 seconds
-
-time spent in eval_grad_f         0.000 s. (   30 calls,    0.01 ms average)
-time spent in eval_jac_g          0.000 s. (   30 calls,    0.00 ms average)
-time spent in callback function   0.000 s.
-time spent in main loop           0.001 s.
-
- ==============================
- S N O P T  7.2-12.2 (Jul 2013)
- ==============================
- 
-
- Nonlinear constraints       2     Linear constraints       2
- Nonlinear variables         3     Linear variables         1
- Jacobian  variables         2     Objective variables      3
- Total constraints           4     Total variables          4
- 
-
- 
- The user has defined       3   out of       3   constraint gradients.
- The user has defined       3   out of       3   objective  gradients.
- 
-
- Major Minors     Step   nCon Feasible  Optimal  MeritFunction    nS Penalty
-     0      1               1  1.6E-02  1.5E-03  1.8951000E+00     1           r
-     1      1  2.3E-01      3  1.2E-02  2.0E-03  1.9003164E+00     1 1.4E+01 n r
-     2      1  2.1E-01      5  9.6E-03  2.6E-03  1.9002595E+00     1 1.4E+01 s
-     3      1  1.0E+00      6  1.3E-05  2.5E-03  1.9001422E+00     1 1.4E+01
-     4      1  1.0E+00      7 (1.4E-09) 1.8E-03  1.9001407E+00     1 3.8E+00
-     5      1  1.0E+00      8 (4.5E-07) 5.9E-06  1.9001250E+00     1 3.8E+00
-     6      1  1.0E+00      9 (5.0E-12) 3.6E-10  1.9001250E+00     1 2.7E+03
-     6      2              15 (5.0E-12) 3.6E-10  1.9001250E+00     1           r
-     6      2              20 (5.0E-12) 3.6E-10  1.9001250E+00     1           r
- 
- SNOPTC EXIT  40 -- terminated after numerical difficulties
- SNOPTC INFO  41 -- current point cannot be improved
-
- Problem name                   CasADi
- No. of iterations                   8   Objective value      1.9001249991E+00
- No. of major iterations             6   Linear objective     9.9625005800E-02
- Penalty parameter           1.313E+10   Nonlinear objective  1.8004999933E+00
- No. of calls to funobj             29   No. of calls to funcon             29
- No. of superbasics                  1   No. of basic nonlinears             1
- No. of degenerate steps             0   Percentage                       0.00
- Max x       (scaled)        2 1.4E+00   Max pi      (scaled)        1 1.9E+01
- Max x                       2 1.4E+00   Max pi                      1 1.9E+01
- Max Prim inf(scaled)        0 0.0E+00   Max Dual inf(scaled)        1 7.1E-09
- Max Primal infeas           0 0.0E+00   Max Dual infeas             1 7.1E-09
- Nonlinear constraint violn    8.7E-12
-
- Solution not printed
- 
- Time for MPS input                             0.00 seconds
- Time for solving problem                       0.00 seconds
- Time for solution output                       0.00 seconds
- Time for constraint functions                  0.00 seconds
- Time for objective function                    0.00 seconds
-
-time spent in eval_grad_f         0.000 s. (   30 calls,    0.01 ms average)
-time spent in eval_jac_g          0.000 s. (   30 calls,    0.00 ms average)
-time spent in callback function   0.000 s.
-time spent in main loop           0.001 s.
-
- ==============================
- S N O P T  7.2-12.2 (Jul 2013)
- ==============================
- 
-
- Nonlinear constraints       2     Linear constraints       2
- Nonlinear variables         3     Linear variables         1
- Jacobian  variables         2     Objective variables      3
- Total constraints           4     Total variables          4
- 
-
- 
- The user has defined       3   out of       3   constraint gradients.
- The user has defined       3   out of       3   objective  gradients.
- 
-
- Major Minors     Step   nCon Feasible  Optimal  MeritFunction    nS Penalty
-     0      1               1  1.6E-02  1.5E-03  1.8951000E+00     1           r
-     1      1  2.3E-01      3  1.2E-02  2.0E-03  1.9003164E+00     1 1.4E+01 n r
-     2      1  2.1E-01      5  9.6E-03  2.6E-03  1.9002595E+00     1 1.4E+01 s
-     3      1  1.0E+00      6  1.3E-05  2.5E-03  1.9001422E+00     1 1.4E+01
-     4      1  1.0E+00      7 (1.4E-09) 1.8E-03  1.9001407E+00     1 3.8E+00
-     5      1  1.0E+00      8 (4.5E-07) 5.9E-06  1.9001250E+00     1 3.8E+00
-     6      1  1.0E+00      9 (5.0E-12) 3.6E-10  1.9001250E+00     1 2.7E+03
-     6      2              15 (5.0E-12) 3.6E-10  1.9001250E+00     1           r
-     6      2              20 (5.0E-12) 3.6E-10  1.9001250E+00     1           r
- 
- SNOPTC EXIT  40 -- terminated after numerical difficulties
- SNOPTC INFO  41 -- current point cannot be improved
-
- Problem name                   CasADi
- No. of iterations                   8   Objective value      1.9001249991E+00
- No. of major iterations             6   Linear objective     9.9625005800E-02
- Penalty parameter           1.313E+10   Nonlinear objective  1.8004999933E+00
- No. of calls to funobj             29   No. of calls to funcon             29
- No. of superbasics                  1   No. of basic nonlinears             1
- No. of degenerate steps             0   Percentage                       0.00
- Max x       (scaled)        2 1.4E+00   Max pi      (scaled)        1 1.9E+01
- Max x                       2 1.4E+00   Max pi                      1 1.9E+01
- Max Prim inf(scaled)        0 0.0E+00   Max Dual inf(scaled)        1 7.1E-09
- Max Primal infeas           0 0.0E+00   Max Dual infeas             1 7.1E-09
- Nonlinear constraint violn    8.7E-12
-
- Solution not printed
- 
- Time for MPS input                             0.00 seconds
- Time for solving problem                       0.00 seconds
- Time for solution output                       0.00 seconds
- Time for constraint functions                  0.00 seconds
- Time for objective function                    0.00 seconds
-
-time spent in eval_grad_f         0.000 s. (   30 calls,    0.01 ms average)
-time spent in eval_jac_g          0.000 s. (   30 calls,    0.00 ms average)
-time spent in callback function   0.000 s.
-time spent in main loop           0.001 s.
-
- ==============================
- S N O P T  7.2-12.2 (Jul 2013)
- ==============================
- 
-
- Nonlinear constraints       2     Linear constraints       2
- Nonlinear variables         3     Linear variables         1
- Jacobian  variables         2     Objective variables      3
- Total constraints           4     Total variables          4
- 
-
- 
- The user has defined       3   out of       3   constraint gradients.
- The user has defined       3   out of       3   objective  gradients.
- 
-
- Major Minors     Step   nCon Feasible  Optimal  MeritFunction    nS Penalty
-     0      1               1  1.6E-02  1.5E-03  1.8951000E+00     1           r
-     1      1  2.3E-01      3  1.2E-02  2.0E-03  1.9003164E+00     1 1.4E+01 n r
-     2      1  2.1E-01      5  9.6E-03  2.6E-03  1.9002595E+00     1 1.4E+01 s
-     3      1  1.0E+00      6  1.3E-05  2.5E-03  1.9001422E+00     1 1.4E+01
-     4      1  1.0E+00      7 (1.4E-09) 1.8E-03  1.9001407E+00     1 3.8E+00
-     5      1  1.0E+00      8 (4.5E-07) 5.9E-06  1.9001250E+00     1 3.8E+00
-     6      1  1.0E+00      9 (5.0E-12) 3.6E-10  1.9001250E+00     1 2.7E+03
-     6      2              15 (5.0E-12) 3.6E-10  1.9001250E+00     1           r
-     6      2              20 (5.0E-12) 3.6E-10  1.9001250E+00     1           r
- 
- SNOPTC EXIT  40 -- terminated after numerical difficulties
- SNOPTC INFO  41 -- current point cannot be improved
-
- Problem name                   CasADi
- No. of iterations                   8   Objective value      1.9001249991E+00
- No. of major iterations             6   Linear objective     9.9625005800E-02
- Penalty parameter           1.313E+10   Nonlinear objective  1.8004999933E+00
- No. of calls to funobj             29   No. of calls to funcon             29
- No. of superbasics                  1   No. of basic nonlinears             1
- No. of degenerate steps             0   Percentage                       0.00
- Max x       (scaled)        2 1.4E+00   Max pi      (scaled)        1 1.9E+01
- Max x                       2 1.4E+00   Max pi                      1 1.9E+01
- Max Prim inf(scaled)        0 0.0E+00   Max Dual inf(scaled)        1 7.1E-09
- Max Primal infeas           0 0.0E+00   Max Dual infeas             1 7.1E-09
- Nonlinear constraint violn    8.7E-12
-
- Solution not printed
- 
- Time for MPS input                             0.00 seconds
- Time for solving problem                       0.00 seconds
- Time for solution output                       0.00 seconds
- Time for constraint functions                  0.00 seconds
- Time for objective function                    0.00 seconds
-
-time spent in eval_grad_f         0.000 s. (   30 calls,    0.01 ms average)
-time spent in eval_jac_g          0.000 s. (   30 calls,    0.00 ms average)
-time spent in callback function   0.000 s.
-time spent in main loop           0.001 s.
-
- ==============================
- S N O P T  7.2-12.2 (Jul 2013)
- ==============================
- 
-
- Nonlinear constraints       2     Linear constraints       2
- Nonlinear variables         3     Linear variables         1
- Jacobian  variables         2     Objective variables      3
- Total constraints           4     Total variables          4
- 
-
- 
- The user has defined       3   out of       3   constraint gradients.
- The user has defined       3   out of       3   objective  gradients.
- 
-
- Major Minors     Step   nCon Feasible  Optimal  MeritFunction    nS Penalty
-     0      1               1  1.6E-02  1.5E-03  1.8951000E+00     1           r
-     1      1  2.3E-01      3  1.2E-02  2.0E-03  1.9003164E+00     1 1.4E+01 n r
-     2      1  2.1E-01      5  9.6E-03  2.6E-03  1.9002595E+00     1 1.4E+01 s
-     3      1  1.0E+00      6  1.3E-05  2.5E-03  1.9001422E+00     1 1.4E+01
-     4      1  1.0E+00      7 (1.4E-09) 1.8E-03  1.9001407E+00     1 3.8E+00
-     5      1  1.0E+00      8 (4.5E-07) 5.9E-06  1.9001250E+00     1 3.8E+00
-     6      1  1.0E+00      9 (5.0E-12) 3.6E-10  1.9001250E+00     1 2.7E+03
-     6      2              15 (5.0E-12) 3.6E-10  1.9001250E+00     1           r
-     6      2              20 (5.0E-12) 3.6E-10  1.9001250E+00     1           r
- 
- SNOPTC EXIT  40 -- terminated after numerical difficulties
- SNOPTC INFO  41 -- current point cannot be improved
-
- Problem name                   CasADi
- No. of iterations                   8   Objective value      1.9001249991E+00
- No. of major iterations             6   Linear objective     9.9625005800E-02
- Penalty parameter           1.307E+10   Nonlinear objective  1.8004999933E+00
- No. of calls to funobj             29   No. of calls to funcon             29
- No. of superbasics                  1   No. of basic nonlinears             1
- No. of degenerate steps             0   Percentage                       0.00
- Max x       (scaled)        1 1.4E+00   Max pi      (scaled)        1 1.9E+01
- Max x                       1 1.4E+00   Max pi                      1 1.9E+01
- Max Prim inf(scaled)        0 0.0E+00   Max Dual inf(scaled)        2 7.1E-09
- Max Primal infeas           0 0.0E+00   Max Dual infeas             2 7.1E-09
- Nonlinear constraint violn    8.7E-12
-
- Solution not printed
- 
- Time for MPS input                             0.00 seconds
- Time for solving problem                       0.00 seconds
- Time for solution output                       0.00 seconds
- Time for constraint functions                  0.00 seconds
- Time for objective function                    0.00 seconds
-
-time spent in eval_grad_f         0.000 s. (   30 calls,    0.01 ms average)
-time spent in eval_jac_g          0.000 s. (   30 calls,    0.00 ms average)
-time spent in callback function   0.000 s.
-time spent in main loop           0.001 s.
-
- ==============================
- S N O P T  7.2-12.2 (Jul 2013)
- ==============================
- 
-
- Nonlinear constraints       2     Linear constraints       2
- Nonlinear variables         3     Linear variables         1
- Jacobian  variables         2     Objective variables      3
- Total constraints           4     Total variables          4
- 
-
- 
- The user has defined       3   out of       3   constraint gradients.
- The user has defined       3   out of       3   objective  gradients.
- 
-
- Major Minors     Step   nCon Feasible  Optimal  MeritFunction    nS Penalty
-     0      1               1  1.6E-02  1.5E-03  1.8951000E+00     1           r
-     1      1  2.3E-01      3  1.2E-02  2.0E-03  1.9003164E+00     1 1.4E+01 n r
-     2      1  2.1E-01      5  9.6E-03  2.6E-03  1.9002595E+00     1 1.4E+01 s
-     3      1  1.0E+00      6  1.3E-05  2.5E-03  1.9001422E+00     1 1.4E+01
-     4      1  1.0E+00      7 (1.4E-09) 1.8E-03  1.9001407E+00     1 3.8E+00
-     5      1  1.0E+00      8 (4.5E-07) 5.9E-06  1.9001250E+00     1 3.8E+00
-     6      1  1.0E+00      9 (5.0E-12) 3.6E-10  1.9001250E+00     1 2.7E+03
-     6      2              15 (5.0E-12) 3.6E-10  1.9001250E+00     1           r
-     6      2              20 (5.0E-12) 3.6E-10  1.9001250E+00     1           r
- 
- SNOPTC EXIT  40 -- terminated after numerical difficulties
- SNOPTC INFO  41 -- current point cannot be improved
-
- Problem name                   CasADi
- No. of iterations                   8   Objective value      1.9001249991E+00
- No. of major iterations             6   Linear objective     9.9625005800E-02
- Penalty parameter           1.307E+10   Nonlinear objective  1.8004999933E+00
- No. of calls to funobj             29   No. of calls to funcon             29
- No. of superbasics                  1   No. of basic nonlinears             1
- No. of degenerate steps             0   Percentage                       0.00
- Max x       (scaled)        1 1.4E+00   Max pi      (scaled)        1 1.9E+01
- Max x                       1 1.4E+00   Max pi                      1 1.9E+01
- Max Prim inf(scaled)        0 0.0E+00   Max Dual inf(scaled)        2 7.1E-09
- Max Primal infeas           0 0.0E+00   Max Dual infeas             2 7.1E-09
- Nonlinear constraint violn    8.7E-12
-
- Solution not printed
- 
- Time for MPS input                             0.00 seconds
- Time for solving problem                       0.00 seconds
- Time for solution output                       0.00 seconds
- Time for constraint functions                  0.00 seconds
- Time for objective function                    0.00 seconds
-
-time spent in eval_grad_f         0.000 s. (   30 calls,    0.01 ms average)
-time spent in eval_jac_g          0.000 s. (   30 calls,    0.00 ms average)
-time spent in callback function   0.000 s.
-time spent in main loop           0.001 s.
-
- ==============================
- S N O P T  7.2-12.2 (Jul 2013)
- ==============================
- 
-
- Nonlinear constraints       2     Linear constraints       2
- Nonlinear variables         3     Linear variables         1
- Jacobian  variables         2     Objective variables      3
- Total constraints           4     Total variables          4
- 
-
- 
- The user has defined       3   out of       3   constraint gradients.
- The user has defined       3   out of       3   objective  gradients.
- 
-
- Major Minors     Step   nCon Feasible  Optimal  MeritFunction    nS Penalty
-     0      1               1  1.6E-02  1.5E-03  1.8951000E+00     1           r
-     1      1  2.3E-01      3  1.2E-02  2.0E-03  1.9003164E+00     1 1.4E+01 n r
-     2      1  2.1E-01      5  9.6E-03  2.6E-03  1.9002595E+00     1 1.4E+01 s
-     3      1  1.0E+00      6  1.3E-05  2.5E-03  1.9001422E+00     1 1.4E+01
-     4      1  1.0E+00      7 (1.4E-09) 1.8E-03  1.9001407E+00     1 3.8E+00
-     5      1  1.0E+00      8 (4.5E-07) 5.9E-06  1.9001250E+00     1 3.8E+00
-     6      1  1.0E+00      9 (5.0E-12) 3.6E-10  1.9001250E+00     1 2.7E+03
-     6      2              15 (5.0E-12) 3.6E-10  1.9001250E+00     1           r
-     6      2              20 (5.0E-12) 3.6E-10  1.9001250E+00     1           r
- 
- SNOPTC EXIT  40 -- terminated after numerical difficulties
- SNOPTC INFO  41 -- current point cannot be improved
-
- Problem name                   CasADi
- No. of iterations                   8   Objective value      1.9001249991E+00
- No. of major iterations             6   Linear objective     9.9625005800E-02
- Penalty parameter           1.313E+10   Nonlinear objective  1.8004999933E+00
- No. of calls to funobj             29   No. of calls to funcon             29
- No. of superbasics                  1   No. of basic nonlinears             1
- No. of degenerate steps             0   Percentage                       0.00
- Max x       (scaled)        2 1.4E+00   Max pi      (scaled)        1 1.9E+01
- Max x                       2 1.4E+00   Max pi                      1 1.9E+01
- Max Prim inf(scaled)        0 0.0E+00   Max Dual inf(scaled)        1 7.1E-09
- Max Primal infeas           0 0.0E+00   Max Dual infeas             1 7.1E-09
- Nonlinear constraint violn    8.7E-12
-
- Solution not printed
- 
- Time for MPS input                             0.00 seconds
- Time for solving problem                       0.00 seconds
- Time for solution output                       0.00 seconds
- Time for constraint functions                  0.00 seconds
- Time for objective function                    0.00 seconds
-
-time spent in eval_grad_f         0.000 s. (   30 calls,    0.01 ms average)
-time spent in eval_jac_g          0.000 s. (   30 calls,    0.00 ms average)
-time spent in callback function   0.000 s.
-time spent in main loop           0.001 s.
 
  ==============================
  S N O P T  7.2-12.2 (Jul 2013)
@@ -24432,7 +24432,7 @@ Traceback (most recent call last):
 AttributeError: solve
 
 ----------------------------------------------------------------------
-Ran 44 tests in 2.728s
+Ran 44 tests in 2.724s
 
 FAILED (errors=34)
 
@@ -24446,9 +24446,9 @@ returncode:  1
 lpsolver: <class 'casadi.casadi_convex_programming.QPLPSolver'>
 lpsolver: <class 'casadi.casadi_convex_programming.QPLPSolver'>
 lpsolver: <class 'casadi.casadi_convex_programming.QPLPSolver'>
-lpsolver: <function SDPLPSolver at 0x2aad8e47ee60>
+lpsolver: <function SDPLPSolver at 0x2b3488243e60>
 lpsolver: <class 'casadi.casadi_convex_programming.QPLPSolver'>
-lpsolver: <function SDPLPSolver at 0x2aad8e47ee60>
+lpsolver: <function SDPLPSolver at 0x2b3488243e60>
 
 test_all (__main__.LPSolverTests) ... ERROR
 test_bounds (__main__.LPSolverTests) ... ERROR
@@ -24479,101 +24479,16 @@ Traceback (most recent call last):
 AttributeError: solve
 
 ----------------------------------------------------------------------
-Ran 3 tests in 0.006s
+Ran 3 tests in 0.007s
 
 FAILED (errors=2)
 
 ==============================
 23. ad.py
 24. socpsolver.py
-In python, socpsolver.py failed:
-==============================
-returncode:  1
-[(<class 'casadi.casadi_convex_programming.SDPSOCPSolver'>, {'sdp_solver': <class 'casadi.casadi_dsdp_interface.DSDPSolver'>, 'verbose': True, 'sdp_solver_options': {'verbose': True}}, False)]
-socpsolver: <class 'casadi.casadi_convex_programming.SDPSOCPSolver'>
-CasADi log message: In "SDPSOCPInternal::init" --- Created mapping function
-CasADi log message: In "DSDPInternal::init" --- Enter
-CasADi log message: In "SDPSOCPInternal::init" --- Initialized SDP solver
-socpsolver: <class 'casadi.casadi_convex_programming.SDPSOCPSolver'>
-CasADi log message: In "SDPSOCPInternal::init" --- Created mapping function
-CasADi log message: In "DSDPInternal::init" --- Enter
-CasADi log message: In "SDPSOCPInternal::init" --- Initialized SDP solver
-socpsolver: <class 'casadi.casadi_convex_programming.SDPSOCPSolver'>
-CasADi log message: In "SDPSOCPInternal::init" --- Created mapping function
-CasADi log message: In "DSDPInternal::init" --- Enter
-CasADi log message: In "SDPSOCPInternal::init" --- Initialized SDP solver
-socpsolver: <class 'casadi.casadi_convex_programming.SDPSOCPSolver'>
-CasADi log message: In "SDPSOCPInternal::init" --- Created mapping function
-CasADi log message: In "DSDPInternal::init" --- Enter
-CasADi log message: In "SDPSOCPInternal::init" --- Initialized SDP solver
-socpsolver: <class 'casadi.casadi_convex_programming.SDPSOCPSolver'>
-CasADi log message: In "SDPSOCPInternal::init" --- Created mapping function
-CasADi log message: In "DSDPInternal::init" --- Enter
-CasADi log message: In "SDPSOCPInternal::init" --- Initialized SDP solver
-
-test_all (__main__.SOCPSolverTests) ... ERROR
-test_multi (__main__.SOCPSolverTests) ... ERROR
-test_simple (__main__.SOCPSolverTests) ... ERROR
-test_simple2 (__main__.SOCPSolverTests) ... ERROR
-testboundsviol (__main__.SOCPSolverTests) ... ok
-
-======================================================================
-ERROR: test_all (__main__.SOCPSolverTests)
-----------------------------------------------------------------------
-Traceback (most recent call last):
-  File "socpsolver.py", line 239, in test_all
-    solver.solve()
-  File "/home/casadibot/slaves/linuxbot/full/source/python_install/casadi/casadi_convex_programming.py", line 1566, in <lambda>
-    __getattr__ = lambda self, name: _swig_getattr(self, SDPSOCPSolver, name)
-  File "/home/casadibot/slaves/linuxbot/full/source/python_install/casadi/casadi_convex_programming.py", line 57, in _swig_getattr
-    raise AttributeError(name)
-AttributeError: solve
-
-======================================================================
-ERROR: test_multi (__main__.SOCPSolverTests)
-----------------------------------------------------------------------
-Traceback (most recent call last):
-  File "socpsolver.py", line 199, in test_multi
-    solver.solve()
-  File "/home/casadibot/slaves/linuxbot/full/source/python_install/casadi/casadi_convex_programming.py", line 1566, in <lambda>
-    __getattr__ = lambda self, name: _swig_getattr(self, SDPSOCPSolver, name)
-  File "/home/casadibot/slaves/linuxbot/full/source/python_install/casadi/casadi_convex_programming.py", line 57, in _swig_getattr
-    raise AttributeError(name)
-AttributeError: solve
-
-======================================================================
-ERROR: test_simple (__main__.SOCPSolverTests)
-----------------------------------------------------------------------
-Traceback (most recent call last):
-  File "socpsolver.py", line 76, in test_simple
-    solver.solve()
-  File "/home/casadibot/slaves/linuxbot/full/source/python_install/casadi/casadi_convex_programming.py", line 1566, in <lambda>
-    __getattr__ = lambda self, name: _swig_getattr(self, SDPSOCPSolver, name)
-  File "/home/casadibot/slaves/linuxbot/full/source/python_install/casadi/casadi_convex_programming.py", line 57, in _swig_getattr
-    raise AttributeError(name)
-AttributeError: solve
-
-======================================================================
-ERROR: test_simple2 (__main__.SOCPSolverTests)
-----------------------------------------------------------------------
-Traceback (most recent call last):
-  File "socpsolver.py", line 151, in test_simple2
-    solver.solve()
-  File "/home/casadibot/slaves/linuxbot/full/source/python_install/casadi/casadi_convex_programming.py", line 1566, in <lambda>
-    __getattr__ = lambda self, name: _swig_getattr(self, SDPSOCPSolver, name)
-  File "/home/casadibot/slaves/linuxbot/full/source/python_install/casadi/casadi_convex_programming.py", line 57, in _swig_getattr
-    raise AttributeError(name)
-AttributeError: solve
-
-----------------------------------------------------------------------
-Ran 5 tests in 0.013s
-
-FAILED (errors=4)
-
-==============================
 25. sx.py
 26. mx_jacobian_sparsity.py
-Ran 26 tests, 5 fails.
+Ran 26 tests, 4 fails.
 make: *** [unittests_py] Error 1
 
 ```
