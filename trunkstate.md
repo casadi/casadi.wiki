@@ -1,2 +1,2 @@
-The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [ef3055375d0b475fb304db45b28f6d61cb99239b](https://github.com/casadi/casadi/commit/ef3055375d0b475fb304db45b28f6d61cb99239b), changelist ef30553. 
+The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [c80029358a8a1d3c3c090b147533605dd7fefce3](https://github.com/casadi/casadi/commit/c80029358a8a1d3c3c090b147533605dd7fefce3), changelist c800293. 
  
