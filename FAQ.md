@@ -1,9 +1,9 @@
 ## Frequently Asked Questions 
 
 ### Meta 
-**Q: I am not familiar with Python, can I use CasADi from Matlab instead? **
+**Q: I am not familiar with Python, can I use CasADi from MATLAB instead? **
 
-A: No, but you can use CasADi from Octave, which uses syntax almost identical to Matlab. The Octave front-end is now complete and ready to use, but not as well tested or documented as the Python front-end. CasADi was indeed interfaced with Matlab at some point, but the work was discontinued since it was impossible to maintain. We are also [interested](https://sourceforge.net/apps/trac/casadi/ticket/176) in adding a Matlab module to SWIG (we have some ideas on how to do it) and at the same time add a front-end to CasADi, but we currently do not have the manpower for this task. If you are willing to take on this task, please let us know. We would be happy to provide guidance.
+A: No, at least not yet. We are developing a MATLAB interface, but this is not yet ready. You can follow the progress [here](https://sourceforge.net/apps/trac/casadi/ticket/176).
 
 **Q: What makes CasADi different from other CAS systems?**
 
@@ -11,7 +11,7 @@ CasADi makes no attempt to be a complete CAS in terms of the types of operations
 
 ```python
 from casadi import *
-x=ssym("x")
+x=SX.sym("x")
 y=x
 for i in range(100):
   y = sin(y)*y
