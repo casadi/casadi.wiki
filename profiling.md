@@ -45,7 +45,7 @@ pre = getinfo(p)
 print pre
 
 n = 1000
-s = sp_dense(n,n)
+s = Sparsity.dense(n,n)
 
 expected = ((n+1)+n*n)*4
 # Assuming int32
@@ -64,6 +64,8 @@ def showdiff(pre,post):
 
 for pre_,post_ in zip(pre,post):
   print "-"*80
+  if hasattr(pre_,"path"):
+	print pre_.path
   showdiff(pre_,post_)
 ```
 
