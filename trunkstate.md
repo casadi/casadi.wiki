@@ -1,4 +1,4 @@
-The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [ed26e14b174c6bb023f413a22490af6030646807](https://github.com/casadi/casadi/commit/ed26e14b174c6bb023f413a22490af6030646807), changelist . 
+The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [6ae17876e6c609ff50be76b7cb0751eac15540e7](https://github.com/casadi/casadi/commit/6ae17876e6c609ff50be76b7cb0751eac15540e7), changelist . 
  Here's the log file for step 'trunktesterbot': 
 ```
 python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py" -passoptions="--ignore_memory_light --run_slow"
@@ -101,12 +101,12 @@ Total CPU secs in IPOPT (w/o function evaluations)   =      0.000
 Total CPU secs in NLP function evaluations           =      0.000
 
 EXIT: Optimal Solution Found.
-time spent in eval_f: 6.9e-05 s. (8 calls, 0.008625 ms. average)
-time spent in eval_grad_f: 9.5e-05 s. (9 calls, 0.0105556 ms. average)
+time spent in eval_f: 6.7e-05 s. (8 calls, 0.008375 ms. average)
+time spent in eval_grad_f: 9e-05 s. (9 calls, 0.01 ms. average)
 time spent in eval_g: 0 s.
 time spent in eval_jac_g: 0 s.
-time spent in eval_h: 1.8e-05 s. (2 calls, 0.009 ms. average)
-time spent in main loop: 0.003587 s.
+time spent in eval_h: 2e-05 s. (2 calls, 0.01 ms. average)
+time spent in main loop: 0.003588 s.
 time spent in callback function: 0 s.
 time spent in callback preparation: 2.7e-05 s.
  Opened license file /opt/worhp/worhp.lic
@@ -156,12 +156,12 @@ time spent in callback preparation: 2.7e-05 s.
  Final constraint violation ........  0.0000000000E+00
  Final KKT conditions ..............  4.7374329510E-22
  Successful termination: Optimal Solution Found.
-time spent in eval_f: 2e-05 s. (2 calls, 0.01 ms. average)
+time spent in eval_f: 2.1e-05 s. (2 calls, 0.0105 ms. average)
 time spent in eval_grad_f: 1.5e-05 s. (2 calls, 0.0075 ms. average)
 time spent in eval_g: 0 s.
 time spent in eval_jac_g: 0 s.
-time spent in eval_h: 2.6e-05 s. (2 calls, 0.013 ms. average)
-time spent in main loop: 0.00128 s.
+time spent in eval_h: 2.7e-05 s. (2 calls, 0.0135 ms. average)
+time spent in main loop: 0.00137 s.
 time spent in callback function: 0 s.
 time spent in callback preparation: 0 s.
 
@@ -425,18 +425,18 @@ Number of inequality constraint evaluations          = 0
 Number of equality constraint Jacobian evaluations   = 1
 Number of inequality constraint Jacobian evaluations = 0
 Number of Lagrangian Hessian evaluations             = 1
-Total CPU secs in IPOPT (w/o function evaluations)   =      0.004
+Total CPU secs in IPOPT (w/o function evaluations)   =      0.000
 Total CPU secs in NLP function evaluations           =      0.000
 
 EXIT: Optimal Solution Found.
-time spent in eval_f: 2.2e-05 s. (9 calls, 0.00244444 ms. average)
-time spent in eval_grad_f: 3.9e-05 s. (10 calls, 0.0039 ms. average)
-time spent in eval_g: 5.3e-05 s. (9 calls, 0.00588889 ms. average)
+time spent in eval_f: 2.6e-05 s. (9 calls, 0.00288889 ms. average)
+time spent in eval_grad_f: 3.7e-05 s. (10 calls, 0.0037 ms. average)
+time spent in eval_g: 5.6e-05 s. (9 calls, 0.00622222 ms. average)
 time spent in eval_jac_g: 1.1e-05 s. (3 calls, 0.00366667 ms. average)
-time spent in eval_h: 4e-06 s. (2 calls, 0.002 ms. average)
-time spent in main loop: 0.002934 s.
+time spent in eval_h: 6e-06 s. (2 calls, 0.003 ms. average)
+time spent in main loop: 0.003115 s.
 time spent in callback function: 0 s.
-time spent in callback preparation: 2.8e-05 s.
+time spent in callback preparation: 2.5e-05 s.
 degenerate hessian: <class 'casadi.casadi_qpsolver_nlp.NLPQPSolver'>
  
  -------------------------------------------------------
@@ -475,21 +475,21 @@ degenerate hessian: <class 'casadi.casadi_qpsolver_nlp.NLPQPSolver'>
  [   0|   4]  0.0000000000E+00  5.0000000000E-01  3.8334062308E+00  Uin  0.000E+00  1.000E+00  4.975E+00  0.000E+00
  [   1|   4] -3.4755017563E+01  2.8599345114E-13  4.4974432830E-01  Ufn  1.000E+00  1.000E+00  1.078E+01  0.000E+00
  [   2|  21] -3.8370696742E+01  1.7763568394E-15  4.8730243697E-02  Ufn  1.000E+00  1.000E+00  1.688E+00  0.000E+00
- [   3|   5] -3.8374909018E+01  1.7763568394E-15  1.3934442639E-05  Ufa  1.000E+00  1.100E+01  5.014E-02  4.000E-03
- [   4|   1] -3.8375000000E+01  0.0000000000E+00  4.4487316983E-09  Ufa  1.000E+00  9.723E+00  8.515E-03  4.000E-03
- [   5|   1] -3.8375000000E+01  0.0000000000E+00  3.7491402758E-13  Ufo  1.000E+00  9.282E+00  1.604E-05  4.000E-03
+ [   3|   5] -3.8374909018E+01  1.7763568394E-15  1.3934442639E-05  Ufa  1.000E+00  1.100E+01  5.014E-02  0.000E+00
+ [   4|   1] -3.8375000000E+01  0.0000000000E+00  4.4487316983E-09  Ufa  1.000E+00  9.723E+00  8.515E-03  0.000E+00
+ [   5|   1] -3.8375000000E+01  0.0000000000E+00  3.7491402758E-13  Ufo  1.000E+00  9.282E+00  1.604E-05  0.000E+00
  
  Final values after iteration 5:
  Final objective value ............. -3.8375000000E+01
  Final constraint violation ........  0.0000000000E+00
  Final KKT conditions ..............  3.7491402758E-13
  Successful termination: Optimal Solution Found.
-time spent in eval_f: 3.7e-05 s. (6 calls, 0.00616667 ms. average)
-time spent in eval_grad_f: 2.1e-05 s. (7 calls, 0.003 ms. average)
+time spent in eval_f: 3.6e-05 s. (6 calls, 0.006 ms. average)
+time spent in eval_grad_f: 2.2e-05 s. (7 calls, 0.00314286 ms. average)
 time spent in eval_g: 1.2e-05 s. (6 calls, 0.002 ms. average)
-time spent in eval_jac_g: 1.1e-05 s. (7 calls, 0.00157143 ms. average)
-time spent in eval_h: 2.5e-05 s. (5 calls, 0.005 ms. average)
-time spent in main loop: 0.001828 s.
+time spent in eval_jac_g: 1.4e-05 s. (7 calls, 0.002 ms. average)
+time spent in eval_h: 2.3e-05 s. (5 calls, 0.0046 ms. average)
+time spent in main loop: 0.001924 s.
 time spent in callback function: 0 s.
 time spent in callback preparation: 0 s.
 degenerate hessian: <class 'casadi.casadi_qpsolver_ooqp.OOQPSolver'>
@@ -676,14 +676,14 @@ Total CPU secs in IPOPT (w/o function evaluations)   =      0.004
 Total CPU secs in NLP function evaluations           =      0.000
 
 EXIT: Optimal Solution Found.
-time spent in eval_f: 3.7e-05 s. (11 calls, 0.00336364 ms. average)
+time spent in eval_f: 3.8e-05 s. (11 calls, 0.00345455 ms. average)
 time spent in eval_grad_f: 4.6e-05 s. (10 calls, 0.0046 ms. average)
-time spent in eval_g: 6.8e-05 s. (11 calls, 0.00618182 ms. average)
-time spent in eval_jac_g: 7e-06 s. (3 calls, 0.00233333 ms. average)
-time spent in eval_h: 6e-06 s. (2 calls, 0.003 ms. average)
-time spent in main loop: 0.003658 s.
+time spent in eval_g: 7.3e-05 s. (11 calls, 0.00663636 ms. average)
+time spent in eval_jac_g: 8e-06 s. (3 calls, 0.00266667 ms. average)
+time spent in eval_h: 7e-06 s. (2 calls, 0.0035 ms. average)
+time spent in main loop: 0.00389 s.
 time spent in callback function: 0 s.
-time spent in callback preparation: 3e-05 s.
+time spent in callback preparation: 3.3e-05 s.
 This is Ipopt version 3.11.4, running with linear solver ma57.
 
 Number of nonzeros in equality constraint Jacobian...:        2
@@ -726,14 +726,14 @@ Total CPU secs in IPOPT (w/o function evaluations)   =      0.000
 Total CPU secs in NLP function evaluations           =      0.000
 
 EXIT: Optimal Solution Found.
-time spent in eval_f: 9e-06 s. (2 calls, 0.0045 ms. average)
-time spent in eval_grad_f: 1.1e-05 s. (3 calls, 0.00366667 ms. average)
-time spent in eval_g: 1.1e-05 s. (2 calls, 0.0055 ms. average)
+time spent in eval_f: 1.1e-05 s. (2 calls, 0.0055 ms. average)
+time spent in eval_grad_f: 1.3e-05 s. (3 calls, 0.00433333 ms. average)
+time spent in eval_g: 1.2e-05 s. (2 calls, 0.006 ms. average)
 time spent in eval_jac_g: 7e-06 s. (3 calls, 0.00233333 ms. average)
-time spent in eval_h: 5e-06 s. (2 calls, 0.0025 ms. average)
-time spent in main loop: 0.00103 s.
+time spent in eval_h: 6e-06 s. (2 calls, 0.003 ms. average)
+time spent in main loop: 0.00107 s.
 time spent in callback function: 0 s.
-time spent in callback preparation: 6e-06 s.
+time spent in callback preparation: 7e-06 s.
 equality: <class 'casadi.casadi_qpsolver_nlp.NLPQPSolver'>
 Convex dense QP with solvers: [<class 'casadi.casadi_qpsolver_nlp.NLPQPSolver'>, <class 'casadi.casadi_qpsolver_nlp.NLPQPSolver'>, <class 'casadi.casadi_qpsolver_ooqp.OOQPSolver'>, <class 'casadi.casadi_qpsolver_qpoases.QPOasesSolver'>, <class 'casadi.casadi_qpsolver_cplex.CplexSolver'>, <class 'casadi.casadi_sqic_interface.SQICSolver'>, <class 'casadi.casadi_qpsolver_qcqp.QCQPQPSolver'>]
 general_convex: <class 'casadi.casadi_qpsolver_nlp.NLPQPSolver'>
@@ -781,16 +781,16 @@ Number of inequality constraint evaluations          = 9
 Number of equality constraint Jacobian evaluations   = 0
 Number of inequality constraint Jacobian evaluations = 1
 Number of Lagrangian Hessian evaluations             = 1
-Total CPU secs in IPOPT (w/o function evaluations)   =      0.000
+Total CPU secs in IPOPT (w/o function evaluations)   =      0.004
 Total CPU secs in NLP function evaluations           =      0.000
 
 EXIT: Optimal Solution Found.
 time spent in eval_f: 2.8e-05 s. (9 calls, 0.00311111 ms. average)
-time spent in eval_grad_f: 3.8e-05 s. (10 calls, 0.0038 ms. average)
-time spent in eval_g: 5.1e-05 s. (9 calls, 0.00566667 ms. average)
+time spent in eval_grad_f: 3.4e-05 s. (10 calls, 0.0034 ms. average)
+time spent in eval_g: 6.5e-05 s. (9 calls, 0.00722222 ms. average)
 time spent in eval_jac_g: 7e-06 s. (3 calls, 0.00233333 ms. average)
 time spent in eval_h: 6e-06 s. (2 calls, 0.003 ms. average)
-time spent in main loop: 0.003004 s.
+time spent in main loop: 0.003186 s.
 time spent in callback function: 0 s.
 time spent in callback preparation: 2.8e-05 s.
 This is Ipopt version 3.11.4, running with linear solver ma57.
@@ -855,18 +855,18 @@ Number of inequality constraint evaluations          = 23
 Number of equality constraint Jacobian evaluations   = 0
 Number of inequality constraint Jacobian evaluations = 1
 Number of Lagrangian Hessian evaluations             = 1
-Total CPU secs in IPOPT (w/o function evaluations)   =      0.004
+Total CPU secs in IPOPT (w/o function evaluations)   =      0.008
 Total CPU secs in NLP function evaluations           =      0.000
 
 EXIT: Optimal Solution Found.
-time spent in eval_f: 6.2e-05 s. (23 calls, 0.00269565 ms. average)
-time spent in eval_grad_f: 9.1e-05 s. (24 calls, 0.00379167 ms. average)
-time spent in eval_g: 0.000137 s. (23 calls, 0.00595652 ms. average)
+time spent in eval_f: 6.7e-05 s. (23 calls, 0.00291304 ms. average)
+time spent in eval_grad_f: 8.8e-05 s. (24 calls, 0.00366667 ms. average)
+time spent in eval_g: 0.000147 s. (23 calls, 0.0063913 ms. average)
 time spent in eval_jac_g: 6e-06 s. (3 calls, 0.002 ms. average)
 time spent in eval_h: 5e-06 s. (2 calls, 0.0025 ms. average)
-time spent in main loop: 0.006917 s.
+time spent in main loop: 0.007228 s.
 time spent in callback function: 0 s.
-time spent in callback preparation: 6.6e-05 s.
+time spent in callback preparation: 6.7e-05 s.
 This is Ipopt version 3.11.4, running with linear solver ma57.
 
 Number of nonzeros in equality constraint Jacobian...:        0
@@ -911,16 +911,16 @@ Number of inequality constraint evaluations          = 9
 Number of equality constraint Jacobian evaluations   = 0
 Number of inequality constraint Jacobian evaluations = 1
 Number of Lagrangian Hessian evaluations             = 1
-Total CPU secs in IPOPT (w/o function evaluations)   =      0.000
+Total CPU secs in IPOPT (w/o function evaluations)   =      0.004
 Total CPU secs in NLP function evaluations           =      0.000
 
 EXIT: Optimal Solution Found.
-time spent in eval_f: 2.7e-05 s. (9 calls, 0.003 ms. average)
-time spent in eval_grad_f: 3.8e-05 s. (10 calls, 0.0038 ms. average)
-time spent in eval_g: 5.2e-05 s. (9 calls, 0.00577778 ms. average)
-time spent in eval_jac_g: 4e-06 s. (3 calls, 0.00133333 ms. average)
+time spent in eval_f: 2.9e-05 s. (9 calls, 0.00322222 ms. average)
+time spent in eval_grad_f: 3.2e-05 s. (10 calls, 0.0032 ms. average)
+time spent in eval_g: 5.7e-05 s. (9 calls, 0.00633333 ms. average)
+time spent in eval_jac_g: 5e-06 s. (3 calls, 0.00166667 ms. average)
 time spent in eval_h: 6e-06 s. (2 calls, 0.003 ms. average)
-time spent in main loop: 0.002915 s.
+time spent in main loop: 0.003055 s.
 time spent in callback function: 0 s.
 time spent in callback preparation: 2.6e-05 s.
 This is Ipopt version 3.11.4, running with linear solver ma57.
@@ -969,18 +969,18 @@ Number of inequality constraint evaluations          = 10
 Number of equality constraint Jacobian evaluations   = 0
 Number of inequality constraint Jacobian evaluations = 1
 Number of Lagrangian Hessian evaluations             = 1
-Total CPU secs in IPOPT (w/o function evaluations)   =      0.004
+Total CPU secs in IPOPT (w/o function evaluations)   =      0.000
 Total CPU secs in NLP function evaluations           =      0.000
 
 EXIT: Optimal Solution Found.
-time spent in eval_f: 2.9e-05 s. (10 calls, 0.0029 ms. average)
-time spent in eval_grad_f: 4.3e-05 s. (11 calls, 0.00390909 ms. average)
-time spent in eval_g: 5.9e-05 s. (10 calls, 0.0059 ms. average)
+time spent in eval_f: 3.2e-05 s. (10 calls, 0.0032 ms. average)
+time spent in eval_grad_f: 3.9e-05 s. (11 calls, 0.00354545 ms. average)
+time spent in eval_g: 6.3e-05 s. (10 calls, 0.0063 ms. average)
 time spent in eval_jac_g: 6e-06 s. (3 calls, 0.002 ms. average)
-time spent in eval_h: 5e-06 s. (2 calls, 0.0025 ms. average)
-time spent in main loop: 0.003178 s.
+time spent in eval_h: 4e-06 s. (2 calls, 0.002 ms. average)
+time spent in main loop: 0.00335 s.
 time spent in callback function: 0 s.
-time spent in callback preparation: 2.9e-05 s.
+time spent in callback preparation: 3e-05 s.
 general_convex: <class 'casadi.casadi_qpsolver_nlp.NLPQPSolver'>
  
  -------------------------------------------------------
@@ -1028,12 +1028,12 @@ general_convex: <class 'casadi.casadi_qpsolver_nlp.NLPQPSolver'>
  Final constraint violation ........  0.0000000000E+00
  Final KKT conditions ..............  2.9129371591E-12
  Successful termination: Search direction zero, optimal solution found, maybe not to the requested accuracy.
-time spent in eval_f: 2.6e-05 s. (4 calls, 0.0065 ms. average)
-time spent in eval_grad_f: 1.6e-05 s. (5 calls, 0.0032 ms. average)
+time spent in eval_f: 2.5e-05 s. (4 calls, 0.00625 ms. average)
+time spent in eval_grad_f: 1.7e-05 s. (5 calls, 0.0034 ms. average)
 time spent in eval_g: 8e-06 s. (4 calls, 0.002 ms. average)
-time spent in eval_jac_g: 1e-05 s. (5 calls, 0.002 ms. average)
+time spent in eval_jac_g: 7e-06 s. (5 calls, 0.0014 ms. average)
 time spent in eval_h: 1.9e-05 s. (4 calls, 0.00475 ms. average)
-time spent in main loop: 0.001394 s.
+time spent in main loop: 0.001378 s.
 time spent in callback function: 0 s.
 time spent in callback preparation: 0 s.
  
@@ -1070,8 +1070,8 @@ time spent in callback preparation: 0 s.
  Timeout               300.000  seconds
  
      ITER           OBJ               CON              sKKT        FLAGS   ALPHA       PEN       |DX|       TIME
- [   0|   6]  0.0000000000E+00  0.0000000000E+00  1.3333513215E+00  Ufn  0.000E+00  1.732E+00  1.491E+00  4.000E-03
- [   1|   7] -5.9999999973E+00  0.0000000000E+00  3.5001143658E-02  Ufn  1.000E+00  2.193E+00  1.414E+00  4.000E-03
+ [   0|   6]  0.0000000000E+00  0.0000000000E+00  1.3333513215E+00  Ufn  0.000E+00  1.732E+00  1.491E+00  0.000E+00
+ [   1|   7] -5.9999999973E+00  0.0000000000E+00  3.5001143658E-02  Ufn  1.000E+00  2.193E+00  1.414E+00  0.000E+00
  [   2|  20] -5.9999999993E+00  0.0000000000E+00  1.7643773452E-10  Ifa  5.069E-01s 1.563E+01  2.293E-05  4.000E-03
  [   3|   3] -1.0001452334E+00  7.0711194028E-01  6.4066856734E-05  Iia  1.375E+05f 1.562E+01  7.272E-06  4.000E-03
  [   4|   5] -5.9991437116E+00  9.2550173945E-03  1.1812052764E-02  Uin  1.000E+00  1.383E+01  9.869E-01  4.000E-03
@@ -1089,12 +1089,12 @@ time spent in callback preparation: 0 s.
  Final constraint violation ........  0.0000000000E+00
  Final KKT conditions ..............  1.8259828574E-08
  Successful termination: Optimal Solution Found by Low-Pass Filter.
-time spent in eval_f: 0.000711 s. (358 calls, 0.00198603 ms. average)
-time spent in eval_grad_f: 3.4e-05 s. (13 calls, 0.00261538 ms. average)
-time spent in eval_g: 0.000575 s. (365 calls, 0.00157534 ms. average)
-time spent in eval_jac_g: 2.1e-05 s. (13 calls, 0.00161538 ms. average)
-time spent in eval_h: 5.9e-05 s. (12 calls, 0.00491667 ms. average)
-time spent in main loop: 0.005505 s.
+time spent in eval_f: 0.000763 s. (358 calls, 0.00213128 ms. average)
+time spent in eval_grad_f: 3.9e-05 s. (13 calls, 0.003 ms. average)
+time spent in eval_g: 0.00063 s. (365 calls, 0.00172603 ms. average)
+time spent in eval_jac_g: 1.9e-05 s. (13 calls, 0.00146154 ms. average)
+time spent in eval_h: 5.8e-05 s. (12 calls, 0.00483333 ms. average)
+time spent in main loop: 0.005822 s.
 time spent in callback function: 0 s.
 time spent in callback preparation: 0 s.
  
@@ -1142,12 +1142,12 @@ time spent in callback preparation: 0 s.
  Final constraint violation ........  0.0000000000E+00
  Final KKT conditions ..............  2.0542298021E-12
  Successful termination: Search direction small, optimal solution found, maybe not to the requested accuracy.
-time spent in eval_f: 1.8e-05 s. (3 calls, 0.006 ms. average)
+time spent in eval_f: 1.7e-05 s. (3 calls, 0.00566667 ms. average)
 time spent in eval_grad_f: 1.4e-05 s. (4 calls, 0.0035 ms. average)
-time spent in eval_g: 5e-06 s. (3 calls, 0.00166667 ms. average)
+time spent in eval_g: 7e-06 s. (3 calls, 0.00233333 ms. average)
 time spent in eval_jac_g: 7e-06 s. (4 calls, 0.00175 ms. average)
-time spent in eval_h: 1.5e-05 s. (3 calls, 0.005 ms. average)
-time spent in main loop: 0.001078 s.
+time spent in eval_h: 1.4e-05 s. (3 calls, 0.00466667 ms. average)
+time spent in main loop: 0.001097 s.
 time spent in callback function: 0 s.
 time spent in callback preparation: 0 s.
 Convex sparse QP with solvers: [<class 'casadi.casadi_qpsolver_nlp.NLPQPSolver'>, <class 'casadi.casadi_qpsolver_nlp.NLPQPSolver'>, <class 'casadi.casadi_qpsolver_ooqp.OOQPSolver'>, <class 'casadi.casadi_qpsolver_qpoases.QPOasesSolver'>, <class 'casadi.casadi_qpsolver_cplex.CplexSolver'>, <class 'casadi.casadi_sqic_interface.SQICSolver'>, <class 'casadi.casadi_qpsolver_qcqp.QCQPQPSolver'>]
@@ -1204,14 +1204,14 @@ Total CPU secs in IPOPT (w/o function evaluations)   =      0.004
 Total CPU secs in NLP function evaluations           =      0.000
 
 EXIT: Optimal Solution Found.
-time spent in eval_f: 5.9e-05 s. (11 calls, 0.00536364 ms. average)
-time spent in eval_grad_f: 8.8e-05 s. (12 calls, 0.00733333 ms. average)
-time spent in eval_g: 8.9e-05 s. (11 calls, 0.00809091 ms. average)
-time spent in eval_jac_g: 1.1e-05 s. (3 calls, 0.00366667 ms. average)
-time spent in eval_h: 9e-06 s. (2 calls, 0.0045 ms. average)
-time spent in main loop: 0.005266 s.
+time spent in eval_f: 3.6e-05 s. (11 calls, 0.00327273 ms. average)
+time spent in eval_grad_f: 4.7e-05 s. (12 calls, 0.00391667 ms. average)
+time spent in eval_g: 7.4e-05 s. (11 calls, 0.00672727 ms. average)
+time spent in eval_jac_g: 6e-06 s. (3 calls, 0.002 ms. average)
+time spent in eval_h: 5e-06 s. (2 calls, 0.0025 ms. average)
+time spent in main loop: 0.003643 s.
 time spent in callback function: 0 s.
-time spent in callback preparation: 5.2e-05 s.
+time spent in callback preparation: 3.3e-05 s.
 general_convex: <class 'casadi.casadi_qpsolver_nlp.NLPQPSolver'>
  
  -------------------------------------------------------
@@ -1247,23 +1247,23 @@ general_convex: <class 'casadi.casadi_qpsolver_nlp.NLPQPSolver'>
  Timeout               300.000  seconds
  
      ITER           OBJ               CON              sKKT        FLAGS   ALPHA       PEN       |DX|       TIME
- [   0|   6]  0.0000000000E+00  0.0000000000E+00  1.7456379582E+00  Ufn  0.000E+00  1.414E+00  1.969E+00  4.000E-03
- [   1|   7] -6.2646691635E+00  0.0000000000E+00  2.2228527546E-12  Ufa  1.000E+00  1.414E+00  1.295E+00  4.000E-03
- [   2|  10] -6.2646691635E+00  0.0000000000E+00  2.7519238305E-12  Ufa  1.000E+00  1.414E+00  2.330E-11  4.000E-03
+ [   0|   6]  0.0000000000E+00  0.0000000000E+00  1.7456379582E+00  Ufn  0.000E+00  1.414E+00  1.969E+00  0.000E+00
+ [   1|   7] -6.2646691635E+00  0.0000000000E+00  2.2228527546E-12  Ufa  1.000E+00  1.414E+00  1.295E+00  0.000E+00
+ [   2|  10] -6.2646691635E+00  0.0000000000E+00  2.7519238305E-12  Ufa  1.000E+00  1.414E+00  2.330E-11  0.000E+00
  Worhp: Search Direction Zero.
- [   2|   1] -6.2646691635E+00  0.0000000000E+00  2.7519238305E-12  Ufa  1.000E+00  1.414E+00  7.433E-17  4.000E-03
+ [   2|   1] -6.2646691635E+00  0.0000000000E+00  2.7519238305E-12  Ufa  1.000E+00  1.414E+00  7.433E-17  0.000E+00
  
  Final values after iteration 2:
  Final objective value ............. -6.2646691635E+00
  Final constraint violation ........  0.0000000000E+00
  Final KKT conditions ..............  2.7519238305E-12
  Successful termination: Search direction zero, optimal solution found, maybe not to the requested accuracy.
-time spent in eval_f: 2e-05 s. (3 calls, 0.00666667 ms. average)
-time spent in eval_grad_f: 1.6e-05 s. (4 calls, 0.004 ms. average)
-time spent in eval_g: 7e-06 s. (3 calls, 0.00233333 ms. average)
-time spent in eval_jac_g: 8e-06 s. (4 calls, 0.002 ms. average)
-time spent in eval_h: 2.6e-05 s. (3 calls, 0.00866667 ms. average)
-time spent in main loop: 0.001161 s.
+time spent in eval_f: 1.8e-05 s. (3 calls, 0.006 ms. average)
+time spent in eval_grad_f: 1.7e-05 s. (4 calls, 0.00425 ms. average)
+time spent in eval_g: 6e-06 s. (3 calls, 0.002 ms. average)
+time spent in eval_jac_g: 1e-05 s. (4 calls, 0.0025 ms. average)
+time spent in eval_h: 1.6e-05 s. (3 calls, 0.00533333 ms. average)
+time spent in main loop: 0.001152 s.
 time spent in callback function: 0 s.
 time spent in callback preparation: 0 s.
 general_convex: <class 'casadi.casadi_qpsolver_ooqp.OOQPSolver'>
@@ -1525,14 +1525,14 @@ Total CPU secs in IPOPT (w/o function evaluations)   =      0.004
 Total CPU secs in NLP function evaluations           =      0.000
 
 EXIT: Optimal Solution Found.
-time spent in eval_f: 3e-05 s. (10 calls, 0.003 ms. average)
-time spent in eval_grad_f: 4.1e-05 s. (11 calls, 0.00372727 ms. average)
-time spent in eval_g: 5.5e-05 s. (10 calls, 0.0055 ms. average)
-time spent in eval_jac_g: 6e-06 s. (3 calls, 0.002 ms. average)
-time spent in eval_h: 4e-06 s. (2 calls, 0.002 ms. average)
-time spent in main loop: 0.003306 s.
+time spent in eval_f: 3.3e-05 s. (10 calls, 0.0033 ms. average)
+time spent in eval_grad_f: 4.3e-05 s. (11 calls, 0.00390909 ms. average)
+time spent in eval_g: 6.1e-05 s. (10 calls, 0.0061 ms. average)
+time spent in eval_jac_g: 8e-06 s. (3 calls, 0.00266667 ms. average)
+time spent in eval_h: 6e-06 s. (2 calls, 0.003 ms. average)
+time spent in main loop: 0.003797 s.
 time spent in callback function: 0 s.
-time spent in callback preparation: 2.9e-05 s.
+time spent in callback preparation: 3.3e-05 s.
  
  -------------------------------------------------------
        This is WORHP 1.6-1, the ESA NLP-solver.
@@ -1568,26 +1568,26 @@ time spent in callback preparation: 2.9e-05 s.
  
      ITER           OBJ               CON              sKKT        FLAGS   ALPHA       PEN       |DX|       TIME
  [   0|   7]  0.0000000000E+00  2.0000000000E+00  5.0000364056E-01  Uin  0.000E+00  1.732E+00  6.795E-01  0.000E+00
- [   1|  15]  9.0186913388E-01  1.0654205787E+00  1.5061951142E+00  Uin  1.000E+00  1.028E+01  9.678E-01  4.000E-03
- [   2|   4]  2.0649434099E+00  2.9003772623E-01  2.0912274347E-01  Uin  1.000E+00  5.641E+00  5.483E-01  4.000E-03
- [   3|   1]  2.4682130454E+00  2.1191303239E-02  1.2352412428E-02  Uin  1.000E+00  5.106E+00  1.901E-01  4.000E-03
- [   4|   2]  2.4998314973E+00  1.1233513070E-04  6.3655060881E-05  Uaa  1.000E+00  1.200E+01  1.491E-02  4.000E-03
- [   5|   1]  2.5000000054E+00  0.0000000000E+00  2.0367316178E-09  Ufa  1.000E+00  1.199E+01  7.944E-05  4.000E-03
- [   6|   1]  2.5000000102E+00  0.0000000000E+00  4.0834008011E-09  Ufa  1.000E+00n 1.198E+01  2.285E-09  4.000E-03
+ [   1|  15]  9.0186913388E-01  1.0654205787E+00  1.5061951142E+00  Uin  1.000E+00  1.028E+01  9.678E-01  0.000E+00
+ [   2|   4]  2.0649434099E+00  2.9003772623E-01  2.0912274347E-01  Uin  1.000E+00  5.641E+00  5.483E-01  0.000E+00
+ [   3|   1]  2.4682130454E+00  2.1191303239E-02  1.2352412428E-02  Uin  1.000E+00  5.106E+00  1.901E-01  0.000E+00
+ [   4|   2]  2.4998314973E+00  1.1233513070E-04  6.3655060881E-05  Uaa  1.000E+00  1.200E+01  1.491E-02  0.000E+00
+ [   5|   1]  2.5000000054E+00  0.0000000000E+00  2.0367316178E-09  Ufa  1.000E+00  1.199E+01  7.944E-05  0.000E+00
+ [   6|   1]  2.5000000102E+00  0.0000000000E+00  4.0834008011E-09  Ufa  1.000E+00n 1.198E+01  2.285E-09  0.000E+00
  Worhp: Search Direction Small.
- [   6|   1]  2.5000000102E+00  0.0000000000E+00  4.0834008016E-09  Ufa  1.000E+00  1.198E+01  3.023E-14  4.000E-03
+ [   6|   1]  2.5000000102E+00  0.0000000000E+00  4.0834008016E-09  Ufa  1.000E+00  1.198E+01  3.023E-14  0.000E+00
  
  Final values after iteration 6:
  Final objective value .............  2.5000000102E+00
  Final constraint violation ........  0.0000000000E+00
  Final KKT conditions ..............  4.0834008016E-09
  Successful termination: Search direction small, optimal solution found, maybe not to the requested accuracy.
-time spent in eval_f: 0.000124 s. (48 calls, 0.00258333 ms. average)
-time spent in eval_grad_f: 2.5e-05 s. (8 calls, 0.003125 ms. average)
-time spent in eval_g: 8e-05 s. (49 calls, 0.00163265 ms. average)
-time spent in eval_jac_g: 1.5e-05 s. (8 calls, 0.001875 ms. average)
-time spent in eval_h: 3.4e-05 s. (7 calls, 0.00485714 ms. average)
-time spent in main loop: 0.002482 s.
+time spent in eval_f: 0.000113 s. (48 calls, 0.00235417 ms. average)
+time spent in eval_grad_f: 2.1e-05 s. (8 calls, 0.002625 ms. average)
+time spent in eval_g: 7.8e-05 s. (49 calls, 0.00159184 ms. average)
+time spent in eval_jac_g: 1.2e-05 s. (8 calls, 0.0015 ms. average)
+time spent in eval_h: 2.9e-05 s. (7 calls, 0.00414286 ms. average)
+time spent in main loop: 0.002214 s.
 time spent in callback function: 0 s.
 time spent in callback preparation: 0 s.
 
@@ -1910,18 +1910,18 @@ Number of inequality constraint evaluations          = 0
 Number of equality constraint Jacobian evaluations   = 0
 Number of inequality constraint Jacobian evaluations = 0
 Number of Lagrangian Hessian evaluations             = 1
-Total CPU secs in IPOPT (w/o function evaluations)   =      0.008
+Total CPU secs in IPOPT (w/o function evaluations)   =      0.004
 Total CPU secs in NLP function evaluations           =      0.000
 
 EXIT: Optimal Solution Found.
-time spent in eval_f: 0.000159 s. (24 calls, 0.006625 ms. average)
-time spent in eval_grad_f: 0.000109 s. (25 calls, 0.00436 ms. average)
+time spent in eval_f: 0.000142 s. (24 calls, 0.00591667 ms. average)
+time spent in eval_grad_f: 9.5e-05 s. (25 calls, 0.0038 ms. average)
 time spent in eval_g: 0 s.
 time spent in eval_jac_g: 0 s.
 time spent in eval_h: 6e-06 s. (2 calls, 0.003 ms. average)
-time spent in main loop: 0.00786 s.
+time spent in main loop: 0.007034 s.
 time spent in callback function: 0 s.
-time spent in callback preparation: 7.9e-05 s.
+time spent in callback preparation: 6.7e-05 s.
 no A: <class 'casadi.casadi_qpsolver_nlp.NLPQPSolver'>
  
  -------------------------------------------------------
@@ -1969,11 +1969,11 @@ no A: <class 'casadi.casadi_qpsolver_nlp.NLPQPSolver'>
  Final KKT conditions ..............  8.7735693247E-13
  Successful termination: Optimal Solution Found.
 time spent in eval_f: 3.4e-05 s. (6 calls, 0.00566667 ms. average)
-time spent in eval_grad_f: 1.6e-05 s. (6 calls, 0.00266667 ms. average)
+time spent in eval_grad_f: 1.5e-05 s. (6 calls, 0.0025 ms. average)
 time spent in eval_g: 0 s.
 time spent in eval_jac_g: 0 s.
-time spent in eval_h: 2.7e-05 s. (5 calls, 0.0054 ms. average)
-time spent in main loop: 0.001037 s.
+time spent in eval_h: 2.4e-05 s. (5 calls, 0.0048 ms. average)
+time spent in main loop: 0.001074 s.
 time spent in callback function: 0 s.
 time spent in callback preparation: 0 s.
 no A: <class 'casadi.casadi_qpsolver_ooqp.OOQPSolver'>
@@ -2196,18 +2196,18 @@ Number of inequality constraint evaluations          = 0
 Number of equality constraint Jacobian evaluations   = 1
 Number of inequality constraint Jacobian evaluations = 0
 Number of Lagrangian Hessian evaluations             = 1
-Total CPU secs in IPOPT (w/o function evaluations)   =      0.000
+Total CPU secs in IPOPT (w/o function evaluations)   =      0.004
 Total CPU secs in NLP function evaluations           =      0.000
 
 EXIT: Optimal Solution Found.
-time spent in eval_f: 2.1e-05 s. (8 calls, 0.002625 ms. average)
+time spent in eval_f: 2.3e-05 s. (8 calls, 0.002875 ms. average)
 time spent in eval_grad_f: 3.5e-05 s. (9 calls, 0.00388889 ms. average)
-time spent in eval_g: 4.6e-05 s. (8 calls, 0.00575 ms. average)
-time spent in eval_jac_g: 6e-06 s. (3 calls, 0.002 ms. average)
-time spent in eval_h: 6e-06 s. (2 calls, 0.003 ms. average)
-time spent in main loop: 0.002591 s.
+time spent in eval_g: 4.7e-05 s. (8 calls, 0.005875 ms. average)
+time spent in eval_jac_g: 7e-06 s. (3 calls, 0.00233333 ms. average)
+time spent in eval_h: 5e-06 s. (2 calls, 0.0025 ms. average)
+time spent in main loop: 0.002584 s.
 time spent in callback function: 0 s.
-time spent in callback preparation: 2.3e-05 s.
+time spent in callback preparation: 2.4e-05 s.
 no inequality: <class 'casadi.casadi_qpsolver_nlp.NLPQPSolver'>
  
  -------------------------------------------------------
@@ -2254,12 +2254,12 @@ no inequality: <class 'casadi.casadi_qpsolver_nlp.NLPQPSolver'>
  Final constraint violation ........  0.0000000000E+00
  Final KKT conditions ..............  8.8915192239E-22
  Successful termination: Optimal Solution Found.
-time spent in eval_f: 3e-05 s. (5 calls, 0.006 ms. average)
-time spent in eval_grad_f: 1.9e-05 s. (6 calls, 0.00316667 ms. average)
+time spent in eval_f: 3.1e-05 s. (5 calls, 0.0062 ms. average)
+time spent in eval_grad_f: 1.7e-05 s. (6 calls, 0.00283333 ms. average)
 time spent in eval_g: 1e-05 s. (5 calls, 0.002 ms. average)
 time spent in eval_jac_g: 1e-05 s. (6 calls, 0.00166667 ms. average)
 time spent in eval_h: 1.9e-05 s. (4 calls, 0.00475 ms. average)
-time spent in main loop: 0.001064 s.
+time spent in main loop: 0.001082 s.
 time spent in callback function: 0 s.
 time spent in callback preparation: 0 s.
 no inequality: <class 'casadi.casadi_qpsolver_ooqp.OOQPSolver'>
@@ -2486,14 +2486,14 @@ Total CPU secs in IPOPT (w/o function evaluations)   =      0.004
 Total CPU secs in NLP function evaluations           =      0.000
 
 EXIT: Optimal Solution Found.
-time spent in eval_f: 4e-05 s. (12 calls, 0.00333333 ms. average)
-time spent in eval_grad_f: 6.1e-05 s. (13 calls, 0.00469231 ms. average)
-time spent in eval_g: 7.7e-05 s. (12 calls, 0.00641667 ms. average)
-time spent in eval_jac_g: 9e-06 s. (3 calls, 0.003 ms. average)
-time spent in eval_h: 7e-06 s. (2 calls, 0.0035 ms. average)
-time spent in main loop: 0.004153 s.
+time spent in eval_f: 4.2e-05 s. (12 calls, 0.0035 ms. average)
+time spent in eval_grad_f: 5.6e-05 s. (13 calls, 0.00430769 ms. average)
+time spent in eval_g: 7.4e-05 s. (12 calls, 0.00616667 ms. average)
+time spent in eval_jac_g: 7e-06 s. (3 calls, 0.00233333 ms. average)
+time spent in eval_h: 6e-06 s. (2 calls, 0.003 ms. average)
+time spent in main loop: 0.003903 s.
 time spent in callback function: 0 s.
-time spent in callback preparation: 4.1e-05 s.
+time spent in callback preparation: 3.8e-05 s.
  
  -------------------------------------------------------
        This is WORHP 1.6-1, the ESA NLP-solver.
@@ -2539,11 +2539,11 @@ time spent in callback preparation: 4.1e-05 s.
  Final constraint violation ........  0.0000000000E+00
  Final KKT conditions ..............  3.0628094744E-14
  Successful termination: Optimal Solution Found.
-time spent in eval_f: 3.3e-05 s. (5 calls, 0.0066 ms. average)
+time spent in eval_f: 3.5e-05 s. (5 calls, 0.007 ms. average)
 time spent in eval_grad_f: 2.3e-05 s. (6 calls, 0.00383333 ms. average)
 time spent in eval_g: 1.2e-05 s. (5 calls, 0.0024 ms. average)
-time spent in eval_jac_g: 1.2e-05 s. (6 calls, 0.002 ms. average)
-time spent in eval_h: 2.2e-05 s. (4 calls, 0.0055 ms. average)
+time spent in eval_jac_g: 1.1e-05 s. (6 calls, 0.00183333 ms. average)
+time spent in eval_h: 2.1e-05 s. (4 calls, 0.00525 ms. average)
 time spent in main loop: 0.001371 s.
 time spent in callback function: 0 s.
 time spent in callback preparation: 0 s.
@@ -2733,14 +2733,14 @@ Total CPU secs in IPOPT (w/o function evaluations)   =      0.004
 Total CPU secs in NLP function evaluations           =      0.000
 
 EXIT: Optimal Solution Found.
-time spent in eval_f: 4.8e-05 s. (14 calls, 0.00342857 ms. average)
-time spent in eval_grad_f: 7.1e-05 s. (15 calls, 0.00473333 ms. average)
-time spent in eval_g: 9.4e-05 s. (14 calls, 0.00671429 ms. average)
-time spent in eval_jac_g: 8e-06 s. (3 calls, 0.00266667 ms. average)
+time spent in eval_f: 4.7e-05 s. (14 calls, 0.00335714 ms. average)
+time spent in eval_grad_f: 6.4e-05 s. (15 calls, 0.00426667 ms. average)
+time spent in eval_g: 8.6e-05 s. (14 calls, 0.00614286 ms. average)
+time spent in eval_jac_g: 7e-06 s. (3 calls, 0.00233333 ms. average)
 time spent in eval_h: 6e-06 s. (2 calls, 0.003 ms. average)
-time spent in main loop: 0.004923 s.
+time spent in main loop: 0.00443 s.
 time spent in callback function: 0 s.
-time spent in callback preparation: 4.7e-05 s.
+time spent in callback preparation: 4.4e-05 s.
  
  -------------------------------------------------------
        This is WORHP 1.6-1, the ESA NLP-solver.
@@ -2775,10 +2775,10 @@ time spent in callback preparation: 4.7e-05 s.
  Timeout               300.000  seconds
  
      ITER           OBJ               CON              sKKT        FLAGS   ALPHA       PEN       |DX|       TIME
- [   0|   9]  0.0000000000E+00  0.0000000000E+00  3.2666628104E+00  Ufn  0.000E+00  1.732E+00  3.720E+00  4.000E-03
- [   1|   4] -5.8248766127E+00  0.0000000000E+00  8.7661085483E-02  Ufn  1.000E+00  1.732E+00  1.687E+00  4.000E-03
- [   2|   4] -5.8503822537E+00  9.5032870462E-12  5.5400274974E-05  Ufa  1.000E+00  2.306E+00  1.520E-01  4.000E-03
- [   3|   2] -5.8503846154E+00  0.0000000000E+00  4.1679270778E-11  Ufa  1.000E+00  1.905E+01  1.476E-03  4.000E-03
+ [   0|   9]  0.0000000000E+00  0.0000000000E+00  3.2666628104E+00  Ufn  0.000E+00  1.732E+00  3.720E+00  0.000E+00
+ [   1|   4] -5.8248766127E+00  0.0000000000E+00  8.7661085483E-02  Ufn  1.000E+00  1.732E+00  1.687E+00  0.000E+00
+ [   2|   4] -5.8503822537E+00  9.5032870462E-12  5.5400274974E-05  Ufa  1.000E+00  2.306E+00  1.520E-01  0.000E+00
+ [   3|   2] -5.8503846154E+00  0.0000000000E+00  4.1679270778E-11  Ufa  1.000E+00  1.905E+01  1.476E-03  0.000E+00
  [   4|   1] -5.8503846154E+00  0.0000000000E+00  3.0983935853E-14  Ufo  1.000E+00  1.905E+01  1.144E-07  4.000E-03
  
  Final values after iteration 4:
@@ -2787,11 +2787,11 @@ time spent in callback preparation: 4.7e-05 s.
  Final KKT conditions ..............  3.0983935853E-14
  Successful termination: Optimal Solution Found.
 time spent in eval_f: 3.5e-05 s. (5 calls, 0.007 ms. average)
-time spent in eval_grad_f: 2.4e-05 s. (6 calls, 0.004 ms. average)
-time spent in eval_g: 1.2e-05 s. (5 calls, 0.0024 ms. average)
-time spent in eval_jac_g: 1.3e-05 s. (6 calls, 0.00216667 ms. average)
+time spent in eval_grad_f: 2.2e-05 s. (6 calls, 0.00366667 ms. average)
+time spent in eval_g: 1.5e-05 s. (5 calls, 0.003 ms. average)
+time spent in eval_jac_g: 1.2e-05 s. (6 calls, 0.002 ms. average)
 time spent in eval_h: 2.4e-05 s. (4 calls, 0.006 ms. average)
-time spent in main loop: 0.001392 s.
+time spent in main loop: 0.001374 s.
 time spent in callback function: 0 s.
 time spent in callback preparation: 0 s.
 
@@ -2980,14 +2980,14 @@ Total CPU secs in IPOPT (w/o function evaluations)   =      0.004
 Total CPU secs in NLP function evaluations           =      0.000
 
 EXIT: Optimal Solution Found.
-time spent in eval_f: 4.5e-05 s. (13 calls, 0.00346154 ms. average)
-time spent in eval_grad_f: 6.6e-05 s. (13 calls, 0.00507692 ms. average)
-time spent in eval_g: 8.3e-05 s. (13 calls, 0.00638462 ms. average)
+time spent in eval_f: 4.7e-05 s. (13 calls, 0.00361538 ms. average)
+time spent in eval_grad_f: 6.4e-05 s. (13 calls, 0.00492308 ms. average)
+time spent in eval_g: 9.1e-05 s. (13 calls, 0.007 ms. average)
 time spent in eval_jac_g: 8e-06 s. (3 calls, 0.00266667 ms. average)
 time spent in eval_h: 8e-06 s. (2 calls, 0.004 ms. average)
-time spent in main loop: 0.004232 s.
+time spent in main loop: 0.004562 s.
 time spent in callback function: 0 s.
-time spent in callback preparation: 3.9e-05 s.
+time spent in callback preparation: 4.3e-05 s.
  
  -------------------------------------------------------
        This is WORHP 1.6-1, the ESA NLP-solver.
@@ -3034,11 +3034,11 @@ time spent in callback preparation: 3.9e-05 s.
  Final KKT conditions ..............  2.5251253725E-14
  Successful termination: Optimal Solution Found.
 time spent in eval_f: 3.2e-05 s. (5 calls, 0.0064 ms. average)
-time spent in eval_grad_f: 2e-05 s. (6 calls, 0.00333333 ms. average)
-time spent in eval_g: 1.2e-05 s. (5 calls, 0.0024 ms. average)
+time spent in eval_grad_f: 2.3e-05 s. (6 calls, 0.00383333 ms. average)
+time spent in eval_g: 1.1e-05 s. (5 calls, 0.0022 ms. average)
 time spent in eval_jac_g: 1.2e-05 s. (6 calls, 0.002 ms. average)
 time spent in eval_h: 2.2e-05 s. (4 calls, 0.0055 ms. average)
-time spent in main loop: 0.0013 s.
+time spent in main loop: 0.00134 s.
 time spent in callback function: 0 s.
 time spent in callback preparation: 0 s.
 
@@ -3220,14 +3220,14 @@ Total CPU secs in IPOPT (w/o function evaluations)   =      0.000
 Total CPU secs in NLP function evaluations           =      0.000
 
 EXIT: Optimal Solution Found.
-time spent in eval_f: 2e-05 s. (8 calls, 0.0025 ms. average)
+time spent in eval_f: 2.6e-05 s. (8 calls, 0.00325 ms. average)
 time spent in eval_grad_f: 3e-05 s. (9 calls, 0.00333333 ms. average)
-time spent in eval_g: 4.4e-05 s. (8 calls, 0.0055 ms. average)
-time spent in eval_jac_g: 5e-06 s. (3 calls, 0.00166667 ms. average)
+time spent in eval_g: 5.3e-05 s. (8 calls, 0.006625 ms. average)
+time spent in eval_jac_g: 6e-06 s. (3 calls, 0.002 ms. average)
 time spent in eval_h: 5e-06 s. (2 calls, 0.0025 ms. average)
-time spent in main loop: 0.002598 s.
+time spent in main loop: 0.002937 s.
 time spent in callback function: 0 s.
-time spent in callback preparation: 2.4e-05 s.
+time spent in callback preparation: 2.6e-05 s.
 general_convex: <class 'casadi.casadi_qpsolver_nlp.NLPQPSolver'>
  
  -------------------------------------------------------
@@ -3274,10 +3274,10 @@ general_convex: <class 'casadi.casadi_qpsolver_nlp.NLPQPSolver'>
  Successful termination: Optimal Solution Found.
 time spent in eval_f: 1.2e-05 s. (2 calls, 0.006 ms. average)
 time spent in eval_grad_f: 1e-05 s. (3 calls, 0.00333333 ms. average)
-time spent in eval_g: 4e-06 s. (2 calls, 0.002 ms. average)
-time spent in eval_jac_g: 3e-06 s. (3 calls, 0.001 ms. average)
+time spent in eval_g: 3e-06 s. (2 calls, 0.0015 ms. average)
+time spent in eval_jac_g: 4e-06 s. (3 calls, 0.00133333 ms. average)
 time spent in eval_h: 8e-06 s. (2 calls, 0.004 ms. average)
-time spent in main loop: 0.000729 s.
+time spent in main loop: 0.000765 s.
 time spent in callback function: 0 s.
 time spent in callback preparation: 0 s.
 general_convex: <class 'casadi.casadi_qpsolver_ooqp.OOQPSolver'>
@@ -3497,14 +3497,14 @@ Total CPU secs in IPOPT (w/o function evaluations)   =      0.000
 Total CPU secs in NLP function evaluations           =      0.000
 
 EXIT: Optimal Solution Found.
-time spent in eval_f: 2.6e-05 s. (8 calls, 0.00325 ms. average)
-time spent in eval_grad_f: 3.6e-05 s. (9 calls, 0.004 ms. average)
-time spent in eval_g: 4.9e-05 s. (8 calls, 0.006125 ms. average)
-time spent in eval_jac_g: 6e-06 s. (3 calls, 0.002 ms. average)
-time spent in eval_h: 5e-06 s. (2 calls, 0.0025 ms. average)
-time spent in main loop: 0.002927 s.
+time spent in eval_f: 2.5e-05 s. (8 calls, 0.003125 ms. average)
+time spent in eval_grad_f: 3.3e-05 s. (9 calls, 0.00366667 ms. average)
+time spent in eval_g: 4.5e-05 s. (8 calls, 0.005625 ms. average)
+time spent in eval_jac_g: 7e-06 s. (3 calls, 0.00233333 ms. average)
+time spent in eval_h: 6e-06 s. (2 calls, 0.003 ms. average)
+time spent in main loop: 0.002716 s.
 time spent in callback function: 0 s.
-time spent in callback preparation: 2.9e-05 s.
+time spent in callback preparation: 2.4e-05 s.
  
  -------------------------------------------------------
        This is WORHP 1.6-1, the ESA NLP-solver.
@@ -3550,12 +3550,12 @@ time spent in callback preparation: 2.9e-05 s.
  Final constraint violation ........  0.0000000000E+00
  Final KKT conditions ..............  1.9984014429E-15
  Successful termination: Optimal Solution Found.
-time spent in eval_f: 3.1e-05 s. (5 calls, 0.0062 ms. average)
-time spent in eval_grad_f: 1.7e-05 s. (6 calls, 0.00283333 ms. average)
+time spent in eval_f: 2.8e-05 s. (5 calls, 0.0056 ms. average)
+time spent in eval_grad_f: 1.9e-05 s. (6 calls, 0.00316667 ms. average)
 time spent in eval_g: 1e-05 s. (5 calls, 0.002 ms. average)
 time spent in eval_jac_g: 8e-06 s. (6 calls, 0.00133333 ms. average)
-time spent in eval_h: 1.9e-05 s. (4 calls, 0.00475 ms. average)
-time spent in main loop: 0.001085 s.
+time spent in eval_h: 2e-05 s. (4 calls, 0.005 ms. average)
+time spent in main loop: 0.001126 s.
 time spent in callback function: 0 s.
 time spent in callback preparation: 0 s.
 
@@ -4118,9 +4118,9 @@ ok
 ERROR: test_equality (__main__.QPSolverTests)
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "qpsolver.py", line 386, in test_equality
+  File "qpsolver.py", line 389, in test_equality
     solver.evaluate()
-  File "/home/casadibot/slaves/linuxbot/full/source/python_install/casadi/casadi_core.py", line 17968, in evaluate
+  File "/home/casadibot/slaves/linuxbot/full/source/python_install/casadi/casadi_core.py", line 17950, in evaluate
     return _casadi_core.Function_evaluate(self, *args)
 RuntimeError: The assertion "lbx.at(i)!=ubx.at(i)" on line 478 of file "/home/casadibot/slaves/linuxbot/full/source/casadi/interfaces/worhp/worhp_internal.cpp" failed. 
 WorhpSolver::evaluate: Worhp cannot handle the case when LBX == UBX.You have that case at non-zero 0 , which has value 0.5.Reformulate your problem by using a parameter for the corresponding variable.
@@ -4130,16 +4130,16 @@ WorhpSolver::evaluate: Worhp cannot handle the case when LBX == UBX.You have tha
 ERROR: test_general_convex_dense (__main__.QPSolverTests)
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "qpsolver.py", line 253, in test_general_convex_dense
+  File "qpsolver.py", line 256, in test_general_convex_dense
     solver.evaluate()
-  File "/home/casadibot/slaves/linuxbot/full/source/python_install/casadi/casadi_core.py", line 17968, in evaluate
+  File "/home/casadibot/slaves/linuxbot/full/source/python_install/casadi/casadi_core.py", line 17950, in evaluate
     return _casadi_core.Function_evaluate(self, *args)
 RuntimeError: The assertion "!(lbg.at(i)==-inf && ubg.at(i) == inf)" on line 485 of file "/home/casadibot/slaves/linuxbot/full/source/casadi/interfaces/worhp/worhp_internal.cpp" failed. 
 WorhpSolver::evaluate: Worhp cannot handle the case when both LBG and UBG are infinite.You have that case at non-zero 0.Reformulate your problem eliminating the corresponding constraint.
 
 
 ----------------------------------------------------------------------
-Ran 14 tests in 0.862s
+Ran 14 tests in 0.800s
 
 FAILED (errors=2)
 
@@ -4159,101 +4159,63 @@ FAILED (errors=2)
 20. vectortools.py
 21. function.py
 22. lpsolver.py
-Memory leak: lost 88 bytes
+In python, lpsolver.py failed:
 ==============================
+returncode:  1
+lpsolver: <class 'casadi.casadi_lpsolver_qp.QPLPSolver'>
+lpsolver: <class 'casadi.casadi_lpsolver_qp.QPLPSolver'>
+lpsolver: <class 'casadi.casadi_lpsolver_qp.QPLPSolver'>
 
-==30573==    by 0x5B94E9: PyImport_ExecCodeModuleEx (import.c:709)
-==30573==    by 0x5B4A4E: load_source_module.39191 (import.c:1099)
-==30573==    by 0x55DF0E: import_submodule.39245 (import.c:2700)
-==30573==    by 0x4C0EE4: ensure_fromlist.39250 (import.c:2606)
-==30573==    by 0x55ED4F: PyImport_ImportModuleLevel (import.c:2269)
-==30573==    by 0x568236: builtin___import__.32994 (bltinmodule.c:49)
-==30573==    by 0x4E9A8A: PyEval_CallObjectWithKeywords (abstract.c:2529)
-==30573==  Address 0x82df020 is 0 bytes inside a block of size 96 free'd
-==30573==    at 0x4C2870C: free (vg_replace_malloc.c:468)
-==30573==    by 0x53A2B4: list_dealloc.16843 (listobject.c:311)
-==30573==    by 0x508952: PyEval_EvalFrameEx (ceval.c:1137)
-==30573==    by 0x576210: PyEval_EvalCodeEx (ceval.c:3252)
-==30573==    by 0x508C52: PyEval_EvalFrameEx (ceval.c:4116)
-==30573==    by 0x576F9B: PyEval_EvalCode (ceval.c:3252)
-==30573==    by 0x5B94E9: PyImport_ExecCodeModuleEx (import.c:709)
-==30573==    by 0x5B4A4E: load_source_module.39191 (import.c:1099)
-==30573==    by 0x55DF0E: import_submodule.39245 (import.c:2700)
-==30573==    by 0x4C0EE4: ensure_fromlist.39250 (import.c:2606)
-==30573==    by 0x55ED4F: PyImport_ImportModuleLevel (import.c:2269)
-==30573==    by 0x568236: builtin___import__.32994 (bltinmodule.c:49)
-==30573== 
-{
-   <insert_a_suppression_name_here>
-   Memcheck:Addr4
-   fun:do_string_format.23051
-   fun:PyEval_EvalFrameEx
-   fun:PyEval_EvalCodeEx
-   fun:PyEval_EvalFrameEx
-   fun:PyEval_EvalCode
-   fun:PyImport_ExecCodeModuleEx
-   fun:load_source_module.39191
-   fun:import_submodule.39245
-   fun:ensure_fromlist.39250
-   fun:PyImport_ImportModuleLevel
-   fun:builtin___import__.32994
-   fun:PyEval_CallObjectWithKeywords
-}
-test_all (__main__.LPSolverTests) ... ok
-test_bounds (__main__.LPSolverTests) ... ok
-testboundsviol (__main__.LPSolverTests) ... ok
+test_all (__main__.LPSolverTests) ... ERROR
+test_bounds (__main__.LPSolverTests) ... ERROR
+testboundsviol (__main__.LPSolverTests) ... ERROR
+
+======================================================================
+ERROR: test_all (__main__.LPSolverTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "lpsolver.py", line 241, in test_all
+    solver.setOption(lp_options)
+  File "/home/casadibot/slaves/linuxbot/full/source/python_install/casadi/casadi_core.py", line 1954, in setOption
+    return _casadi_core.OptionsFunctionality_setOption(self, *args)
+RuntimeError:  on line 156 of file "/home/casadibot/slaves/linuxbot/full/source/casadi/core/options_functionality.cpp"
+Option 'qp_solver' expects a 'OT_STRING' type.
+You supplied another type, possibly boolean.
+
+
+
+======================================================================
+ERROR: test_bounds (__main__.LPSolverTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "lpsolver.py", line 112, in test_bounds
+    solver.setOption(lp_options)
+  File "/home/casadibot/slaves/linuxbot/full/source/python_install/casadi/casadi_core.py", line 1954, in setOption
+    return _casadi_core.OptionsFunctionality_setOption(self, *args)
+RuntimeError:  on line 156 of file "/home/casadibot/slaves/linuxbot/full/source/casadi/core/options_functionality.cpp"
+Option 'qp_solver' expects a 'OT_STRING' type.
+You supplied another type, possibly boolean.
+
+
+
+======================================================================
+ERROR: testboundsviol (__main__.LPSolverTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "lpsolver.py", line 58, in testboundsviol
+    solver.setOption(lp_options)
+  File "/home/casadibot/slaves/linuxbot/full/source/python_install/casadi/casadi_core.py", line 1954, in setOption
+    return _casadi_core.OptionsFunctionality_setOption(self, *args)
+RuntimeError:  on line 156 of file "/home/casadibot/slaves/linuxbot/full/source/casadi/core/options_functionality.cpp"
+Option 'qp_solver' expects a 'OT_STRING' type.
+You supplied another type, possibly boolean.
+
+
 
 ----------------------------------------------------------------------
-Ran 3 tests in 4.310s
+Ran 3 tests in 0.007s
 
-OK
-==30573== 
-==30573== HEAP SUMMARY:
-==30573==     in use at exit: 9,115,353 bytes in 6,209 blocks
-==30573==   total heap usage: 67,345 allocs, 61,136 frees, 56,120,886 bytes allocated
-==30573== 
-==30573== 88 bytes in 1 blocks are definitely lost in loss record 1,272 of 1,746
-==30573==    at 0x4C274A0: malloc (vg_replace_malloc.c:291)
-==30573==    by 0x400C991: _dl_map_object_deps (dl-deps.c:599)
-==30573==    by 0x40129CB: dl_open_worker (dl-open.c:272)
-==30573==    by 0x400E7B3: _dl_catch_error (dl-error.c:177)
-==30573==    by 0x401238A: _dl_open (dl-open.c:661)
-==30573==    by 0x505002A: dlopen_doit (dlopen.c:66)
-==30573==    by 0x400E7B3: _dl_catch_error (dl-error.c:177)
-==30573==    by 0x50505DC: _dlerror_run (dlerror.c:163)
-==30573==    by 0x50500C0: dlopen@@GLIBC_2.2.5 (dlopen.c:87)
-==30573==    by 0xC997550: casadi::PluginInterface<casadi::QPSolverInternal>::loadPlugin(std::string const&) (plugin_interface.hpp:101)
-==30573==    by 0xC997D6F: casadi::PluginInterface<casadi::QPSolverInternal>::getPlugin(std::string const&) (plugin_interface.hpp:145)
-==30573==    by 0xC995C86: casadi::QPSolver::QPSolver(std::string const&, casadi::QPStructIOSchemeVector<casadi::Sparsity> const&) (qp_solver.cpp:60)
-==30573== 
-{
-   <insert_a_suppression_name_here>
-   Memcheck:Leak
-   match-leak-kinds: definite
-   fun:malloc
-   fun:_dl_map_object_deps
-   fun:dl_open_worker
-   fun:_dl_catch_error
-   fun:_dl_open
-   fun:dlopen_doit
-   fun:_dl_catch_error
-   fun:_dlerror_run
-   fun:dlopen@@GLIBC_2.2.5
-   fun:_ZN6casadi15PluginInterfaceINS_16QPSolverInternalEE10loadPluginERKSs
-   fun:_ZN6casadi15PluginInterfaceINS_16QPSolverInternalEE9getPluginERKSs
-   fun:_ZN6casadi8QPSolverC1ERKSsRKNS_22QPStructIOSchemeVectorINS_8SparsityEEE
-}
-==30573== LEAK SUMMARY:
-==30573==    definitely lost: 88 bytes in 1 blocks
-==30573==    indirectly lost: 0 bytes in 0 blocks
-==30573==      possibly lost: 169,866 bytes in 114 blocks
-==30573==    still reachable: 8,889,927 bytes in 4,938 blocks
-==30573==         suppressed: 55,472 bytes in 1,156 blocks
-==30573== Reachable blocks (those to which a pointer was found) are not shown.
-==30573== To see them, rerun with: --leak-check=full --show-leak-kinds=all
-==30573== 
-==30573== For counts of detected and suppressed errors, rerun with: -v
-==30573== ERROR SUMMARY: 31 errors from 28 contexts (suppressed: 3026 from 1136)
+FAILED (errors=3)
 
 ==============================
 23. ad.py
