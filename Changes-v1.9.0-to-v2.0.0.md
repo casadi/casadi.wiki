@@ -6,3 +6,5 @@
 - pkg-config support was added (#424)
 - `solve` is no longer an alias for `evaluate` (#1097)
 - added the atomic operation `fmod` (#1112)
+- We have enforced a CamelCase convention for some class names, meaning that `NLPSolver` has been renamed `NlpSolver`, `QPSolver` has been renamed `QpSolver`, etc. [#1092](https://github.com/casadi/casadi/issues/1092)
+- A plug-in design for solvers has been implemented. Instead of creating an `IpoptSolver` instance, you now use a factory implemented in the base class, e.g. [786](https://github.com/casadi/casadi/issues/786)
