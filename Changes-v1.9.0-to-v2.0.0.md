@@ -1,7 +1,6 @@
 - the `CasADi` namespace is now `casadi`, [#1080](https://github.com/casadi/casadi/issues/1080)
-- the directory structure has been cleaned up and imports in examples and source have been changed, for instance from `#include "symbolic/blah.hpp"` to `#include "casadi/symbolic/blah.hpp"` [#1051](https://github.com/casadi/casadi/issues/1051)
+- the directory structure has been cleaned up with the `symbolic` module now renamed `core`, cf. [#1098](https://github.com/casadi/casadi/issues/1098) and in-house solvers grouped in a `solvers` directory, cf. [#1136](https://github.com/casadi/casadi/issues/1136). Imports in examples and source have been changed accordingly, for instance from `#include "symbolic/blah.hpp"` to `#include "casadi/core/blah.hpp"` [#1051](https://github.com/casadi/casadi/issues/1051)
 - Support for ipopt from apt-get has been implemented ([#1012](https://github.com/casadi/casadi/issues/1012), [#1074](https://github.com/casadi/casadi/issues/1074), [#1075](https://github.com/casadi/casadi/issues/1075), [#1077](https://github.com/casadi/casadi/issues/1077)) but is not perfect ([#1077](https://github.com/casadi/casadi/issues/1077), [#1102](https://github.com/casadi/casadi/issues/1102))
-- the `symbolic` module has been renamed `core`, [#1098](https://github.com/casadi/casadi/issues/1098)
 - shared libraries are fully supported, static libraries are unsupported (except with MS Visual Studio)
 - pkg-config support was added, [#424](https://github.com/casadi/casadi/issues/424)
 - `solve` is no longer an alias for `evaluate`, [#1097](https://github.com/casadi/casadi/issues/1097)
