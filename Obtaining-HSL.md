@@ -6,8 +6,9 @@ Here is a report on how to obtain this 'libhsl.so'. Once you have it you should 
  3. unpack and navigate to ThirdParty/Metis
  4. configure, make and install coinmetis.so
  5. unpack the coinhsl package and navigate into the coinhsl
- 6. `$> export LIBS=-lcoinmetis;export LDFLAGS=-L(path where coinmetis can be found)`
+ 6. `$> ./configure LIBS=-lcoinmetis LDFLAGS=-L(path where coinmetis can be found)`
  7. `$> make`
  8. `$> cp .libs/libcoinhsl.so (hsl_install_directory)/libhsl.so`
  9. use LD_LIBRARY_PATH=(hsl_install_directory) when run your casadi programs
 
+If you get errors about `dtrmm_` not being found, try adding `-llapack` to your configure command.
