@@ -9,9 +9,11 @@
 * If you want an easy-to-use Python IDE with a Matlab-like usage, we recommend you to install Spyder:
  - Ubuntu: ` sudo apt-get install spyder `
  - Fedora: ` sudo yum install spyder `
+<!---
 * If you wish to compile the Octave interface you need Octave with development headers:
  - Ubuntu: `sudo apt-get install swig octave3.2-headers `
  - Fedora: `sudo yum install swig octave-devel ` (note this [bug](https://sourceforge.net/apps/trac/casadi/ticket/405) however)
+-->
 * Install Third-party software that you wish to use from CasADi. Note the following:
  - The QP-solver qpOASES, the sparse direct linear solver CSparse and the integrator suite Sundials are included in CasADi and do not need to be installed separately.
  - See section on IPOPT below for installing IPOPT, including its sIPOPT extension
@@ -121,6 +123,7 @@ sudo make install_python
 If you installed CasADi's Python front-end into a non-standard location (by setting the flag `PYTHON_PREFIX`, see above), make sure that the module is in your Python path, e.g. by inserting 
 ` export PYTHONPATH=:${PYTHONPATH}:<python_prefix>` into your .bashrc file:
 
+<!---
 To generate the experimental Octave front-end, type:
 ```
 make octave
@@ -130,6 +133,7 @@ To use the Octave front-end, make sure that the generated Octave module (casadi.
 ```
 addpath('~/dev/casadi/trunk/build/lib');
 ```
+-->
 
 The html API documentation is built as a separate target:
 ```
@@ -149,9 +153,11 @@ python alltests.py
 
 Install libmumps-seq-4.9.2 .
 
+<!---
 `fatal error: octave/oct.h: No such file or directory`
 
 Install octave3.2-headers (Ubuntu) or octave-devel (Fedora). See also the following [bug](https://sourceforge.net/apps/trac/casadi/ticket/405) in CasADi's build system.
+-->
 
 `/usr/include/coin/IpSmartPtr.hpp:18:4: error: #error "don't have header file for stddef"`
 
