@@ -1,8 +1,12 @@
-## Installation on Linux - precompiled binaries for CasADi's Python front-end 
+## Installation on Linux (Ubuntu/Debian) - precompiled binaries for CasADi's Python front-end 
 
-We are currently testing the distribution installers for Linux, precompiled for Python 2.7. The binary includes the solvers that are distributed with the tool (Sundials, qpOASES, CSparse) as well as IPOPT (shipped with the MUMPS linear solver, other solvers are available via IPOPT's dynamic loader).
+We are currently testing the distribution installers for Linux (Ubuntu/Debian), precompiled for Python 2.7. The binary includes the solvers that are distributed with the tool (Sundials, qpOASES, CSparse) as well as IPOPT (shipped with the MUMPS linear solver, other solvers are available via IPOPT's dynamic loader).
 
-Prerequisites: `sudo apt-get install libatlas3-base libgfortran3 liblapack3 libslicot0 python-numpy`
+Start out by obtaining the recommended prerequisites via:
+`sudo apt-get install libatlas3-base libgfortran3 liblapack3 libslicot0 python-numpy python-scipy python-matplotlib --install-recommends`
+
+If you want an easy-to-use Python IDE with a Matlab-like usage, we also recommend you to install Spyder:
+`sudo apt-get install spyder`
 
 Download the file with `.deb` extension [from here](http://files.casadi.org) (navigate to the `debian-jessie-sid` subdirectory) and run the following command in the directory where you downloaded it:
 `sudo dpkg -i <casadi*.deb>`
