@@ -9,11 +9,6 @@
 * If you want an easy-to-use Python IDE with a Matlab-like usage, we recommend you to install Spyder:
  - Ubuntu: ` sudo apt-get install spyder `
  - Fedora: ` sudo yum install spyder `
-<!---
-* If you wish to compile the Octave interface you need Octave with development headers:
- - Ubuntu: `sudo apt-get install swig octave3.2-headers `
- - Fedora: `sudo yum install swig octave-devel ` (note this [bug](https://sourceforge.net/apps/trac/casadi/ticket/405) however)
--->
 * Install Third-party software that you wish to use from CasADi. Note the following:
  - The QP-solver qpOASES, the sparse direct linear solver CSparse and the integrator suite Sundials are included in CasADi and do not need to be installed separately.
  - See section on IPOPT below for installing IPOPT, including its sIPOPT extension
@@ -123,18 +118,6 @@ sudo make install_python
 If you installed CasADi's Python front-end into a non-standard location (by setting the flag `PYTHON_PREFIX`, see above), make sure that the module is in your Python path, e.g. by inserting 
 ` export PYTHONPATH=:${PYTHONPATH}:<python_prefix>` into your .bashrc file:
 
-<!---
-To generate the experimental Octave front-end, type:
-```
-make octave
-```
-
-To use the Octave front-end, make sure that the generated Octave module (casadi.oct) is in your Octave path, for example by adding the following lines to ~/.octaverc (create it if it doesn't already exist):
-```
-addpath('~/dev/casadi/trunk/build/lib');
-```
--->
-
 The html API documentation is built as a separate target:
 ```
 make doc
@@ -153,12 +136,6 @@ python alltests.py
 
 Install libmumps-seq-4.9.2 .
 
-<!---
-`fatal error: octave/oct.h: No such file or directory`
-
-Install octave3.2-headers (Ubuntu) or octave-devel (Fedora). See also the following [bug](https://sourceforge.net/apps/trac/casadi/ticket/405) in CasADi's build system.
--->
-
 `/usr/include/coin/IpSmartPtr.hpp:18:4: error: #error "don't have header file for stddef"`
 
 You have a [broken version](https://projects.coin-or.org/Ipopt/changeset/2005/trunk/Ipopt/src/Common/IpSmartPtr.hpp) of IPOPT ( 3.10.1 ), try updating. If you have installed IPOPT with a package manager, remove it and build it from sources.
@@ -173,6 +150,3 @@ Your system's version of Blas is not compatible with Ipopt. Compile coinblas, th
 
 On compiling Ipopt with "--with-blas=BUILD" option: `unknown symbol sgemm, stpsv`.
 You have obtained HSL libraries with single precision support. Ipopt is not configured to make single precision routines available in coinblas. Two options to resolve this: 1) obtain a double precision copy of ma* . ( A version where `grep -i "sgemm" *.f` returns nothing) 2) manually edit the `Makefile.in` in `ipopt/ThirdParty/Blas`: at the locations were you find `dgemm.f` or `dgemm.lo`, add the corresponding single precision symbols: `sgemm.f` or `sgemm.lo`. Repeat if other symbols are missing.
-
-
- 
