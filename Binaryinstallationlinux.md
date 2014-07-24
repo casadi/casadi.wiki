@@ -2,7 +2,9 @@
 
 We are currently testing the distribution installers for Linux, precompiled for Python 2.7. The binary includes the solvers that are distributed with the tool (Sundials, qpOASES, CSparse) as well as Ipopt (albeit only with the Mumps linear solver due to license restrictions).
 
-Prerequisites: `sudo apt-get install libgfortran3 python-numpy`
+Prerequisites: `sudo apt-get install libatlas3-base libgfortran3 liblapack3 libslicot0 python-numpy`
 
-Download the file with `.deb` extension [from here](http://files.casadi.org) and run the following command in the directory where you downloaded it:
+Download the file with `.deb` extension [from here](http://files.casadi.org) (navigate to the `debian-jessie-sid` subdirectory) and run the following command in the directory where you downloaded it:
 `sudo dpkg -i <casadi*.deb>`
+
+Note: the most recent packages will work only on Ubuntu14.04LTS
