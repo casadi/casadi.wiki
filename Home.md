@@ -45,8 +45,11 @@ References:
 [Admin howto](wiki/adminhowto) | [Repo structure](wiki/repostructure)
 
 # News
+*25 July 2014:*<br>
+Version 2.0.0 has now been released. See the [list of changes](wiki/Changes-v1.9.0-to-v2.0.0) for a list of changes from the previous release. Also see the [changes from the release to the current trunk version](wiki/Changes-v2.0.0-to-v2.1.0). Check the [documentation for this release](http://docs.casadi.org/2.0.0).
+
 *2 April 2014:*<br>
-Version 1.9.0beta has now been released. See the [list of changes](wiki/Changes-v1.8.0-to-v1.9.0) for a list of changes from the previous release. Also see the [changes from the release to the current trunk version](wiki/Changes-v1.9.0-to-v2.0.0). Check the [documentation for this release](http://docs.casadi.org/1.9.0).
+Version 1.9.0beta has now been released. See the [list of changes](wiki/Changes-v1.8.0-to-v1.9.0) for a list of changes from the previous release. Check the [documentation for this release](http://docs.casadi.org/1.9.0).
 
 *16 February 2014:*<br>
 Version 1.8.0beta has now been released. See the [list of changes](wiki/changes_1_8_0) for a list of changes from the previous release. Check the [documentation for this release](http://docs.casadi.org/1.8.0).
