@@ -19,7 +19,7 @@
 
 Ipopt can be downloaded and installed from repositories. We do recommend you, however, to download and compile Ipopt from sources. You will find instructions on how to do this on their [website](https://www.coin-or.org/Ipopt). Our experience is that installing Ipopt is very easy if you follow the installation instructions on website carefully, but very hard if you try to improvise. Here is a condensed version of the installation instructions:
 - Download the latest version from SVN:
- * `svn co https://projects.coin-or.org/svn/Ipopt/stable/3.10 CoinIpopt`
+ * `svn co https://projects.coin-or.org/svn/Ipopt/stable/3.11 CoinIpopt`
 - Get third-party dependencies via the provided script:
  * `cd CoinIpopt/ThirdParty`
  * `cd Blas && ./get.Blas && cd ..`
