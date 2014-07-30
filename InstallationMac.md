@@ -7,7 +7,7 @@ Start out by installing all the dependencies using a package handler. We strongl
  * "Tap" homebrew science to be able to install packages such as cmake, octave,... :
    - `brew tap homebrew/science`
  * Brew at least the following:
-   - `brew install wget swig gcc cmake`
+   - `brew install wget swig gcc cmake pkg-config`
  * For the Python front-end, brew Python (this includes the Python package managed pip, see below):
    - 'brew install python`
  * Other useful development tools:
