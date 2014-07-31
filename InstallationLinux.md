@@ -33,7 +33,7 @@ Ipopt can be downloaded and installed from repositories. We do recommend you, ho
  * `pkg-config --libs ipopt`
 - Compile and install IPOPT. Compiling `-fPIC` often helps and so does avoiding compiling shared libraries:
 
-To really benefit from from IPOPT, you should also try to get an additional linear solver such as the [HSL solvers](http://www.hsl.rl.ac.uk/archive/index.html). We strongly recommend you to at least get MA27 and MA57. Linear solvers can be installed after IPOPT installation using IPOPT's linear loader, consult the IPOPT documentation.
+To really benefit from from IPOPT, you should also try to get additional linear solvers, which can be added post-installation. We strongly recommend you to get at least the [HSL solvers](http://www.hsl.rl.ac.uk/archive/index.html) MA27 and MA57. You will find instructions on that [here](Obtaining-HSL).
 
 If this last test does not return your installed Ipopt libraries, you must set the variable `PKG_CONFIG_PATH`, e.g. by adding `export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:<your_ipopt_pkgconfig_path>` to your `.bashrc` or `.profile` file. `<your_ipopt_pkgconfig_path>` is the path where `ipopt.pc` of your Ipopt installation lives (typically `<ipopt_install_dir>/lib/pkgconfig`).
 
