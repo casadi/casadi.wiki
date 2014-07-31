@@ -15,7 +15,7 @@
  - See section on WORHP below for instructions on installing WORHP.
 * Download and install CasADi from GitHub, see below.
 
-### Installing Ipopt (optional)
+### Installing Ipopt (optional, but recommended)
 
 Ipopt can be downloaded and installed from repositories. We do recommend you, however, to download and compile Ipopt from sources. You will find instructions on how to do this on their [website](https://www.coin-or.org/Ipopt). Our experience is that installing Ipopt is very easy if you follow the installation instructions on website carefully, but very hard if you try to improvise. Here is a condensed version of the installation instructions:
 - Download the latest version from SVN:
@@ -26,14 +26,15 @@ Ipopt can be downloaded and installed from repositories. We do recommend you, ho
  * `cd Lapack && ./get.Lapack && cd ..`
  * `cd Metis && ./get.Metis && cd ..` (Graph Coloring tool used by e.g. Mumps)
  * `cd Mumps && ./get.Mumps && cd ..` (Sparse direct linear solver with permissive license)
-- For the MA27 and MA57 linear solvers (strongly recommended), get the `ma27ad.f`, `ma57ad.f` and `mc19ad.f` source files from the [HSL archive](http://www.hsl.rl.ac.uk/archive/index.html) and copy into the `CoinIpopt/ThirdParty/HSL` directory. You might need to rename the files.
-- Compile and install IPOPT. Compiling `-fPIC` often helps and so does avoiding compiling shared libraries:
  * `cd ..; mkdir build; cd build`
- * `../configure --prefix=/usr/local --disable-shared ADD_FFLAGS=-fPIC ADD_CFLAGS=-fPIC ADD_CXXFLAGS=-fPIC`
+ * `../configure --prefix=/usr/local ADD_FFLAGS=-fPIC ADD_CFLAGS=-fPIC ADD_CXXFLAGS=-fPIC`
  * `make; sudo make install`
 - Test if `pkg-config` is able to find your Ipopt installation:
  * `pkg-config --libs ipopt`
-      
+- Compile and install IPOPT. Compiling `-fPIC` often helps and so does avoiding compiling shared libraries:
+
+To really benefit from from IPOPT, you should also try to get an additional linear solver such as the [HSL solvers](http://www.hsl.rl.ac.uk/archive/index.html). We strongly recommend you to at least get MA27 and MA57. Linear solvers can be installed after IPOPT installation using IPOPT's linear loader, consult the IPOPT documentation.
+
 If this last test does not return your installed Ipopt libraries, you must set the variable `PKG_CONFIG_PATH`, e.g. by adding `export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:<your_ipopt_pkgconfig_path>` to your `.bashrc` or `.profile` file. `<your_ipopt_pkgconfig_path>` is the path where `ipopt.pc` of your Ipopt installation lives (typically `<ipopt_install_dir>/lib/pkgconfig`).
 
 To compile support for parametric sensitivities in Ipopt you need to compile sIPOPT:
@@ -103,11 +104,7 @@ Look at the output and make sure that CMake was able to find the software that y
 Now build CasADi from source:
 ```
 make
-```
-
-The Python interface is built as a separate target:
-```
-make python
+sudo make install
 ```
 
 To be able to use the Python interface you can install it in a place where your Python distribution can find it:
