@@ -4,17 +4,16 @@ Start out by installing all the dependencies using a package handler. We strongl
 ### Getting the dependencies via Homebrew (recommended option)
 [Homebrew](http://brew.sh/) is a package manager for Mac that greatly simplifies the installation of open source software. It is similar to Macports (below), but avoids many of its problems, e.g. by installing in a standard location (typically /usr/local) and by using the system compiler and system Python installation. Instructions:
  * Install Homebrew as described on the [website](http://brew.sh/)
- * "Tap" homebrew science to be able to install packages such as cmake, octave,... :
+ * "Tap" homebrew science to be able to install packages such as cmake:
    - `brew tap homebrew/science`
  * Brew at least the following:
    - `brew install wget swig gcc cmake pkg-config`
- * For the Python front-end, brew Python (this includes the Python package managed pip, see below):
-   - 'brew install python`
  * Other useful development tools:
    - `brew install gcc48 valgrind homebrew/dupes/gdb`
    - If gdb does not work out-of-the-box, you might need to "codesign" gdb as described in in e.g. appendix 1 of the GNAT User’s Guide (http://gcc.gnu.org/onlinedocs/gnat_ugn_unw.pdf).
  * Run `brew doctor` to make sure that your installation was successful and if there are some name conflicts that need to be resolved.
  * Homebrew relies on standard Python packaging management. We recommend you to use pip:
+   - `easy_install pip`
    - `pip install ipython matplotlib numpy scipy`
 
 ### Getting the dependencies via Macports
