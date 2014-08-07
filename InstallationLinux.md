@@ -62,28 +62,22 @@ patch -p0 < path-to-get_reduced_hessian.patch
 
 ### Building CasADi from sources
 
-Check out CasADi from GitHub. Since CasADi is still rapidly evolving, you must make a choice about what version to use. 
+Check out CasADi from GitHub. We recommend you to check out the latest release, which is to be found in the `master` branch:
+```
+git clone https://github.com/casadi/casadi.git -b master casadi
+```
+For developers, or to get the latest bug fixes, there is also the `develop` branch, which is where the actual development takes place. Finally, there is the `tested` branch which contains the latest development version that has undergone and passed nightly testing.
 
-***
-Option 1: Use the `tested` branch for the latest bug fixes (this is a snapshot of the latest develop version that has undergone and passed nightly testing):
+If you need to install a particular version of CasADi, you can do so by checking out a "release tag":
 ```
-git clone https://github.com/casadi/casadi.git -b tested casadi
-```
-Option 2: Check out an official release:
-```
-git clone https://github.com/casadi/casadi.git casadi && cd casadi && git checkout 1.7.x
-```
-Option 3: Check out the untested develop branch, mainly if you are a developer or plan to submit pull requests:
-```
-git clone https://github.com/casadi/casadi.git -b develop casadi
+git clone https://github.com/casadi/casadi.git casadi && cd casadi && git checkout 2.0.x
 ```
 
-After the initial clone, you can in both cases update with:
+After the initial clone, you can update with:
 ```
 git pull
 ```
-
-When using the official release tag (option 2), any updates will be backwards compatible.
+If you are on the `master` branch, this will give you the latest release. If you have checked out a release tag, any updates will be backwards compatible.
 ***
 
 
