@@ -12,4 +12,4 @@ CasADi is written in self-contained C++, thus requiring nothing but a C++-compil
 Instructions on how to compile CasADi from sources:
  * [Installation on Linux](InstallationLinux)
  * [Installation on Mac OS X](InstallationMac)
- * [Installation on Windows](InstallationWindows)
+ * [Installation on Windows](InstallationWindows) (NOTE: Not recommended! Recommended option on Windows is to use the binary installer!)
