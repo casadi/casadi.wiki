@@ -13,4 +13,4 @@ If you want an easy-to-use Python IDE with a Matlab-like usage, we also recommen
 Download the file with `.deb` extension [from here](http://files.casadi.org) (navigate to the `debian-jessie-sid` subdirectory) and run the following command in the directory where you downloaded it:
 `sudo dpkg -i <casadi*.deb>`
 
-Note: the most recent packages will work only on Ubuntu14.04LTS
+Note that `debian-jessie-sid` is for Ubuntu 14.04 (LTS) and might not work on other Debian/Ubuntu versions.
