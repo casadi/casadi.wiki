@@ -1,6 +1,6 @@
 This an overview of past and future workshops/courses involving CasADi:
 ## Future events 
- * Course on Numerical Optimal Control, Trondheim (Norway), 15-26 September 2015
+ * Course on Numerical Optimal Control, Trondheim (Norway), 15-26 September 2014
  * Spring School on Theory and Numerics for Nonlinear Model Predictive Control, Freiburg, 26 March - 2 April 2015
 
 ## Past events 
