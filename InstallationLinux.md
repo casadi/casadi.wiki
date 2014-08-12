@@ -1,4 +1,4 @@
-## Installation on LINUX 
+# Installation on LINUX 
 
 * To get started quickly, start off by grabbing as many dependencies as possible from repositories.
  - Ubuntu: ` sudo apt-get install gcc gfortran git cmake liblapack-dev --install-recommends `
@@ -15,9 +15,16 @@
  - See section on WORHP below for instructions on installing WORHP.
 * Download and install CasADi from GitHub, see below.
 
-### Installing Ipopt (optional, but recommended)
+## Installing IPOPT (recommended if you plan to solve optimal control problems)
+IPOPT can either be obtained from a package manager, downloaded as a binary or compiled from sources. Note that if you use the prebuilt CasADi binaries for Windows or Linux, IPOPT is included and does not need to be installed separately. You will find more information about all of these topics on the [IPOPT website](https://projects.coin-or.org/Ipopt).
 
-Ipopt can be downloaded and installed from repositories. We do recommend you, however, to download and compile Ipopt from sources. You will find instructions on how to do this on their [website](https://www.coin-or.org/Ipopt). Our experience is that installing Ipopt is very easy if you follow the installation instructions on website carefully, but very hard if you try to improvise. Here is a condensed version of the installation instructions:
+### Option 1: Getting IPOPT from a package manager
+On Ubuntu (or Debian) Linux and Mac OS X you can obtain IPOPT from a package manager:
+ - OS X (Homebrew): `brew install ipopt` (you may need to add `--with-openblas`)
+ - Ubuntu (apt-get): `sudo apt-get install coinor-libipopt-dev`
+
+### Option 2: Compiling IPOPT from sources
+On Linux and Mac OS X, IPOPT can be compiled from sources. You will find instructions on how to do this on their [website](https://www.coin-or.org/Ipopt). Our experience is that installing IPOPT is relatively easy if you follow the installation instructions on website carefully, but very hard if you try to improvise. Here is a condensed version of the installation instructions:
 - Download the latest version from SVN:
  * `svn co https://projects.coin-or.org/svn/Ipopt/stable/3.11 CoinIpopt`
 - Get third-party dependencies via the provided script:
@@ -29,14 +36,20 @@ Ipopt can be downloaded and installed from repositories. We do recommend you, ho
  * `cd ..; mkdir build; cd build`
  * `../configure --prefix=/usr/local ADD_FFLAGS=-fPIC ADD_CFLAGS=-fPIC ADD_CXXFLAGS=-fPIC`
  * `make; sudo make install`
+ * If you wish to compile IPOPT with support for parametric sensitivities (sIPOPT), follow the instructions below.
 - Test if `pkg-config` is able to find your Ipopt installation:
  * `pkg-config --libs ipopt`
 - Compile and install IPOPT. Compiling `-fPIC` often helps and so does avoiding compiling shared libraries:
 
-To really benefit from from IPOPT, you should also try to get additional linear solvers, which can be done post-installation. We strongly recommend you to get at least the [HSL solvers](http://www.hsl.rl.ac.uk/archive/index.html) MA27 and MA57. You will find instructions on that [here](Obtaining-HSL).
-
 If this last test does not return your installed Ipopt libraries, you must set the variable `PKG_CONFIG_PATH`, e.g. by adding `export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:<your_ipopt_pkgconfig_path>` to your `.bashrc` or `.profile` file. `<your_ipopt_pkgconfig_path>` is the path where `ipopt.pc` of your Ipopt installation lives (typically `<ipopt_install_dir>/lib/pkgconfig`).
 
+### Download a binary
+On the [download section](http://www.coin-or.org/download/binary/Ipopt/) of the [IPOPT website](https://projects.coin-or.org/Ipopt) you will find IPOPT compiled for a number of platforms.
+
+### Adding additional linear solvers
+To really benefit from from IPOPT, you should also try to get additional linear solvers, which can be done post-installation. We strongly recommend you to get at least the [HSL solvers](http://www.hsl.rl.ac.uk/archive/index.html) MA27 and MA57. You will find instructions on that [here](Obtaining-HSL).
+
+### Compiling IPOPT with support for parametric sensitivities (sIPOPT)
 To compile support for parametric sensitivities in Ipopt you need to compile sIPOPT:
 ```
 cd <ipopt_build_dir>/Ipopt/contrib/sIPOPT
@@ -57,10 +70,10 @@ cd <ipopt_source_dir>
 patch -p0 < path-to-get_reduced_hessian.patch
 ```
 
-### Installing WORHP (optional)
+## Installing WORHP (optional)
 [WORHP](http://worhp.de) is a large-scale SQP method which is free for academic use. To use it point an environment variable towards your WORHP installation (e.g. by adding `export WORHP=<PATH_TO_WORHP>` to your `.bashrc`. 
 
-### Building CasADi from sources
+## Building CasADi from sources
 
 Check out CasADi from GitHub. We recommend you to check out the latest release, which is to be found in the `master` branch:
 ```
