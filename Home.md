@@ -22,7 +22,6 @@ Help and support:
  * [[FAQ]]
  * [Forum](https://groups.google.com/forum/?fromgroups=#!forum/casadi-users)
  * [IRC #casadi on freenode](http://webchat.freenode.net/?channels=casadi)
- * [Known issues](wiki/knownissues)
  * [Additional support](wiki/support)
  
 Getting Started:: 
