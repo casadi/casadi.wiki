@@ -1,7 +1,5 @@
 ## C++ 
 
-A good introduction of CasADi's features comes [bundled with the API docs](http://casadi.sourceforge.net/api/html/index.html).
-
 You will find a basic introduction to CasADi's C++ API in the [users' guide](users_guide).
 
 ## Python 
