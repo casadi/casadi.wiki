@@ -35,7 +35,6 @@ Getting Started::
 
 References:
  * [C++ API docs](http://docs.casadi.org) A good reference when using CasADi. The Python API, being automatically generated, follows the C++ API very closely. For developers, there is an [internal API](http://docs.casadi.org/api/internal).
- * [Class Diagram](http://casadi.sourceforge.net/api/html/d5/d01/classCasADi_1_1FX.html#diagram)
  * [List of interfaces](wiki/interfaces)
  * [[Publications]]
  * [Coding guidelines](wiki/codingguidelines)
