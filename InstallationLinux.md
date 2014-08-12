@@ -43,7 +43,7 @@ On Linux and Mac OS X, IPOPT can be compiled from sources. You will find instruc
 
 If this last test does not return your installed Ipopt libraries, you must set the variable `PKG_CONFIG_PATH`, e.g. by adding `export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:<your_ipopt_pkgconfig_path>` to your `.bashrc` or `.profile` file. `<your_ipopt_pkgconfig_path>` is the path where `ipopt.pc` of your Ipopt installation lives (typically `<ipopt_install_dir>/lib/pkgconfig`).
 
-### Option 2: Download a binary with IPOPT
+### Option 3: Download a binary with IPOPT
 On the [download section](http://www.coin-or.org/download/binary/Ipopt/) of the [IPOPT website](https://projects.coin-or.org/Ipopt) you will find IPOPT compiled for a number of platforms.
 
 ### Adding additional linear solvers
