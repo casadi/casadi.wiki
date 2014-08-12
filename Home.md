@@ -3,7 +3,7 @@
 
 ![CasADi](https://github.com/casadi/casadi/blob/master/docs/api/style/casadi.png)<br/>
 
-# Welcome to the CasADi wiki!
+# Welcome to the CasADi!
 
 CasADi is a symbolic framework for [algorithmic (a.k.a. automatic) differentiation](http://en.wikipedia.org/wiki/Automatic_differentiation) and numeric optimization. Using the syntax of computer algebra systems, it allows users to construct symbolic expressions consisting of either scalar- or (sparse) matrix-valued operations. These expressions can then be efficiently differentiated using state-of-the-art algorithms for algorithmic differentiation in forward and reverse modes and graph coloring techniques for generating complete, large and sparse Jacobians and Hessians.
 
