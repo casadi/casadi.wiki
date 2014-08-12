@@ -9,7 +9,7 @@ Start out by installing all the dependencies using a package handler. We strongl
  * Brew at least the following:
    - `brew install wget swig gcc cmake pkg-config`
  * Other useful development tools:
-   - `brew install gcc48 valgrind homebrew/dupes/gdb`
+   - `brew install valgrind homebrew/dupes/gdb`
    - If gdb does not work out-of-the-box, you might need to "codesign" gdb as described in in e.g. appendix 1 of the GNAT User’s Guide (http://gcc.gnu.org/onlinedocs/gnat_ugn_unw.pdf).
  * Run `brew doctor` to make sure that your installation was successful and if there are some name conflicts that need to be resolved.
  * Homebrew relies on standard Python packaging management. We recommend you to use pip:
