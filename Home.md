@@ -40,7 +40,7 @@ References:
  * [List of concepts](wiki/listofconcepts)
  * [List of interfaces](wiki/interfaces)
  * [[Publications]]
- * [Coding guidelines](wiki/designdecisions)
+ * [Coding guidelines](wiki/codingguidelines)
  * [Versioning](wiki/versioning)
 
 [Admin howto](wiki/adminhowto) | [Repo structure](wiki/repostructure)
