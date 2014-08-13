@@ -1,4 +1,4 @@
-The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [7c8f9acf3dff9f880447cb844dd9ca05ae13e113](https://github.com/casadi/casadi/commit/7c8f9acf3dff9f880447cb844dd9ca05ae13e113), changelist ebd5bb5, 9671f43, cb7cab4, 1a66f73, 9d6cca0, 609c4ad, f838737, 54d2830, 7c8f9ac. 
+The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [7adc9ca209ad52893c3419ebe68b8e956b42bcab](https://github.com/casadi/casadi/commit/7adc9ca209ad52893c3419ebe68b8e956b42bcab), changelist d4f55f8, 7adc9ca. 
  Here's the log file for step 'test plugins': 
 ```
 Couldn't import dot_parser, loading of dot files will not be possible.
