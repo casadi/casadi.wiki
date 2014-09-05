@@ -1,4 +1,4 @@
-The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [667fe5c2c59cfb66580332e08b8bf0a9aac008ea](https://github.com/casadi/casadi/commit/667fe5c2c59cfb66580332e08b8bf0a9aac008ea), changelist . 
+The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [667fe5c2c59cfb66580332e08b8bf0a9aac008ea](https://github.com/casadi/casadi/commit/667fe5c2c59cfb66580332e08b8bf0a9aac008ea), changelist 667fe5c. 
  Here's the log file for step 'install_python': 
 ```
 [  1%] Built target casadi_tinyxml
@@ -7,62 +7,64 @@ The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktes
 [ 31%] Built target casadi_qpoases
 [ 46%] Built target casadi_dsdp
 [ 46%] Built target casadi_runtime_embedded
-[ 73%] Built target casadi_core
-[ 73%] Built target casadi_linearsolver_lapacklu
-[ 73%] Built target casadi_linearsolver_lapackqr
-[ 73%] Built target casadi_implicitfunction_kinsol
-[ 73%] Built target casadi_sundials_interface
+[ 71%] Built target casadi_core
+[ 72%] Built target casadi_linearsolver_lapacklu
+[ 72%] Built target casadi_linearsolver_lapackqr
+[ 72%] Built target casadi_implicitfunction_kinsol
+[ 72%] Built target casadi_sundials_interface
 [ 73%] Built target casadi_integrator_cvodes
-[ 74%] Built target casadi_integrator_idas
-[ 75%] Built target casadi_nlpsolver_ipopt
-[ 75%] Built target casadi_qpsolver_qpoases
+[ 73%] Built target casadi_integrator_idas
+[ 73%] Built target casadi_nlpsolver_ipopt
+[ 73%] Built target casadi_qpsolver_qpoases
+[ 75%] Built target casadi_nlpsolver_knitro
 [ 75%] Built target casadi_qpsolver_cplex
-[ 75%] Built target casadi_linearsolver_csparse
-[ 77%] Built target casadi_linearsolver_csparsecholesky
-[ 78%] Built target casadi_sdpsolver_dsdp
-[ 78%] Built target casadi_qpsolver_ooqp
+[ 76%] Built target casadi_linearsolver_csparse
+[ 76%] Built target casadi_linearsolver_csparsecholesky
+[ 77%] Built target casadi_sdpsolver_dsdp
+[ 77%] Built target casadi_qpsolver_ooqp
 [ 78%] Built target casadi_nlpsolver_worhp
-[ 79%] Built target casadi_nlpsolver_snopt
-[ 79%] Built target casadi_slicot_interface
-[ 79%] Built target casadi_dplesolver_slicot
+[ 80%] Built target casadi_nlpsolver_snopt
+[ 80%] Built target casadi_slicot_interface
+[ 81%] Built target casadi_dplesolver_slicot
 [ 81%] Built target casadi_xmlfile_tinyxml
-[ 81%] Built target casadi_clesolver_simple
-[ 81%] Built target casadi_dlesolver_dple
-[ 82%] Built target casadi_dlesolver_simple
-[ 82%] Built target casadi_dplesolver_condensing
+[ 82%] Built target casadi_clesolver_simple
+[ 82%] Built target casadi_dlesolver_dple
+[ 83%] Built target casadi_dlesolver_simple
+[ 83%] Built target casadi_dplesolver_condensing
 [ 83%] Built target casadi_dplesolver_simple
-[ 83%] Built target casadi_homotopynlpsolver_simple
-[ 84%] Built target casadi_implicitfunction_newton
-[ 84%] Built target casadi_implicitfunction_nlp
+[ 85%] Built target casadi_homotopynlpsolver_simple
+[ 85%] Built target casadi_implicitfunction_newton
+[ 86%] Built target casadi_implicitfunction_nlp
 [ 86%] Built target casadi_integrators
-[ 87%] Built target casadi_integrator_collocation
+[ 86%] Built target casadi_integrator_collocation
 [ 87%] Built target casadi_integrator_oldcollocation
 [ 87%] Built target casadi_integrator_rk
-[ 88%] Built target casadi_linearsolver_symbolicqr
+[ 87%] Built target casadi_linearsolver_symbolicqr
 [ 88%] Built target casadi_lpsolver_qp
 [ 88%] Built target casadi_nlpsolver_scpgen
 [ 88%] Built target casadi_nlpsolver_sqpmethod
-[ 89%] Built target casadi_nlpsolver_stabilizedsqp
-[ 89%] Built target casadi_qcqpsolver_socp
-[ 91%] Built target casadi_qpsolver_nlp
-[ 92%] Built target casadi_qpsolver_qcqp
-[ 92%] Built target casadi_sdqpsolver_sdp
+[ 88%] Built target casadi_nlpsolver_stabilizedsqp
+[ 88%] Built target casadi_qcqpsolver_socp
+[ 90%] Built target casadi_qpsolver_nlp
+[ 91%] Built target casadi_qpsolver_qcqp
+[ 91%] Built target casadi_sdqpsolver_sdp
 [ 92%] Built target casadi_socpsolver_sdp
 [ 92%] Built target casadi_stabilizedqpsolver_qp
 [ 92%] Built target profilereport
-[ 93%] Built target casadi_error_handling
+[ 92%] Built target casadi_error_handling
 [ 93%] Built target codegen_usage
 [ 93%] Built target implicit_runge-kutta
 [ 93%] Built target ipopt_nl
-[ 94%] Built target multiple_shooting_from_scratch
-[ 94%] Built target nlp_codegen
-[ 94%] Built target parametric_nlp
-[ 96%] Built target propagating_sparsity
-[ 96%] Built target rocket_ipopt
-[ 96%] Built target rocket_mx_and_sx
-[ 96%] Built target rocket_single_shooting
+[ 95%] Built target knitro_nl
+[ 96%] Built target multiple_shooting_from_scratch
+[ 96%] Built target nlp_codegen
+[ 96%] Built target parametric_nlp
+[ 97%] Built target propagating_sparsity
+[ 97%] Built target rocket_ipopt
+[ 97%] Built target rocket_mx_and_sx
+[ 97%] Built target rocket_single_shooting
 [ 97%] Built target rocket_snopt
-[ 97%] Built target sensitivity_analysis
+[ 98%] Built target sensitivity_analysis
 [ 98%] Built target snopt_nl
 [ 98%] Built target sqpmethod_nl
 [ 98%] Built target test_csparse_casadi
@@ -77,6 +79,7 @@ Linking CXX shared library CMakeFiles/CMakeRelink.dir/libcasadi_integrator_idas.
 Linking CXX shared library CMakeFiles/CMakeRelink.dir/libcasadi_sundials_interface.so
 Linking CXX shared library CMakeFiles/CMakeRelink.dir/libcasadi_nlpsolver_ipopt.so
 Linking CXX shared library CMakeFiles/CMakeRelink.dir/libcasadi_qpsolver_qpoases.so
+Linking CXX shared library CMakeFiles/CMakeRelink.dir/libcasadi_nlpsolver_knitro.so
 Linking CXX shared library CMakeFiles/CMakeRelink.dir/libcasadi_qpsolver_cplex.so
 Linking CXX shared library CMakeFiles/CMakeRelink.dir/libcasadi_linearsolver_csparse.so
 Linking CXX shared library CMakeFiles/CMakeRelink.dir/libcasadi_linearsolver_csparsecholesky.so
@@ -144,6 +147,7 @@ Install the project...
 -- Installing: /home/casadibot/slaves/linuxbot/full/source/python_install/lib/pkgconfig/casadi_implicitfunction_kinsol.pc
 -- Installing: /home/casadibot/slaves/linuxbot/full/source/python_install/lib/pkgconfig/casadi_nlpsolver_ipopt.pc
 -- Installing: /home/casadibot/slaves/linuxbot/full/source/python_install/lib/pkgconfig/casadi_qpsolver_qpoases.pc
+-- Installing: /home/casadibot/slaves/linuxbot/full/source/python_install/lib/pkgconfig/casadi_nlpsolver_knitro.pc
 -- Installing: /home/casadibot/slaves/linuxbot/full/source/python_install/lib/pkgconfig/casadi_qpsolver_cplex.pc
 -- Installing: /home/casadibot/slaves/linuxbot/full/source/python_install/lib/pkgconfig/casadi_linearsolver_csparse.pc
 -- Installing: /home/casadibot/slaves/linuxbot/full/source/python_install/lib/pkgconfig/casadi_linearsolver_csparsecholesky.pc
@@ -355,6 +359,10 @@ Install the project...
 -- Installing: /home/casadibot/slaves/linuxbot/full/source/python_install/lib/casadi/libcasadi_qpsolver_qpoases.so
 -- Installing: /home/casadibot/slaves/linuxbot/full/source/python_install/include/casadi/interfaces/qpoases
 -- Installing: /home/casadibot/slaves/linuxbot/full/source/python_install/include/casadi/interfaces/qpoases/qpoases_interface.hpp
+-- Installing: /home/casadibot/slaves/linuxbot/full/source/python_install/include/casadi/interfaces/knitro/casadi_nlpsolver_knitro_export.h
+-- Installing: /home/casadibot/slaves/linuxbot/full/source/python_install/lib/casadi/libcasadi_nlpsolver_knitro.so
+-- Installing: /home/casadibot/slaves/linuxbot/full/source/python_install/include/casadi/interfaces/knitro
+-- Installing: /home/casadibot/slaves/linuxbot/full/source/python_install/include/casadi/interfaces/knitro/knitro_interface.hpp
 -- Installing: /home/casadibot/slaves/linuxbot/full/source/python_install/include/casadi/interfaces/cplex/casadi_qpsolver_cplex_export.h
 -- Installing: /home/casadibot/slaves/linuxbot/full/source/python_install/lib/casadi/libcasadi_qpsolver_cplex.so
 -- Installing: /home/casadibot/slaves/linuxbot/full/source/python_install/include/casadi/interfaces/cplex
@@ -469,9 +477,9 @@ Install the project...
 -- Installing: /home/casadibot/slaves/linuxbot/full/source/python_install/include/casadi/solvers/socp_to_sdp.hpp
 [  0%] Built target casadi_runtime_embedded
 [100%] Built target casadi_core
-[100%] Built target _casadi_core
 [100%] Built target casadi_slicot_interface
 [100%] Built target _casadi_slicot_interface
+[100%] Built target _casadi_core
 -- Install configuration: "Release"
 -- Install component: "install_python"
 -- Installing: /home/casadibot/slaves/linuxbot/full/source/python_install/casadi
