@@ -1,4 +1,4 @@
-The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [667fe5c2c59cfb66580332e08b8bf0a9aac008ea](https://github.com/casadi/casadi/commit/667fe5c2c59cfb66580332e08b8bf0a9aac008ea), changelist 667fe5c. 
+The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [e56f71912a141c566e74ec13d32d9b15f4ed49c3](https://github.com/casadi/casadi/commit/e56f71912a141c566e74ec13d32d9b15f4ed49c3), changelist 0cfdf1b, bdc3081, 555ef01, c0a972c, e56f719. 
  Here's the log file for step 'install_python': 
 ```
 [  1%] Built target casadi_tinyxml
