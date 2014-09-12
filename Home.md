@@ -25,7 +25,7 @@ Help and support:
  * [Additional support](wiki/support)
  
 Getting Started:
- * [Video tutorial](http://www.youtube.com/watch?v=7Z1be-bW3rE)
+ * [Video tutorial](http://www.youtube.com/watch?v=ANicKS8gKdM)
  * [User guide](wiki/User-guide)
  * [Tutorials](wiki/tutorials)
  * [Examples](wiki/examples)
