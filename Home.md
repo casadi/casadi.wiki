@@ -31,7 +31,6 @@ Getting Started:
  * [Examples](wiki/examples)
  * [Workshops](wiki/workshops)
  * [Cheatsheets](wiki/cheatsheets)
- * [Usage patterns](wiki/usagepatterns)
  * [Tips and tricks](wiki/tipsandtricks)
 
 References:
