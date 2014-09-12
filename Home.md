@@ -24,8 +24,9 @@ Help and support:
  * [IRC #casadi on freenode](http://webchat.freenode.net/?channels=casadi)
  * [Additional support](wiki/support)
  
-Getting Started:: 
- * [User guide](wiki/User-guide)
+Getting Started:
+
+ * [Video tutorial](http://www.youtube.com/watch?v=7Z1be-bW3rE)
  * [Tutorials](wiki/tutorials)
  * [Examples](wiki/examples)
  * [Workshops](wiki/workshops)
