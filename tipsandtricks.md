@@ -13,7 +13,7 @@ B = huge sparse DMatrix
 
 
 loop: 
-C = mul(A,B)
+  C = mul(A,B)
 ```
 
 After:
@@ -26,8 +26,8 @@ B = huge sparse DMatrix
 f = MXFunction([A,B],[mul(A,B)])
 f.init()
 loop: 
-f.evaluate()
-C = f.output()
+  f.evaluate()
+  C = f.output()
 ```
 
 It is not unusual to see a speed-up of factor 1000. For even faster evaluation of the matrix product, convert the MXFunction to an SXFunction and possibly even to C code (see below).
@@ -46,7 +46,7 @@ B = SXMatrix
 
 C = 0
 loop:
-C += mul(A,B)
+  C += mul(A,B)
 
 ```
 
@@ -61,7 +61,7 @@ A = SXMatrix(A)
 
 C = 0
 loop:
-C += mul(A,B)
+  C += mul(A,B)
 
 
 ```
