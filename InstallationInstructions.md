@@ -1,6 +1,6 @@
 ## Installing CasADi 
 
-### Option 1: Download an installer (recommended for Windows users)
+### Option 1: Download an installer (recommended)
 The easiest way to install CasADi is to download a binary installer for [Windows](BinaryInstallationWindows) or [Ubuntu/Debian Linux](BinaryInstallationLinux). This is especially recommended for Windows users, for whom compiling from sources is usually difficult.
 
 ### Option 2: Build from sources
