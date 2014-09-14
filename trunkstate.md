@@ -1,15 +1,15 @@
-The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [de889fd04d37265be82e6c4f7da61e83c2bbb638](https://github.com/casadi/casadi/commit/de889fd04d37265be82e6c4f7da61e83c2bbb638), changelist 931a1d7, 59d546f, b366280, 5054e2e, 00bd4f4, fb5fdbb, de889fd. 
- Here's the log file for step 'json': 
+The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [50f9356b6b2a8bc3d16be94620231bf6f0601bb5](https://github.com/casadi/casadi/commit/50f9356b6b2a8bc3d16be94620231bf6f0601bb5), changelist e601cc6, 32500ee, 93ce00f, 50f9356. 
+ Here's the log file for step 'all_1': 
 ```
-Swig source
-Built target casadi_slicot_interface_xml
-Traceback (most recent call last):
-  File "/home/casadibot/slaves/linuxbot/full/source/swig/json/generate.py", line 68, in <module>
-    symname = c.find('attributelist/attribute[@name="sym_name"]').attrib["value"]
-AttributeError: 'NoneType' object has no attribute 'attrib'
-make[3]: *** [swig/CMakeFiles/casadi_slicot_interface_json] Error 1
-make[2]: *** [swig/CMakeFiles/casadi_slicot_interface_json.dir/all] Error 2
-make[1]: *** [CMakeFiles/json.dir/rule] Error 2
-make: *** [json] Error 2
+[  0%] Linting casadi_sdqpsolver_sdp
+[  0%] Built target lint_casadi_sdqpsolver_sdp
+[  0%] Linting casadi_core
+function/plugin_interface.hpp:118:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
+Category 'whitespace/end_of_line' errors found: 1
+Total errors found: 1
+make[3]: *** [casadi/core/CMakeFiles/lint_casadi_core] Error 1
+make[2]: *** [casadi/core/CMakeFiles/lint_casadi_core.dir/all] Error 2
+make[1]: *** [casadi/CMakeFiles/lint.dir/rule] Error 2
+make: *** [lint] Error 2
 
 ```
