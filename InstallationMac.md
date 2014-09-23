@@ -32,6 +32,7 @@ Spyder gives you a MATLAB-like development environment for Python. We recommend 
 If you try to launch Spyder (e.g. by issuing ´spyder´ from the command line), you will probably get an error message telling you to install PyQt4. This can be done as follows:
   * `brew install pyqt`
   * `brew linkapps`
+
 Pay attention to the warning messages. You might need to modify your Python paths to get everything working.
 
 ## Compiling CasADi
