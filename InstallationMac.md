@@ -15,7 +15,7 @@ Start out by installing all the dependencies using a package handler. We strongl
  * If you plan to use CasADi from Python (recommended), you need a Python environment with some standard numerical packages. For this you can either use the Python that is distributed with OS X or obtain a Python using homebrew. The Homebrew Python comes with the pip package manager, otherwise you have to install it separately. Use of other Python distributions (e.g. downloaded from the Python website) is **strongly discouraged**.
    - Option 1 (use system Python): `easy_install pip`
    - Option 2 (use Homebrew Python, comes with pip): `brew install python`
- * Obtain (at least) the Python packages matplotlib, numpy and scipy from pip:
+ * (Python) Obtain matplotlib, numpy and scipy from pip:
    - `pip install ipython matplotlib numpy scipy`
 
 ### Getting the dependencies via Macports
