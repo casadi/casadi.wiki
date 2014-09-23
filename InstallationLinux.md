@@ -20,7 +20,7 @@ IPOPT can either be obtained from a package manager, downloaded as a binary or c
 
 ### Option 1: Getting IPOPT from a package manager
 On Ubuntu (or Debian) Linux and Mac OS X you can obtain IPOPT from a package manager:
- - OS X (Homebrew): `brew install ipopt` (you may need to add `--with-openblas`)
+ - OS X (Homebrew): `brew install ipopt --with-openblas`
  - Ubuntu (apt-get): `sudo apt-get install coinor-libipopt-dev`
 
 ### Option 2: Compiling IPOPT from sources
