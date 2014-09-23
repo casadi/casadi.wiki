@@ -21,11 +21,11 @@ Start out by installing all the dependencies using a package handler. We strongl
 ## Interactive development environment
 One of the main benefits of using Python is the ability to work interactively. To do this efficiently, we recommend you to obtain an interactive Python environment such as the Ipython Notebook or Spyder. You will find the installation instructions below.
 
-### Ipython Notebook
+### Option 1: Ipython Notebook
 The Ipython Notebook gives a convenient way to interact with Python by writing notebooks, similar to what you may be used from e.g. Maple or Mathematica. You obtain it from pip:
   * `pip install pyzmq jinja2 tornado ipython[notebook]`
 
-### Spyder
+### Option 2: Spyder
 Spyder gives you a MATLAB-like development environment for Python. We recommend you to obtain it from pip **and not download it from the Spyder website**:
   * `pip install sphinx spyder`
 
