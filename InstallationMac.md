@@ -37,7 +37,7 @@ Pay attention to the warning messages. You might need to modify your Python path
 
 ## Installing IPOPT (recommended if you plan to solve optimal control problems)
 IPOPT can either be obtained from a package manager, downloaded as a binary or compiled from sources. On OS X, we recommend you to obtain IPOPT from Homebrew:
- * `brew install ipopt --with-openblas`
+ * `brew install ipopt --with-openblas` (go for a long coffee break)
 
 If you wish to build IPOPT from sources, just follow the instructions for [Linux](InstallationLinux).
 
