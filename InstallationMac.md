@@ -51,10 +51,12 @@ Go to some a directory of choice and checkout CasADi from Github. We recommend y
  * ´git clone https://github.com/casadi/casadi.git -b master casadi`
 
 Configure and build. We recommend you to install everything locally, for example to `$HOME/local` as follows:
- * `cd casadi; mkdir build; cd build`
- * `cmake -DCMAKE_INSTALL_PREFIX:PATH=~/local -DPYTHON_PREFIX:PATH=~/local -DPYTHON_LIBRARY:FILEPATH=``python-config --prefix``/lib/libpython2.7.dylib .. -DPYTHON_INCLUDE_DIR:PATH=``python-config --prefix``/include/python2.7 ..`
- * Have a look at the generated CMakeCache.txt file. Make sure that the paths involving Python are consistent, in particular `PYTHON_EXECUTABLE`, `PYTHON_LIBRARY` and `PYTHON_INCLUDE_DIR`.
- * If you've installed locally, make sure that the libraries can be found by adding following lines (modify if your installation location was different from `~/local`) to your `~/.profile` or `~/.bash_profile` file:
+```
+cd casadi; mkdir build; cd build`
+cmake -DCMAKE_INSTALL_PREFIX:PATH=~/local -DPYTHON_PREFIX:PATH=~/local -DPYTHON_LIBRARY:FILEPATH=`python-config --prefix`/lib/libpython2.7.dylib .. -DPYTHON_INCLUDE_DIR:PATH=`python-config --prefix`/include/python2.7 ..`
+```
+
+Have a look at the generated CMakeCache.txt file. Make sure that the paths involving Python are consistent, in particular `PYTHON_EXECUTABLE`, `PYTHON_LIBRARY` and `PYTHON_INCLUDE_DIR`. If you've installed locally, make sure that the libraries can be found by adding following lines (modify if your installation location was different from `~/local`) to your `~/.profile` or `~/.bash_profile` file:
 ```
 export PYTHONPATH=$PYTHONPATH:$HOME/local
 export DYLD_LIBRARY_PATH=$DYLD_LIBRARY_PATH:$HOME/local/lib
