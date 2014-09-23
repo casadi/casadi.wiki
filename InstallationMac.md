@@ -35,5 +35,11 @@ If you try to launch Spyder (e.g. by issuing ´spyder´ from the command line), 
 
 Pay attention to the warning messages. You might need to modify your Python paths to get everything working.
 
+## Installing IPOPT (recommended if you plan to solve optimal control problems)
+IPOPT can either be obtained from a package manager, downloaded as a binary or compiled from sources. On OS X, we recommend you to obtain IPOPT from Homebrew:
+ * `brew install ipopt --with-openblas`
+
+If you wish to build IPOPT from sources, just follow the instructions for [Linux](InstallationLinux).
+
 ## Compiling CasADi
 Once the dependencies are in place, third party (optional) dependencies such as IPOPT and CasADi can be downloaded and installed exactly as for [Linux](InstallationLinux).
