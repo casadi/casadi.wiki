@@ -1,7 +1,7 @@
-## Installation on Mac OS X 
+# Installation on Mac OS X 
 Start out by installing all the dependencies using a package handler. We strongly recommend you to use Homebrew, as described below. There are also [legacy instructions](HomebrewInstallation) available on how to get the dependencies you need via Macports, but we don't recommend this option.
 
-### Getting the dependencies via Homebrew (recommended option)
+## Getting the dependencies via Homebrew (recommended option)
 [Homebrew](http://brew.sh/) is a package manager for Mac that greatly simplifies the installation of open source software. It is similar to Macports (below), but avoids many of its problems, e.g. by installing in a standard location (typically /usr/local) and by using the system compiler and system Python installation. Instructions:
  * Install Homebrew as described on the [website](http://brew.sh/). At the end of installation, run `brew doctor` and resolve any issues appearing.
  * "Tap" homebrew science to be able to install packages such as cmake:
@@ -15,8 +15,15 @@ Start out by installing all the dependencies using a package handler. We strongl
  * If you plan to use CasADi from Python (recommended), you need a Python environment with some standard numerical packages. For this you can either use the Python that is distributed with OS X or obtain a Python using homebrew. The Homebrew Python comes with the pip package manager, otherwise you have to install it separately. Use of other Python distributions (e.g. downloaded from the Python website) is **strongly discouraged**.
    - Option 1 (use system Python): `easy_install pip`
    - Option 2 (use Homebrew Python, comes with pip): `brew install python`
- * (Python) Obtain matplotlib, numpy and scipy from pip:
+ * (Python) Obtain ipython (interactive Python shell) as well as the Python packages matplotlib, numpy and scipy from pip:
    - `pip install ipython matplotlib numpy scipy`
+
+## Interactive development environment
+One of the main benefits of using Python is the ability to work interactively. To do this efficiently, we recommend you to obtain an interactive Python environment such as the Ipython Notebook or Spyder. You will find the installation instructions below.
+
+### Ipython Notebook
+The Ipython Notebook gives a convenient way to interact with Python by writing notebooks, similar to what you may be used from e.g. Maple or Mathematica. You obtain it from pip:
+  - `pip install pyzmq jinja2 tornado ipython[notebook]`
 
 ### Compiling CasADi
 Once the dependencies are in place, third party (optional) dependencies such as IPOPT and CasADi can be downloaded and installed exactly as for [Linux](InstallationLinux).
