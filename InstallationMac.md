@@ -3,7 +3,7 @@ Start out by installing all the dependencies using a package handler. We strongl
 
 ### Getting the dependencies via Homebrew (recommended option)
 [Homebrew](http://brew.sh/) is a package manager for Mac that greatly simplifies the installation of open source software. It is similar to Macports (below), but avoids many of its problems, e.g. by installing in a standard location (typically /usr/local) and by using the system compiler and system Python installation. Instructions:
- * Install Homebrew as described on the [website](http://brew.sh/)
+ * Install Homebrew as described on the [website](http://brew.sh/). At the end of installation, run `brew doctor` and resolve any issues appearing.
  * "Tap" homebrew science to be able to install packages such as cmake:
    - `brew tap homebrew/science`
  * Brew at least the following:
