@@ -23,7 +23,16 @@ One of the main benefits of using Python is the ability to work interactively. T
 
 ### Ipython Notebook
 The Ipython Notebook gives a convenient way to interact with Python by writing notebooks, similar to what you may be used from e.g. Maple or Mathematica. You obtain it from pip:
-  - `pip install pyzmq jinja2 tornado ipython[notebook]`
+  * `pip install pyzmq jinja2 tornado ipython[notebook]`
 
-### Compiling CasADi
+### Spyder
+Spyder gives you a MATLAB-like development environment for Python. We recommend you to obtain it from pip **and not download it from the Spyder website**:
+  * `pip install sphinx spyder`
+
+If you try to launch Spyder (e.g. by issuing ´spyder´ from the command line), you will probably get an error message telling you to install PyQt4. This can be done as follows:
+  * `brew install pyqt`
+  * `brew linkapps`
+Pay attention to the warning messages. You might need to modify your Python paths to get everything working.
+
+## Compiling CasADi
 Once the dependencies are in place, third party (optional) dependencies such as IPOPT and CasADi can be downloaded and installed exactly as for [Linux](InstallationLinux).
