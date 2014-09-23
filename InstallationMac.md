@@ -13,7 +13,7 @@ Start out by installing all the dependencies using a package handler. We strongl
    - If gdb does not work out-of-the-box, you might need to "codesign" gdb as described in in e.g. appendix 1 of the GNAT User’s Guide (http://gcc.gnu.org/onlinedocs/gnat_ugn_unw.pdf).
  * Run `brew doctor` to make sure that your installation was successful and if there are some name conflicts that need to be resolved.
  * If you plan to use CasADi from Python (recommended), you need a Python environment with some standard numerical packages. For this you can either use the Python that is distributed with OS X or obtain a Python using homebrew. The Homebrew Python comes with the pip package manager, otherwise you have to install it separately. Use of other Python distributions (e.g. downloaded from the Python website) is **strongly discouraged**.
-   - Option 1 (use system Python): `easy_install pip`
+   - Option 1 (use system Python, recommended): `easy_install pip`
    - Option 2 (use Homebrew Python, comes with pip): `brew install python`
  * (Python) Obtain ipython (interactive Python shell) as well as the Python packages matplotlib, numpy and scipy from pip:
    - `pip install ipython matplotlib numpy scipy`
@@ -41,5 +41,23 @@ IPOPT can either be obtained from a package manager, downloaded as a binary or c
 
 If you wish to build IPOPT from sources, just follow the instructions for [Linux](InstallationLinux).
 
+After IPOPT has been installed, you might want to install additional linear solvers. For more information on this, check IPOPT's webpage or the [following instructions for obtaining HSL](Obtaining-HSL).
+
 ## Compiling CasADi
-Once the dependencies are in place, third party (optional) dependencies such as IPOPT and CasADi can be downloaded and installed exactly as for [Linux](InstallationLinux).
+With the dependencies in place, compile CasADi from sources.
+
+Go to some a directory of choice and checkout CasADi from Github. We recommend you to get the "master" branch, which contains the latest release (for information about other branches, see the [installation instructions for Linux](InstallationLinux)):
+ * ´cd ~/src´ (or any other directory where you want to keep your sources)
+ * ´git clone https://github.com/casadi/casadi.git -b master casadi`
+
+Configure and build. We recommend you to install everything locally, for example to ´$HOME/local´ as follows:
+ * ´cd casadi; mkdir build; cd build´
+ * ´cmake -DCMAKE_INSTALL_PREFIX:PATH=~/local -DPYTHON_PREFIX:PATH=~/local -DPYTHON_LIBRARY:FILEPATH=`python-config --prefix`/lib/libpython2.7.dylib .. -DPYTHON_INCLUDE_DIR:PATH=`python-config --prefix`/include/python2.7 ..´
+ * Have a look at the generated CMakeCache.txt file. Make sure that the paths involving Python are consistent, in particular ´PYTHON_EXECUTABLE´, ´PYTHON_LIBRARY´ and ´PYTHON_INCLUDE_DIR´.
+ * If you've installed locally, make sure that the libraries can be found by adding following lines (modify if your installation location was different from ´~/local´) to your ´~/.profile´ or ´~/.bash_profile´ file:
+´´´
+export PYTHONPATH=$PYTHONPATH:$HOME/local
+export DYLD_LIBRARY_PATH=$DYLD_LIBRARY_PATH:$HOME/local/lib
+´´´
+
+Cf. also the installation instructions for [Linux](InstallationLinux).
