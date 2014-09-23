@@ -47,8 +47,8 @@ After IPOPT has been installed, you might want to install additional linear solv
 With the dependencies in place, compile CasADi from sources.
 
 Go to some a directory of choice and checkout CasADi from Github. We recommend you to get the "master" branch, which contains the latest release (for information about other branches, see the [installation instructions for Linux](InstallationLinux)):
- * ´cd ~/src´ (or any other directory where you want to keep your sources)
- * ´git clone https://github.com/casadi/casadi.git -b master casadi`
+ * `cd ~/src` (or any other directory where you want to keep your sources)
+ * `git clone https://github.com/casadi/casadi.git -b master casadi`
 
 Configure and build. We recommend you to install everything locally, for example to `$HOME/local` as follows:
 ```
@@ -64,6 +64,14 @@ Have a look at the generated CMakeCache.txt file. Make sure that the paths invol
 ```
 export PYTHONPATH=$PYTHONPATH:$HOME/local
 export DYLD_LIBRARY_PATH=$DYLD_LIBRARY_PATH:$HOME/local/lib
+```
+
+Compile and run the test suite to make sure that the installation was successful:
+```
+make
+make install install_python
+cd ../test/python
+python alltests.py
 ```
 
 Cf. also the installation instructions for [Linux](InstallationLinux).
