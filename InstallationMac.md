@@ -52,7 +52,7 @@ Go to some a directory of choice and checkout CasADi from Github. We recommend y
 
 Configure and build. We recommend you to install everything locally, for example to `$HOME/local` as follows:
 ```
-cd casadi; mkdir build; cd build`
+cd casadi; mkdir build; cd build
 cmake \
   -DCMAKE_INSTALL_PREFIX:PATH=~/local \
   -DPYTHON_PREFIX:PATH=~/local \
