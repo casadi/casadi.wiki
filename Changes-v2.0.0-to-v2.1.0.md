@@ -1,1 +1,2 @@
-No changes has been reported.
+* Internally used `casadi.py` was renamed `casadi_loader.py`.
+  This should not affect any end-user python code, but if you build from source uncleanly or install to a location that you specified with earlier versions, there may be a lingering `casadi.py` or `casadi.pyc` that spoils the installation. Remove it.
