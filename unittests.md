@@ -3,6 +3,8 @@ Go to `test/` and issue a `make`, this will run the python unittests. If you wis
 
 If your platform does not have make, just issue `python alltests.py` in `tests/python`
 
+If you want to run a more extensive suite of tests, use `python alltests.py --run_slow`. Beware: this can be very slow.
+
 You can also check:
  * the [in-documentation-examples](indocumentationexamples) with `make examples`, but this involves [some setup](indocumentationexamplessetup) for the C++ ones
  * the [[tutorials]] with `make tutorials`
