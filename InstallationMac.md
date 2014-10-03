@@ -57,6 +57,7 @@ cmake \
   -DCMAKE_INSTALL_PREFIX:PATH=~/local \
   -DPYTHON_PREFIX:PATH=~/local \
   -DPYTHON_LIBRARY:FILEPATH=`python-config --prefix`/lib/libpython2.7.dylib \
+  -DPYTHON_EXECUTABLE:FILEPATH=`python-config --prefix`/bin/python \
   -DPYTHON_INCLUDE_DIR:PATH=`python-config --prefix`/include/python2.7 ..
 ```
 
