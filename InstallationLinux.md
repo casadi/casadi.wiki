@@ -34,7 +34,7 @@ On Linux and Mac OS X, IPOPT can be compiled from sources. You will find instruc
  * `cd Metis && ./get.Metis && cd ..` (Graph Coloring tool used by e.g. Mumps)
  * `cd Mumps && ./get.Mumps && cd ..` (Sparse direct linear solver with permissive license)
  * `cd ..; mkdir build; cd build`
-- Compile and install IPOPT. Compiling `-fPIC` often helps and so does avoiding compiling shared libraries:
+- Compile and install IPOPT. Compiling `-fPIC` often helps:
  * `../configure --prefix=/usr/local ADD_FFLAGS=-fPIC ADD_CFLAGS=-fPIC ADD_CXXFLAGS=-fPIC`
  * `make; sudo make install`
  * If you wish to compile IPOPT with support for parametric sensitivities (sIPOPT), follow the instructions below.
