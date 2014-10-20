@@ -1,7 +1,7 @@
 # Installation on LINUX 
 
 * To get started quickly, start off by grabbing as many dependencies as possible from repositories.
- - Ubuntu: ` sudo apt-get install gcc gfortran git cmake liblapack-dev --install-recommends `
+ - Ubuntu: ` sudo apt-get install gcc g++ gfortran git cmake liblapack-dev --install-recommends `
  - Fedora: ` sudo yum install gcc gcc-c++ gcc-gfortran git cmake lapack-devel `
 * To compile the Python interface, you also need SWIG and a decent Python installation:
  - Ubuntu: ` sudo apt-get install swig ipython python-dev python-numpy python-scipy python-matplotlib --install-recommends`
