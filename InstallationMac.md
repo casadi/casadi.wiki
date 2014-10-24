@@ -64,7 +64,7 @@ cmake \
 Have a look at the generated CMakeCache.txt file. Make sure that the paths involving Python are consistent, in particular `PYTHON_EXECUTABLE`, `PYTHON_LIBRARY` and `PYTHON_INCLUDE_DIR`. If you've installed locally, make sure that the libraries can be found by adding following lines (modify if your installation location was different from `~/local`) to your `~/.profile` or `~/.bash_profile` file:
 ```
 export PYTHONPATH=$PYTHONPATH:$HOME/local
-export DYLD_LIBRARY_PATH=$DYLD_LIBRARY_PATH:$HOME/local/lib
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HOME/local/lib
 ```
 
 Compile and run the test suite to make sure that the installation was successful:
