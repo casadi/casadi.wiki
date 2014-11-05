@@ -12,11 +12,11 @@ Note that the Win32 bit version works fine on a 64 bit machine, too.
 The following instructions work on Linux/Mac and Msys environment on Windows.
 
  1. Obtain the proprietary source coinhsl package from http://www.hsl.rl.ac.uk/ipopt/
- 2. Download a recent IPOPT. We'll need it to obtain coinmetis.so
- 3. unpack and navigate to ThirdParty/Metis
- 4. configure, make and install coinmetis.so  (on Windows, make sure you do shared libraries: --enable-dependency-linking --enable-shared --disable-static)
- 5. unpack the coinhsl package and navigate into the coinhsl
- 6. `$> ./configure --prefix=(where_you_want_to_install) LIBS=-lcoinmetis LDFLAGS=-L(path where coinmetis can be found)` (for Windows, make sure to use forward slashes in paths. Also for Windows, you probably need to compile and include -lcoinblas and -lcoinlapack as well)
+ 2. `wget http://glaros.dtc.umn.edu/gkhome/fetch/sw/metis/OLD/metis-4.0.3.tar.gz`
+ 3. `tar -xvf metis-4.0.3.tar.gz`
+ 4. unpack the coinhsl package and navigate into the coinhsl
+ 5. `mv ../metis-4.0.3 .`
+ 6. `$> ./configure --prefix=(where_you_want_to_install) LIBS="-llapack" --with-blas="-L/usr/lib -lblas" CXXFLAGS="-g -O2 -fopenmp" FCFLAGS="-g -O2 -fopenmp"` (for Windows, make sure to use forward slashes in paths. Also for Windows, you probably need to compile and include -lcoinblas and -lcoinlapack as well)
  7. `$> make`
  8. `$> make install`
  9. rename libcoinhsl.so to libhsl.so (libcoinhsl.dylib -> libhsl.dylib on OSX):
