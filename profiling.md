@@ -81,3 +81,15 @@ On the terminal, run
 
 This will generate a local web page with statistics.
  This requires CasADi to be built with `ENABLE_PROFILING` options set to `ON`
+
+## Other profiling methods
+
+### generate C code and use a C profiler
+Todo: howto
+
+### cachegrind
+
+http://valgrind.org/docs/manual/cg-manual.html
+
+With cachegrind you can run a binary and magically get profiling output. You can view this output with a tool like kcachegrind to get this beautiful output http://kcachegrind.sourceforge.net/html/Shot3.html
+
