@@ -82,12 +82,16 @@ On the terminal, run
 This will generate a local web page with statistics.
  This requires CasADi to be built with `ENABLE_PROFILING` options set to `ON`
 
-## Generate C code and use a C profiler
+## Generate C code and use a C profiling tools
 First generate C code with
 
 `Function::generateCode(generate_main=true)`
 
-You may want to edit the generated `main` function to make inputs never 0 (avoid divide by zero) or increase the length of the loop for better statistics. Then compile that code with profiling options, like
+You may want to edit the generated `main` function to make inputs never 0 (avoid divide by zero) or increase the length of the loop for better statistics.
+
+### Gprof
+
+Compile that code with profiling options, like
 
 `gcc -pg -lm my_fun.c -o my_fun`
 
@@ -104,11 +108,26 @@ If you want to get really fancy, get graphviz and gprof2dot.py, and run somethin
 `gprof my_fun | ./gprof2dot.py | dot -Tpng -o output.png`
 
 You will get a beautiful graph.
-![output](https://cloud.githubusercontent.com/assets/375331/5186390/491d0924-74c6-11e4-8f28-9abaf0383f73.png)
+![output](https://butt.githubusercontent.com/assets/375331/5186390/491d0924-74c6-11e4-8f28-9abaf0383f73.png)
 
-## cachegrind
+### callgrind + kcachegrind
 
-http://valgrind.org/docs/manual/cg-manual.html
+With callgrind you can run a binary and magically get profiling output. The disadvantage is that it doesn't handle very large generated code like gprof does. First compile your binary
 
-With cachegrind you can run a binary and magically get profiling output. You can view this output with a tool like kcachegrind to get this beautiful output http://kcachegrind.sourceforge.net/html/Shot3.html
+`gcc -g -lm my_fun.c -o my_fun`
+
+Run the binary with
+
+`valgrind --tool=callgrind ./my_fun`
+
+This generates a file like `callgrind.out.1234`. You can view this output with a tool like kcachegrind
+
+`kcachegrind callgrind.out.1234`
+
+Kcachegrind has great interactive tools:
+![callgrind_treemap](https://cloud.githubusercontent.com/assets/375331/5187220/e5cb0b54-74cb-11e4-8e74-6500271d2f02.png)
+also:
+![callgrind_line_by_line](https://cloud.githubusercontent.com/assets/375331/5187224/ec564be6-74cb-11e4-923b-aa7abac5129a.png)
+
+see https://docs.kde.org/stable/en/kdesdk/kcachegrind/using-kcachegrind.html for more info
 
