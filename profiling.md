@@ -104,6 +104,7 @@ If you want to get really fancy, get graphviz and gprof2dot.py, and run somethin
 `gprof my_fun | ./gprof2dot.py | dot -Tpng -o output.png`
 
 You will get a beautiful graph.
+![output](https://cloud.githubusercontent.com/assets/375331/5186390/491d0924-74c6-11e4-8f28-9abaf0383f73.png)
 
 ## cachegrind
 
