@@ -82,12 +82,30 @@ On the terminal, run
 This will generate a local web page with statistics.
  This requires CasADi to be built with `ENABLE_PROFILING` options set to `ON`
 
-## Other profiling methods
+## Generate C code and use a C profiler
+First generate C code with
 
-### generate C code and use a C profiler
-Todo: howto
+`Function::generateCode(generate_main=true)`
 
-### cachegrind
+You may want to edit the generated `main` function to make inputs never 0 (avoid divide by zero) or increase the length of the loop for better statistics. Then compile that code with profiling options, like
+
+`gcc -pg -lm my_fun.c -o my_fun`
+
+Then you run that code with
+
+`./my_fun`
+
+and generate a profile report with
+
+`gprof my_fun`
+
+If you want to get really fancy, get graphviz and gprof2dot.py, and run something like
+
+`gprof my_fun | ./gprof2dot.py | dot -Tpng -o output.png`
+
+You will get a beautiful graph.
+
+## cachegrind
 
 http://valgrind.org/docs/manual/cg-manual.html
 
