@@ -10,7 +10,7 @@ Start out by installing all the dependencies using a package handler. We strongl
    - `brew install wget swig gcc cmake pkg-config`
  * Other useful development tools:
    - `brew install valgrind homebrew/dupes/gdb`
-   - If gdb does not work out-of-the-box, you might need to "codesign" gdb as described in in e.g. appendix 1 of the GNAT User’s Guide (http://gcc.gnu.org/onlinedocs/gnat_ugn_unw.pdf).
+   - If gdb does not work out-of-the-box, you might need to "codesign" gdb as described in in e.g. appendix 1 of the GNAT User’s Guide (https://gcc.gnu.org/onlinedocs/gnat_ugn/Codesigning-the-Debugger.html#Codesigning-the-Debugger).
  * Run `brew doctor` to make sure that your installation was successful and if there are some name conflicts that need to be resolved.
  * If you plan to use CasADi from Python (recommended), you need a Python environment with some standard numerical packages. For this you can either use the Python that is distributed with OS X or obtain a Python using homebrew. The Homebrew Python comes with the pip package manager, otherwise you have to install it separately. Use of other Python distributions (e.g. downloaded from the Python website) is **strongly discouraged**.
    - Option 1 (use system Python, recommended): `easy_install pip`
