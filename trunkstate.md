@@ -1,4 +1,4 @@
-The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [aae691dcffec69b6d34d45f986dbd741ec7001b5](https://github.com/casadi/casadi/commit/aae691dcffec69b6d34d45f986dbd741ec7001b5), changelist a2308c5, 5983197, bd46f1d, af29a30, 957c47e, d3620d6, 1a92620, f7e4222, aae691d. 
+The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [add16382f236386fcdfe68086e4eeab445fb750b](https://github.com/casadi/casadi/commit/add16382f236386fcdfe68086e4eeab445fb750b), changelist 3a40803, 7440867, 467c948, 8a29fad, 453d096, a5e52d9, 7875766, 0e648e6, bab6441, 7958451, 563c227, add1638. 
  Here's the log file for step 'trunktesterbot': 
 ```
 python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py" -passoptions="--ignore_memory_light --run_slow"
@@ -214,18 +214,18 @@ Number of inequality constraint evaluations          = 11
 Number of equality constraint Jacobian evaluations   = 0
 Number of inequality constraint Jacobian evaluations = 6
 Number of Lagrangian Hessian evaluations             = 5
-Total CPU secs in IPOPT (w/o function evaluations)   =      0.004
-Total CPU secs in NLP function evaluations           =      0.000
+Total CPU secs in IPOPT (w/o function evaluations)   =      0.000
+Total CPU secs in NLP function evaluations           =      0.004
 
 EXIT: Stopping optimization at current point as requested by user.
-time spent in eval_f: 2.9e-05 s. (11 calls, 0.00263636 ms. average)
-time spent in eval_grad_f: 4.9e-05 s. (7 calls, 0.007 ms. average)
-time spent in eval_g: 4.2e-05 s. (11 calls, 0.00381818 ms. average)
-time spent in eval_jac_g: 1.9e-05 s. (8 calls, 0.002375 ms. average)
-time spent in eval_h: 0.000111 s. (6 calls, 0.0185 ms. average)
-time spent in main loop: 0.004245 s.
-time spent in callback function: 0.00062 s.
-time spent in callback preparation: 2.1e-05 s.
+time spent in eval_f: 3e-05 s. (11 calls, 0.00272727 ms. average)
+time spent in eval_grad_f: 4.3e-05 s. (7 calls, 0.00614286 ms. average)
+time spent in eval_g: 4.4e-05 s. (11 calls, 0.004 ms. average)
+time spent in eval_jac_g: 2.1e-05 s. (8 calls, 0.002625 ms. average)
+time spent in eval_h: 3.2e-05 s. (6 calls, 0.00533333 ms. average)
+time spent in main loop: 0.004188 s.
+time spent in callback function: 0.00064 s.
+time spent in callback preparation: 2.8e-05 s.
 
 
 ==============================
