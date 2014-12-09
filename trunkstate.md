@@ -1,4 +1,4 @@
-The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [add16382f236386fcdfe68086e4eeab445fb750b](https://github.com/casadi/casadi/commit/add16382f236386fcdfe68086e4eeab445fb750b), changelist 3a40803, 7440867, 467c948, 8a29fad, 453d096, a5e52d9, 7875766, 0e648e6, bab6441, 7958451, 563c227, add1638. 
+The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [ffcb8f663b7af7af3c27512215c9e194d8699bcd](https://github.com/casadi/casadi/commit/ffcb8f663b7af7af3c27512215c9e194d8699bcd), changelist 011215d, 9d3ae1f, 7601826, a5dc96d, 75c23f4, 16ca2ce, c01a939, e409cbf, cc9f2bb, f076df0, a813f27, f980caa, fccd4cf, 6b0b13b, 922a05d, b502c1f, d3cd2ec, dcc82ef, 918058c, eb5aac6, 71c44c6, 8648392, 6427751, 5f3c277, 6b46d9e, 0d9817b, f2d68b3, 50909ad, ff0f033, 2b7204b, e2dfbe9, e1bb10a, 753827f, ffcb8f6. 
  Here's the log file for step 'trunktesterbot': 
 ```
 python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py" -passoptions="--ignore_memory_light --run_slow"
@@ -215,17 +215,17 @@ Number of equality constraint Jacobian evaluations   = 0
 Number of inequality constraint Jacobian evaluations = 6
 Number of Lagrangian Hessian evaluations             = 5
 Total CPU secs in IPOPT (w/o function evaluations)   =      0.000
-Total CPU secs in NLP function evaluations           =      0.004
+Total CPU secs in NLP function evaluations           =      0.000
 
 EXIT: Stopping optimization at current point as requested by user.
-time spent in eval_f: 3e-05 s. (11 calls, 0.00272727 ms. average)
-time spent in eval_grad_f: 4.3e-05 s. (7 calls, 0.00614286 ms. average)
-time spent in eval_g: 4.4e-05 s. (11 calls, 0.004 ms. average)
+time spent in eval_f: 2.6e-05 s. (11 calls, 0.00236364 ms. average)
+time spent in eval_grad_f: 4.4e-05 s. (7 calls, 0.00628571 ms. average)
+time spent in eval_g: 4.5e-05 s. (11 calls, 0.00409091 ms. average)
 time spent in eval_jac_g: 2.1e-05 s. (8 calls, 0.002625 ms. average)
-time spent in eval_h: 3.2e-05 s. (6 calls, 0.00533333 ms. average)
-time spent in main loop: 0.004188 s.
-time spent in callback function: 0.00064 s.
-time spent in callback preparation: 2.8e-05 s.
+time spent in eval_h: 3.1e-05 s. (6 calls, 0.00516667 ms. average)
+time spent in main loop: 0.004344 s.
+time spent in callback function: 0.000662 s.
+time spent in callback preparation: 2e-05 s.
 
 
 ==============================
