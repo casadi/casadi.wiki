@@ -1,4 +1,4 @@
-The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [4a2d0267a6b6790910798c45cb1c5223523e0999](https://github.com/casadi/casadi/commit/4a2d0267a6b6790910798c45cb1c5223523e0999), changelist ea14ee1, 4a2d026. 
+The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [1b2e4d50d6db96ca0025c84974be68bce0578905](https://github.com/casadi/casadi/commit/1b2e4d50d6db96ca0025c84974be68bce0578905), changelist 57e3982, 7bbee57, 2ae1881, e15cd6e, e49da66, 79c7c93, 11084fb, 9ab3d95, 59ffebd, 0755a93, 39287bb, 00d596e, 7871593, 47e967b, 560ab65, ce9cb18, afa9837, c5bad38, 97e7ba2, 0483ff1, 25a174e, 1b2e4d5. 
  Here's the log file for step 'trunktesterbot': 
 ```
 python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py" -passoptions="--ignore_memory_light --run_slow"
