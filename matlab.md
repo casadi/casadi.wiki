@@ -28,7 +28,8 @@ This is an incomplete list of missing or broken features in the MATLAB interface
  * Dictionaries (i.e. to hold options) has not been implemented.
  * IO scheme vectors currently uses the same syntax as CasADi C++. I.e. `nlp(x=v)` in Python corresponds to `nlpIn('x',v)` in MATLAB.
  * Callback functions have not been implemented.
+ * Operator overloading of `&`, `|` and `~` (`and`, `or` and  `not` in MATLAB) is not working
 
 # Examples:
- * Solve the Rosenbrock problem: [rosenbrock.m](https://gist.github.com/jaeandersson/da919f860537e9b7721a)
+ * Solve the Rosenbrock problem: [rosenbrock.m](https://github.com/casadi/casadi/blob/develop/test/matlab/rosenbrock.m)
  
