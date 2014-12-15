@@ -12,3 +12,6 @@ To be able to generate the effort, it is therefore necessary to compile the SWIG
  6. Compile CasADi from sources as described on the page https://github.com/casadi/casadi/wiki/InstallationInstructions, but setting 
 the flags WITH_MATLAB=ON, e.g. `cmake -DWITH_MATLAB=ON -DWITH_PYTHON=ON (+other arguments) ..`. Inspect the generated CMakeCache.txt and make sure the MATLAB/MEX related variables point to your MATLAB installation. The MATLAB interface will be installed to `${CMAKE_INSTALL_PREFIX}/matlab`.
  7. Start MATLAB and run the command `pathtool`. Add the path to the MATLAB interface (e.g. /home/myname/local/matlab).
+
+# Syntax and usage
+The syntax of the MATLAB interface follows the Python interface closely. The major differences are summarized in the user guide: http://casadi.sourceforge.net/users_guide/html/node9.html
