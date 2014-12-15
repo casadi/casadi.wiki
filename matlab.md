@@ -1,4 +1,4 @@
-A front-end MATLAB is under development in CasADi. Below you find instructions about how to install the front-end as well as current limitations. For more details and discussion, we refer to Github issue [#176](https://github.com/casadi/casadi/issues/176). Note that the front-end is still very rudimentary and the recommendation is to instead use the (stable) Python front-end.
+A front-end MATLAB is under development in CasADi. Below you find instructions about how to install the front-end as well as current limitations. For more details and discussion, we refer to Github issue [#176](https://github.com/casadi/casadi/issues/176). **Note that the front-end is still very rudimentary and the recommendation is to instead use the (stable) Python front-end.**
 
 # Installation instructions
 CasADi's MATLAB front-end uses an extension of [SWIG](http://swig.org) - the software used to generate CasADi's Python front-end. The work on extending the SWIG to support MATLAB is a collaborate effort and we refer to the swig-devel mailing list (cf. [this page](http://www.swig.org/mail.html)) for detailed discussions on how this work is progressing.
