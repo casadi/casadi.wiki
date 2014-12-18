@@ -1,4 +1,4 @@
-The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [34f2a9c45cd7cf4b08364d6c4c5f3bf8197bce0f](https://github.com/casadi/casadi/commit/34f2a9c45cd7cf4b08364d6c4c5f3bf8197bce0f), changelist 1f5ae53, 88217bc, 71e6207, d877b32, 4270ace, 631a3bf, 3299445, e34e124, 858d793, d960cc2, 2c6e518, 52b53a3, 8d22689, b651f16, 50b7871, b3c43d6, 55459b4, dc634e0, 34f2a9c. 
+The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [cafe068433357186775bf53c17c5ebb7fc3c914c](https://github.com/casadi/casadi/commit/cafe068433357186775bf53c17c5ebb7fc3c914c), changelist c3b54b8, 06420e1, 3029d96, b4c1342, 81807f3, 894fdc8, af9f587, 6c7554b, 9b89183, cafe068. 
  Here's the log file for step 'trunktesterbot': 
 ```
 python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py" -passoptions="--ignore_memory_light --run_slow"
@@ -15,13 +15,13 @@ DleSolvers 3 [('simple', {'linear_solver': 'csparse'}), ('fixed_smith', {'freq_d
 CleSolvers 1 [('simple', {'linear_solver': 'csparse'})]
 LrDpleSolvers 1 [('lifting', {'lrdle_solver_options': {'max_iter': 100, 'tol': 1e-13}, 'form': 'B', 'lrdle_solver': 'smith'})]
 LrDleSolvers 2 [('smith', {'max_iter': 100, 'tol': 1e-13}), ('fixed_smith', {'iter': 100})]
-<function test_dple_CH at 0x2ae44aa31758>
-slow <function test_dple_CH at 0x2ae44aa31758>
-<function test_custom2 at 0x2ae44aa317d0>
-<function test_dle_small at 0x2ae44aa31848>
-<function test_cle_small at 0x2ae44aa318c0>
-<function test_dple_small at 0x2ae44aa31938>
-<function test_dple_large at 0x2ae44aa319b0>
+<function test_dple_CH at 0x2b3758294668>
+slow <function test_dple_CH at 0x2b3758294668>
+<function test_custom2 at 0x2b37582946e0>
+<function test_dle_small at 0x2b3758294758>
+<function test_cle_small at 0x2b37582947d0>
+<function test_dple_small at 0x2b3758294848>
+<function test_dple_large at 0x2b37582948c0>
 ['control.py', '-v']
 2
 3
@@ -402,163 +402,163 @@ c [Compressed Column Storage: 5x3, dense, Compressed Column Storage: 5x3, dense,
 {'verbose': False, 'gather_stats': False, 'form': 'A', 'inputs_check': True, 'eps_unstable': 0.0001, 'const_dim': True, 'ad_mode': 'automatic', 'error_unstable': False, 'pos_def': False, 'regularity_check': True, 'name': 'unnamed_lifting_lr_dple_solver'}
 slicot {'linear_solver': 'csparse'}
 (2, 1)
-eval [ms]:  0.100135803223
+eval [ms]:  0.093936920166
 slicot {'linear_solver': 'csparse'}
 (3, 1)
-eval [ms]:  0.0560283660889
+eval [ms]:  0.053882598877
 slicot {'linear_solver': 'csparse'}
 (4, 1)
-eval [ms]:  0.0560283660889
+eval [ms]:  0.0548362731934
 slicot {'linear_solver': 'csparse'}
 (8, 1)
-eval [ms]:  0.152826309204
+eval [ms]:  0.147104263306
 slicot {'linear_solver': 'csparse'}
 (16, 1)
-eval [ms]:  0.645160675049
+eval [ms]:  0.591039657593
 slicot {'linear_solver': 'csparse'}
 (32, 1)
-eval [ms]:  2.82597541809
+eval [ms]:  2.7539730072
 slicot {'linear_solver': 'csparse'}
 (2, 2)
-eval [ms]:  0.101089477539
+eval [ms]:  0.0889301300049
 slicot {'linear_solver': 'csparse'}
 (3, 2)
-eval [ms]:  0.0870227813721
+eval [ms]:  0.0779628753662
 slicot {'linear_solver': 'csparse'}
 (4, 2)
-eval [ms]:  0.0760555267334
+eval [ms]:  0.0739097595215
 slicot {'linear_solver': 'csparse'}
 (8, 2)
-eval [ms]:  0.221014022827
+eval [ms]:  0.216960906982
 slicot {'linear_solver': 'csparse'}
 (16, 2)
-eval [ms]:  0.710010528564
+eval [ms]:  0.701904296875
 slicot {'linear_solver': 'csparse'}
 (32, 2)
-eval [ms]:  3.22985649109
+eval [ms]:  3.19004058838
 slicot {'linear_solver': 'csparse'}
 (2, 3)
-eval [ms]:  0.0858306884766
+eval [ms]:  0.0739097595215
 slicot {'linear_solver': 'csparse'}
 (3, 3)
-eval [ms]:  0.0920295715332
+eval [ms]:  0.0839233398438
 slicot {'linear_solver': 'csparse'}
 (4, 3)
-eval [ms]:  0.105857849121
+eval [ms]:  0.104188919067
 slicot {'linear_solver': 'csparse'}
 (8, 3)
-eval [ms]:  0.255823135376
+eval [ms]:  0.255107879639
 slicot {'linear_solver': 'csparse'}
 (16, 3)
-eval [ms]:  1.01494789124
+eval [ms]:  1.00207328796
 slicot {'linear_solver': 'csparse'}
 (32, 3)
-eval [ms]:  4.71782684326
+eval [ms]:  4.69183921814
 slicot {'linear_solver': 'csparse'}
 (2, 4)
-eval [ms]:  0.0901222229004
+eval [ms]:  0.0791549682617
 slicot {'linear_solver': 'csparse'}
 (3, 4)
-eval [ms]:  0.100135803223
-slicot {'linear_solver': 'csparse'}
-(4, 4)
-eval [ms]:  0.110149383545
-slicot {'linear_solver': 'csparse'}
-(8, 4)
-eval [ms]:  0.338077545166
-slicot {'linear_solver': 'csparse'}
-(16, 4)
-eval [ms]:  1.19090080261
-slicot {'linear_solver': 'csparse'}
-(32, 4)
-eval [ms]:  5.88512420654
-slicot {'linear_solver': 'csparse'}
-(2, 5)
 eval [ms]:  0.0920295715332
 slicot {'linear_solver': 'csparse'}
-(3, 5)
+(4, 4)
 eval [ms]:  0.108957290649
 slicot {'linear_solver': 'csparse'}
+(8, 4)
+eval [ms]:  0.336885452271
+slicot {'linear_solver': 'csparse'}
+(16, 4)
+eval [ms]:  1.13797187805
+slicot {'linear_solver': 'csparse'}
+(32, 4)
+eval [ms]:  5.85103034973
+slicot {'linear_solver': 'csparse'}
+(2, 5)
+eval [ms]:  0.0820159912109
+slicot {'linear_solver': 'csparse'}
+(3, 5)
+eval [ms]:  0.0991821289062
+slicot {'linear_solver': 'csparse'}
 (4, 5)
-eval [ms]:  0.129222869873
+eval [ms]:  0.127077102661
 slicot {'linear_solver': 'csparse'}
 (8, 5)
-eval [ms]:  0.383138656616
+eval [ms]:  0.379800796509
 slicot {'linear_solver': 'csparse'}
 (16, 5)
-eval [ms]:  1.54304504395
+eval [ms]:  1.52182579041
 slicot {'linear_solver': 'csparse'}
 (32, 5)
-eval [ms]:  6.84595108032
+eval [ms]:  6.81591033936
 simple {'linear_solver': 'csparse'}
 (2, 1)
-eval [ms]:  0.0450611114502
+eval [ms]:  0.0460147857666
 simple {'linear_solver': 'csparse'}
 (3, 1)
-eval [ms]:  0.028133392334
+eval [ms]:  0.0269412994385
 simple {'linear_solver': 'csparse'}
 (4, 1)
-eval [ms]:  0.0429153442383
+eval [ms]:  0.0419616699219
 simple {'linear_solver': 'csparse'}
 (8, 1)
-eval [ms]:  0.49901008606
+eval [ms]:  0.493049621582
 simple {'linear_solver': 'csparse'}
 (16, 1)
-eval [ms]:  20.5860137939
+eval [ms]:  20.6191539764
 simple {'linear_solver': 'csparse'}
 (32, 1)
-eval [ms]:  1184.37194824
+eval [ms]:  1179.20184135
 simple {'linear_solver': 'csparse'}
 (2, 2)
-eval [ms]:  0.0410079956055
+eval [ms]:  0.0391006469727
 simple {'linear_solver': 'csparse'}
 (3, 2)
-eval [ms]:  0.0488758087158
+eval [ms]:  0.0491142272949
 simple {'linear_solver': 'csparse'}
 (4, 2)
 eval [ms]:  0.0970363616943
 simple {'linear_solver': 'csparse'}
 (8, 2)
-eval [ms]:  1.87301635742
+eval [ms]:  1.86705589294
 simple {'linear_solver': 'csparse'}
 (16, 2)
-eval [ms]:  89.791059494
+eval [ms]:  89.5569324493
 simple {'linear_solver': 'csparse'}
 (2, 3)
-eval [ms]:  0.0419616699219
+eval [ms]:  0.0479221343994
 simple {'linear_solver': 'csparse'}
 (3, 3)
-eval [ms]:  0.0629425048828
+eval [ms]:  0.0638961791992
 simple {'linear_solver': 'csparse'}
 (4, 3)
-eval [ms]:  0.144958496094
+eval [ms]:  0.144004821777
 simple {'linear_solver': 'csparse'}
 (8, 3)
-eval [ms]:  3.12900543213
+eval [ms]:  3.12304496765
 simple {'linear_solver': 'csparse'}
 (2, 4)
-eval [ms]:  0.0510215759277
+eval [ms]:  0.0410079956055
 simple {'linear_solver': 'csparse'}
 (3, 4)
-eval [ms]:  0.0851154327393
+eval [ms]:  0.0789165496826
 simple {'linear_solver': 'csparse'}
 (4, 4)
-eval [ms]:  0.193119049072
+eval [ms]:  0.195026397705
 simple {'linear_solver': 'csparse'}
 (8, 4)
-eval [ms]:  4.38809394836
+eval [ms]:  4.36496734619
 simple {'linear_solver': 'csparse'}
 (2, 5)
-eval [ms]:  0.0450611114502
+eval [ms]:  0.0560283660889
 simple {'linear_solver': 'csparse'}
 (3, 5)
 eval [ms]:  0.0951290130615
 simple {'linear_solver': 'csparse'}
 (4, 5)
-eval [ms]:  0.224828720093
+eval [ms]:  0.227928161621
 simple {'linear_solver': 'csparse'}
 (8, 5)
-eval [ms]:  5.7520866394
+eval [ms]:  5.66005706787
 slicot {'linear_solver': 'csparse'}
 (2, 1)
 slicot {'linear_solver': 'csparse'}
@@ -626,7 +626,7 @@ AssertionError: In : : output(0) evaluation error.
  [digits=9] at elem(0,0):  6.7009108007004166e+00 <-> 4.4456572233121223e+00  scaled by 1
 
 ----------------------------------------------------------------------
-Ran 7 tests in 28.034s
+Ran 7 tests in 27.039s
 
 FAILED (failures=1, skipped=1)
 
