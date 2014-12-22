@@ -22,7 +22,6 @@ This is an incomplete list of missing or broken features in the MATLAB interface
 
  * The generated interface is not deleted properly if you close MATLAB with existing CasADi objects. Always run the command `clean` before closing MATLAB. This is a SWIG issue.
  * Some print-out, in particular from interfaced third-party tools such as IPOPT, will be done to "standard out" and not to the MATLAB command line using the `mexPrintf` command. We recommend you start MATLAB from the command line, using e.g. `matlab -nodesktop`, since the "standard out" and the MATLAB command line then coincide.
- * Slicing and indexing has not yet been implemented, i.e. you can't currently do "A(2,3)" or "B(3) = C" on CasADi objects.
  * Vertical concatenation ([a;b;c] in MATLAB) and horizontal concatenation ([a b c] in MATLAB) is not working using the expected syntax. The interim syntax `SX.casadi_vertcat({a,b,c})`, `SX.casadi_horzcat({a,b,c})` can be used to achieve the same thing.
  * Automatic type conversion works if the converted object is on the right, but not on the left. I.e. if `a = SX.sym('a')`, then `a - 3` works but `3 - a` doesn't. The workaround is to use an explicit type cast: `SX(3) - a`.
  * Dictionaries (i.e. to hold options) has not been implemented.
