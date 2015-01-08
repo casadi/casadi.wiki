@@ -1,4 +1,4 @@
-The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [d8021ca57e8ad7a0b37ec5e14f18b8246b57a770](https://github.com/casadi/casadi/commit/d8021ca57e8ad7a0b37ec5e14f18b8246b57a770), changelist 2600b09, 71c1780, df76c11, 070b24a, 6d1e9c0, 17dee4d, 8db23cf, 3198dfe, e65b7d1, e0d5083, b5d7b35, 7c6af96, 96704fc, 40acf37, 357c7d1, c4337ec, d8021ca. 
+The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [7d931f97ba2edefac9167a50a169ccbb5dc4fdbf](https://github.com/casadi/casadi/commit/7d931f97ba2edefac9167a50a169ccbb5dc4fdbf), changelist . 
  Here's the log file for step 'trunktesterbot': 
 ```
 python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py" -passoptions="--ignore_memory_light --run_slow"
@@ -74,28 +74,8 @@ Running test in ../docs/api/examples
 11. idas.py
 12. jacobian.py
 13. dulmageMendelsohn.py
-In ../docs/api/examples/matrix, dulmageMendelsohn.py failed:
-==============================
-returncode:  1
-
-Traceback (most recent call last):
-  File "dulmageMendelsohn.py", line 30, in <module>
-    A = blkdiag([1,b1,b2,15])
-NameError: name 'blkdiag' is not defined
-
-==============================
 14. coloring.py
 15. stronglyConnectedComponents.py
-In ../docs/api/examples/matrix, stronglyConnectedComponents.py failed:
-==============================
-returncode:  1
-
-Traceback (most recent call last):
-  File "stronglyConnectedComponents.py", line 28, in <module>
-    A = blkdiag([1,DMatrix([[2,3],[3,4]]),DMatrix([[5,6,7],[6,8,9],[7,9,10]]),11])
-NameError: name 'blkdiag' is not defined
-
-==============================
 16. createParent.py
 17. matrix_expand.py
 18. veccat.py
@@ -113,7 +93,88 @@ NameError: name 'blkdiag' is not defined
 30. exacthessian.py
 31. ipopt.py
 32. LinearSolver.py
-Ran 32 tests, 2 fails.
-make: *** [examples_indoc_py] Error 1
+Ran 32 tests, 0 fails.
+python internal/test_cpp.py '../docs/api/examples' -memcheck
+Compiling
+make[1]: Entering directory `/home/casadibot/slaves/linuxbot/full/source/docs/api/examples'
+cp SX/SXaddition.cc _temp.cc
+ctemplate/compiler.sh _temp
+ctemplate/linker.sh _temp
+rm _temp.cc _temp.o
+mv _temp.run SX/SXaddition.run
+cp Function/customfunction_c.cc _temp.cc
+ctemplate/compiler.sh _temp
+ctemplate/linker.sh _temp
+rm _temp.cc _temp.o
+mv _temp.run Function/customfunction_c.run
+cp misc/all.cc _temp.cc
+ctemplate/compiler.sh _temp
+make[1]: Leaving directory `/home/casadibot/slaves/linuxbot/full/source/docs/api/examples'
+
+In file included from /home/casadibot/slaves/linuxbot/full/source/./casadi/core/matrix/matrix.hpp:31:0,
+                 from /home/casadibot/slaves/linuxbot/full/source/./casadi/core/matrix/matrix_tools.hpp:29,
+                 from _temp.cc:1:
+_temp.cc: In function ‘int main(int, char**)’:
+/home/casadibot/slaves/linuxbot/full/source/./casadi/core/matrix/../casadi_exception.hpp:128:11: error: cannot convert ‘casadi::Matrix<double>’ to ‘bool’ in assignment
+     is_ok = x; \
+           ^
+/home/casadibot/slaves/linuxbot/full/source/./casadi/core/matrix/../casadi_exception.hpp:144:26: note: in expansion of macro ‘casadi_assert_message’
+ #define casadi_assert(x) casadi_assert_message(x, "Please notify the CasADi developers.")
+                          ^
+_temp.cc:11:3: note: in expansion of macro ‘casadi_assert’
+   casadi_assert(!all(d));
+   ^
+/home/casadibot/slaves/linuxbot/full/source/./casadi/core/matrix/../casadi_exception.hpp:128:11: error: cannot convert ‘casadi::Matrix<double>’ to ‘bool’ in assignment
+     is_ok = x; \
+           ^
+/home/casadibot/slaves/linuxbot/full/source/./casadi/core/matrix/../casadi_exception.hpp:144:26: note: in expansion of macro ‘casadi_assert_message’
+ #define casadi_assert(x) casadi_assert_message(x, "Please notify the CasADi developers.")
+                          ^
+_temp.cc:12:3: note: in expansion of macro ‘casadi_assert’
+   casadi_assert(!any(d));
+   ^
+/home/casadibot/slaves/linuxbot/full/source/./casadi/core/matrix/../casadi_exception.hpp:128:11: error: cannot convert ‘casadi::Matrix<double>’ to ‘bool’ in assignment
+     is_ok = x; \
+           ^
+/home/casadibot/slaves/linuxbot/full/source/./casadi/core/matrix/../casadi_exception.hpp:144:26: note: in expansion of macro ‘casadi_assert_message’
+ #define casadi_assert(x) casadi_assert_message(x, "Please notify the CasADi developers.")
+                          ^
+_temp.cc:20:3: note: in expansion of macro ‘casadi_assert’
+   casadi_assert(!all(d));
+   ^
+/home/casadibot/slaves/linuxbot/full/source/./casadi/core/matrix/../casadi_exception.hpp:128:11: error: cannot convert ‘casadi::Matrix<double>’ to ‘bool’ in assignment
+     is_ok = x; \
+           ^
+/home/casadibot/slaves/linuxbot/full/source/./casadi/core/matrix/../casadi_exception.hpp:144:26: note: in expansion of macro ‘casadi_assert_message’
+ #define casadi_assert(x) casadi_assert_message(x, "Please notify the CasADi developers.")
+                          ^
+_temp.cc:21:3: note: in expansion of macro ‘casadi_assert’
+   casadi_assert(any(d));
+   ^
+/home/casadibot/slaves/linuxbot/full/source/./casadi/core/matrix/../casadi_exception.hpp:128:11: error: cannot convert ‘casadi::Matrix<double>’ to ‘bool’ in assignment
+     is_ok = x; \
+           ^
+/home/casadibot/slaves/linuxbot/full/source/./casadi/core/matrix/../casadi_exception.hpp:144:26: note: in expansion of macro ‘casadi_assert_message’
+ #define casadi_assert(x) casadi_assert_message(x, "Please notify the CasADi developers.")
+                          ^
+_temp.cc:28:3: note: in expansion of macro ‘casadi_assert’
+   casadi_assert(all(d));
+   ^
+/home/casadibot/slaves/linuxbot/full/source/./casadi/core/matrix/../casadi_exception.hpp:128:11: error: cannot convert ‘casadi::Matrix<double>’ to ‘bool’ in assignment
+     is_ok = x; \
+           ^
+/home/casadibot/slaves/linuxbot/full/source/./casadi/core/matrix/../casadi_exception.hpp:144:26: note: in expansion of macro ‘casadi_assert_message’
+ #define casadi_assert(x) casadi_assert_message(x, "Please notify the CasADi developers.")
+                          ^
+_temp.cc:29:3: note: in expansion of macro ‘casadi_assert’
+   casadi_assert(any(d));
+   ^
+make[1]: *** [misc/all.run] Error 1
+
+Traceback (most recent call last):
+  File "internal/test_cpp.py", line 40, in <module>
+    raise Exception("Was unable to compile.")
+Exception: Was unable to compile.
+make: *** [examples_indoc_cpp] Error 1
 
 ```
