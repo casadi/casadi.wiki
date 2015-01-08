@@ -1,2 +1,119 @@
-The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [8d69ceee9b0063dc2d2f4942f9d28131058cb55c](https://github.com/casadi/casadi/commit/8d69ceee9b0063dc2d2f4942f9d28131058cb55c), changelist fde7013, 9cbc7a2, cd393a6, fd90be8, fad7de6, a59a7a0, ef78a53, d26269f, 5dc6faf, 2cf846f, 74def37, e2873e0, a4c4b60, b223b8b, b658c63, 633ecba, 808f5bb, 5aac7aa, 697b9eb, c9e9d7d, 8a6adc5, b700168, fa751f4, 5f48ea7, f3c1799, 932e232, f7d3d6e, 74d2122, d2cea25, 51052ee, 691148f, 5d9b9ae, 7e7bc01, 842042a, 67e38f6, 3e5b906, 975253b, fc52411, be64070, f56f18e, b7c32e5, d02cbfa, 9e59b98, 8680473, 6bbf217, fa89b35, 5acacb6, 640720b, c07d7bd, fa737a4, dd2fd9f, 1c8ea91, f4cf5d2, 5b96851, 018c12b, f94b865, f8af1ff, 20b0885, 59fa8da, 62e9936, ebfa08f, 7030e09, f3cf63c, ea0cc7c, 62816ca, 6473512, a8bd035, f8b0d2e, ae499d2, 1b4a991, 32c52a9, 6bbe565, 63b2c7c, c817a1e, 448443e, 0a7dc74, 60219a4, 403f1aa, d4308e9, 1e5658d, e3e047e, 685680c, 651f755, 1adfb57, 9a4d883, f7c00c9, 1cd78df, 0c3c2a4, a0ce026, f025c5d, 5a896de, da1aa7a, f32493e, 7076db1, f2f2a8c, 90c954e, 3e42b7d, 49b6bfa, a98885c, a243213, 47d3c4d, c16b145, 2eceb2b, 3e04dd6, a17a419, 72ca163, eabec3e, c4420c6, d08961d, 8e36727, f1e0a28, e69c620, 81ce32c, 8db1e13, cd7a28b, 8b42186, de83918, dbc66f5, d3e25e2, afd90a2, 1c7d49b, f387351, aad268c, 1ea4e56, 6af2fc1, 8d69cee. 
- 
+The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [d8021ca57e8ad7a0b37ec5e14f18b8246b57a770](https://github.com/casadi/casadi/commit/d8021ca57e8ad7a0b37ec5e14f18b8246b57a770), changelist 2600b09, 71c1780, df76c11, 070b24a, 6d1e9c0, 17dee4d, 8db23cf, 3198dfe, e65b7d1, e0d5083, b5d7b35, 7c6af96, 96704fc, 40acf37, 357c7d1, c4337ec, d8021ca. 
+ Here's the log file for step 'trunktesterbot': 
+```
+python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py" -passoptions="--ignore_memory_light --run_slow"
+Running test in python
+01. tools.py
+02. qcqpsolver.py
+03. linearsolver.py
+04. control.py
+05. misc.py
+06. homotopynlp.py
+07. qpsolver.py
+08. typemaps.py
+09. sparsity.py
+10. symbolic.py
+11. sdp.py
+12. implicitfunction.py
+13. integration.py
+14. simulator.py
+15. typemaps_futurediv.py
+16. matrix.py
+17. ocp.py
+18. mx.py
+19. nlp.py
+20. vectortools.py
+21. function.py
+22. lpsolver.py
+23. ad.py
+24. socpsolver.py
+25. sx.py
+26. mx_jacobian_sparsity.py
+Ran 26 tests, 0 fails.
+python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py" -memcheck -passoptions="--ignore_memory_heavy --run_slow"
+Running test in python
+01. tools.py
+02. qcqpsolver.py
+03. linearsolver.py
+04. control.py
+05. misc.py
+06. homotopynlp.py
+07. qpsolver.py
+08. typemaps.py
+09. sparsity.py
+10. symbolic.py
+11. sdp.py
+12. implicitfunction.py
+13. integration.py
+14. simulator.py
+15. typemaps_futurediv.py
+16. matrix.py
+17. ocp.py
+18. mx.py
+19. nlp.py
+20. vectortools.py
+21. function.py
+22. lpsolver.py
+23. ad.py
+24. socpsolver.py
+25. sx.py
+26. mx_jacobian_sparsity.py
+Ran 26 tests, 0 fails.
+python internal/test_py.py '../docs/api/examples'
+Running test in ../docs/api/examples
+01. ssym.py
+02. jacSparsity.py
+03. generateCode.py
+04. SXFunction_constr_py.py
+05. symbolicsubstitution.py
+06. countNodes.py
+07. tolerance.py
+08. simulator.py
+09. controlsimulator.py
+10. monodromy.py
+11. idas.py
+12. jacobian.py
+13. dulmageMendelsohn.py
+In ../docs/api/examples/matrix, dulmageMendelsohn.py failed:
+==============================
+returncode:  1
+
+Traceback (most recent call last):
+  File "dulmageMendelsohn.py", line 30, in <module>
+    A = blkdiag([1,b1,b2,15])
+NameError: name 'blkdiag' is not defined
+
+==============================
+14. coloring.py
+15. stronglyConnectedComponents.py
+In ../docs/api/examples/matrix, stronglyConnectedComponents.py failed:
+==============================
+returncode:  1
+
+Traceback (most recent call last):
+  File "stronglyConnectedComponents.py", line 28, in <module>
+    A = blkdiag([1,DMatrix([[2,3],[3,4]]),DMatrix([[5,6,7],[6,8,9],[7,9,10]]),11])
+NameError: name 'blkdiag' is not defined
+
+==============================
+16. createParent.py
+17. matrix_expand.py
+18. veccat.py
+19. expand.py
+20. customfunction.py
+21. parallelizer.py
+22. limitPrinting.py
+23. assertion.py
+24. printme.py
+25. dotdraw.py
+26. callback.py
+27. KinsolSolver.py
+28. NewtonImplicitSolver.py
+29. NLPImplicitSolver.py
+30. exacthessian.py
+31. ipopt.py
+32. LinearSolver.py
+Ran 32 tests, 2 fails.
+make: *** [examples_indoc_py] Error 1
+
+```
