@@ -1,2 +1,10 @@
-The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [868b472cbf087c29ff1be7672738b409bbefe690](https://github.com/casadi/casadi/commit/868b472cbf087c29ff1be7672738b409bbefe690), changelist 7d931f9, 23a65c5, d821dc5, c8d7be8, 7e0a614, 6062337, 8bf4ea8, 61aaa00, 1f3b5b7, a1df0a2, 1f9cc92, 43e52d3, 40f6f63, 8259fc2, f3d3a25, 868b472. 
- 
+The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [b041fcb9e5849d1213b536e80266a021d4cc530e](https://github.com/casadi/casadi/commit/b041fcb9e5849d1213b536e80266a021d4cc530e), changelist b041fcb. 
+ Here's the log file for step 'testbot update': 
+```
+ssh: Could not resolve hostname github.com: Name or service not known
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+
+```
