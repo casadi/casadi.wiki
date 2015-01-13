@@ -103,7 +103,7 @@ cd build
 
 Generate a makefile and build
 ```
-cmake ..
+cmake -DWITH_PYTHON=ON ..
 ```
 
 Look at the output and make sure that CMake was able to find the software that you wanted to use together with CasADi. If a certain software was not found correctly, edit the CMakeCache.txt file which should have been generated in your build directory. Note that CasADi will only compile interfaces to software it is able to locate. In particular, you might want to change `PYTHON_PREFIX` if you do not wish CasADi to be installed into your Python distribution.
@@ -116,11 +116,6 @@ make
 sudo make install
 ```
 
-To be able to use the Python interface you can install it in a place where your Python distribution can find it:
-```
-sudo make install_python
-```
-
 If you installed CasADi's Python front-end into a non-standard location (by setting the flag `PYTHON_PREFIX`, see above), make sure that the module is in your Python path, e.g. by inserting 
 ` export PYTHONPATH=:${PYTHONPATH}:<python_prefix>` into your .bashrc file:
 
@@ -129,7 +124,7 @@ The html API documentation is built as a separate target:
 make doc
 ```
 
-You may run the unittests to see if the installation was successful:
+You may run the unit tests to see if the installation was successful:
 ```
 cd .. # Go back to the main casadi source directory
 cd test/python
