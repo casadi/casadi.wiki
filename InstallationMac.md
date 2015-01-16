@@ -71,7 +71,7 @@ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HOME/local/lib
 Compile and run the test suite to make sure that the installation was successful:
 ```
 make
-make install install_python
+make install
 cd ../test/python
 python alltests.py
 ```
