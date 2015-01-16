@@ -54,6 +54,7 @@ Configure and build. We recommend you to install everything locally, for example
 ```
 cd casadi; mkdir build; cd build
 cmake \
+  -DWITH_PYTHON=ON \
   -DCMAKE_INSTALL_PREFIX:PATH=~/local \
   -DPYTHON_PREFIX:PATH=~/local \
   -DPYTHON_LIBRARY:FILEPATH=`python-config --prefix`/lib/libpython2.7.dylib \
