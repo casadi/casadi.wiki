@@ -44,7 +44,7 @@ If you wish to build IPOPT from sources, just follow the instructions for [Linux
 After IPOPT has been installed, you might want to install additional linear solvers. For more information on this, check IPOPT's webpage or the [following instructions for obtaining HSL](Obtaining-HSL).
 
 ## Compiling CasADi
-With the dependencies in place, compile CasADi from sources.
+With the dependencies in place, compile CasADi from sources. **We strongly recommend you to use clang/clang++ as the C/C++ compiler, which is the default compiler on newer OS X.**
 
 Go to some a directory of choice and checkout CasADi from Github. We recommend you to get the "master" branch, which contains the latest release (for information about other branches, see the [installation instructions for Linux](InstallationLinux)):
  * `cd ~/src` (or any other directory where you want to keep your sources)
