@@ -45,7 +45,7 @@ References:
 
 # News
 *23 January 2014:*<br>
-Version 2.2.0 has now been released. For this release we put a major effort towards a Matlab interface. See the [list of changes](wiki/Changes-v2.1.0-to-v2.2.0) for a list of changes from the previous release. Also see the [changes from the release to the current trunk version](wiki/Changes-v2.2.0-to-v2.3.0). Check the [documentation for this release](http://docs.casadi.org/2.2.0).
+Version 2.2.0 has now been released. For this release we put a major effort towards a [Matlab interface](wiki/matlab). See the [list of changes](wiki/Changes-v2.1.0-to-v2.2.0) for a list of changes from the previous release. Also see the [changes from the release to the current trunk version](wiki/Changes-v2.2.0-to-v2.3.0). Check the [documentation for this release](http://docs.casadi.org/2.2.0).
 
 *11 October 2014:*<br>
 Version 2.1.0 has now been released. See the [list of changes](wiki/Changes-v2.0.0-to-v2.1.0) for a list of changes from the previous release. Also see the [changes from the release to the current trunk version](wiki/Changes-v2.1.0-to-v2.2.0). Check the [documentation for this release](http://docs.casadi.org/2.1.0).
