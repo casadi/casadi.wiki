@@ -44,11 +44,11 @@ References:
 [Admin howto](wiki/adminhowto) | [Repo structure](wiki/repostructure)
 
 # News
-*23 January 2014:*<br>
+*23 January 2015:*<br>
 Version 2.2.0 has now been released. For this release we put a major effort towards a [Matlab interface](wiki/matlab). See the [list of changes](wiki/Changes-v2.1.0-to-v2.2.0) for a list of changes from the previous release. Also see the [changes from the release to the current trunk version](wiki/Changes-v2.2.0-to-v2.3.0). Check the [documentation for this release](http://docs.casadi.org/2.2.0).
 
 *11 October 2014:*<br>
-Version 2.1.0 has now been released. See the [list of changes](wiki/Changes-v2.0.0-to-v2.1.0) for a list of changes from the previous release. Also see the [changes from the release to the current trunk version](wiki/Changes-v2.1.0-to-v2.2.0). Check the [documentation for this release](http://docs.casadi.org/2.1.0).
+Version 2.1.0 has now been released. See the [list of changes](wiki/Changes-v2.0.0-to-v2.1.0) for a list of changes from the previous release. Check the [documentation for this release](http://docs.casadi.org/2.1.0).
 
 *25 July 2014:*<br>
 Version 2.0.0 has now been released. See the [list of changes](wiki/Changes-v1.9.0-to-v2.0.0) for a list of changes from the previous release. Check the [documentation for this release](http://docs.casadi.org/2.0.0).
