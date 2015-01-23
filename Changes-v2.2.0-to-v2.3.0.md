@@ -1,0 +1,4 @@
+Changes v2.2.0 to v2.3.0:
+ * The syntax: `MX.repmat(A,n,m)` is no longer available, only `repmat(A,n,m)`. For disambiguation, use an explicit type cast: `repmat(SX(4),n,m)`. Cf. [#1300](https://github.com/casadi/casadi/issues/1300)
+ * `sparse(A)` has been renamed `sparsify(A)` (for for turning numerically zero entries into structurally zero entries). The syntax for creating a sparse matrix, e.g. `MX.sparse(n,m)`, is unchanged. Cf. [#1300](https://github.com/casadi/casadi/issues/1300)
+ * `dense(A)` has been renamed `densify(A)` (for for turning structurally zero entries into numerically zero entries). The syntax for creating a dense sparsity patterns, `Sparsity.dense(n,m)`, is unchanged. Cf. [#1300](https://github.com/casadi/casadi/issues/1300)
