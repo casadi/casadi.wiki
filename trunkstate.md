@@ -1,4 +1,4 @@
-The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [2d905023537e339123056861b976317fcb12bdc2](https://github.com/casadi/casadi/commit/2d905023537e339123056861b976317fcb12bdc2), changelist . 
+The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [1c4db55921bb211d1fd73647daddbd425e028c41](https://github.com/casadi/casadi/commit/1c4db55921bb211d1fd73647daddbd425e028c41), changelist . 
  Here's the log file for step 'trunktesterbot': 
 ```
 python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py" -passoptions="--ignore_memory_light --run_slow"
@@ -75,146 +75,6 @@ Running test in ../docs/api/examples
 12. jacobian.py
 13. dulmageMendelsohn.py
 14. coloring.py
-In ../docs/api/examples/matrix, coloring.py failed:
-==============================
-returncode:  1
-================================================================================
-Original:
-IMatrix(
-[[1, 00, 00, 00, 00], 
- [00, 1, 00, 00, 00], 
- [00, 00, 1, 00, 00], 
- [00, 00, 00, 1, 00], 
- [00, 00, 00, 00, 1]])
-Colored: 
-IMatrix([1, 1, 1, 1, 1])
-================================================================================
-Original:
-IMatrix(
-[[1, 1, 1, 1, 1, 1, 1, 1, 1, 1], 
- [1, 1, 1, 1, 1, 1, 1, 1, 1, 1], 
- [1, 1, 1, 1, 1, 1, 1, 1, 1, 1], 
- [1, 1, 1, 1, 1, 1, 1, 1, 1, 1], 
- [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]])
-Colored: 
-IMatrix(
-[[1, 00, 00, 00, 00, 00, 00, 00, 00, 00], 
- [00, 1, 00, 00, 00, 00, 00, 00, 00, 00], 
- [00, 00, 1, 00, 00, 00, 00, 00, 00, 00], 
- [00, 00, 00, 1, 00, 00, 00, 00, 00, 00], 
- [00, 00, 00, 00, 1, 00, 00, 00, 00, 00], 
- [00, 00, 00, 00, 00, 1, 00, 00, 00, 00], 
- [00, 00, 00, 00, 00, 00, 1, 00, 00, 00], 
- [00, 00, 00, 00, 00, 00, 00, 1, 00, 00], 
- [00, 00, 00, 00, 00, 00, 00, 00, 1, 00], 
- [00, 00, 00, 00, 00, 00, 00, 00, 00, 1]])
-================================================================================
-Original:
-IMatrix(
-[[1, 00, 00, 00, 1], 
- [00, 1, 00, 00, 00], 
- [00, 00, 1, 00, 00], 
- [00, 00, 00, 1, 00], 
- [00, 00, 00, 00, 1]])
-Colored: 
-IMatrix(
-[[1, 00], 
- [1, 00], 
- [1, 00], 
- [1, 00], 
- [00, 1]])
-================================================================================
-Original:
-IMatrix(
-[[1, 00, 00, 00, 00], 
- [00, 1, 00, 00, 00], 
- [00, 00, 1, 00, 00], 
- [00, 00, 00, 1, 00], 
- [1, 00, 00, 00, 1]])
-Colored: 
-IMatrix(
-[[1, 00], 
- [1, 00], 
- [1, 00], 
- [1, 00], 
- [00, 1]])
-================================================================================
-Original:
-IMatrix(
-[[1, 1, 1, 1, 1], 
- [00, 1, 00, 00, 00], 
- [00, 00, 1, 00, 00], 
- [00, 00, 00, 1, 00], 
- [00, 00, 00, 00, 1]])
-Colored: 
-IMatrix(
-[[1, 00, 00, 00, 00], 
- [00, 1, 00, 00, 00], 
- [00, 00, 1, 00, 00], 
- [00, 00, 00, 1, 00], 
- [00, 00, 00, 00, 1]])
-================================================================================
-Original:
-IMatrix(
-[[1, 00, 00, 00, 00], 
- [1, 1, 00, 00, 00], 
- [1, 00, 1, 00, 00], 
- [1, 00, 00, 1, 00], 
- [1, 00, 00, 00, 1]])
-Colored: 
-IMatrix(
-[[1, 00], 
- [00, 1], 
- [00, 1], 
- [00, 1], 
- [00, 1]])
-================================================================================
-Original:
-IMatrix(
-[[1, 00, 00, 00, 00], 
- [00, 1, 00, 00, 00], 
- [00, 00, 1, 00, 00], 
- [00, 00, 00, 1, 00], 
- [00, 00, 00, 00, 1]])
-Star colored: 
-IMatrix([1, 1, 1, 1, 1])
-================================================================================
-Original:
-IMatrix(
-[[1, 1, 1, 1, 1], 
- [1, 1, 1, 1, 1], 
- [1, 1, 1, 1, 1], 
- [1, 1, 1, 1, 1], 
- [1, 1, 1, 1, 1]])
-Star colored: 
-IMatrix(
-[[1, 00, 00, 00, 00], 
- [00, 1, 00, 00, 00], 
- [00, 00, 1, 00, 00], 
- [00, 00, 00, 1, 00], 
- [00, 00, 00, 00, 1]])
-================================================================================
-Original:
-IMatrix(
-[[1, 1, 1, 1, 1], 
- [1, 1, 00, 00, 00], 
- [1, 00, 1, 00, 00], 
- [1, 00, 00, 1, 00], 
- [1, 00, 00, 00, 1]])
-Star colored: 
-IMatrix(
-[[1, 00], 
- [00, 1], 
- [00, 1], 
- [00, 1], 
- [00, 1]])
-
-Traceback (most recent call last):
-  File "coloring.py", line 76, in <module>
-    A = sparse(A)
-NameError: name 'sparse' is not defined
-
-==============================
 15. stronglyConnectedComponents.py
 16. createParent.py
 17. matrix_expand.py
@@ -233,7 +93,64 @@ NameError: name 'sparse' is not defined
 30. exacthessian.py
 31. ipopt.py
 32. LinearSolver.py
-Ran 32 tests, 1 fails.
-make: *** [examples_indoc_py] Error 1
+Ran 32 tests, 0 fails.
+python internal/test_cpp.py '../docs/api/examples' -memcheck
+Running test in ../docs/api/examples
+01. SXaddition.run
+02. customfunction_c.run
+03. limitPrinting_c.run
+04. range.run
+05. all.run
+Ran 5 tests, 0 fails.
+python internal/test_py.py '../docs/tutorials/python/src' -memcheck
+Running test in ../docs/tutorials/python/src
+01. matrix.py
+02. mx.py
+03. sxfunction.py
+04. sx_advanced.py
+05. sx.py
+06. sundials.py
+07. modelica_ms.py
+08. structure.py
+09. ipopt.py
+Ran 9 tests, 0 fails.
+python internal/test_py.py '../docs/examples/python' -skipfiles="c_code_generation.py parametric_sensitivities.py reduced_hessian.py"
+Running test in ../docs/examples/python
+01. accessing_sx_algorithm.py
+02. vdp_multiple_shooting.py
+03. vdp_collocation.py
+04. dae_collocation.py
+05. mhe_spring_damper.py
+06. simulation.py
+07. vdp_collocation2.py
+08. sensitivity_analysis.py
+09. lqr_control.py
+In ../docs/examples/python, lqr_control.py failed:
+==============================
+returncode:  1
+Couldn't import dot_parser, loading of dot files will not be possible.
+Open-loop eigenvalues:  [ 0.10258786+1.37515644j  0.10258786-1.37515644j -0.10517572+0.j        ]
+
+Traceback (most recent call last):
+  File "lqr_control.py", line 207, in <module>
+    e = dense(DMatrix.eye(ns))
+NameError: name 'dense' is not defined
+
+==============================
+10. simple_nlp.py
+11. ipopt_nl.py
+12. robust_ocp.py
+13. rosenbrock.py
+14. implicit_runge-kutta.py
+15. biegler_10_1.py
+16. vdp_indirect_single_shooting.py
+17. vdp_dynamic_programming.py
+18. vdp_indirect_multiple_shooting.py
+19. vdp_single_shooting.py
+20. rocket.py
+21. dae_single_shooting_in_30_lines.py
+22. thermodynamics_example.py
+Ran 22 tests, 1 fails.
+make: *** [examples_code_py] Error 1
 
 ```
