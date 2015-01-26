@@ -4,3 +4,4 @@ Changes v2.2.0 to v2.3.0:
  * `dense(A)` has been renamed `densify(A)` (for for turning structurally zero entries into numerically zero entries). The syntax for creating a dense sparsity patterns, `Sparsity.dense(n,m)`, is unchanged. Cf. [#1300](https://github.com/casadi/casadi/issues/1300)
  * The syntax for obtaining the number of nonzeros of a matrix is now `A.nnz()` (in MATLAB `nnz(A)`). The old syntax `A.size()` will be deprecated. Cf. [#1300](https://github.com/casadi/casadi/issues/1300)
  * The function `simplify(A)` is now an immutable (const) function. The old implementation corresponds to `A = simplify(A)`. Cf. [#1300](https://github.com/casadi/casadi/issues/1300)
+ * The prefix `SP_` has been added to the SparsityType enum, i.e. SP_SPARSE, SP_SPARSESYM, SP_DENSE, SP_DENSESYM and SP_DENSETRANS instead of SPARSE, SPARSESYM, DENSE, DENSESYM, DENSETRANS. Cf. [#1324](https://github.com/casadi/casadi/issues/1324).
