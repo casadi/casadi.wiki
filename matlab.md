@@ -16,6 +16,9 @@ the flags WITH_MATLAB=ON, e.g. `cmake -DWITH_MATLAB=ON -DWITH_PYTHON=ON (+other 
 # Syntax and usage
 The syntax of the MATLAB interface follows the Python interface closely. The major differences are summarized in the user guide: http://casadi.sourceforge.net/users_guide/html/node9.html
 
+To convert a CasADi matrix to a MATLAB dense or sparse matrix, use the syntax `full(A)` or `sparse(A)`, respectively.
+
+
 # Implementation status and current limitations
 
 This is an incomplete list of missing or broken features in the MATLAB interface. For more details, we refer to the Github issue [#176](https://github.com/casadi/casadi/issues/176): 
