@@ -1,4 +1,4 @@
-The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [1c4db55921bb211d1fd73647daddbd425e028c41](https://github.com/casadi/casadi/commit/1c4db55921bb211d1fd73647daddbd425e028c41), changelist 7913817, d748b8f, ed7b4ba, 1a34fb6, c01d495, 6ee21bb, 68fe170, d272bae, e53b3fe, cf5d8eb, a24eff1, dafadb6, 0b6b7e3, 8279cbf, 3c25af3, 1a0c1db, 7225f91, 8f6aff9, 5ebfccf, a7e3f26, f1f3d38, 371310f, 32f9166, e78c29a, 7d1c844, b77acd7, 149e58d, a0c1d82, 591296b, 3f9d80a, e5c95a4, a5e8b70, bb97321, 25ed4ad, c4b56c0, cef0f87, 2d90502, 08fb393, 89552d0, 1c4db55. 
+The [develop branch](/casadi/casadi/tree/develop) was found BROKEN by [[trunktesterbot]]. The last checked revision was [5bf4f0cf17b86949d965496bd4179a496f486624](https://github.com/casadi/casadi/commit/5bf4f0cf17b86949d965496bd4179a496f486624), changelist . 
  Here's the log file for step 'trunktesterbot': 
 ```
 python internal/test_py.py python -skipfiles="alltests.py helpers.py complexity.py speed.py" -passoptions="--ignore_memory_light --run_slow"
@@ -132,8 +132,8 @@ Couldn't import dot_parser, loading of dot files will not be possible.
 Open-loop eigenvalues:  [ 0.10258786+1.37515644j  0.10258786-1.37515644j -0.10517572+0.j        ]
 
 Traceback (most recent call last):
-  File "lqr_control.py", line 207, in <module>
-    e = dense(DMatrix.eye(ns))
+  File "lqr_control.py", line 309, in <module>
+    u = dense(DMatrix.eye(ns))
 NameError: name 'dense' is not defined
 
 ==============================
