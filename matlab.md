@@ -25,7 +25,6 @@ This is an incomplete list of missing or broken features in the MATLAB interface
 
  * The generated interface is not deleted properly if you close MATLAB with existing CasADi objects. Always run the command `clean` before closing MATLAB. This is a SWIG issue.
  * Some print-out, in particular from interfaced third-party tools such as IPOPT, will be done to "standard out" and not to the MATLAB command line using the `mexPrintf` command. We recommend you start MATLAB from the command line, using e.g. `matlab -nodesktop`, since the "standard out" and the MATLAB command line then coincide.
- * Automatic type conversion works if the converted object is on the right, but not on the left. I.e. if `a = SX.sym('a')`, then `a - 3` works but `3 - a` doesn't. The workaround is to use an explicit type cast: `SX(3) - a`.
  * Dictionaries (i.e. to hold options) has not been implemented.
  * IO scheme vectors currently uses the same syntax as CasADi C++. I.e. `nlp(x=v)` in Python corresponds to `nlpIn('x',v)` in MATLAB.
  * Callback functions have not been implemented.
