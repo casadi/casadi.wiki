@@ -1,4 +1,4 @@
-A front-end MATLAB is under development in CasADi. Below you find instructions about how to install the front-end as well as current limitations. For more details and discussion, we refer to Github issue [#176](https://github.com/casadi/casadi/issues/176). **Note that the front-end is still very rudimentary and the recommendation is to instead use the (stable) Python front-end.**
+A front-end MATLAB is under development in CasADi. Below you find instructions about how to install the front-end as well as current limitations. **Note that the front-end is still very rudimentary and the recommendation is to instead use the (stable) Python front-end.**
 
 # Installation instructions
 CasADi's MATLAB front-end uses an extension of [SWIG](http://swig.org) - the software used to generate CasADi's Python front-end. The work on extending the SWIG to support MATLAB is a collaborate effort and we refer to the swig-devel mailing list (cf. [this page](http://www.swig.org/mail.html)) for detailed discussions on how this work is progressing.
@@ -21,11 +21,10 @@ To convert a CasADi matrix to a MATLAB dense or sparse matrix, use the syntax `f
 
 # Implementation status and current limitations
 
-This is an incomplete list of missing or broken features in the MATLAB interface. For more details, we refer to the Github issue [#176](https://github.com/casadi/casadi/issues/176): 
+This is an incomplete list of missing or broken features in the MATLAB interface: 
 
  * The generated interface is not deleted properly if you close MATLAB with existing CasADi objects. Always run the command `clean` before closing MATLAB. This is a SWIG issue.
  * Some print-out, in particular from interfaced third-party tools such as IPOPT, will be done to "standard out" and not to the MATLAB command line using the `mexPrintf` command. We recommend you start MATLAB from the command line, using e.g. `matlab -nodesktop`, since the "standard out" and the MATLAB command line then coincide.
- * Vertical concatenation ([a;b;c] in MATLAB) and horizontal concatenation ([a b c] in MATLAB) is not working using the expected syntax. The interim syntax `SX.casadi_vertcat({a,b,c})`, `SX.casadi_horzcat({a,b,c})` can be used to achieve the same thing.
  * Automatic type conversion works if the converted object is on the right, but not on the left. I.e. if `a = SX.sym('a')`, then `a - 3` works but `3 - a` doesn't. The workaround is to use an explicit type cast: `SX(3) - a`.
  * Dictionaries (i.e. to hold options) has not been implemented.
  * IO scheme vectors currently uses the same syntax as CasADi C++. I.e. `nlp(x=v)` in Python corresponds to `nlpIn('x',v)` in MATLAB.
