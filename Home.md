@@ -32,6 +32,7 @@ Getting Started:
  * [Workshops](wiki/workshops)
  * [Cheatsheets](wiki/cheatsheets)
  * [Tips and tricks](wiki/tipsandtricks)
+ * [Contribute to the project](wiki/contribute)
 
 References:
  * [C++ API docs](http://docs.casadi.org) A good reference when using CasADi. The Python API, being automatically generated, follows the C++ API very closely. For developers, there is an [internal API](http://docs.casadi.org/api/internal).
