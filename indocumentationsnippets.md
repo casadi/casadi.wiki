@@ -1,6 +1,6 @@
-Snippets of python code + output in the API intend to make CasADi project more accessible. An example can be seen here.
+Snippets of python code + output in the API intend to make CasADi project more accessible. An example can be seen [in the API docs](http://casadi.sourceforge.net/api/html/df/d79/classcasadi_1_1SXFunction.html#ac5661b76939451fa1c88d324dbcf4667).
 
-It is very easy for users to add such snippets: just browse [our repo](https://github.com/casadi/casadi/tree/master/casadi/core) for `*.hpp` files that contain the function you'd like to document and add/extend the doxygen documentation as follows:
+It is very easy for users to add such snippets: once you [locate the correct Doxygen lines](wiki/contribute), use the following syntax to add code:
 ```
 /** \brief foo
 
@@ -15,8 +15,7 @@ It is very easy for users to add such snippets: just browse [our repo](https://g
 void foo();
 ```
 
-
-Note: no '*' symbols in the lines with the doctests
+Note: no '*' symbols in the lines with the doctests.
 
 The code will be formatted nicely in the api docs, and, more crucially
 will end up (*) in the Python docstrings as:
