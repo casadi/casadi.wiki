@@ -1,6 +1,6 @@
 Snippets of python code + output in the API intend to make CasADi project more accessible. An example can be seen [in the API docs](http://casadi.sourceforge.net/api/html/df/d79/classcasadi_1_1SXFunction.html#ac5661b76939451fa1c88d324dbcf4667).
 
-It is very easy for users to add such snippets: once you [locate the correct Doxygen lines](wiki/contribute), use the following syntax to add code:
+It is very easy for users to add such snippets: once you [locate the correct Doxygen lines](contribute), use the following syntax to add code:
 ```
 /** \brief foo
 
