@@ -82,6 +82,10 @@ On the terminal, run
 This will generate a local web page with statistics.
  This requires CasADi to be built with `ENABLE_PROFILING` options set to `ON`
 
+There is some work underway to make a combined call-graph and treemap representation in the webpage, e.g.:
+![bench](https://cloud.githubusercontent.com/assets/329032/6146780/83cfc022-b1f0-11e4-9108-cf86aa6b6487.png)
+
+
 ## Generate C code and use a C profiling tools
 First generate C code with
 
