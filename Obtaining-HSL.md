@@ -29,3 +29,6 @@ The following instructions work on Linux/Mac and Msys environment on Windows.
 If you get errors about `dtrmm_` not being found, try adding LIBS=`-llapack` to your configure command.
 The configure command I use is:
 `./configure --prefix=/home/ghorn/coinhsl/install_here_pls LIBS="-llapack" --with-blas="-L/usr/lib -lblas" CXXFLAGS="-g -O2 -fopenmp" FCFLAGS="-g -O2 -fopenmp"`
+
+### threaded
+Since you went to the trouble of compiling with `-fopenmp`, you should `export OMP_NUM_THREADS=7` or something so that HSL knows to go faster.
