@@ -25,3 +25,4 @@ ImportError: DLL load failed: The specified procedure could not be found.
 ```
 
 The library `ft2font.pyd` has some unmet dependencies, which you can find with 'dependency walker'.
+In my case, wrong version of `libbz2.dll`, supplied by `OSSBuild/Gstreamer`, was loaded.
