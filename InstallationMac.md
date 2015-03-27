@@ -54,12 +54,12 @@ Configure and build. We recommend you to install everything locally, for example
 ```
 cd casadi; mkdir build; cd build
 cmake \
-  -DWITH_PYTHON=ON \
-  -DCMAKE_INSTALL_PREFIX:PATH=~/local \
-  -DPYTHON_PREFIX:PATH=~/local \
-  -DPYTHON_LIBRARY:FILEPATH=`python-config --prefix`/lib/libpython2.7.dylib \
-  -DPYTHON_EXECUTABLE:FILEPATH=`python-config --prefix`/bin/python \
-  -DPYTHON_INCLUDE_DIR:PATH=`python-config --prefix`/include/python2.7 ..
+  -D WITH_PYTHON=ON \
+  -D CMAKE_INSTALL_PREFIX:PATH=~/local \
+  -D PYTHON_PREFIX:PATH=~/local \
+  -D PYTHON_LIBRARY:FILEPATH=`python-config --prefix`/lib/libpython2.7.dylib \
+  -D PYTHON_EXECUTABLE:FILEPATH=`python-config --prefix`/bin/python \
+  -D PYTHON_INCLUDE_DIR:PATH=`python-config --prefix`/include/python2.7 ..
 ```
 
 Have a look at the generated CMakeCache.txt file. Make sure that the paths involving Python are consistent, in particular `PYTHON_EXECUTABLE`, `PYTHON_LIBRARY` and `PYTHON_INCLUDE_DIR`. If you've installed locally, make sure that the libraries can be found by adding following lines (modify if your installation location was different from `~/local`) to your `~/.profile` or `~/.bash_profile` file:
