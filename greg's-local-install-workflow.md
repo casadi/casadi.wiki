@@ -13,3 +13,6 @@ export PYTHONPATH=$PYTHONPATH:/home/ghorn/casadi_install
 ```
 
 If you are on OSX you might have to change `LD_LIBRARY_PATH` to `DYLD_LIBRARY_PATH`.
+
+
+Also see https://github.com/casadi/casadi/wiki/Obtaining-HSL for using HSL
