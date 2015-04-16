@@ -21,7 +21,7 @@ The following instructions work on Linux/Mac and Msys environment on Windows.
  8. `$> make install`
  9. rename libcoinhsl.so to libhsl.so (libcoinhsl.dylib -> libhsl.dylib on OSX):
 
-    `$> cp (hsl_install_directory)/libcoinhsl.so (hsl_install_directory)/libhsl.so`
+    `$> ln -s (hsl_install_directory)/libcoinhsl.so (hsl_install_directory)/libhsl.so`
  10. Use LD_LIBRARY_PATH=(hsl_install_directory) when run your casadi programs (DYLD_LIBRARY_PATH for OSX users). The most common way is to add something like this to your `.bashrc` or `.bash_profile`
 
     `export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:(hsl_install_directory/lib)`
