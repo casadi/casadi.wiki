@@ -47,7 +47,7 @@ If this last test does not return your installed Ipopt libraries, you must set t
 On the [download section](http://www.coin-or.org/download/binary/Ipopt/) of the [IPOPT website](https://projects.coin-or.org/Ipopt) you will find IPOPT compiled for a number of platforms.
 
 ### Adding additional linear solvers (recommended)
-To really benefit from from IPOPT, you should also try to get additional linear solvers, which can be done post-installation, regardless of how IPOPT was installed. We strongly recommend you to get at least the [HSL solvers](http://www.hsl.rl.ac.uk/archive/index.html) MA27 and MA57. You will find instructions on that [here](Obtaining-HSL).
+To really benefit from from IPOPT, you should also try to get additional linear solvers, which can be done post-installation, regardless of how IPOPT was installed. We strongly recommend you to get at least the [HSL solver](http://www.hsl.rl.ac.uk/archive/index.html) MA27 (which is free). You will find instructions on that [here](Obtaining-HSL). When filling out the forms for obtaining HSL, please mention that you plan to use the routines with Ipopt/CasADi. Unfortunately, we cannot guarantee the stability of using the newer linear solvers (MA57, MA77, MA86 and MA97 that are only free for academics) since we have not been granted any maintenance license.
 
 ### Compiling IPOPT with support for parametric sensitivities (sIPOPT)
 To compile support for parametric sensitivities in Ipopt you need to compile sIPOPT:
