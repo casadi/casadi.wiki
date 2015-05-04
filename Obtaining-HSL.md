@@ -11,7 +11,7 @@ Note that the Win32 bit version works fine on a 64 bit machine, too.
 
 The following instructions work on Linux/Mac and Msys environment on Windows.
 
- 1. Obtain the proprietary source coinhsl package from http://www.hsl.rl.ac.uk/ipopt/
+ 1. Obtain the proprietary source coinhsl package from [http://www.hsl.rl.ac.uk/ipopt/](http://www.hsl.rl.ac.uk/ipopt/). When filling out the forms, please mention that you plan to use the routines with Ipopt/CasADi. Note that, unfortunately, we cannot guarantee the stability of using the newer linear solvers (MA57, MA77, MA86 and MA97 that are only free for academics) since HSL has not granted us any maintenance license.
  2. `wget http://glaros.dtc.umn.edu/gkhome/fetch/sw/metis/OLD/metis-4.0.3.tar.gz`
  3. `tar -xvf metis-4.0.3.tar.gz`
  4. unpack the coinhsl package and navigate into the coinhsl
