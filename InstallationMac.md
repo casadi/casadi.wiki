@@ -1,5 +1,5 @@
 # Installation on Mac OS X 
-Start out by installing all the dependencies using a package handler. We strongly recommend you to use Homebrew, as described below. There are also [legacy instructions](HomebrewInstallation) available on how to get the dependencies you need via Macports, but we don't recommend this option.
+Start out by installing all the dependencies using a package handler. We strongly recommend you to use Homebrew, as described below. There are also [legacy instructions](MacportsInstallation) available on how to get the dependencies you need via Macports, but we don't recommend this option.
 
 ## Getting the dependencies via Homebrew (recommended option)
 [Homebrew](http://brew.sh/) is a package manager for Mac that greatly simplifies the installation of open source software. It is similar to Macports (below), but avoids many of its problems, e.g. by installing in a standard location (typically /usr/local) and by using the system compiler and system Python installation. Instructions:
