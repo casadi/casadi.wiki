@@ -4,7 +4,7 @@ This is in experimental phase.
 On our [download page](http://files.casadi.org), you may find files  with the name format `casadi-matlabR2014b*.zip`. Download and unzip this file on your computer. You will end up with a directory like `C:\mystuff\casadi-matlabR2014b` that contains dll's, among other things.
 There are two steos required at the moment to set the matlab interface up: 
  * Add this directory to your PATH environmental variable
- * Add this directory to your matlab path (use `addpath` or `pathtool`)
+ * Start Matlab (if it is running, restart) and add this directory to your matlab path (use `addpath` or `pathtool`)
 We very much appreciate bug reports concerning this binary.
 Feel invited to test this out on other Matlab versions, too.
 
