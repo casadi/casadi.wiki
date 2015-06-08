@@ -1,6 +1,14 @@
-## Installation on Linux (Ubuntu/Debian) - precompiled binaries for CasADi's Python front-end 
+## Binaries for CasADi's Matlab front-end
 
-We are currently testing the distribution installers for Linux (Ubuntu/Debian), precompiled for Python 2.7. The binary includes the solvers that are distributed with the tool (Sundials, qpOASES, CSparse) as well as IPOPT (shipped with the MUMPS linear solver, other solvers are available via IPOPT's dynamic loader).
+This is in experimental phase.
+On our [download page](http://files.casadi.org), you may find files  with the name format `casadi-matlabR2014b*.tar.gz`. Download and unzip this file on your computer. You will end up with a directory like `/home/user/casadi-matlabR2014b`. Simply add this directory (without `+casadi`) to your matlab path (use `addpath`+`savepath` or `pathtool`)
+
+We very much appreciate bug reports concerning this binary.
+Feel invited to test this out on other Matlab versions, too.
+
+## Binaries for CasADi's Python front-end
+
+We provide distribution installers for Linux (Ubuntu/Debian), precompiled for Python 2.7. The binary includes the solvers that are distributed with the tool (Sundials, qpOASES, CSparse) as well as IPOPT (shipped with the MUMPS linear solver, other solvers are available via IPOPT's dynamic loader).
 
 Start out by obtaining the recommended prerequisites via:
 
