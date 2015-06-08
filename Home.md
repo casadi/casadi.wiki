@@ -40,7 +40,6 @@ References:
  * [Publications & how to cite](Publications)
  * [Coding guidelines](wiki/codingguidelines)
  * [Versioning](wiki/versioning)
- * [MATLAB front-end](wiki/matlab)
 
 [Admin howto](wiki/adminhowto) | [Repo structure](wiki/repostructure)
 
