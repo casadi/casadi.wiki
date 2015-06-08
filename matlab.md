@@ -1,3 +1,5 @@
+**Note: this guide is provided to compile the front-end from sources; you may wish to try out the [binaries](InstallationInstructions) instead**
+
 A front-end MATLAB is under development in CasADi. Below you find instructions about how to install the front-end as well as current limitations. **Note that the front-end is still very rudimentary and the recommendation is to instead use the (stable) Python front-end.**
 
 # Installation instructions
