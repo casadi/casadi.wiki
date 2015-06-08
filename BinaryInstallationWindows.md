@@ -1,10 +1,7 @@
 ## Binaries for CasADi's Matlab front-end
 
 This is in experimental phase.
-On our [download page](http://files.casadi.org), you may find files  with the name format `casadi-matlabR2014b*.zip`. Download and unzip this file on your computer. You will end up with a directory like `C:\mystuff\casadi-matlabR2014b` that contains dll's, among other things.
-There are two steps required at the moment to properly set  up the matlab interface: 
- * Add this directory (without `+casadi`) to your PATH environmental variable
- * Start Matlab (if it is running, restart) and add this directory (without `+casadi`) to your matlab path (use `addpath` or `pathtool`)
+On our [download page](http://files.casadi.org), you may find files  with the name format `casadi-matlabR2014b*.zip`. Download and unzip this file on your computer. You will end up with a directory like `C:\mystuff\casadi-matlabR2014b` that contains dll's, among other things. Simply add this directory (without `+casadi`) to your matlab path (use `addpath`+`savepath` or `pathtool`)
 
 We very much appreciate bug reports concerning this binary.
 Feel invited to test this out on other Matlab versions, too.
