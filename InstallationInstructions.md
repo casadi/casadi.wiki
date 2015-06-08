@@ -1,7 +1,7 @@
 ## Installing CasADi 
 
 ### Option 1: Download an installer (recommended)
-The easiest way to install CasADi is to download a binary installer for [Windows](BinaryInstallationWindows) or [Ubuntu/Debian Linux](BinaryInstallationLinux). This is especially recommended for Windows users, for whom compiling from sources is usually difficult.
+The easiest way to install CasADi ()Python or Matlab) is to download a binary for [Windows](BinaryInstallationWindows) or [Ubuntu/Debian Linux](BinaryInstallationLinux). This is especially recommended for Windows users, for whom compiling from sources is usually difficult.
 
 ### Option 2: Build from sources
 
@@ -11,3 +11,5 @@ Instructions on how to compile CasADi from sources:
  * [Installation on Linux](InstallationLinux)
  * [Installation on Mac OS X](InstallationMac)
  * [Installation on Windows](InstallationWindows)
+
+For the Matlab front-end there are generic compile instruction at the [Matlab page](matlab).
