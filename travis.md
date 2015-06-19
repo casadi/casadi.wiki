@@ -25,4 +25,4 @@ In progress..
 ## Let's test!
  * `vagrant up`
  * `vagrant ssh`
- * `mkdir sudo bash /vagrant/build.sh`
+ * `sudo bash /vagrant/build.sh`
