@@ -26,3 +26,7 @@ In progress..
  * `vagrant up`
  * `vagrant ssh`
  * `sudo bash /vagrant/build.sh`
+
+# Second attempt
+ * `sudo apt-get install docker.io`
+ * https://github.com/DanielG/travis-run
