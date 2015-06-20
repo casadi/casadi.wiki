@@ -1,7 +1,51 @@
 ## Installing CasADi 
 
 ### Option 1: Download a binary installation (recommended)
-The easiest way to install CasADi (Python or Matlab front-ends) is to download a binary for [Windows](BinaryInstallationWindows) or [Ubuntu/Debian Linux](BinaryInstallationLinux). This is especially recommended for Windows users, for whom compiling from sources is usually difficult.
+
+The binaries can be used with Python (mature) and Matlab (try-out phase).
+
+If you are new to Python, first install it on [Linux](Binaryinstallationlinux) or [Windows](Binaryinstallationwindows).
+
+The binaries includes the solvers that are distributed with the tool (Sundials, qpOASES, CSparse) as well as IPOPT (shipped with the MUMPS linear solver, other solvers are available via IPOPT's dynamic loader).
+
+Some plugins require extra [prerequisites](linuxplugins) to work on Linux.
+
+On our [download page](http:/files.casadi.org), locate and download the binary archive of your choice:
+
+|               | Python                              | Matlab                                 |
+| ------------- | ----------------------------------- | ----------------------------------     |
+| **Linux**         | `casadi-python*-numpy*-*.tar.gz`    | `casadi-matlab*-*.tar.gz`              |
+| **Windows**       | `casadi-python*-numpy*-*.zip`       | `casadi-matlab*-*.zip`                 |
+
+Simply extract the archive such that a folder with the same name as the archive is created.
+We will refer to this folder as `casadiinstalldir`
+
+You can immediately test out the installation:
+
+In Python:
+```python
+import sys
+sys.path.append("casadiinstalldir")
+from casadi import *
+x = MX.sym("x")
+```
+
+In Matlab:
+```matlab
+addpath('casadiinstalldir')
+import casadi.*
+x = MX.sym('x')
+```
+
+Please contact us if this mechanism fails for you, or if you wish to see support for other versions.
+
+To make the installation more permanent:
+
+| Python                                          | Matlab                                 |
+| ----------------------------------------------- | ---------------------------------------|
+| add `casadiinstalldir` to PYTHONPATH env. var   |  `savepath`                             |
+
+
 
 ### Option 2: Build from sources
 
