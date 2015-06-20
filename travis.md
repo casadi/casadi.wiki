@@ -29,4 +29,5 @@ In progress..
 
 # Second attempt
  * `sudo apt-get install docker.io`
+ * `sudo usermod -aG docker  myname`
  * https://github.com/DanielG/travis-run
