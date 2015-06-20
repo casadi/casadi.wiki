@@ -4,7 +4,7 @@
 
 The binaries can be used with Python (mature) and Matlab (try-out phase).
 
-If you are new to Python, first install it on [Linux](Binaryinstallationlinux) or [Windows](Binaryinstallationwindows).
+If you are new to (scientific) Python, first install it on [Linux](Binaryinstallationlinux) or [Windows](Binaryinstallationwindows).
 
 The binaries includes the solvers that are distributed with the tool (Sundials, qpOASES, CSparse) as well as IPOPT (shipped with the MUMPS linear solver, other solvers are available via IPOPT's dynamic loader).
 
