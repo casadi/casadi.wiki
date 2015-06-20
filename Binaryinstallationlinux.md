@@ -6,4 +6,4 @@ If you want an easy-to-use Python IDE with a Matlab-like usage, we also recommen
 
 `sudo apt-get install spyder`
 
-After this step, continue with the [InstallationInstructions](installation instructions).
+After this step, continue with the [installation instructions](InstallationInstructions).
