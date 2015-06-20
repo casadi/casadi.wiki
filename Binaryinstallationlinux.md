@@ -5,3 +5,5 @@ Start out by obtaining the recommended prerequisites via:
 If you want an easy-to-use Python IDE with a Matlab-like usage, we also recommend you to install Spyder:
 
 `sudo apt-get install spyder`
+
+After this step, continue with the [InstallationInstructions](installation instructions).
