@@ -6,7 +6,7 @@ The binaries can be used with Python (mature) and Matlab (try-out phase).
 
 If you are new to (scientific) Python, first install it on [Linux](Binaryinstallationlinux) or [Windows](Binaryinstallationwindows).
 
-If you have installed a release of CasADi older than 2.3.0, it is highly recommended to remove it first: use the "remove installed programs" functionality on Windows, or `sudo dpkg --remove python-casadi` (linux) in linux, and follow the instructions below.
+If you have installed a release of CasADi older than 2.3.0, it is highly recommended to remove it first: use the "remove installed programs" functionality on Windows, or `sudo dpkg --remove python-casadi` in Linux, and follow the instructions below.
 
 The binaries includes the solvers that are distributed with the tool (Sundials, qpOASES, CSparse) as well as IPOPT (shipped with the MUMPS linear solver; [HSL](Obtaining-HSL) is available through IPOPT's dynamic loader).
 
