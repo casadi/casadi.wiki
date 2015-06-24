@@ -1,7 +1,7 @@
 The IPOPT solver comes with a feature to detect the presence of 'libhsl.so'/'libhsl.dll' at runtime.
 Here is a report on how to obtain this 'libhsl.so'/'libhsl.dll'. 
 
-Once you have it you should just append the directory where it resides to the LD_LIBRARY_PATH environment variable (or DYLD_LIBRARY_PATH on OSX), or alternatively on Windows, copy the dll and its depedencies into the casadi install directory (e.g. C:\Python27\Lib\site-packages\casadi)
+Once you have it you should just append the directory where it resides to the LD_LIBRARY_PATH environment variable (or DYLD_LIBRARY_PATH on OSX, or PATH on Windows).
 
 ## Binaries
 Obtain pre-compiled libraries as a tar/zip file from http://www.hsl.rl.ac.uk/ipopt/
