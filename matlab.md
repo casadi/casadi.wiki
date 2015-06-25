@@ -25,7 +25,6 @@ To convert a CasADi matrix to a MATLAB dense or sparse matrix, use the syntax `f
 
 This is an incomplete list of missing or broken features in the MATLAB interface: 
 
- * Some print-out, in particular from interfaced third-party tools such as IPOPT, will be done to "standard out" and not to the MATLAB command line using the `mexPrintf` command. We recommend you start MATLAB from the command line, using e.g. `matlab -nodesktop`, since the "standard out" and the MATLAB command line then coincide.
  * Callback functions have not been implemented.
 
 # Examples:
