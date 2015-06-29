@@ -1,5 +1,15 @@
 This document is intended for developers.
 
-How to deprecate functions:
+Put your class/function/method in the following Doxygen conditional:
 
-Put "[DEPRECATED]" in the doxygen string.
+```
+/// \cond DEPRECATED
+
+....
+
+
+/// \endcond
+```
+
+"[DEPRECATED]" will be automatically added to the docstring in swig.
+Warnings will be raise in user code; errors will be raised in unittests.
