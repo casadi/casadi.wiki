@@ -45,8 +45,7 @@ To make the installation more permanent:
 
 | Python                                          | Matlab                                 |
 | ----------------------------------------------- | ---------------------------------------|
-| add `casadiinstalldir` to PYTHONPATH env. var   |  `savepath`                             |
-
+| add `casadiinstalldir` to PYTHONPATH env. var in your `.bashrc`   |  `savepath`                             |
 
 
 ### Option 2: Build from sources
