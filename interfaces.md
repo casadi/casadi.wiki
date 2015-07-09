@@ -21,6 +21,9 @@
  *  Nonlinear algebraic solver
    * KINSOL from the [Sundials suite](https://computation.llnl.gov/casc/sundials/main.html) (Note: Extended with sensitivity capabilities)
 
+ * SOCP solvers
+   * [MOSEK](https://www.mosek.com/)
+
  * SDP solvers
    * [DSDP](http://www.mcs.anl.gov/hs/software/DSDP/)
 
