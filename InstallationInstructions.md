@@ -16,11 +16,10 @@ On our [download page](http:/files.casadi.org), locate and download the binary a
 
 |               | Python                              | Matlab                                 |
 | ------------- | ----------------------------------- | ----------------------------------     |
-| **Linux**         | `casadi-python*-numpy*-*.tar.gz`    | `casadi-matlab*-*.tar.gz`              |
-| **Windows**       | `casadi-python*-numpy*-*.zip`       | `casadi-matlab*-*.zip`                 |
+| **Linux**         | `casadi-py*-np*-*.tar.gz`    | `casadi-matlab*-*.tar.gz`              |
+| **Windows**       | `casadi-py*-np*-*.zip`       | `casadi-matlab*-*.zip`                 |
 
-Note: the current Windows binarie are for a 64bit windows with a 32-bit python installation.
-More options are underway...
+Note: the Windows binaries are all for 64-bit systems. The default binary is for a 32-bit python installation on the 64-bit system.
 
 Simply extract the archive such that a folder with the same name as the archive is created.
 We will refer to this folder as `casadiinstalldir`
