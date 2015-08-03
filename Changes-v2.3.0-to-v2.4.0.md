@@ -11,5 +11,6 @@ f.setOption('verbose', True)
 f.init()
 # New syntax
 f = SXFunction('f', [x],[sin(x)], {'verbose':True}) 
-```
+```
+
 For further usage, please look at the updated user guide. For details and discussion, cf. [#1350](https://github.com/casadi/casadi/issues/1350).
