@@ -15,3 +15,4 @@ f = SXFunction('f', [x],[sin(x)], {'verbose':True})
 
 For further usage, please look at the updated user guide. For details and discussion, cf. [#1350](https://github.com/casadi/casadi/issues/1350).
  * Support for (short-circuiting) if-else statements and conditional switches has been added, cf. [#1413](https://github.com/casadi/casadi/issues/1413).
+* The "matrix multiplication and add", `mul(A, B, C)` has been renamed `mac(A, B, C)` (for multiply-accumulate). Other overloads of `mul` works like before, cf. [#1488](https://github.com/casadi/casadi/issues/1488).
