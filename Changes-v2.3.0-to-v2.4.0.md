@@ -5,9 +5,11 @@
  * Support for (short-circuiting) if-else statements and conditional switches has been added, cf. [#1413](https://github.com/casadi/casadi/issues/1413).
  * The "matrix multiplication and add", `mul(A, B, C)` has been renamed `mac(A, B, C)` (for multiply-accumulate). Other overloads of `mul` works like before, cf. [#1488](https://github.com/casadi/casadi/issues/1488).
  * The constructors of all functor classes in CasADi - e.g. SXFunction, MXFunction, Integrator etc. - has been refactored. The new syntax always begins with the display name of the function and ends with a dictionary of options. All options have to be provided via this options structure and use of "setOption" is now deprecated. Calling the "init" step is also no longer needed. In this release, both the old and the new syntaxes are still supported, but support for the old syntax will be dropped in next release. For examples and further details, see the bottom of this page and the updated user guide. Cf. [#1350](https://github.com/casadi/casadi/issues/1350).
- * The way functor classes are called and evaluated numerically has been refactored. With the new syntax there are two ways of calling a functor: by (1) providing a vector or the required length or by (2) providing a dictionary using the keys. (to be completed)
+ * The way functor classes are called and evaluated numerically has been refactored. With the new syntax there are two ways of calling a functor: by (1) providing a vector or the required length or by (2) providing a dictionary using the input/output schemes of the function. Use of the syntax setInput-evaluate-getOutput for numerical evaluation should also be replaced with this new syntax. Support for the old syntax will be dropped in a future release. For more details, see the example below or the updated user guide. Cf.  [#1306](https://github.com/casadi/casadi/issues/1306)
 
 Example of old and new syntax for creating and calling function objects:
+
+New constructor syntax:
 ```python
 x = SX.sym('x')
 # Old syntax
@@ -16,4 +18,14 @@ f.setOption('verbose', True)
 f.init()
 # New syntax
 f = SXFunction('f', [x],[sin(x)], {'verbose':True}) 
+```
+
+New evaluation syntax:
+```python
+# Old syntax
+f.setInput(2.4)
+f.evaluate()
+y = f.getOutput()
+# New syntax
+[y] = f([2.4])
 ```
