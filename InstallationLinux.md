@@ -106,7 +106,7 @@ Generate a makefile and build
 cmake -DWITH_PYTHON=ON ..
 ```
 
-Look at the output and make sure that CMake was able to find the software that you wanted to use together with CasADi. If a certain software was not found correctly, edit the CMakeCache.txt file which should have been generated in your build directory. Note that CasADi will only compile interfaces to software it is able to locate. In particular, you might want to change `PYTHON_PREFIX` if you do not wish CasADi to be installed into your Python distribution.
+Look at the output and make sure that CMake was able to find the software that you wanted to use together with CasADi. If a certain software was not found correctly, edit the CMakeCache.txt file which should have been generated in your build directory. Note that CasADi will only compile interfaces to software it is able to locate. To install the CasADi Python interface in a local directory, change both the `PYTHON_PREFIX` and `CMAKE_INSTALL_PREFIX` to that directory.
 
 **Important**: A common problem, especially on OSX, is that the paths corresponding to your Python installation are inconsistent, especially if you have multiple Python installations on your system. Check if the fields involving PYTHON or NUMPY are consistent: linking against the libpython2.7.so or libpython2.7.dylib from one Python distribution and the Python executable from another is bound to cause problems.
 
