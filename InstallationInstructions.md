@@ -32,6 +32,7 @@ import sys
 sys.path.append("casadiinstalldir")
 from casadi import *
 x = MX.sym("x")
+print jacobian(sin(x),x)
 ```
 
 In Matlab:
@@ -39,6 +40,7 @@ In Matlab:
 addpath('casadiinstalldir')
 import casadi.*
 x = MX.sym('x')
+jacobian(sin(x),x)
 ```
 
 Please contact us if this mechanism fails for you, or if you wish to see support for other versions.
