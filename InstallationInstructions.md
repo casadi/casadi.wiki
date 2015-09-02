@@ -23,7 +23,7 @@ Note: the Windows binaries are all for 64-bit systems. The default binary is for
 Note: some binaries have "-Debug" appended to their names. These run slower, but have debugging info included.
 
 Simply extract the archive such that a folder with the same name as the archive is created.
-We will refer to this folder as `casadiinstalldir`
+We will refer to this folder as `casadiinstalldir`. It may be e.g. "casadi-py27-np1.9.1-v2.4.0" in your case.
 
 You can immediately test out the installation:
 
