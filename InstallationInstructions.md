@@ -10,7 +10,7 @@ If you have installed a release of CasADi older than 2.3.0, it is highly recomme
 
 The binaries includes the solvers that are distributed with the tool (Sundials, qpOASES, CSparse) as well as IPOPT (shipped with the MUMPS linear solver; [HSL](Obtaining-HSL) is available through IPOPT's dynamic loader).
 
-Some plugins require extra [prerequisites](linuxplugins) to work on Linux.
+Some plugins require extra [prerequisites](linuxplugins) to work on Linux. You can deal with them after you get basic CasADi up and running.
 
 On our [download page](http:/files.casadi.org), locate and download the binary archive of your choice:
 
@@ -19,7 +19,8 @@ On our [download page](http:/files.casadi.org), locate and download the binary a
 | **Linux**         | `casadi-py*-np*-*.tar.gz`    | `casadi-matlab*-*.tar.gz`              |
 | **Windows**       | `casadi-py*-np*-*.zip`       | `casadi-matlab*-*.zip`                 |
 
-Note: the Windows binaries are all for 64-bit systems. The default binary is for a 32-bit python installation on the 64-bit system.
+Note: the Windows binaries are all for 64-bit systems. The default binary is for a 32-bit python installation on the 64-bit system (like the one provided by `python-(x,y)`). There is a variant with "-64" appended to the name for a 64-bit Python installation.
+Note: some binaries have "-Debug" appended to their names. These run slower, but have debugging info included.
 
 Simply extract the archive such that a folder with the same name as the archive is created.
 We will refer to this folder as `casadiinstalldir`
