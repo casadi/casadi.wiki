@@ -29,7 +29,7 @@ Getting Started:
  * [User guide](wiki/User-guide)
  * [Tutorials](wiki/tutorials)
  * [Examples](wiki/examples)
- * [Workshops](wiki/workshops)
+ * [Workshops](wiki/workshops) | [Talks](wiki/talks)
  * [Cheatsheets](wiki/cheatsheets)
  * [Tips and tricks](wiki/tipsandtricks)
  * [Contribute to the project](wiki/contribute)
