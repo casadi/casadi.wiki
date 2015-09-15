@@ -4,3 +4,5 @@
  * Dynobud -- Dynamic optimization
  * https://hg.cae.wisc.edu/hg/mpc-tools-casadi
  * http://optoy.casadi.org
+ * https://github.com/casadi/optistack
+ * https://github.com/adbuerger/PECas
