@@ -14,9 +14,8 @@ The glue that binds these together is twofold:
 Both sets of tests depend on [helper functionality from casadi/testbot](https://github.com/casadi/testbot/tree/master/helpers) and [encrypted dependency builds from jgillis/restricted](https://github.com/jgillis/restricted/releases/tag/perpetual). The builds in jgillis/restricted, in turn, get built by the [recipes in casadi/testbot](https://github.com/casadi/testbot/tree/master/recipes).
 
 ## Releases
-Release can be triggered manually to the `release` branch of casadi/binaries.
-The triggering commit should have two changes: the version number in .travis.yml and the casadi reference in the submodule. Triggering will install all downloadable files in the correct location.
-The process of creating tags or merging to master is manual work on your local machine at the moment.
+Release can be triggered manually by pushing to the `release` branch of casadi/binaries.  Triggering will install all downloadable files created by casadi/binaries in the correct download location.
+The triggering commit should have two changes: the version number in .travis.yml and the casadi reference in the submodule. The subsequent process of creating tags or merging to master is manual work on your local machine at the moment.
 
 
 # How to run travis locally?
