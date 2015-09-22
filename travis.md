@@ -15,7 +15,7 @@ Both sets of tests depend on [helper functionality from casadi/testbot](https://
 
 ## Releases
 Release can be triggered manually by pushing to the `release` branch of casadi/binaries (see e.g. [release-2.4.0-rc3](https://github.com/casadi/binaries/commit/5815c9e92cad37ea4ead3861016022f4599d0647)).  Triggering will install all downloadable files created by casadi/binaries in the correct download location.
-The triggering commit should have two changes: the version number in .travis.yml and the casadi reference in the submodule. The subsequent process of creating tags or merging to master is manual work on your local machine at the moment.
+The triggering commit should have two changes: the version number in .travis.yml and the casadi reference in the submodule. The subsequent process of merging to master is manual work on your local machine at the moment, as is setting default downloads on sourceforge.
 
 
 # How to run travis locally?
