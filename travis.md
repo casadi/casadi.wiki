@@ -1,8 +1,10 @@
-Layout of the continuous integration infrastructure.
+# Layout of the continuous integration infrastructure.
 
+## Main tests
 A first set of tests is in `.travis.yml` and `appveyor.yml` of casadi/casadi repo.
 These tests build, but do not publish stuff. The tests can however generate two types of commits: a code-generation commit and a documentation-generation commit.
 
+## Binaries
 A second set of tests is in casadi/binaries repo; each branch of that repo represents a logically grouped set of builds with the purpose of producing, uploading and testing binaries.
 
 The glue that binds these together is twofold:
@@ -11,14 +13,13 @@ The glue that binds these together is twofold:
 
 Both sets of tests depend on [helper functionality from casadi/testbot](https://github.com/casadi/testbot/tree/master/helpers) and [encrypted dependency builds from jgillis/restricted](https://github.com/jgillis/restricted/releases/tag/perpetual). The builds in jgillis/restricted, in turn, get built by the [recipes in casadi/testbot](https://github.com/casadi/testbot/tree/master/recipes).
 
+## Releases
+Release can be triggered manually to the `release` branch of casadi/binaries.
+The triggering commit should have two changes: the version number in .travis.yml and the casadi reference in the submodule. Triggering will install all downloadable files in the correct location.
+The process of creating tags or merging to master is manual work on your local machine at the moment.
 
 
-
-
-
-
-
-How to run travis locally?
+# How to run travis locally?
 
  * `sudo apt-get install docker.io`
  * `sudo usermod -aG docker  myname`
