@@ -8,6 +8,7 @@
  * The way functor classes are called and evaluated numerically has been refactored. With the new syntax there are two ways of calling a functor: by (1) providing a vector or the required length or by (2) providing a dictionary using the input/output schemes of the function. Use of the syntax setInput-evaluate-getOutput for numerical evaluation should also be replaced with this new syntax. Support for the old syntax will be dropped in a future release. For more details, see the example below or the updated user guide. Cf.  [#1306](https://github.com/casadi/casadi/issues/1306)
  * Added map & mapaccum functionality: see sysid example.
  * New feature: just-in-time (JIT) compilation: see sysid example.
+ * New interfaces: ecos, mosek
 
 
 Example of old and new syntax for creating and calling function objects:
