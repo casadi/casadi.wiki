@@ -86,7 +86,7 @@ There is some work underway to make a combined call-graph and treemap representa
 ![bench](https://cloud.githubusercontent.com/assets/329032/6146780/83cfc022-b1f0-11e4-9108-cf86aa6b6487.png)
 
 
-## Generate C code and use a C profiling tools
+## Generate C code and use C profiling tools
 First generate C code with
 
 `Function::generateCode(generate_main=true)`
