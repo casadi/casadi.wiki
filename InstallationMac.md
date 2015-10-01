@@ -1,4 +1,7 @@
-# Installation on Mac OS X 
+# Installation on Mac OS X from sources
+
+**Note that CasADi is now available as binary installers for Mac, see [the installation instructions](InstallationInstructions). The instructions below apply to the installation of CasADi from sources.**
+
 Start out by installing all the dependencies using a package handler. We strongly recommend you to use Homebrew, as described below. There are also [legacy instructions](MacportsInstallation) available on how to get the dependencies you need via Macports, but we don't recommend this option.
 
 ## Getting the dependencies via Homebrew (recommended option)
