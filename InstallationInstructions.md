@@ -2,6 +2,9 @@
 
 ### Option 1: Download a binary installation (recommended)
 
+
+! Warning ! today (October 8, 2015) there was an accident that corrupted the 2.4.1 binaries. We recommend to come back in a day when we have fixed this.
+
 The binaries can be used with Python (mature) and Matlab (try-out phase).
 
 If you are new to (scientific) Python, first install it on [Linux](Binaryinstallationlinux) or [Windows](Binaryinstallationwindows).
