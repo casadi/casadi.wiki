@@ -23,6 +23,7 @@
 
  * SOCP solvers
    * [MOSEK](https://www.mosek.com/)
+   * [ECOS](https://www.embotech.com/ECOS)
 
  * SDP solvers
    * [DSDP](http://www.mcs.anl.gov/hs/software/DSDP/)
