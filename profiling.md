@@ -7,6 +7,7 @@ Compile CasADi and your C++ program with a `-pg` flag.
 
 ## How to profile a CasADi python program? 
 
+with package `runsnakerun`:
 ```
 python -m cProfile -o stats.prof myscript.py
 runsnake stats.prof
