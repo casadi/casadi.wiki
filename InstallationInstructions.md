@@ -12,7 +12,7 @@ The binaries includes the solvers that are distributed with the tool (Sundials, 
 
 Some plugins require extra [prerequisites](linuxplugins) to work on Linux. You can deal with them after you get basic CasADi up and running.
 
-On our [download page](http:/files.casadi.org), locate and download the binary archive of your choice:
+On our [download page](http://files.casadi.org), locate and download the binary archive of your choice:
 
 |               | Python                              | Matlab                                 |
 | ------------- | ----------------------------------- | ----------------------------------     |
