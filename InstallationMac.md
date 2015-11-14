@@ -58,6 +58,7 @@ Configure and build. We recommend you to install everything locally, for example
 cd casadi; mkdir build; cd build
 cmake \
   -D WITH_PYTHON=ON \
+  -D WITH_MATLAB=OFF \
   -D CMAKE_INSTALL_PREFIX:PATH=~/local \
   -D PYTHON_PREFIX:PATH=~/local \
   -D PYTHON_LIBRARY:FILEPATH=`python-config --prefix`/lib/libpython2.7.dylib \
