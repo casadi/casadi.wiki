@@ -14,10 +14,10 @@ Some plugins require extra [prerequisites](linuxplugins) to work on Linux. You c
 
 On our [download page](http://files.casadi.org), locate and download the binary archive of your choice:
 
-|               | Python                              | Matlab                                 |
-| ------------- | ----------------------------------- | ----------------------------------     |
-| **Linux**         | `casadi-py*-np*-*.tar.gz`    | `casadi-matlab*-*.tar.gz`              |
-| **Windows**       | `casadi-py*-np*-*.zip`       | `casadi-matlab*-*.zip`                 |
+|                           | Python                              | Matlab                                 |
+| ------------------------- | ----------------------------------- | ----------------------------------     |
+| **Linux**/**Mac**         | `casadi-py*-np*-*.tar.gz`    | `casadi-matlab*-*.tar.gz`              |
+| **Windows**               | `casadi-py*-np*-*.zip`       | `casadi-matlab*-*.zip`                 |
 
 Note: the Windows binaries are all for 64-bit systems. The default binary is for a 32-bit python installation on the 64-bit system (like the one provided by `python-(x,y)`). There is a variant with "-64" appended to the name for a 64-bit Python installation.
 Note: some binaries have "-Debug" appended to their names. These run slower, but have debugging info included.
