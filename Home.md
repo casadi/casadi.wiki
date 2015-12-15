@@ -45,6 +45,9 @@ References:
 [Admin howto](wiki/adminhowto) | [Repo structure](wiki/repostructure)
 
 # News
+*December 2015:*<br>
+Version 2.4.2 brings binaries for OSX for the first time (Python and Matlab)
+
 *22 September 2015:*<br>
 Version 2.4.0 has now been released. See the [list of changes](wiki/Changes-v2.3.0-to-v2.4.0) for a list of changes from the previous release. Also see the [changes from the release to the current trunk version](wiki/Changes-v2.4.0-to-v2.5.0). Check the [documentation for this release](http://casadi.sourceforge.net/v2.4.0-rc1/api/html/).
 
