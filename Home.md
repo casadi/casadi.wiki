@@ -23,9 +23,10 @@ Help and support:
  * [Forum](https://groups.google.com/forum/?fromgroups=#!forum/casadi-users)
  * [IRC #casadi on freenode](http://webchat.freenode.net/?channels=casadi)
  * [Additional support](wiki/support)
+ * [Professional support](professional support)
  
 Getting Started:
- * [Video tutorial](http://www.youtube.com/watch?v=ANicKS8gKdM) -- try CasADi [live](http://demo.casadi.org) in your browser (experimental)
+ * [Video tutorial](https://www.youtube.com/watch?v=cOglZbSstjQ) -- try CasADi [live](http://demo.casadi.org) in your browser (experimental)
  * [User guide](wiki/User-guide)
  * [Tutorials](wiki/tutorials)
  * [Examples](wiki/examples)
