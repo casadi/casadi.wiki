@@ -1,16 +1,16 @@
 ## Installing CasADi 
 
-### Option 1: Download a binary installation (recommended)
+### Option 1: Binary installation (recommended)
 
 The binaries can be used with Python and Matlab.
 
 If you are new to (scientific) Python, first install it on [Linux](Binaryinstallationlinux) or [Windows](Binaryinstallationwindows).
 
-If you have installed a release of CasADi older than 2.3.0, it is highly recommended to remove it first: use the "remove installed programs" functionality on Windows, or `sudo dpkg --remove python-casadi` in Linux, and follow the instructions below.
+> If you have installed a release of CasADi older than 2.3.0, it is highly recommended to remove it first: use the "remove installed programs" functionality on Windows, or `sudo dpkg --remove python-casadi` in Linux, and follow the instructions below. Versions later than 2.3.0 can happily coexist.
 
 The binaries includes the solvers that are distributed with the tool (Sundials, qpOASES, CSparse) as well as IPOPT (shipped with the MUMPS linear solver; [HSL](Obtaining-HSL) is available through IPOPT's dynamic loader).
 
-Some plugins require extra [prerequisites](linuxplugins) to work on Linux. You can deal with them after you get basic CasADi up and running.
+> Some plugins require extra [prerequisites](linuxplugins) to work on Linux. You can deal with them after you get basic CasADi up and running.
 
 On our [download page](http://files.casadi.org), locate and download the binary archive of your choice:
 
@@ -19,18 +19,18 @@ On our [download page](http://files.casadi.org), locate and download the binary 
 | **Linux**/**Mac**         | `casadi-py*-np*-*.tar.gz`    | `casadi-matlab*-*.tar.gz`              |
 | **Windows**               | `casadi-py*-np*-*.zip`       | `casadi-matlab*-*.zip`                 |
 
-Note: the Windows binaries are all for 64-bit systems. The default binary is for a 32-bit python installation on the 64-bit system (like the one provided by `python-(x,y)`). There is a variant with "-64" appended to the name for a 64-bit Python installation.
-Note: some binaries have "-Debug" appended to their names. These run slower, but have debugging info included.
+> Note: the Windows binaries are all for 64-bit systems. The default binary is for a 32-bit python installation on the 64-bit system (like the one provided by `python-(x,y)`). There is a variant with "-64" appended to the name for a 64-bit Python installation.
+ > Note: some binaries have "-Debug" appended to their names. These run slower, but have debugging info included.
 
 Simply extract the archive such that a folder with the same name as the archive is created.
-We will refer to this folder as `casadiinstalldir`. It may be e.g. "casadi-py27-np1.9.1-v2.4.0" in your case.
+We will refer to this folder as `casadiinstalldir`. It may be e.g. "C:\Downloads\casadi-py27-np1.9.1-v2.4.0" in your case.
 
 You can immediately test out the installation:
 
 In Python:
 ```python
 import sys
-sys.path.append("casadiinstalldir")
+sys.path.append(r"casadiinstalldir")
 from casadi import *
 x = MX.sym("x")
 print jacobian(sin(x),x)
@@ -50,7 +50,7 @@ To make the installation more permanent:
 
 | Python                                          | Matlab                                 |
 | ----------------------------------------------- | ---------------------------------------|
-| add `casadiinstalldir` to PYTHONPATH env. var in your `.bashrc`   |  `savepath`                             |
+| add `casadiinstalldir` to the PYTHONPATH environmental variable   |  `savepath`                             |
 
 
 ### Option 2: Build from sources
