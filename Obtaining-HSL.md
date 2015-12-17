@@ -20,10 +20,6 @@ The following instructions work on Linux/Mac and Msys environment on Windows.
 
     `$> ln -s (hsl_install_directory)/libcoinhsl.so (hsl_install_directory)/libhsl.so`
 
-If you get errors about `dtrmm_` not being found, try adding LIBS=`-llapack` to your configure command.
-The configure command I use is:
-`./configure --prefix=/home/ghorn/coinhsl/install_here_pls LIBS="-llapack" --with-blas="-L/usr/lib -lblas" CXXFLAGS="-g -O2 -fopenmp" FCFLAGS="-g -O2 -fopenmp"`
-
 ### Option 2: Obtain pre-compiled binaries
 
 Obtain pre-compiled libraries as a tar/zip file from http://www.hsl.rl.ac.uk/ipopt/
