@@ -62,7 +62,7 @@ To make the installation more permanent:
 
 ### Option 2: Build from sources
 
-CasADi is written in self-contained C++, making heavy use of the C++ standard library, thus requiring nothing but a reasonably recent C++ compiler (preferably, but not necessarily, with support for [C++11](https://en.wikipedia.org/wiki/C%2B%2B11)). To build the code, we use [CMake](http://www.cmake.org), version 2.8. The Python front-end requires [SWIG](http://swig.org) (version 2.0 or newer). It has been written for Python 2.7, but has also been tested successfully on earlier Python 2.5 and 2.6. We show below how to get these dependencies and then to compile CasADi from sources. 
+CasADi is written in self-contained C++, making heavy use of the C++ standard library, thus requiring nothing but a reasonably recent C++ compiler (with support for [C++11](https://en.wikipedia.org/wiki/C%2B%2B11)). To build the code, we use [CMake](http://www.cmake.org), version 2.8. The Python front-end requires [SWIG](http://swig.org) (version 2.0 or newer). It has been written for Python 2.7, but has also been tested successfully on earlier Python 2.5 and 2.6. We show below how to get these dependencies and then to compile CasADi from sources. 
 
 Instructions on how to compile CasADi from sources:
  * [Installation on Linux](InstallationLinux)
