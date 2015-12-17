@@ -1,7 +1,7 @@
 The IPOPT solver comes with a feature to detect the presence of 'libhsl.so'/'libhsl.dll' at runtime.
 Here is a report on how to obtain this 'libhsl.so'/'libhsl.dll'. 
 
-## Installation
+## Step 1: Installation
 
 ### Option 1: Compile the solvers from source
 
@@ -27,7 +27,7 @@ Note that the Win32 bit version works fine on a 64 bit machine, too.
 
 **Note:** Some users reported that they had problems using the pre-compiled binaries. So in case you first try the pre-compiled binaries and fail with them, you probably have to wait an additional day until you can use the solvers since you have to request a different download link for the source files.
 
-## Use the solver with IPOPT
+## Step 2: Make IPOPT see the solvers
 
 Once you have the solvers, you should just append the directory where it resides to the `LD_LIBRARY_PATH` environment variable (or `DYLD_LIBRARY_PATH on OSX`, or PATH on Windows).
 
