@@ -2,7 +2,7 @@
 
 ### Option 1: Binary installation (recommended)
 
-In short, you can install CasADi by obtaining a binary from the table below, unzipping it into a directory and adding that directory to the python/matlab path.
+In short, you can install CasADi by obtaining a binary from the table below, unzipping it into a directory and adding that directory to the python/matlab path. For more details, do read on below the table.
 
           | Windows  |   Linux     |    Mac
 ----------|----------|-------------|--------------
