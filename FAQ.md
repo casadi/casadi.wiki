@@ -1,9 +1,6 @@
 ## Frequently Asked Questions 
 
 ### Meta 
-**Q: I am not familiar with Python, can I use CasADi from MATLAB instead? **
-
-A: No, at least not yet. We are developing a MATLAB interface, but this is not yet ready. You can follow the progress [here](https://sourceforge.net/apps/trac/casadi/ticket/176).
 
 **Q: What makes CasADi different from other CAS systems?**
 
