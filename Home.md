@@ -21,8 +21,7 @@ Help and support:
  * [Download/Installation instructions](wiki/InstallationInstructions)
  * [[FAQ]]
  * [Forum](https://groups.google.com/forum/?fromgroups=#!forum/casadi-users)
- * [Additional support](wiki/support)
- * [Professional support](professional support)
+ * [Additional/professional support](wiki/support)
  
 Getting Started:
  * [Video tutorial](https://www.youtube.com/watch?v=cOglZbSstjQ) -- try CasADi [live](http://demo.casadi.org) in your browser (experimental)
