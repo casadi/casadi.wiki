@@ -15,11 +15,11 @@ If you are new to (scientific) Python, first install it on [Linux](Binaryinstall
 
 > If you have installed a release of CasADi older than 2.3.0, it is highly recommended to remove it first: use the "remove installed programs" functionality on Windows, or `sudo dpkg --remove python-casadi` in Linux, and follow the instructions below. Versions later than 2.3.0 can happily coexist.
 
-The binaries includes the solvers that are distributed with the tool (Sundials, qpOASES, CSparse) as well as IPOPT (shipped with the MUMPS linear solver; [HSL](Obtaining-HSL) is available through IPOPT's dynamic loader).
+The binaries include the solvers that are distributed with the tool (Sundials, qpOASES, CSparse) as well as IPOPT (shipped with the MUMPS linear solver; [HSL](Obtaining-HSL) is available through IPOPT's dynamic loader).
 
 > Some plugins require extra [prerequisites](linuxplugins) to work on Linux. You can deal with them after you get basic CasADi up and running.
 
-On our [download page](http://files.casadi.org), locate and download the binary archive of your choice:
+On our [download page](http://latest.files.casadi.org), locate and download the binary archive of your choice:
 
 |                           | Python                              | Matlab                                 |
 | ------------------------- | ----------------------------------- | ----------------------------------     |
