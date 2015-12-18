@@ -8,7 +8,7 @@ In short, you can install CasADi by obtaining a binary from the table below, unz
 ----------|----------|-------------|--------------
 **Matlab**    | [R2014a](http://files.casadi.org/2.4.2/windows/casadi-matlabR2014a-v2.4.2.zip) or later |    [R2014a](http://files.casadi.org/2.4.2/linux/casadi-matlabR2014a-v2.4.2.tar.gz) or later      | [R2015a](http://files.casadi.org/2.4.2/osx/casadi-matlabR2015a-v2.4.2.tar.gz) or later
              | [R2013a](http://files.casadi.org/2.4.2/windows/casadi-matlabR2013a-v2.4.2.zip) or later | | |
-**Python**    | [Py27](http://files.casadi.org/2.4.2/windows/casadi-py27-np1.9.1-v2.4.2.zip) | [Py27](http://files.casadi.org/2.4.2/linux/casadi-py27-np1.9.1-v2.4.2.tar.gz) | [Py27](http://files.casadi.org/2.4.2/osx/casadi-py27-np1.9.1-v2.4.2.tar.gz)
+**Python**    | [Py27](http://files.casadi.org/2.4.2/windows/casadi-py27-np1.9.1-v2.4.2.zip) (choose this when in doubt) | [Py27](http://files.casadi.org/2.4.2/linux/casadi-py27-np1.9.1-v2.4.2.tar.gz) | [Py27](http://files.casadi.org/2.4.2/osx/casadi-py27-np1.9.1-v2.4.2.tar.gz)
              | [Py27](http://files.casadi.org/2.4.2/windows/casadi-py27-np1.9.1-v2.4.2-64bit.zip) 64bit | |
 
 If you are new to (scientific) Python, first install it on [Linux](Binaryinstallationlinux) or [Windows](Binaryinstallationwindows).
