@@ -167,7 +167,7 @@ In the Ipopt interface, for example, `addMonitor` allows you to monitor:
 
 The API docs provides a table with available monitors for each function. Monitors are added to the source code ad-hoc when the need arises.
 
-A: Use `[printme` to inspect the numerical value of symbolic variables when they are evaluated. 
+A: Use `printme` to inspect the numerical value of symbolic variables when they are evaluated. 
 
 A: Use [[graphdrawing]] to see a graphical representation of an SX or MX graph.
 
@@ -209,11 +209,4 @@ The following context manager can be used to capture stdout generated in python:
 ```python
 with capture_stdout() as out:
   print "foo"
-```
-and the following is needed to do the same for swig output:
-
-```python
-with capture_stdout() as out:
-  with nice_stdout():
-     nlp.solve()
 ```
