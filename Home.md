@@ -28,7 +28,6 @@ Help and support:
 Getting Started:
  * [Video tutorial](https://www.youtube.com/watch?v=cOglZbSstjQ) -- try CasADi [live](http://demo.casadi.org) in your browser (experimental)
  * [User guide](wiki/User-guide)
- * [Tutorials](wiki/tutorials)
  * [Examples](wiki/examples)
  * [Workshops](wiki/workshops) | [Talks](wiki/talks)
  * [Cheatsheets](wiki/cheatsheets)
