@@ -26,11 +26,10 @@ Help and support:
 
 ***
 
-Core ingredients: <a href="http://www.youtube.com/watch?feature=player_embedded&v=ur6pQO1sJns
-" target="_blank"><img src="http://img.youtube.com/vi/ur6pQO1sJns/0.jpg" 
+Core ingredients: <a href="http://www.youtube.com/watch?feature=player_embedded&v=ur6pQO1sJns" target="_blank"><img src="http://img.youtube.com/vi/ur6pQO1sJns/0.jpg" 
 alt="Core ingredients of CasADi" width="240" height="180" border="10" /></a>
-  Demo with code: <a href="http://www.youtube.com/watch?feature=player_embedded&v=cOglZbSstjQ
-" target="_blank"><img src="http://img.youtube.com/vi/cOglZbSstjQ/0.jpg" 
+
+  Demo with code: <a href="http://www.youtube.com/watch?feature=player_embedded&v=cOglZbSstjQ" target="_blank"><img src="http://img.youtube.com/vi/cOglZbSstjQ/0.jpg" 
 alt="Core ingredients of CasADi" width="240" height="180" border="10" /></a>
 
 
