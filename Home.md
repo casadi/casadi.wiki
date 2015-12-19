@@ -22,15 +22,28 @@ Help and support:
  * [[FAQ]]
  * [Forum](https://groups.google.com/forum/?fromgroups=#!forum/casadi-users)
  * [Additional/professional support](wiki/support)
- 
+
+
+***
+
+Core ingredients: <a href="http://www.youtube.com/watch?feature=player_embedded&v=ur6pQO1sJns
+" target="_blank"><img src="http://img.youtube.com/vi/ur6pQO1sJns/0.jpg" 
+alt="Core ingredients of CasADi" width="240" height="180" border="10" /></a>
+  Demo with code: <a href="http://www.youtube.com/watch?feature=player_embedded&v=cOglZbSstjQ
+" target="_blank"><img src="http://img.youtube.com/vi/cOglZbSstjQ/0.jpg" 
+alt="Core ingredients of CasADi" width="240" height="180" border="10" /></a>
+
+
+***
+
 Getting Started:
- * [Video tutorial](https://www.youtube.com/watch?v=cOglZbSstjQ) -- try CasADi [live](http://demo.casadi.org) in your browser (experimental)
  * [User guide](wiki/User-guide)
  * [Examples](wiki/examples)
  * [Workshops](wiki/workshops) | [Talks](wiki/talks)
  * [Cheatsheets](wiki/cheatsheets)
  * [Tips and tricks](wiki/tipsandtricks)
  * [Contribute to the project](wiki/contribute)
+ * try CasADi [live](http://demo.casadi.org) in your browser (experimental)
 
 References:
  * [C++ API docs](http://docs.casadi.org) A good reference when using CasADi. The Python/Matlab API, being automatically generated, follows the C++ API very closely. For developers, there is an [internal API](http://docslatest.casadi.org/api/internal).
