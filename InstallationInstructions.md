@@ -6,8 +6,9 @@ In short, you can install CasADi by obtaining a binary from the table below, unz
 
           | Windows  |   Linux     |    Mac
 ----------|----------|-------------|--------------
-**Matlab**    | [R2014a](http://files.casadi.org/2.4.2/windows/casadi-matlabR2014a-v2.4.2.zip) or later |    [R2014a](http://files.casadi.org/2.4.2/linux/casadi-matlabR2014a-v2.4.2.tar.gz) or later      | [R2015a](http://files.casadi.org/2.4.2/osx/casadi-matlabR2015a-v2.4.2.tar.gz) or later
-             | [R2013a](http://files.casadi.org/2.4.2/windows/casadi-matlabR2013a-v2.4.2.zip) or later | | |
+**Matlab**    | [R2014b](http://files.casadi.org/2.4.2/windows/casadi-matlabR2014b-v2.4.2.zip) or later |    [R2014b](http://files.casadi.org/2.4.2/linux/casadi-matlabR2014b-v2.4.2.tar.gz) or later      | [R2015a](http://files.casadi.org/2.4.2/osx/casadi-matlabR2015a-v2.4.2.tar.gz) or later
+             | [R2014a](http://files.casadi.org/2.4.2/windows/casadi-matlabR2014a-v2.4.2.zip) or later | [R2014a](http://files.casadi.org/2.4.2/linux/casadi-matlabR2014a-v2.4.2.tar.gz) or later | [R2014b](http://files.casadi.org/2.4.2/osx/casadi-matlabR2014b-v2.4.2.tar.gz) or later
+             | [R2013a](http://files.casadi.org/2.4.2/windows/casadi-matlabR2013a-v2.4.2.zip) or later |  | [R2014a](http://files.casadi.org/2.4.2/osx/casadi-matlabR2014a-v2.4.2.tar.gz) or later
 **Python**    | [Py27](http://files.casadi.org/2.4.2/windows/casadi-py27-np1.9.1-v2.4.2.zip) (choose this when in doubt) | [Py27](http://files.casadi.org/2.4.2/linux/casadi-py27-np1.9.1-v2.4.2.tar.gz) | [Py27](http://files.casadi.org/2.4.2/osx/casadi-py27-np1.9.1-v2.4.2.tar.gz)
              | [Py27](http://files.casadi.org/2.4.2/windows/casadi-py27-np1.9.1-v2.4.2-64bit.zip) 64bit | |
 
