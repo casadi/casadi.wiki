@@ -44,7 +44,7 @@ x = MX.sym("x")
 print jacobian(sin(x),x)
 ```
 
-In Matlab:
+In MATLAB:
 ```matlab
 addpath('casadiinstalldir')
 import casadi.*
@@ -56,10 +56,16 @@ Please contact us if this mechanism fails for you, or if you wish to see support
 
 To make the installation more permanent:
 
-| Python                                          | Matlab                                 |
-| ----------------------------------------------- | ---------------------------------------|
-| add `casadiinstalldir` to the PYTHONPATH environmental variable   |  `savepath`                             |
+For Python:
+add `casadiinstalldir` to the PYTHONPATH environmental variable
 
+This is system dependent. On Linux/Mac, you would typically add a line like the following to your `.bashrc` (for Mac `.profile`) file in the home directory:
+```
+export PYTHONPATH=$PYTHONPATH:casadiinstalldir
+```
+
+For MATLAB:
+`savepath`
 
 ### Option 2: Build from sources
 
