@@ -20,13 +20,6 @@ The syntax of the MATLAB interface follows the Python interface closely. The maj
 
 To convert a CasADi matrix to a MATLAB dense or sparse matrix, use the syntax `full(A)` or `sparse(A)`, respectively.
 
-
-# Implementation status and current limitations
-
-This is an incomplete list of missing or broken features in the MATLAB interface: 
-
- * Callback functions have not been implemented.
-
 # Examples:
  * Solve the Rosenbrock problem: [rosenbrock.m](https://github.com/casadi/casadi/blob/master/test/matlab/rosenbrock.m)
  
