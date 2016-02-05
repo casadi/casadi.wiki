@@ -28,5 +28,5 @@ This is an incomplete list of missing or broken features in the MATLAB interface
  * Callback functions have not been implemented.
 
 # Examples:
- * Solve the Rosenbrock problem: [rosenbrock.m](https://github.com/casadi/casadi/blob/develop/test/matlab/rosenbrock.m)
+ * Solve the Rosenbrock problem: [rosenbrock.m](https://github.com/casadi/casadi/blob/master/test/matlab/rosenbrock.m)
  
