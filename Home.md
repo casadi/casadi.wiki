@@ -54,6 +54,9 @@ References:
 [Admin howto](wiki/adminhowto) | [Repo structure](wiki/repostructure)
 
 # News
+*24 January 2016:*<br>
+Release candidate 1 for version 3.0 is now available.
+
 *December 2015:*<br>
 Version 2.4.2 brings binaries for OSX for the first time (Python and Matlab)
 
