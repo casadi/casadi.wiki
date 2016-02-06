@@ -19,6 +19,16 @@ Functions inheriting from the `Function` base class have been removed from the p
  * `ExternalFunction` -> `external` (function that returns a `Function` instance)
 
 ## Renamed functions:
+Cf. [#1586](https://github.com/casadi/casadi/issues/1586)
+ * `inner_prod` -> `dot`
+ * `mul` -> `mtimes`
+ * `DMatrix ` -> `DM`
+ * `IMatrix` -> `IM`
+ * `jmtimes` -> `jtimes` (calculates Jacobian-times-vector products)
+ * All queries of the form `isXxx` has been renamed `is_xxx`
+ * `Function::getStats` -> `Function::stats`
+ * `countNodes` -> `n_nodes`
+ * `substituteInPlace` -> `substitute_inplace`
 
 ## Misc:
  * The name of a function object must now only consist of letters, numbers (never in first position), and underscores (never in first position or next to other underscores), i.e.
