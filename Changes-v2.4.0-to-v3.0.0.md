@@ -1,3 +1,6 @@
+## New QP solver syntax
+Quadratic programs (QPs) can now be formulated using the same syntax as nonlinear programs (NLPs). Cf. [#1590](https://github.com/casadi/casadi/issues/1590). For an demonstration of the new syntax, a simple example is available [in C++](https://github.com/casadi/casadi/blob/release-3.0.0-rc1/docs/examples/cplusplus/chain_qp.cpp) and [in Python](https://github.com/casadi/casadi/blob/release-3.0.0-rc1/docs/examples/python/chain_qp.py).
+
 ## Interfaces
  * An interface to the GUROBI for solving mixed-integer QPs has been added
  * The CPLEX interface now supports mixed-integer QPs
