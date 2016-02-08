@@ -24,11 +24,16 @@ Cf. [#1586](https://github.com/casadi/casadi/issues/1586)
  * `mul` -> `mtimes`
  * `DMatrix ` -> `DM`
  * `IMatrix` -> `IM`
- * `jmtimes` -> `jtimes` (calculates Jacobian-times-vector products)
+ * `jacobianTimesVector` -> `jtimes`
  * All queries of the form `isXxx` has been renamed `is_xxx`
  * `Function::getStats` -> `Function::stats`
+ * `SX::getName()`, `MX::getName()` -> `SX::name()`, `MX::name()`
  * `countNodes` -> `n_nodes`
  * `substituteInPlace` -> `substitute_inplace`
+ * `toCsc_matrix` -> `sparse`
+ * `Sparsity::dulmage_mendelsohn` -> `btf`
+ * `Sparsity::strongly_connected_components` -> `scc`
+ * `Matrix::hasNonStructuralZeros` -> `has_zeros`
 
 ## Misc:
  * The name of a function object must now only consist of letters, numbers (never in first position), and underscores (never in first position or next to other underscores), i.e.
