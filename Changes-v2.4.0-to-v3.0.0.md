@@ -19,18 +19,19 @@ Functions inheriting from the `Function` base class have been removed from the p
  * `ExternalFunction` -> `external` (function that returns a `Function` instance)
 
 ## Renamed functions:
-Cf. [#1586](https://github.com/casadi/casadi/issues/1586)
- * `inner_prod` -> `dot`
+There has been an effort to clean up the naming in CasADi and remove superfluous functions and classes. Most functions are now named using underscore words separated by underscore (for_example_like_this). Cf. [#1586](https://github.com/casadi/casadi/issues/1586). Some of the symbols in the API this affects:
  * `mul` -> `mtimes`
+ * `toCsc_matrix` -> `sparse`
+ * `inner_prod` -> `dot`
+ * `isNull` -> `is_null`
  * `DMatrix ` -> `DM`
  * `IMatrix` -> `IM`
  * `jacobianTimesVector` -> `jtimes`
- * All queries of the form `isXxx` has been renamed `is_xxx`
+ * All queries of the form `isXxx` have been renamed `is_xxx`
  * `Function::getStats` -> `Function::stats`
  * `SX::getName()`, `MX::getName()` -> `SX::name()`, `MX::name()`
  * `countNodes` -> `n_nodes`
  * `substituteInPlace` -> `substitute_inplace`
- * `toCsc_matrix` -> `sparse`
  * `Sparsity::dulmage_mendelsohn` -> `btf`
  * `Sparsity::strongly_connected_components` -> `scc`
  * `Matrix::hasNonStructuralZeros` -> `has_zeros`
