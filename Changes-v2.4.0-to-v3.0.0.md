@@ -8,7 +8,7 @@
  * `Simulator` Thanks to [#1592](https://github.com/casadi/casadi/issues/1592), integrators now support outputting output at multiple time points.
 
 ## Fewer Function classes:
-Functions inheriting from the `Function` base class have been removed from the public API. Only the `Function` itself remains. Instead of calling the constructors of these classes, the user needs to call a function which returns a `Function` instance. [#1585](https://github.com/casadi/casadi/issues/1585). Classes affected:
+Classes inheriting from the `Function` base class (e.g. `SXFunction`, `Integrator`, `NlpSolver`) have been removed from the public API. Only the `Function` itself remains. Instead of calling the constructors of these classes, the user needs to call a function which returns a `Function` instance. [#1585](https://github.com/casadi/casadi/issues/1585). Classes affected:
  * `SXFunction`: Call the constructor of the `Function` class instead. In practice this means renaming `SXFunction` -> `Function`
  * `MXFunction`: Call the constructor of the `Function` class instead. In practice this means renaming `MXFunction` -> `Function`
  * `NlpSolver` -> `nlpsol` (function that returns a `Function` instance)
