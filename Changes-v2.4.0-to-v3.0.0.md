@@ -1,13 +1,23 @@
-## Interfaces:
+## Interfaces
  * An interface to the GUROBI for solving mixed-integer QPs has been added
  * The CPLEX interface now supports mixed-integer QPs
- * qpOASES has been updated to latest version, 3.2
+ * qpOASES has been updated to latest version, 3.2 and has been thoroughly refactored. All options are now available.
+ * All other interfaces have been refactored internally.
+ * Solver-specific options, e.g. the IPOPT option "linear_solver" has to be set using an "ipopt." prefix:
+```
+solver = nlpsol('solver', 'ipopt', nlp, {'verbose':True, 'ipopt.max_iter':10, 'ipopt.linear_solver':'ma27'})
+```
+or, alternatively, by providing a dictionary with all the solver specific options:
+```
+solver = nlpsol('solver', 'ipopt', nlp, {'verbose':True, 'ipopt':{'max_iter':10, 'linear_solver':'ma27'}})
+```
+(the former is actually a shorthand for the latter). Cf. [#1668](https://github.com/casadi/casadi/issues/1668)
 
 ## Deprecated features
  * `ControlSimulator`
  * `Simulator` Thanks to [#1592](https://github.com/casadi/casadi/issues/1592), integrators now support outputting output at multiple time points.
 
-## Fewer Function classes:
+## Fewer Function classes
 Classes inheriting from the `Function` base class (e.g. `SXFunction`, `Integrator`, `NlpSolver`) have been removed from the public API. Only the `Function` itself remains. Instead of calling the constructors of these classes, the user needs to call a function which returns a `Function` instance. [#1585](https://github.com/casadi/casadi/issues/1585). Classes affected:
  * `SXFunction`: Call the constructor of the `Function` class instead. In practice this means renaming `SXFunction` -> `Function`
  * `MXFunction`: Call the constructor of the `Function` class instead. In practice this means renaming `MXFunction` -> `Function`
@@ -18,7 +28,7 @@ Classes inheriting from the `Function` base class (e.g. `SXFunction`, `Integrato
  * `LinearSolver` -> `linsol` (function that returns a `Function` instance)
  * `ExternalFunction` -> `external` (function that returns a `Function` instance)
 
-## Renamed functions:
+## Renamed functions
 There has been an effort to clean up the naming in CasADi and remove superfluous functions and classes. Most functions are now named using underscore words separated by underscore (for_example_like_this). Cf. [#1586](https://github.com/casadi/casadi/issues/1586). Some of the symbols in the API this affects:
  * `mul` -> `mtimes`
  * `toCsc_matrix` -> `sparse`
@@ -36,7 +46,7 @@ There has been an effort to clean up the naming in CasADi and remove superfluous
  * `Sparsity::strongly_connected_components` -> `scc`
  * `Matrix::hasNonStructuralZeros` -> `has_zeros`
 
-## Misc:
+## Misc
  * The name of a function object must now only consist of letters, numbers (never in first position), and underscores (never in first position or next to other underscores), i.e.
   - `f = Function('this is an illegal name', ...) # error` 
   - `f = Function('this_is_a_valid_name', ...) # OK` 
