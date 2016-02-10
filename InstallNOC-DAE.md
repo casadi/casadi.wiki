@@ -12,7 +12,7 @@ Windows   |   Linux     |    Mac
 
  * Add the unzipped directory (e.g. `C:\Downloads\casadi-matlabR2014a-v3.0.0-rc2`) to the Matlab path:
 ```matlab
-addpath('C:\Downloads\casadi-matlabR2014a-v3.0.0-rc2')
+addpath('C:\Downloads\casadi-matlabR2014a-v3.0.0-rc2') % adapt to your situation
 ```
  * See if the following code runs without errors:
 ```matlab
@@ -30,7 +30,7 @@ Windows   |   Linux     |    Mac
  * Add the unzipped directory (e.g. `C:\Downloads\casadi-py27-np1.9.1-v3.0.0-rc2`) to the Python path:
 ```python
 import sys
-sys.path.append(r"casadi_unzippeddir")
+sys.path.append(r"C:\Downloads\casadi-py27-np1.9.1-v3.0.0-rc2") # Adapt to your situation
 ```
  * See if the following code runs without errors:
 ```python
