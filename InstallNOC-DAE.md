@@ -25,8 +25,8 @@ jacobian(sin(x),x)
 Windows   |   Linux     |    Mac
 ----------|-------------|--------------
 [Python 2.7](http://files.casadi.org/2.4.2/windows/casadi-py27-np1.9.1-v2.4.2.zip)  |    [Python 2.7](http://files.casadi.org/2.4.2/linux/casadi-py27-np1.9.1-v2.4.2.tar.gz) or later      | [Python 2.7](http://files.casadi.org/2.4.2/osx/casadi-py27-np1.9.1-v2.4.2.tar.gz) or later
- * See if the following code runs without errors:
  * Add the unzipped directory to the Python path (`import sys;sys.path.append(r"casadi_unzippeddir")`)
+ * See if the following code runs without errors:
 
 ```python
 import sys
