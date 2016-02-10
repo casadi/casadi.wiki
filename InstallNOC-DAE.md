@@ -1,5 +1,5 @@
 The NOC-DAE course will make use of a very recent version of CasADi which is not really officially released yet ([3.0.0-rc2](http://docs.casadi.org/3.0.0-rc2)).
-The excercise sheets and solutions will be based on MATLAB. Python enthusiast are also welcome to try the exercises in Python
+The exercise sheets and solutions will be based on MATLAB. Python enthusiasts are also welcome to try the exercises in Python
 
 ## Install instructions for MATLAB users
 
