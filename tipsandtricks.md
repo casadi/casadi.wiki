@@ -71,7 +71,7 @@ You can inspect the size of trees with the countNodes method.
 ## Avoiding DMatrix for numerics 
 DMatrix is not intended to be used for computationally heavy operations, like inside time critical loops. Inside CasADi, it is mostly used to store matrices, rather than to perform operations on them and its design decisions are largely dictated by the use of the same template (Matrix\<\>) for symbolic operations. Said that, it uses a standard general sparse matrix format (compressed row storage) so if a particular operation is slow, it should be possible to improve it by implementing standard textbook algorithms or interfacing external code. What has been and continuously is being optimized in CasADi are the SX and MX virtual machines (implemented as SXFunction and MXFunction), which perform a sequence of scalar or matrix valued operations.
 
-For time critical calculations in Python, use the scipy datatypes instead. Conversion from a DMatrix `A` to a scipy sparse matrix `B` is easy with `B = A.toCsr_matrix()`. Conversion in the other way is done with the DMatrix constructor `A = DMatrix(B)` or implicitely.
+For time critical calculations in Python, use the scipy datatypes instead. Conversion from a DMatrix `A` to a scipy sparse matrix `B` is easy with `B = A.toCsc_matrix()`. Conversion in the other way is done with the DMatrix constructor `A = DMatrix(B)` or implicitely.
 
 In Octave, use the native sparse matrix format.
 
