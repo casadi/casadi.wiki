@@ -50,6 +50,7 @@ There has been an effort to clean up the naming in CasADi and remove superfluous
  * `Matrix::hasNonStructuralZeros` -> `has_zeros`
  * `Function::nIn()` -> `n_in`
  * `Function::nOut()` -> `n_out`
+ * `sumRows`/`sumCols` -> `sum1`/`sum2`
 
 ## Misc
  * The name of a function object must now only consist of letters, numbers (never in first position), and underscores (never in first position or next to other underscores), i.e.
