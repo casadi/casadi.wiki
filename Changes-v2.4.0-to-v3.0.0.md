@@ -48,6 +48,8 @@ There has been an effort to clean up the naming in CasADi and remove superfluous
  * `Sparsity::dulmage_mendelsohn` -> `btf`
  * `Sparsity::strongly_connected_components` -> `scc`
  * `Matrix::hasNonStructuralZeros` -> `has_zeros`
+ * `Function::nIn()` -> `n_in`
+ * `Function::nOut()` -> `n_out`
 
 ## Misc
  * The name of a function object must now only consist of letters, numbers (never in first position), and underscores (never in first position or next to other underscores), i.e.
