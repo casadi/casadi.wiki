@@ -3,7 +3,7 @@ This an overview of past and future workshops/courses involving CasADi:
 
 
 ## Past events 
-
+ * Winter School on Numerical Optimal Control with Differential Algebraic Equations, Freiburg, 15 - 26 February 2016 [course material](http://www.syscop.de/teaching/ws2015/nocdae)
  * Spring School on Theory and Numerics for Nonlinear Model Predictive Control, Freiburg, 26 March - 2 April 2015 [course material](http://syscop.de/event/tempo-nmpc2015/)
  * Course on Numerical Optimal Control, Trondheim (Norway), 15-26 September 2014
  * Summer School on Numerical Optimal Control, Freiburg (Germany), 4-13 August 2014, [announcement + course material](http://imtek.de/professuren/systemtheorie/events/summerschool)
