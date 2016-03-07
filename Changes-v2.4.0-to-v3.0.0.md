@@ -51,6 +51,7 @@ There has been an effort to clean up the naming in CasADi and remove superfluous
  * `Function::nIn()` -> `n_in`
  * `Function::nOut()` -> `n_out`
  * `sumRows`/`sumCols` -> `sum1`/`sum2`
+ * `collocationPoints` -> `collocation_points`. Also the returned list is now one element less than before. To get the old behaviour, prepend the result with zero.
 
 ## Misc
  * The name of a function object must now only consist of letters, numbers (never in first position), and underscores (never in first position or next to other underscores), i.e.
