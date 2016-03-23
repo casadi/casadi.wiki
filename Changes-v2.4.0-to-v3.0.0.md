@@ -1,11 +1,11 @@
 ## New calling syntax
-Until now, the principle for calling a CasADi Function has been that the Python user passes ether a list or a dictionary in and gets the same type back. Or in MATLAB, the same but with cell arrays and structs. In Python:
+Until now, the principle for calling a CasADi Function has been that the Python user passes ether a list or a dictionary in and gets the same type back:
 ```python
 [r] = F([a,b])
 [s,t] = G([a,b,c])
 q = G({'a':a, 'b':b, 'c':c})
 ```
-Or in MATLAB:
+Or in MATLAB, the same but with cell arrays and structs:
 ```matlab
 v = F({a,b});
 r = v{1};
@@ -15,7 +15,7 @@ t = v{2};
 q = G(struct('a', a, 'b', b, 'c', c));
 ```
 
-This syntax is has now been deprecated and replaced with a more natural calling syntax, using variable number of inputs and outputs. In Python, this means:
+This syntax is has now been deprecated and replaced with a more natural calling syntax, using variable number of inputs and outputs. In Python:
 ```python
 r = F(a,b)
 s,t = G(a,b,c)
