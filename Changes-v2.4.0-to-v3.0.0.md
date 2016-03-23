@@ -13,6 +13,7 @@ v = G({a,b,c});
 s = v{1};
 t = v{2};
 q = G(struct('a', a, 'b', b, 'c', c));
+```
 
 This syntax is has now been deprecated and replaced with a more natural calling syntax, using variable number of inputs and outputs. In Python, this means:
 ```python
