@@ -117,3 +117,6 @@ There has been an effort to clean up the naming in CasADi and remove superfluous
  * The name of a function object must now only consist of letters, numbers (never in first position), and underscores (never in first position or next to other underscores), i.e.
   - `f = Function('this is an illegal name', ...) # error` 
   - `f = Function('this_is_a_valid_name', ...) # OK` 
+
+## New C API for generated code
+For details, see the user guide.
