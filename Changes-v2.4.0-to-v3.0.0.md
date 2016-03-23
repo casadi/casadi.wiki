@@ -43,6 +43,20 @@ t = v{2};
 q = G.call(struct('a', a, 'b', b, 'c', c));
 ```
 
+## Concatenation takes a variables number of inputs in Python
+Vertical, horizontal and diagonal concatenation now takes a variable number of arguments in Python:
+```python
+# Old syntax
+x = vertcat([x1, x2])
+# New syntax
+x = vertcat(x1, x2)
+# Or, if you already have a list:
+v = [x1, x2]
+x = vertcat(*v)
+```
+The same applies to horzcat and diagcat. In MATLAB there is no change (it was already variable 
+number of inputs). In C++, the functions will continue to take a vector.
+
 ## New QP solver syntax
 Quadratic programs (QPs) can now be formulated using the same syntax as nonlinear programs (NLPs). Cf. [#1590](https://github.com/casadi/casadi/issues/1590). For an demonstration of the new syntax, a simple example is available [in C++](https://github.com/casadi/casadi/blob/release-3.0.0-rc1/docs/examples/cplusplus/chain_qp.cpp) and [in Python](https://github.com/casadi/casadi/blob/release-3.0.0-rc1/docs/examples/python/chain_qp.py).
 
