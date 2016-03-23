@@ -1,3 +1,47 @@
+## New calling syntax
+Until now, the principle for calling a CasADi Function has been that the Python user passes ether a list or a dictionary in and gets the same type back. Or in MATLAB, the same but with cell arrays and structs. In Python:
+```python
+[r] = F([a,b])
+[s,t] = G([a,b,c])
+q = G({'a':a, 'b':b, 'c':c})
+```
+Or in MATLAB:
+```matlab
+v = F({a,b});
+r = v{1};
+v = G({a,b,c});
+s = v{1};
+t = v{2};
+q = G(struct('a', a, 'b', b, 'c', c));
+
+This syntax is has now been deprecated and replaced with a more natural calling syntax, using variable number of inputs and outputs. In Python, this means:
+```python
+r = F(a,b)
+s,t = G(a,b,c)
+q = G(a=a, b=b, c=c)
+```
+And in MATLAB:
+```matlab
+r = F(a,b);
+[s,t] = G(a,b,c);
+q = G('a', a, 'b', b, 'c', c);
+```
+Since it's not always practical to work with variable number of inputs/outputs, the old calling syntax is still available, but has been renamed "call". In Python:
+```python
+[r] = F.call([a,b])
+[s,t] = G.call([a,b,c])
+q = G.call({'a':a, 'b':b, 'c':c})
+```
+Or in MATLAB:
+```matlab
+v = F.call({a,b});
+r = v{1};
+v = G.call({a,b,c});
+s = v{1};
+t = v{2};
+q = G.call(struct('a', a, 'b', b, 'c', c));
+```
+
 ## New QP solver syntax
 Quadratic programs (QPs) can now be formulated using the same syntax as nonlinear programs (NLPs). Cf. [#1590](https://github.com/casadi/casadi/issues/1590). For an demonstration of the new syntax, a simple example is available [in C++](https://github.com/casadi/casadi/blob/release-3.0.0-rc1/docs/examples/cplusplus/chain_qp.cpp) and [in Python](https://github.com/casadi/casadi/blob/release-3.0.0-rc1/docs/examples/python/chain_qp.py).
 
