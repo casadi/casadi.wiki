@@ -1,5 +1,5 @@
 ## New calling syntax
-Until now, the principle for calling a CasADi Function has been that the Python user passes ether a list or a dictionary in and gets the same type back:
+Until now, the principle for calling a CasADi Function has been that the Python user passes either a list or a dictionary in and gets the same type back:
 ```python
 [r] = F([a,b])
 [s,t] = G([a,b,c])
