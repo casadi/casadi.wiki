@@ -18,7 +18,7 @@ Unzip and add to the python/matlab path:
 <tr><th>Matlab</th><th>Python</th><tr>
 <tr><td>
 <pre>
-addpath('somepath/casadi-matlabR2014a-v3.0.0')
+addpath('.../casadi-matlabR2014a-v3.0.0')
 import casadi.*
 x = MX.sym('x')
 jacobian(sin(x),x)
@@ -26,8 +26,8 @@ jacobian(sin(x),x)
 </td><td>
 
 <pre>
-import sys
-sys.path.append(r"somepath/casadi-py27-np1.9.1-v3.0.0")
+from sys import path
+path.append(r".../casadi-py27-np1.9.1-v3.0.0")
 from casadi import *
 x = MX.sym("x")
 print jacobian(sin(x),x)
