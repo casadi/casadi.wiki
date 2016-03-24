@@ -13,7 +13,7 @@ Grab a binary from the table:
 **Python**    | [Py27](http://files.casadi.org/3.0.0/windows/casadi-py27-np1.9.1-v3.0.0.zip) | [Py27](http://files.casadi.org/3.0.0/linux/casadi-py27-np1.9.1-v3.0.0.tar.gz) | [Py27](http://files.casadi.org/3.0.0/osx/casadi-py27-np1.9.1-v3.0.0.tar.gz)
 _or see [download page](http://latest.files.casadi.org/) for more options..._
 
-Unzip and add to the python/matlab path:
+Unzip in your home directory and adapt the path:
 <table>
 <tr><th>Matlab</th><th>Python</th><tr>
 <tr><td>
