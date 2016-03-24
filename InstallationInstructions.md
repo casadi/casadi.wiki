@@ -86,17 +86,17 @@ Please contact us if this mechanism fails for you, or if you wish to see support
 
 To make the installation more permanent:
 
-For Python:
+**For Python**:
 add `casadiinstalldir` to the PYTHONPATH environmental variable
 
 This is system dependent. On Linux/Mac, you would typically add a line like the following to your `.bashrc` (for Mac `.profile`) file in the home directory:
 ```
 export PYTHONPATH=$PYTHONPATH:casadiinstalldir
 ```
+On Windows, you go to explorer, right click my computer, choose `advanced options` and select `environmental variables`.
 
-For MATLAB:
+**For MATLAB**:
 `savepath`
-
 
 To help you get started, you can download the [example pack](http://files.casadi.org/3.0.0/casadi-example_pack-v3.0.0.zip).
 
