@@ -2,7 +2,8 @@
 
 ### Option 1: Binary installation (recommended)
 
-In short, you can install CasADi by obtaining a binary from the table below, unzipping it into a directory and adding that directory to the python/matlab path. For more details, do read on below the table.
+***
+Grab a binary from the table below:
 
           | Windows  |   Linux     |    Mac
 ----------|----------|-------------|--------------
@@ -11,6 +12,34 @@ In short, you can install CasADi by obtaining a binary from the table below, unz
              | [R2013a](http://files.casadi.org/3.0.0/windows/casadi-matlabR2013a-v3.0.0.zip) or later |  | [R2014a](http://files.casadi.org/3.0.0/osx/casadi-matlabR2014a-v3.0.0.tar.gz) or later
 **Python**    | [Py27](http://files.casadi.org/3.0.0/windows/casadi-py27-np1.9.1-v3.0.0.zip) (choose this when in doubt) | [Py27](http://files.casadi.org/3.0.0/linux/casadi-py27-np1.9.1-v3.0.0.tar.gz) | [Py27](http://files.casadi.org/3.0.0/osx/casadi-py27-np1.9.1-v3.0.0.tar.gz)
              | [Py27](http://files.casadi.org/3.0.0/windows/casadi-py27-np1.9.1-v3.0.0-64bit.zip) 64bit | |
+
+Unzip and add to the python/matlab path:
+<table>
+<tr><th>Matlab</th><th>Python</th><tr>
+<tr><td>
+<pre>
+addpath('somepath/casadi-matlabR2014a-v3.0.0')
+import casadi.*
+x = MX.sym('x')
+jacobian(sin(x),x)
+</pre>
+</td><td>
+
+<pre>
+import sys
+sys.path.append(r"somepath/casadi-py27-np1.9.1-v3.0.0")
+from casadi import *
+x = MX.sym("x")
+print jacobian(sin(x),x)
+</pre>
+</td></tr>
+</table>
+
+Get started with the [example pack](http://files.casadi.org/3.0.0/casadi-example_pack-v3.0.0.zip).
+
+***
+
+What follows are more detailed install instructions.
 
 If you are new to (scientific) Python, first install it on [Linux](Binaryinstallationlinux) or [Windows](Binaryinstallationwindows).
 
