@@ -42,7 +42,6 @@ Getting Started:
  * [Cheatsheets](wiki/cheatsheets)
  * [Tips and tricks](wiki/tipsandtricks)
  * [Contribute to the project](wiki/contribute)
- * try CasADi [live](http://demo.casadi.org) in your browser (experimental)
 
 References:
  * [C++ API docs](http://docs.casadi.org) A good reference when using CasADi. The Python/Matlab API, being automatically generated, follows the C++ API very closely. For developers, there is an [internal API](http://docslatest.casadi.org/api/internal).
