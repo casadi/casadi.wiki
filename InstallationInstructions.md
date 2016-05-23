@@ -10,7 +10,7 @@ Grab a binary from the table:
 **Matlab**    | [R2014b](http://files.casadi.org/3.0.0/windows/casadi-matlabR2014b-v3.0.0.zip) or later |    [R2014b](http://files.casadi.org/3.0.0/linux/casadi-matlabR2014b-v3.0.0.tar.gz) or later      | [R2015a](http://files.casadi.org/3.0.0/osx/casadi-matlabR2015a-v3.0.0.tar.gz) or later
              | [R2014a](http://files.casadi.org/3.0.0/windows/casadi-matlabR2014a-v3.0.0.zip) or later | [R2014a](http://files.casadi.org/3.0.0/linux/casadi-matlabR2014a-v3.0.0.tar.gz) or later | [R2014b](http://files.casadi.org/3.0.0/osx/casadi-matlabR2014b-v3.0.0.tar.gz) or later
              | [R2013a](http://files.casadi.org/3.0.0/windows/casadi-matlabR2013a-v3.0.0.zip) or later |  | [R2014a](http://files.casadi.org/3.0.0/osx/casadi-matlabR2014a-v3.0.0.tar.gz) or later
-**Python**    | [Py27](http://files.casadi.org/3.0.0/windows/casadi-py27-np1.9.1-v3.0.0.zip) | [Py27](http://files.casadi.org/3.0.0/linux/casadi-py27-np1.9.1-v3.0.0.tar.gz) | [Py27](http://files.casadi.org/3.0.0/osx/casadi-py27-np1.9.1-v3.0.0.tar.gz)
+**Python**    | [Py27 (32bit build)](http://files.casadi.org/3.0.0/windows/casadi-py27-np1.9.1-v3.0.0.zip) | [Py27](http://files.casadi.org/3.0.0/linux/casadi-py27-np1.9.1-v3.0.0.tar.gz) | [Py27](http://files.casadi.org/3.0.0/osx/casadi-py27-np1.9.1-v3.0.0.tar.gz)
 _or see [download page](http://files.casadi.org/) for more options/versions ..._
 
 Unzip in your home directory and adapt the path:
