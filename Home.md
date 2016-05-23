@@ -3,8 +3,10 @@
 
 ![CasADi](https://github.com/casadi/casadi/blob/master/docs/api/style/casadi.png)<br/>
 
-# Welcome to CasADi!
+_[jump to install instructions](InstallationInstructions)_
 
+# Welcome to CasADi!
+Jump to [install instructions](InstallationInstructions).
 CasADi is a symbolic framework for [algorithmic (a.k.a. automatic) differentiation](http://en.wikipedia.org/wiki/Automatic_differentiation) and numeric optimization. Using the syntax of computer algebra systems, it allows users to construct symbolic expressions consisting of either scalar- or (sparse) matrix-valued operations. These expressions can then be efficiently differentiated using state-of-the-art algorithms for algorithmic differentiation in forward and reverse modes and graph coloring techniques for generating complete, large and sparse Jacobians and Hessians.
 
 The main purpose of the tool is to be a low-level tool for quick, yet highly efficient implementation of algorithms for nonlinear numerical optimization. Of particular interest is dynamic optimization, using either a collocation approach, or a shooting-based approach using embedded ODE/DAE-integrators. In either case, CasADi relieves the user from the work of efficiently calculating the relevant derivative or ODE/DAE sensitivity information to an arbitrary degree, as needed by the NLP solver. This together with a full-featured [Python](http://www.python.org/) front end, as well as back ends to state-of-the-art codes such as [Sundials](https://computation.llnl.gov/casc/sundials/main.html) (CVODES, IDAS and KINSOL), [IPOPT](http://www.coin-or.org/Ipopt/), [WORHP](http://www.worhp.de/), [SNOPT](http://www.sbsi-sol-optimize.com/asp/sol_product_snopt.htm) and [KNITRO](http://artelys.com/knitro), drastically reduces the effort of implementing the methods compared to a pure C/C++/Fortran approach.
