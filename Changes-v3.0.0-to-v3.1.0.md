@@ -1,7 +1,7 @@
 * Compiler -> Importer
 
 Changes to the binaries
- - 'with_openmp' flag enabled for all builds
+ - `with_openmp` flag enabled for all builds
  - bumped the minimal OS version of debian builds to 14.04 LTS (was 12.04 LTS)
 
 
