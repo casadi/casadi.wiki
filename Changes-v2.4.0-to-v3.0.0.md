@@ -94,7 +94,7 @@ Classes inheriting from the `Function` base class (e.g. `SXFunction`, `Integrato
 There has been an effort to clean up the naming in CasADi and remove superfluous functions and classes. Most functions are now named using underscore words separated by underscore (for_example_like_this). Cf. [#1586](https://github.com/casadi/casadi/issues/1586). Some of the symbols in the API this affects:
  * `mul` -> `mtimes`
  * `toCsc_matrix` -> `sparse`
- * `inner_prod` -> `dot`
+ * `inner_prod` -> `dot` (For Python: watch out you are using casadi.dot and not numpy.dot!)
  * `isNull` -> `is_null`
  * `DMatrix ` -> `DM`
  * `IMatrix` -> `IM`
