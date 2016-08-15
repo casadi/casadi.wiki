@@ -17,7 +17,7 @@ _or see [download page](http://files.casadi.org/) for more options/versions ..._
 
 Unzip in your home directory and adapt the path:
 <table>
-<tr><th>Matlab</th><th>Python</th><tr>
+<tr><th>Matlab/Octave</th><th>Python</th><tr>
 <tr><td>
 <pre>
 addpath('.../casadi-matlabR2014a-v3.0.0')
