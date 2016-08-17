@@ -1,12 +1,14 @@
 * `Compiler` -> `Importer`
 * `qpsol` -> `conic`
+* The mech
 
 Changes to the binaries
  - `with_openmp` flag enabled for all builds
  - bumped the minimal OS version of debian builds to 14.04 LTS (was 12.04 LTS)
 
 New interfaces:
- - blocksqp NLP Solver (included in source)
+ - bonmin mixed integer NLP Solver (included in binaries)
+ - blocksqp NLP Solver (included in source/binaries)
  - ma27 linear solver
 
 New target language:
