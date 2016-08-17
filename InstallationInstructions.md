@@ -97,7 +97,7 @@ export PYTHONPATH=$PYTHONPATH:casadiinstalldir
 ```
 On Windows, you go to explorer, right click my computer, choose `advanced options` and select `environmental variables`.
 
-**For MATLAB**:
+**For MATLAB/Octave**:
 `savepath`
 
 To help you get started, you can download the [example pack](http://files.casadi.org/3.1.0-rc1/casadi-example_pack-v3.1.0-rc1.zip).
