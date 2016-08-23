@@ -1,5 +1,6 @@
 * `Compiler` -> `Importer`
-* `qpsol` -> `conic`
+* `qpsol` got a sibling `conic`
+* jitting NLPs is now much easier, just set the 'jit' option on `nlpsol`
 
 Changes to the binaries
  - `with_openmp` flag enabled for all builds
