@@ -1,6 +1,5 @@
 * `Compiler` -> `Importer`
 * `qpsol` -> `conic`
-* The mech
 
 Changes to the binaries
  - `with_openmp` flag enabled for all builds
