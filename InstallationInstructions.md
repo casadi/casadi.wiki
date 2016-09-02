@@ -102,7 +102,7 @@ On Windows, you go to explorer, right click my computer, choose `advanced option
 
 To help you get started, you can download the [example pack](http://files.casadi.org/3.1.0-rc1/casadi-example_pack-v3.1.0-rc1.zip).
 
-An unofficial repository with Fedora builds can be found [here](https://copr.fedorainfracloud.org/coprs/mcculler/Casadi/).
+An unofficial builds can be found [for Fedora and CentOS](https://copr.fedorainfracloud.org/coprs/mcculler/Casadi/) and [Archlinux](https://aur.archlinux.org/packages/casadi/).
 
 ### Option 2: Build from sources
 
