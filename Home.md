@@ -26,14 +26,9 @@ Help and support:
 
 
 ***
-<table><thead><tr><th>Core ingredients</th><th>Demo with code</th></tr>
-<tbody>
-<tr><td><a href="http://www.youtube.com/watch?feature=player_embedded&v=ur6pQO1sJns" target="_blank"><img src="http://img.youtube.com/vi/ur6pQO1sJns/0.jpg" 
-alt="Core ingredients of CasADi" width="240" height="180" border="10" /></a></td><td> <a href="http://www.youtube.com/watch?feature=player_embedded&v=cOglZbSstjQ" target="_blank"><img src="http://img.youtube.com/vi/cOglZbSstjQ/0.jpg" 
-alt="Code demo of CasADi" width="240" height="180" border="10" /></td>
-</tbody>
-</table>
-(These videos use the older 2.4 syntax, but the core ideas remain valid).
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=Xfcp5RK7XZQ" target="_blank"><img src="http://img.youtube.com/vi/Xfcp5RK7XZQ/0.jpg" 
+alt="Code demo of CasADi" width="240" height="180" border="10" /><br/>
+CasADi 3 talk
 ***
 
 Getting Started:
