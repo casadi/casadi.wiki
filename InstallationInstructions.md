@@ -23,7 +23,7 @@ Unzip in your home directory and adapt the path:
 addpath('.../casadi-matlabR2014a-v3.1.0-rc1')
 import casadi.*
 x = MX.sym('x')
-jacobian(sin(x),x)
+disp(jacobian(sin(x),x))
 </pre>
 </td><td>
 
@@ -32,7 +32,7 @@ from sys import path
 path.append(r".../casadi-py27-np1.9.1-v3.1.0-rc1")
 from casadi import *
 x = MX.sym("x")
-print jacobian(sin(x),x)
+print(jacobian(sin(x),x))
 </pre>
 </td></tr>
 </table>
