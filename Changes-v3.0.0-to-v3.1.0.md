@@ -7,13 +7,14 @@ In addition to C++, Python and MATLAB, CasADi can now be used from Octave.
 
 # Extended functionality
  - Just-in-compilation, to speed up numerical evaluation, is now more easily available. If you set the option `jit` to true for the NLP solver objects, the rootfinder objects or the integrators, then just-in-time compilation will be used for the internal auto-generated functions.
-
-# Changes to the binaries
- - `with_openmp` flag enabled for all builds
- - bumped the minimal OS version of debian builds to 14.04 LTS (was 12.04 LTS)
- - snopt:  version 7.5-1.2 (June 2015). Build flags: with-c, with-64 (see [build script](https://github.com/casadi/testbot/blob/d48b5570050255fedb6e9f8684536f3a09015e24/recipes/snopt75.sh))
+ - KNITRO now supports mixed-integer NLPs
 
 # New interfaces
  - bonmin: A mixed integer NLP solver (included in binaries, no need for separate installation)
  - A modified version of blockSQP, an NLP solver with block structure exploitation (included in source/binaries)
  - ma27: A sparse direct linear solver for symmetric, not necessarily positive definite linear systems.
+
+# Changes to the binaries
+ - `with_openmp` flag enabled for all builds
+ - bumped the minimal OS version of debian builds to 14.04 LTS (was 12.04 LTS)
+ - snopt:  version 7.5-1.2 (June 2015). Build flags: with-c, with-64 (see [build script](https://github.com/casadi/testbot/blob/d48b5570050255fedb6e9f8684536f3a09015e24/recipes/snopt75.sh))
