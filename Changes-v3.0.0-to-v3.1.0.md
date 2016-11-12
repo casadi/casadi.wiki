@@ -5,6 +5,9 @@ In addition to C++, Python and MATLAB, CasADi can now be used from Octave.
  - CasADi 3.0 introduced the function `qpsol` for creating QP solver objects using either a low-level interface (specifying the matrix sparsities) or a high-level interface (specifying the objective and constraint expressions, just as as for NLPs). In CasADi 3.1, the function overload corresponding to low-level interface has been renamed `conic` to avoid ambiguity issues and to reflect a generalization of the internal classes. The high-level interface is called `qpsol` as before.
  - The `Compiler` class has been generalized and renamed `Importer`.
 
+# Refactored and updated interface to SUNDIALS
+The SUNDIALS interface has been updated to the latest version, 2.6.1, and has undergone a major update. The updated interface should scale much better than before to larger dimension, thanks to improved support for (the automatic) sensitivity analysis. During the refactoring, some support was dropped, in particular the use of SUNDIALS' built-in direct linear solvers. The default linear solver is now CasADi's 'csparse' plugin (a direct sparse solver distributed with CasADi). To get a dense solver (previously the default option), you can e.g. use CasADi's 'lapacklu' plugin. Also note the improved just-in-time compilation support, see below.
+
 # Extended functionality
  - Just-in-compilation, to speed up numerical evaluation, is now more easily available. If you set the option `jit` to true for the NLP solver objects, the rootfinder objects or the integrators, then just-in-time compilation will be used for the internal auto-generated functions.
  - KNITRO now supports mixed-integer NLPs
