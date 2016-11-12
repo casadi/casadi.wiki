@@ -1,6 +1,9 @@
 # Octave front-end
 In addition to C++, Python and MATLAB, CasADi can now be used from Octave.
 
+# Python 3
+Python 3 is now supported. The support first appeared in the minor release 3.0.1.
+
 # Syntax changes
  - CasADi 3.0 introduced the function `qpsol` for creating QP solver objects using either a low-level interface (specifying the matrix sparsities) or a high-level interface (specifying the objective and constraint expressions, just as as for NLPs). In CasADi 3.1, the function overload corresponding to low-level interface has been renamed `conic` to avoid ambiguity issues and to reflect a generalization of the internal classes. The high-level interface is called `qpsol` as before.
  - The `Compiler` class has been generalized and renamed `Importer`.
