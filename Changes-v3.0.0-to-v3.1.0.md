@@ -20,6 +20,7 @@ The SUNDIALS interface has been updated to the latest version, 2.6.1, and has un
  - A modified version of blockSQP, an NLP solver with block structure exploitation (included in source/binaries)
  - ma27: A sparse direct linear solver for symmetric, not necessarily positive definite linear systems.
  - hpmpc: The fast MPC solver by Gianluca Frison  (included in binaries, no need for separate installation)
+ - slicot solver for Periodic Lyapunov Equations was ported from CasADi 2.4
 
 # Changes to the binaries
  - ~~`with_openmp` flag enabled for all builds~~ retracted for now; crashes reported
