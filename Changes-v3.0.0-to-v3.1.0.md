@@ -15,6 +15,11 @@ The SUNDIALS interface has been updated to the latest version, 2.6.1, and has un
  - Just-in-compilation, to speed up numerical evaluation, is now more easily available. If you set the option `jit` to true for the NLP solver objects, the rootfinder objects or the integrators, then just-in-time compilation will be used for the internal auto-generated functions.
  - KNITRO now supports mixed-integer NLPs
 
+# Changed functionality
+ - `mapaccum` implementation has been removed as AD primitive and replaced with an unrolled MX Function.
+    A consequence is that it scales unfavourably with `N`. If you have code of the form `step.mapaccum('map', 10000)`, you better replace it by a stack of smaller N: `step.mapaccum('map', 100).mapaccum('map',100)`
+
+
 # New interfaces
  - bonmin: A mixed integer NLP solver (included in binaries, no need for separate installation)
  - A modified version of blockSQP, an NLP solver with block structure exploitation (included in source/binaries)
