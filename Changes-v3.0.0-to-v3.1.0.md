@@ -19,8 +19,9 @@ The SUNDIALS interface has been updated to the latest version, 2.6.1, and has un
  - bonmin: A mixed integer NLP solver (included in binaries, no need for separate installation)
  - A modified version of blockSQP, an NLP solver with block structure exploitation (included in source/binaries)
  - ma27: A sparse direct linear solver for symmetric, not necessarily positive definite linear systems.
+ - hpmpc: The fast MPC solver by Gianluca Frison  (included in binaries, no need for separate installation)
 
 # Changes to the binaries
- - `with_openmp` flag enabled for all builds
+ - ~~`with_openmp` flag enabled for all builds~~ retracted for now; crashes reported
  - bumped the minimal OS version of debian builds to 14.04 LTS (was 12.04 LTS)
  - snopt:  version 7.5-1.2 (June 2015). Build flags: with-c, with-64 (see [build script](https://github.com/casadi/testbot/blob/d48b5570050255fedb6e9f8684536f3a09015e24/recipes/snopt75.sh))
