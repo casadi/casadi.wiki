@@ -5,8 +5,8 @@
 ***
 Grab a binary from the table:
 
-          | Windows  |   Linux     |    Mac
-----------|----------|-------------|--------------
+          | Windows  | Linux (14.04+) |    Mac
+----------|----------|----------------|--------------
 **Matlab**    | [R2014b](http://files.casadi.org/3.1.1/windows/casadi-matlabR2014b-v3.1.1.zip) or later |    [R2014b](http://files.casadi.org/3.1.1/linux/casadi-matlabR2014b-v3.1.1.tar.gz) or later      | [R2015a](http://files.casadi.org/3.1.1/osx/casadi-matlabR2015a-v3.1.1.tar.gz) or later
              | [R2014a](http://files.casadi.org/3.1.1/windows/casadi-matlabR2014a-v3.1.1.zip) or later | [R2014a](http://files.casadi.org/3.1.1/linux/casadi-matlabR2014a-v3.1.1.tar.gz) or later | [R2014b](http://files.casadi.org/3.1.1/osx/casadi-matlabR2014b-v3.1.1.tar.gz) or later
              | [R2013a](http://files.casadi.org/3.1.1/windows/casadi-matlabR2013a-v3.1.1.zip) or later |  | [R2014a](http://files.casadi.org/3.1.1/osx/casadi-matlabR2014a-v3.1.1.tar.gz) or later
