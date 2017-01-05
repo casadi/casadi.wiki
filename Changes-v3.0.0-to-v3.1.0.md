@@ -30,4 +30,11 @@ The SUNDIALS interface has been updated to the latest version, 2.6.1, and has un
 # Changes to the binaries
  - ~~`with_openmp` flag enabled for all builds~~ retracted for now; crashes reported
  - bumped the minimal OS version of debian builds to 14.04 LTS (was 12.04 LTS)
+     A result of this is that the binaries do not run as-is on a 12.04 system.
+     You can still make them run with:
+```
+sudo add-apt-repository ppa:ubuntu-toolchain-r/test
+sudo apt-get update
+sudo apt-get install libstdc++6-4.7-dev
+```
  - snopt:  version 7.5-1.2 (June 2015). Build flags: with-c, with-64 (see [build script](https://github.com/casadi/testbot/blob/d48b5570050255fedb6e9f8684536f3a09015e24/recipes/snopt75.sh))
