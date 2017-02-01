@@ -75,6 +75,12 @@ patch -p0 < path-to-get_reduced_hessian.patch
 ## Installing WORHP (optional)
 [WORHP](http://worhp.de) is a large-scale SQP method which is free for academic use. To use it point an environment variable towards your WORHP installation (e.g. by adding `export WORHP=<PATH_TO_WORHP>` to your `.bashrc`. 
 
+## Installing CPLEX (optional)
+[IBM CPLEX](https://www.ibm.com/software/commerce/optimization/cplex-optimizer/) is a LP/QP solver with support for discrete decision variables, free for academic use. To use it, point an environment variable towards your CPLEX installation, e.g. by adding something like the following to your `.bashrc`:
+```
+export PATH=/opt/ibm/ILOG/CPLEX_Studio1263/concert/include:/opt/ibm/ILOG/CPLEX_Studio1263/cplex/include:/opt/ibm/ILOG/CPLEX_Studio1263/cplex/lib/x86-64_linux/static_pic:/opt/ibm/ILOG/CPLEX_Studio1263/concert/lib/x86-64_linux/static_pic:$PATH
+```
+
 ## Building CasADi from sources
 
 Check out CasADi from GitHub. We recommend you to check out the latest release, which is to be found in the `master` branch:
