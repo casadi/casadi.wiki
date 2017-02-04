@@ -53,7 +53,7 @@ References:
 CasADi 3.1.0 has been released. See the [list of changes](wiki/Changes-v3.0.0-to-v3.1.0) for a list of changes from the previous release. Also see the [changes from the release to the current trunk version](wiki/Changes-v3.1.0-to-v3.2.0). Check the [documentation for this release](http://docs.casadi.org/3.1.0).
 
 *17 August 2016:*<br>
-Release candidate 1 for version 3.1 is now available. See the [list of changes](wiki/Changes-v3.0.0-to-v3.1.0) for a list of changes from the previous release. Also see the [changes from the release to the current trunk version](wiki/Changes-v3.1.0-to-v3.2.0). Check the [documentation for this release](http://docs.casadi.org/3.1.0-rc1).
+Release candidate 1 for version 3.1 is now available. See the [list of changes](wiki/Changes-v3.0.0-to-v3.1.0) for a list of changes from the previous release. Check the [documentation for this release](http://docs.casadi.org/3.1.0-rc1).
 
 *23 March 2016:*<br>
 CasADi 3.0.0 has been released. See the [list of changes](wiki/Changes-v2.4.0-to-v3.0.0) for a list of changes from the previous release. Check the [documentation for this release](http://docs.casadi.org/3.0.0).
