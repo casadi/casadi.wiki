@@ -114,3 +114,18 @@ Instructions on how to compile CasADi from sources:
  * [Installation on Windows](InstallationWindows)
 
 For the Matlab front-end there are generic compile instruction at the [Matlab page](matlab).
+
+### Option 3: CasADi on Conda
+
+A build of CasADi-Python is available for the [Conda environment](https://conda.io/docs/) in Linux and Mac (currently no Windows support).
+
+After installing either [miniconda](https://conda.io/miniconda.html) or [anaconda](https://www.continuum.io/downloads), installation is as easy as
+
+```bash
+conda config --add channels conda-forge 
+conda install casadi
+```
+
+You should then be able to load up python and `import casadi` with no problems. If you get errors and don't have a recent conda install, try a `conda update conda`. Builds are available for Python 2.7, 3.5, and 3.6, and numpy 1.12. The build contains the IPOPT interface, but not any other third-party solvers.
+
+For error reports relating to the conda install, we refer to [conda-forge/casadi-feedstock](https://github.com/conda-forge/casadi-feedstock). Thanks to Peter St. John for this contribution.
