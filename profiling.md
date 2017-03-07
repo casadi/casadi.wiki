@@ -134,4 +134,13 @@ Kcachegrind has great interactive tools:
 also:
 ![callgrind_line_by_line](https://cloud.githubusercontent.com/assets/375331/5187224/ec564be6-74cb-11e4-923b-aa7abac5129a.png)
 
+More advanced usages of callgrind:
+ * Investigate only a portion of your program: `--instr-atstart=no`.
+   Perform `callgrind_control -i on` within your program and end with `callgrind_control -i off`.
+ * Profiling jitted parts of CasADi needs some extra care. `shell_compiler` issues a dlclose, which makes callgrind ignore the annotated source code. Make sure to dump before the compiled function goes out of scope: `callgrind_control -d`
+
+
+   
+  
+
 see https://docs.kde.org/stable/en/kdesdk/kcachegrind/using-kcachegrind.html for more info
