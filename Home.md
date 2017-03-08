@@ -45,6 +45,7 @@ References:
  * [Publications & how to cite](Publications)
  * [Coding guidelines](wiki/codingguidelines)
  * [Versioning](wiki/versioning)
+ * [Blog](http://labs.casadi.org)
 
 [Admin howto](wiki/adminhowto) | [Repo structure](wiki/repostructure)
 
