@@ -1,0 +1,1 @@
+Data for excercise 2: https://gist.github.com/jgillis/2cee7460fa0132c989f9d10a15b0f3d7
