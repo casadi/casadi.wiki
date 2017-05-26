@@ -67,7 +67,7 @@ On our [download page](http://latest.files.casadi.org), locate and download the 
  > Note: some binaries have "-Debug" appended to their names. These run slower, but have debugging info included.
 
 Simply extract the archive such that a folder with the same name as the archive is created.
-We will refer to this folder as `casadiinstalldir`. It may be e.g. "C:\Downloads\casadi-py27-np1.9.1-v3.1.0" in your case.
+We will refer to this folder as `casadiinstalldir`. It may be e.g. "C:\Downloads\casadi-py27-np1.9.1-v3.2.0" in your case.
 > Note: some users have reported problems when CasADi is put in the 'toolbox' directory of Matlab itself (errors like: `NewPointerObj problem. creating SwigRef as opposed to casadi.DM`). Better not do that, just put in your home.
 
 You can immediately test out the installation:
