@@ -42,7 +42,7 @@ print(jacobian(sin(x),x))
 
 _New_: install with `pip install casadi`
 
-Get started with the [example pack](http://files.casadi.org/3.1.1/casadi-example_pack-v3.1.1.zip).
+Get started with the [example pack](http://files.casadi.org/3.2.0/casadi-example_pack-v3.2.0.zip).
 
 ***
 
