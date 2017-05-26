@@ -13,3 +13,6 @@ CasADi 3.1 included a refactored support for ODE/DAE sensitivity analysis. While
 
 ## Improvements to C code generation
  * The generated code now follows stricter coding standards. It should now be possible to compile the code with the GCC flags `-Wall -Werror`. Cf. [#1741](https://github.com/casadi/casadi/issues/1741).
+
+## Changes to build system
+The build system has been refactored and CasADi/C++ can be conveniently compiled with Visual Studio C++ on Windows. The installation now also includes CMake configure files, which makes it convenient to locate and use a CasADi installation in C++ code. Cf. [#1982](https://github.com/casadi/casadi/issues/1982).
