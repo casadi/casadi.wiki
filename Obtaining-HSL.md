@@ -35,6 +35,8 @@ The most common way to set `LD_LIBRARY_PATH=(hsl_install_directory)`, or `DYLD_L
 
     export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:(hsl_install_directory/lib)
 
+Note: if you use CasADi from Matlab, do check if your env variable is correctly passed on `getenv('LD_LIBRARY_PATH')`. If it's not, try firing up Matlab from a terminal where that variable is set correctly.
+
 On Ubuntu/Debian systems, if you configured the compilation of the solvers with `--prefix=/usr`, this step 2 is not necessary.
 
 ## Threaded execution
