@@ -3,7 +3,7 @@
 ### Option 1: Binary installation (recommended)
 
 ***
-Grab a binary from the table:
+Grab a binary from the table (for MATLAB, use the newest compatible version below):
 
 
 |           | Windows 64 bit | Linux (14.04+) |    Mac
