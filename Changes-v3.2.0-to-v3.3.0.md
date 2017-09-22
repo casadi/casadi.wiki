@@ -9,3 +9,4 @@
 # Added features
  * `A\y` and `y'/A` now work in Matlab/Octave
  * Matrix power works
+ * First major release with [Opti](http://labs.casadi.org/Opti)
