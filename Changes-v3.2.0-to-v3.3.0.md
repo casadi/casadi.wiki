@@ -10,3 +10,9 @@
  * `A\y` and `y'/A` now work in Matlab/Octave
  * Matrix power works
  * First major release with [Opti](http://labs.casadi.org/Opti)
+
+# Distribution/build system
+ * Python interface no longer searches for/links to Python libraries (on Linux, OSX)
+ * Python interface no longer depends on Numpy at compile-time; CasADi works for any numpy version now
+ * Python binaries and wheels have come a step closer to true `manylinux`.
+   CasADi should now run on CentOS 5.
