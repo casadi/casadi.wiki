@@ -40,3 +40,6 @@ print(jacobian(sin(x),x))
 _New_: install with `pip install casadi`
 
 Get started with the [example pack](http://files.casadi.org/3.3.0-rc1/casadi-example_pack-v3.3.0-rc1.zip).
+
+
+Getting error "CasADi is not running from its package context." in Python? Check that you have `casadi-py27-v3.3.0-rc1casadi/casadi.py`. If you have `casadi-py27-v3.3.0-rc1/casadi.py` instead, that's not good; add an extra `casadi` folder.
