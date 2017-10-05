@@ -45,6 +45,8 @@ _New_: install with `pip install casadi`
 
 Get started with the [example pack](http://files.casadi.org/3.2.3/casadi-example_pack-v3.2.3.zip).
 
+Getting error "CasADi is not running from its package context." in Python? Check that you have `casadi-py27-np1.9.1-v3.2.3/casadi/casadi.py`. If you have `casadi-py27-np1.9.1-v3.2.3/casadi.py` instead, that's not good; add an extra `casadi` folder.
+
 ***
 
 What follows are more detailed install instructions.
