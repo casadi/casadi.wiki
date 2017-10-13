@@ -5,6 +5,7 @@
     The old variant is still available for `SX`/`MX` as `inv_minor`, and for `MX` as `inv_node`.
  * Linear solver-related defaults are now set to `csparse` as opposed to `symbolicqr`
  * Printing got an overhaul. To print the body a `Function`, use `f.disp(true)`
+ * In Matlab, when the CasADi result is a vector<bool>, this gets mapped to a logical matrix
  
 # Added features
  * `A\y` and `y'/A` now work in Matlab/Octave
