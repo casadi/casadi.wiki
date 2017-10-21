@@ -11,6 +11,7 @@
  * `A\y` and `y'/A` now work in Matlab/Octave
  * Matrix power works
  * First major release with [Opti](http://labs.casadi.org/Opti)
+ * `shell` compiler now works on Windows, allowing to do `jit` using Visual Studio
 
 # Distribution/build system
  * Python interface no longer searches for/links to Python libraries (on Linux, OSX)
