@@ -36,6 +36,9 @@ f.disp(True) # Print algorithm
 I.e. you get a list of inputs, with dimension if non-scalar, and a name of the internal class (here SXFunction).
 You can also get the name as a string: `str(f)` or `f.str()`. If you want to print the algorithm, pass an optional argument "True", i.e. `f.str(True)` or `f.disp(True)`.
 
+## Changes to the C API
+The C API has seen continued improvements, in particular regarding the handling of external functions with memory allocation. See the user guide for the latest API.
+
 ## Other changes
  * `inv()` is now more efficient for large `SX`/`DM` matrices, and is evaluatable for `MX` (`cparse` by default).
     The old variant is still available for `SX`/`MX` as `inv_minor`, and for `MX` as `inv_node`.
