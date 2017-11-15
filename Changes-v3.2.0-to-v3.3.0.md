@@ -17,6 +17,7 @@ A speed bottleneck, related to the topological sorting of large MX graphs has be
  * `shell` compiler now works on Windows, allowing to do `jit` using Visual Studio
  * Added introspection methods `instruction_*` that work for SX/MX Functions. See `accessing_mx_algorithm` example to see how you can walk an MX `graph`.
  * Experimental feature to export SX/MX functions to pure-Matlab code.
+ * `DM::rand` creates a matrix with random numbers. `DM::rng` controls the seeding of the random number generator.
 
 # Distribution/build system
  * Python interface no longer searches for/links to Python libraries (on Linux, OSX)
