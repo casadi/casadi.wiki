@@ -7,6 +7,9 @@ The default algorithm is a central difference scheme with automatic step-size se
 ## New linear solvers with support for C code generation
 Two sparse direct linear solvers have been added to CasADi's runtime core: One based on an up-looking QR factorization, calculated using Householder reflections, and one sparse direct LDL method (square-root free variant of Cholesky). These solvers are available for both SX and MX, for MX as the linear solver plugins "qr" and "ldl", for MX as the methods "SX::qr_sparse" and "SX::ldl". They also support for C code generation (with the exception of LDL in MX).
 
+## Faster symbolic processing of MX graphs
+A speed bottleneck, related to the topological sorting of large MX graphs has been identified and resolved. The complexity of the sorting algorithms is now linear in all cases.
+
 ## Other improvements
  * `A\y` and `y'/A` now work in Matlab/Octave
  * Matrix power works
@@ -36,7 +39,7 @@ f.disp(True) # Print algorithm
 I.e. you get a list of inputs, with dimension if non-scalar, and a name of the internal class (here SXFunction).
 You can also get the name as a string: `str(f)` or `f.str()`. If you want to print the algorithm, pass an optional argument "True", i.e. `f.str(True)` or `f.disp(True)`.
 
-## Changes to the C API
+## Changes to the codegen C API
 The C API has seen continued improvements, in particular regarding the handling of external functions with memory allocation. See the user guide for the latest API.
 
 ## Other changes
