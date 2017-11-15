@@ -49,4 +49,4 @@ The C API has seen continued improvements, in particular regarding the handling 
  * Linear solver-related defaults are now set to `csparse` as opposed to `symbolicqr`
  * In Matlab, when the CasADi result is a `vector<bool>`, this gets mapped to a logical matrix. E.g. `which_depends` is affected by this change.
  * The sum-of-squares operator is now called `sumsqr` instead of `sum_square`.
-
+ * The API of the `Linsol` class has changed.
