@@ -4,7 +4,10 @@ CasADi is now able to calculate derivatives using finite differences approximati
 
 The default algorithm is a central difference scheme with automatic step-size selection based on estimates of truncation errors and roundoff errors. You can change this to a (cheaper, but less accurate) one-sided scheme by setting `fd_method` to `forward` or `backward`. There is also an experimental discontinuity avoiding scheme (suitable if the function is differentiated near nonsmooth points that can be enable by setting `fd_method` to `smoothing`.
 
-## Other changes
+## New linear solvers with support for C code generation
+Two sparse direct linear solvers have been added to CasADi's runtime core: One based on an up-looking QR factorization, calculated using Householder reflections, and one sparse direct LDL method (square-root free variant of Cholesky). These solvers are available for both SX and MX, for MX as the linear solver plugins "qr" and "ldl", for MX as the methods "SX::qr_sparse" and "SX::ldl". They also support for C code generation (with the exception of LDL in MX).
+
+## Other improvements
  * `A\y` and `y'/A` now work in Matlab/Octave
  * Matrix power works
  * First major release with [Opti](http://labs.casadi.org/Opti)
