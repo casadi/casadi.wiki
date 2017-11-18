@@ -4,7 +4,10 @@
 
 Convert to hex: `01149429` -> 0x1189F5
 ```
-addr2line -e src/libsplines.so 0x1189F5
+addr2line -p -C -f -e src/libsplines.so 0x1189F5
+```
+```
+spline::Function::fast_eval(AnyTensor const&) const at /home/jgillis/meco-group/cpp_splines/src/Function/Function.cpp:307 (discriminator 4)
 ```
 
 The crashing instance and library must be the same (also both debug mode!)
