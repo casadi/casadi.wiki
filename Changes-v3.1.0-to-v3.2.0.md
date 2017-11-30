@@ -14,11 +14,15 @@ CasADi 3.1 included a refactored support for ODE/DAE sensitivity analysis. While
 (*) example in Matlab:
 ```matlab
 x = MX.sym('x')
-f = Function('f',{x},{x^2})
+y = x^2;
+f = Function('f',{x},{y})
 %J = f.jacobian(0,0) replacement:
-J = f.factory('J',{'i0'},{'jac:o0:i0',o0})
+J = Function('J',{x},{jacobian(y,x), y}) % alternative 1
+J = f.factory('J',{'i0'},{'jac:o0:i0',o0}) % alternative 2
 %H = f.hessian(0,0) replacement:
-H = f.factory('J',{'i0'},{'hess:o0:i0:i0','grad:o0:i0'})
+[H,g] = hessian(y,x);
+H = Function('H',{x},{H,g}) % alternative 1
+H = f.factory('H',{'i0'},{'hess:o0:i0:i0','grad:o0:i0'}) % alternative 2
 ```
 
 ## Improvements to C code generation
