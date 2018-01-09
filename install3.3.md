@@ -37,7 +37,7 @@ print(jacobian(sin(x),x))
 </td></tr>
 </table>
 
-_New_: install with `pip install casadi`
+_New_: install with `pip install casadi` (you must have pip --version >= 8.1!)
 
 Get started with the [example pack](http://files.casadi.org/3.3.0/casadi-example_pack-v3.3.0.zip).
 
