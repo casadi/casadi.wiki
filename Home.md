@@ -43,7 +43,7 @@ References:
  * [Coding guidelines](wiki/codingguidelines)
  * [Versioning](wiki/versioning)
  * [Blog](http://labs.casadi.org)
- * [List of changes from the release to the current trunk version](wiki/Changes-v3.2.0-to-v3.3.0). 
+ * [List of changes from the release to the current trunk version](wiki/Changes-v3.3.0-to-v3.4.0). 
 
 [Admin howto](wiki/adminhowto) | [Repo structure](wiki/repostructure)
 
