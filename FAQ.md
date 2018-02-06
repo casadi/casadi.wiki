@@ -147,6 +147,12 @@ A: Right, that's a genuine bug. Please do [notify us](reportbug) to make CasADi 
 
 A: The most important thing is to get a stacktrace, so you can see where things went wrong. For C++ code, just use [[gdb]]. For python code, first put `CasadiOptions.setCatchErrorsPython(False)` somewhere high in the python code. The error will now crash the python interface, and you will be able to use [[gdb]] to get a stacktrace.
 
+**Q: I'm seeing 'Conversion to double from casadi.SX is not possible.' in Matlab**
+A: This typically happens when you are pre-allocating a numeric array `X=zeros(n,m)`, and then assigning CasADi symbols to it `X(1)=casadi_object`. Either use `X=SX.zeros(n,m)`, or pre-allocate a cell `X=cell(n,m)` and apply `blockcat(X)` when you are finished with assigning.
+
+
+
+
 ### How do I ... 
 
 **... get debugging information?**
@@ -210,3 +216,4 @@ The following context manager can be used to capture stdout generated in python:
 with capture_stdout() as out:
   print "foo"
 ```
+
