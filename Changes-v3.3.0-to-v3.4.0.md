@@ -4,3 +4,12 @@ CasADi 3.3 introduced support for two sparse direct linear solvers relying based
 Since CasADi, CSparse and LDL all have the same open-source license (LGPL), this will not introduce any additional restrictions for users.
 
 Since C code generated from CasADi is *not* LGPL (allowing CasADi users to use the generated code freely), all CSparse and LDL derived routines have been removed or replaced in CasADi's C runtime. This means that code generation for CasADi's 'qr' and 'ldl' is now possible without any additional license restrictions.
+
+
+##
+
+ * Fixed various bottlenecks in large scale MX Function initialization
+ * SX Functions can be serialized/pickled/saved now.
+ * New backend for parallel maps: "thread" target, shipped in the binaries.
+ * Binaries now come with a larger set of plugins enabled.
+ 
