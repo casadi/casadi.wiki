@@ -14,6 +14,7 @@ Since C code generated from CasADi is *not* LGPL (allowing CasADi users to use t
 
  * Fixed various bottlenecks in large scale MX Function initialization
  * SX Functions can be serialized/pickled/saved now.
+ * Added `for-loop equivalents` to the users guide
  * New backend for parallel maps: "thread" target, shipped in the binaries.
  * Binaries now come with a larger set of plugins enabled.
  
