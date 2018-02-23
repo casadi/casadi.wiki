@@ -7,6 +7,10 @@ Since C code generated from CasADi is *not* LGPL (allowing CasADi users to use t
 
 
 ##
+ * Some CasADi operations failed when the product of rows and columns of a matrix was larger then `2^31-1`.
+   This limit has been raised to `2^63-1` by changing CasADi integer types to `casadi_int` (`long long`).
+   The change is hidden for Python/Octave/Matlab users, but C++ users may be affected.
+
 
  * Fixed various bottlenecks in large scale MX Function initialization
  * SX Functions can be serialized/pickled/saved now.
