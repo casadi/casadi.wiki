@@ -19,4 +19,5 @@ Since C code generated from CasADi is *not* LGPL (allowing CasADi users to use t
  * Binaries now come with a larger set of plugins enabled.
  * Uniform 'success' flag in `solver.stats()` for NLP, conic
  * Added `evalf` function to numerically evaluate an SX/MX matrix that does not depend on any symbols
+ * Added `diff` and `cumsum` (follows the Matlab convention)
  
