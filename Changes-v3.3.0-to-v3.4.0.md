@@ -18,4 +18,5 @@ Since C code generated from CasADi is *not* LGPL (allowing CasADi users to use t
  * New backend for parallel maps: "thread" target, shipped in the binaries.
  * Binaries now come with a larger set of plugins enabled.
  * Uniform 'success' flag in `solver.stats()` for NLP, conic
+ * Added `evalf` function to numerically evaluate an SX/MX matrix that does not depend on any symbols
  
