@@ -37,3 +37,7 @@ The parametric sensitivity analysis for NLP solvers, detailed above, is only as 
  * Binaries now come with a large set of plugins enabled
  * Binaries ship with "thread" parallelization
  * Binaries are hosted on Github instead of Sourceforge
+
+## Misc
+ * Default build mode is `Release` mode once again (as  was always intended)
+ * CasADi passes with `-Werror` for `gcc-6` and `gcc-7`
