@@ -48,6 +48,10 @@ References:
 [Admin howto](wiki/adminhowto) | [Repo structure](wiki/repostructure)
 
 # News
+*6 March 2018:*<br>
+CasADi 3.4.0 has been released. 
+See the [list of changes](wiki/Changes-v3.3.0-to-v3.4.0) for a list of changes from the previous release. Check the [documentation for this release](http://docs.casadi.org/3.4.0).
+
 *14 November 2017:*<br>
 CasADi 3.3.0 has been released. 
 See the [list of changes](wiki/Changes-v3.2.0-to-v3.3.0) for a list of changes from the previous release. Check the [documentation for this release](http://docs.casadi.org/3.3.0).
