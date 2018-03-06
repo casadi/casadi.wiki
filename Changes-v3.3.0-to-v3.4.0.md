@@ -14,7 +14,7 @@ CasADi 3.4 introduces differentiability for NLP solver instances in CasADi. Deri
 The parametric sensitivity analysis for NLP solvers, detailed above, is only as good as the multipliers you provide to it. Multipliers from an interior point method such as IPOPT are usually not accurate enough to be used for the parametric sensitivity analysis, which in particular relies on knowledge of the active set. For this reason, we have started work on a primal-dual active set method for quadratic programming. The method relies on the same factorization of the linearized KKT system as the parametric sensitivity analysis and will support C code generation. The solver is available as the "activeset" plugin in CasADi. The method is still work-in-progress and in particular performs poorly if the Hessian matrix is not strictly positive definite.
 
 ## Changes in Opti
- * `describe` methods in Matlab now follow index-1 based convention.
+ * `describe` methods in Matlab now follows index-1 based convention.
  * Added `show_infeasibilities` to help debugging infeasible problems.
  * Added `opti.lbg,opti.ubg`
 
