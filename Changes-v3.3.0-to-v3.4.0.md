@@ -29,8 +29,11 @@ The parametric sensitivity analysis for NLP solvers, detailed above, is only as 
  * SX Functions can be serialized/pickled/saved now.
  * Added `for-loop equivalents` to the users guide
  * New backend for parallel maps: "thread" target, shipped in the binaries.
- * Binaries now come with a large set of plugins enabled
  * Uniform 'success' flag in `solver.stats()` for `nlpsol`/`conic`
  * Added `evalf` function to numerically evaluate an SX/MX matrix that does not depend on any symbols
  * Added `diff` and `cumsum` (follows the Matlab convention)
  
+## Binaries
+ * Binaries now come with a large set of plugins enabled
+ * Binaries ship with "thread" parallelization
+ * Binaries are hosted on Github instead of Sourceforge
