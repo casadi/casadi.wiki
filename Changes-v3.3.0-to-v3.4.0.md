@@ -28,7 +28,7 @@ The parametric sensitivity analysis for NLP solvers, detailed above, is only as 
  * Added `for-loop equivalents` to the users guide
  * New backend for parallel maps: "thread" target, shipped in the binaries.
  * Binaries now come with a larger set of plugins enabled.
- * Uniform 'success' flag in `solver.stats()` for NLP, conic
+ * Uniform 'success' flag in `solver.stats()` for `nlpsol`/`conic`
  * Added `evalf` function to numerically evaluate an SX/MX matrix that does not depend on any symbols
  * Added `diff` and `cumsum` (follows the Matlab convention)
  * Non-zero location reports for NaN/Inf now follow index-1 based convention in Matlab interface.
