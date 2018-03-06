@@ -18,19 +18,19 @@ The parametric sensitivity analysis for NLP solvers, detailed above, is only as 
  * Added `show_infeasibilities` to help debugging infeasible problems.
  * Added `opti.lbg,opti.ubg`
 
-## Misc changes
+## Changes in existing functionality
  * Some CasADi operations failed when the product of rows and columns of a matrix was larger then `2^31-1`.
    This limit has been raised to `2^63-1` by changing CasADi integer types to `casadi_int` (`long long`).
    The change is hidden for Python/Octave/Matlab users, but C++ users may be affected.
-
  * Fixed various bottlenecks in large scale MX Function initialization
+ * Non-zero location reports for NaN/Inf now follow index-1 based convention in Matlab interface.
+
+## Added functionality
  * SX Functions can be serialized/pickled/saved now.
  * Added `for-loop equivalents` to the users guide
  * New backend for parallel maps: "thread" target, shipped in the binaries.
- * Binaries now come with a larger set of plugins enabled.
+ * Binaries now come with a large set of plugins enabled
  * Uniform 'success' flag in `solver.stats()` for `nlpsol`/`conic`
  * Added `evalf` function to numerically evaluate an SX/MX matrix that does not depend on any symbols
  * Added `diff` and `cumsum` (follows the Matlab convention)
- * Non-zero location reports for NaN/Inf now follow index-1 based convention in Matlab interface.
-
  
