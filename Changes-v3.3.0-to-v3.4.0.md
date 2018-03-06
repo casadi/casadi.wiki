@@ -32,6 +32,7 @@ The parametric sensitivity analysis for NLP solvers, detailed above, is only as 
  * Uniform 'success' flag in `solver.stats()` for `nlpsol`/`conic`
  * Added `evalf` function to numerically evaluate an SX/MX matrix that does not depend on any symbols
  * Added `diff` and `cumsum` (follows the Matlab convention)
+ * Added a rootfinder plugin ('fast_newton') that can code-generate
  
 ## Binaries
  * Binaries now come with a large set of plugins enabled
