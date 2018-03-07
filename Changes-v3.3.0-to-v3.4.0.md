@@ -33,6 +33,7 @@ The parametric sensitivity analysis for NLP solvers, detailed above, is only as 
  * Added `evalf` function to numerically evaluate an SX/MX matrix that does not depend on any symbols
  * Added `diff` and `cumsum` (follows the Matlab convention)
  * Added a rootfinder plugin ('fast_newton') that can code-generate
+ * Added binary search for Linear/BSpline Interpolant. Used by default for grid dimensions (>=100)
  
 ## Binaries
  * Binaries now come with a large set of plugins enabled
