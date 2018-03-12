@@ -1,19 +1,16 @@
 ### Citing CasADi 
 To cite CasADi, please use the following bibtex entry:
 ```
-@PHDTHESIS{Andersson2013b,
-  author = {Joel Andersson},
-  title = {{A} {G}eneral-{P}urpose {S}oftware {F}ramework for {D}ynamic {O}ptimization},
-  school = {Arenberg Doctoral School, KU Leuven},
-  year = {2013},
-  type = {{P}h{D} thesis},
-  address = {Department of Electrical Engineering (ESAT/SCD) and Optimization in Engineering Center,
-             Kasteelpark Arenberg 10, 3001-Heverlee, Belgium},
-  month = {October}
+@ARTICLE{Andersson2018,
+  Author = {Joel~A.~E.~Andersson \and Joris~Gillis \and Greg~Horn \and James~B.~Rawlings \and Moritz~Diehl},
+  Title = {{CasADi} -- {A} software framework for nonlinear optimization and optimal control},
+  Journal = {Mathematical Programming Computation},
+  Year = {In Press, 2018},
 }
 ```
 
 ### Publications and presentations about CasADi 
+ * A General-Purpose Software Framework for Dynamic Optimization. Joel Andersson. Ph. D. thesis. Faculty of Engineering, KU Leuven, Leuven, Belgium (2013)
  * [Dynamic optimization with CasADi](http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=6426534&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D6426534). Joel Andersson, Johan Åkesson and Moritz Diehl. In _Proceedings of the 51st IEEE Conference on Decision and Control_, Maui (USA), December 2012.
  * [CasADi - A Symbolic Package for Automatic Differentiation and Optimal Control](http://link.springer.com/chapter/10.1007%2F978-3-642-30023-3_27). Joel Andersson, Johan Åkesson and Moritz Diehl. In _Recent Advances in Algorithmic Differentiation_, S. Forth et al. Eds. Berlin, 2012.
  * CasADi - A Tool for Dynamic Optimization and Automatic Diﬀerentiation for Object-oriented Modelling Languages. Joel Andersson and Moritz Diehl. _SIAM Conference on Optimization_, Darmstadt (Germany), May 2011.
