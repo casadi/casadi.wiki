@@ -1,7 +1,7 @@
 ### Citing CasADi 
 To cite CasADi, please use the following bibtex entry:
 ```
-@ARTICLE{Andersson2018,
+@Article{Andersson2018,
   Author = {Joel A E Andersson and Joris Gillis and Greg Horn
             and James B Rawlings and Moritz Diehl},
   Title = {{CasADi} -- {A} software framework for nonlinear optimization
