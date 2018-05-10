@@ -14,6 +14,7 @@
    * [OOQP](http://pages.cs.wisc.edu/~swright/ooqp/)
    * [qpOASES](http://www.kuleuven.be/optec/software/qpOASES) (source included)
    * [CPLEX](http://www-01.ibm.com/software/integration/optimization/cplex-optimizer/)
+   * [GUROBI](http://www.gurobi.com/)
 
  * Integrators
    * CVODES and IDAS from the [Sundials suite, version 2.5](https://computation.llnl.gov/casc/sundials/main.html) (sensitivity capable multi-step methods for ODE:s and DAE:s)
@@ -21,6 +22,7 @@
  *  Nonlinear algebraic solver
    * KINSOL from the [Sundials suite](https://computation.llnl.gov/casc/sundials/main.html) (Note: Extended with sensitivity capabilities)
 
+Currently disabled:
  * SOCP solvers
    * [MOSEK](https://www.mosek.com/)
    * [ECOS](https://www.embotech.com/ECOS)
