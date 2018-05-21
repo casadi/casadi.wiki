@@ -28,7 +28,7 @@ Unzip in your home directory and adapt the path:
 <tr><th>Matlab/Octave</th><th>Python</th><tr>
 <tr><td>
 <pre>
-addpath('.../casadi-matlabR2014a-v3.4.4')
+addpath('<yourpath>/casadi-matlabR2014a-v3.4.4')
 import casadi.*
 x = MX.sym('x')
 disp(jacobian(sin(x),x))
@@ -37,7 +37,7 @@ disp(jacobian(sin(x),x))
 
 <pre>
 from sys import path
-path.append(r".../casadi-py27-v3.4.4")
+path.append(r"<yourpath>/casadi-py27-v3.4.4")
 from casadi import *
 x = MX.sym("x")
 print(jacobian(sin(x),x))
