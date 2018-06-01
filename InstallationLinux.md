@@ -8,6 +8,7 @@ If you just want to evaluate CasADi quickly, use [a binary install](Installation
 * To compile the Python interface, you also need SWIG and a decent Python installation:
  - Ubuntu: ` sudo apt-get install swig ipython python-dev python-numpy python-scipy python-matplotlib --install-recommends`
  - Fedora: ` sudo yum install swig ipython python-devel numpy scipy python-matplotlib`
+* To prepare CasADi for use from Matlab/Octave, seed the [Matlab page](matlab).
 * If you want an easy-to-use Python IDE with a Matlab-like usage, we recommend you to install Spyder:
  - Ubuntu: ` sudo apt-get install spyder `
  - Fedora: ` sudo yum install spyder `
