@@ -1,6 +1,6 @@
 # Installation on LINUX 
-NOTE: this page is for a from-source install (useful if you want to contribute to CasADi).
-If you just want to evaluate CasADi quickly, use [a binary install](InstallationInstructions).
+**NOTE: this page is for a from-source install (useful if you want to contribute to CasADi).
+If you just want to evaluate CasADi quickly, use [a binary install](http://install.casadi.org).**
 
 * To get started quickly, start off by grabbing as many dependencies as possible from repositories.
  - Ubuntu: ` sudo apt-get install gcc g++ gfortran git cmake liblapack-dev pkg-config --install-recommends `
