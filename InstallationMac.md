@@ -1,6 +1,6 @@
 # Installation on Mac OS X from sources
 
-**Note that CasADi is now available as binary installers for Mac, see [the installation instructions](InstallationInstructions). The instructions below apply to the installation of CasADi from sources.**
+**Note that CasADi is now available as binary installers for Mac, see [the installation instructions](http://install.casadi.org). The instructions below apply to the installation of CasADi from sources.**
 
 Start out by installing all the dependencies using a package handler. We strongly recommend you to use Homebrew, as described below. There are also [legacy instructions](MacportsInstallation) available on how to get the dependencies you need via Macports, but we don't recommend this option.
 
@@ -20,6 +20,7 @@ Start out by installing all the dependencies using a package handler. We strongl
    - Option 2 (Use system Python): Macs come with Python preinstalled, but it is unfortunately often not an up-to-date version with the latest bug fixes, hence the recommendation to use Homebrew Python above. It also does not come with "pip", so you will have to install that yourself, for example by issuing `easy_install pip`.
  * (Python) Obtain ipython (interactive Python shell) as well as the Python packages matplotlib, numpy and scipy from pip:
    - `pip install ipython matplotlib numpy scipy`
+ * To prepare CasADi for use from Matlab/Octave, seed the [Matlab page](matlab).
 
 ## Interactive development environment
 One of the main benefits of using Python is the ability to work interactively. To do this efficiently, we recommend you to obtain an interactive Python environment such as the Ipython Notebook or Spyder. You will find the installation instructions below.
