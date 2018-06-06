@@ -1,3 +1,5 @@
+**We've got a [new homepage](http://casadi.org)**!
+
 ![CasADi](https://github.com/casadi/casadi/blob/master/docs/api/style/casadi.png)<br/>
 
 _[jump to install instructions](InstallationInstructions)_
