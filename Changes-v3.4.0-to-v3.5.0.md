@@ -1,8 +1,8 @@
-* MX and SX Functions, Nlpsol can be serialized now.
+* MX and SX Functions, Nlpsol can be serialized now (https://github.com/casadi/casadi/issues/308).
 
 A consequence is that serialization-based parallelization is now possible:
 
-Python's `multiprocessing` (cfr #1942): 
+Python's `multiprocessing` (cfr https://github.com/casadi/casadi/issues/1942): 
 ```python
 from casadi import *
 from multiprocessing import Pool
@@ -13,7 +13,7 @@ f = Function("f",[x],[x**2])
 p = Pool(3)
 print(p.map(f, [1, 2, 3]))
 ```
-Matlab's `parfor` (cfr #1736): 
+Matlab's `parfor` (cfr https://github.com/casadi/casadi/issues/1736): 
 ```matlab
 import casadi.*
 
