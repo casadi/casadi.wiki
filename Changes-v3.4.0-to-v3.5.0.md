@@ -3,7 +3,7 @@
 A consequence is that serialization-based parallelization is now possible:
 
 Python's `multiprocessing` (cfr #1942): 
-```
+```python
 from casadi import *
 from multiprocessing import Pool
 
@@ -14,7 +14,7 @@ p = Pool(3)
 print(p.map(f, [1, 2, 3]))
 ```
 Matlab's `parfor` (cfr #1736): 
-```
+```matlab
 import casadi.*
 
 x = MX.sym('x');
