@@ -31,5 +31,6 @@ y'
 * Conic/qpsol interface extended for semidefinite programming and SOCP 
   * Supported solvers: Gurobi
 * CLP interface now accepts options.
+* QRQP solver codegenerates now. This means that embedded MPC with CasADi is now more practical.
 
 `FunctionInternal::finalize` no longer takes options dict.
