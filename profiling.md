@@ -137,7 +137,7 @@ also:
 More advanced usages of callgrind:
  * Investigate only a portion of your program: `--instr-atstart=no`.
    Perform `callgrind_control -i on` within your program and end with `callgrind_control -i off`.
- * Profiling jitted parts of CasADi needs some extra care. `shell_compiler` issues a dlclose, which makes callgrind ignore the annotated source code. Make sure to dump before the compiled function goes out of scope: `callgrind_control -d`
+ * Profiling jitted/external parts of CasADi needs some extra care. `shell_compiler` issues a dlclose, which makes callgrind ignore the annotated source code. Make sure to dump before the compiled function goes out of scope: `callgrind_control -d`
 
 
    
