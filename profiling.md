@@ -1,6 +1,8 @@
 Profiling is the process of finding out what the execution time of each line of code or method is. This allows you to spot bottlenecks.
 This may also be referred to as _benchmarking_
 
+See also: [[tracing]].
+
 ## How to profile a CasADi C++ program? 
 
 Compile CasADi and your C++ program with a `-pg` flag.
