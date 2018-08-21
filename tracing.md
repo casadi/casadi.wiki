@@ -1,6 +1,6 @@
 Tracing is the process of logging the flow of a program.
 
-See also [[benchmarking]].
+See also [[profiling]].
 
 # Gcc approach
 
