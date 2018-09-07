@@ -1,6 +1,6 @@
 This an overview of past and future workshops/courses involving CasADi:
 ## Future events 
-
+ * Mini-course on optimal control with CasADi, Leuven, 19-21 November 2018, [registration](http://leuven2018.casadi.org)
 
 ## Past events 
  * Winter School on Numerical Optimal Control with Differential Algebraic Equations, Freiburg, 15 - 26 February 2016 [course material](http://www.syscop.de/teaching/ws2015/nocdae)
