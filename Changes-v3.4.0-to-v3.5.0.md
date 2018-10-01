@@ -34,4 +34,5 @@ y'
 * QRQP QP solver and SqpMethod codegenerate now. This means that embedded MPC with CasADi is now more practical.
 * Sundials was patched to fully support multi-threading
 
-`FunctionInternal::finalize` no longer takes options dict.
+* `FunctionInternal::finalize` no longer takes options dict.
+* Codegen 'CODEGEN_PREFIX' has been renamed to 'CASADI_CODEGEN_PREFIX'
