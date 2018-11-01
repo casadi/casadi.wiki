@@ -7,7 +7,7 @@ CasADi's MATLAB front-end uses an extension of [SWIG](http://swig.org) - the sof
 
 To be able to generate the effort, it is therefore necessary to compile the SWIG extension, which can be done as follows:
  1. Make sure that no other SWIG installation is in your path. On Ubuntu, you can uninstall your current SWIG installation with the command `sudo apt-get remove swig`. On OS X and Homebrew, you should be able to keep your existing SWIG installation, just removing it from the path by issuing `brew unlink swig`.
- 2. Clone the repository https://github.com/jaeandersson/swig and check out the branch matlab.
+ 2. Clone the repository https://github.com/jaeandersson/swig and check out the branch `matlab-customdoc`.
  3. In the SWIG repo, issue `sh autogen.sh` in the root to update the configure files.
  4. Compile SWIG using the standard configure-make-make install procedure as described in the installation instructions in the SWIG repo. Make sure the installation was successful and that the compiled swig is in your path.
  5. Check out the latest revision of the **develop branch** of CasADI, cf. https://github.com/casadi/casadi/commits/develop.
