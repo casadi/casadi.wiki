@@ -36,6 +36,9 @@ y'
 * Rootfinder now throws an exception by default ('error_on_fail' option true) when failing to converge
 
 
+# Opti
+ * Using Opti with together `max_iter` is more natural now. No need to try/catch
+
 # Code-generation
  * Codegen 'CODEGEN_PREFIX' has been renamed to 'CASADI_CODEGEN_PREFIX'
  * QRQP QP solver and SqpMethod codegenerate now. This means that embedded MPC with CasADi is now more practical.
