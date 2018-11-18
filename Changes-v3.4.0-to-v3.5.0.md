@@ -37,3 +37,4 @@ y'
 * `FunctionInternal::finalize` no longer takes options dict.
 * Codegen 'CODEGEN_PREFIX' has been renamed to 'CASADI_CODEGEN_PREFIX'
 * Rootfinder now throws an exception by default ('error_on_fail' option true) when failing to converge
+* Runge-Kutta and Collocation Integrator objects can be inlined into code-generatable MX Function with 'simplify' option.
