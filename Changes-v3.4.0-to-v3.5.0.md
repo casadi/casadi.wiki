@@ -43,3 +43,6 @@ y'
  * Codegen 'CODEGEN_PREFIX' has been renamed to 'CASADI_CODEGEN_PREFIX'
  * QRQP QP solver and SqpMethod codegenerate now. This means that embedded MPC with CasADi is now more practical.
  * Runge-Kutta and Collocation Integrator objects can be inlined into code-generatable MX Function with 'simplify' option.
+
+
+* WORHP: 1.13
