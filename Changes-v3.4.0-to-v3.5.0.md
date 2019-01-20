@@ -51,3 +51,4 @@ y'
    - NLP function object's 'lam_p' is now `0-by-1` in case of missing parameters.
 
 * WORHP: 1.13
+* SNOPT: 7.7
