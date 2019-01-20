@@ -44,6 +44,10 @@ y'
  * QRQP QP solver and SqpMethod codegenerate now. This means that embedded MPC with CasADi is now more practical.
  * Runge-Kutta and Collocation Integrator objects can be inlined into code-generatable MX Function with 'simplify' option.
 
- * Issue #2364: NLP function object's 'lam_p' is now `0-by-1` in case of missing parameters.
+
+ * Issue #2364: 
+   - `veccat` of an empty list now returns `0-by-1` instead of `0-by-0`.
+   - `jtimes` output dimensions have changed when any of the arguments is empty.
+   - NLP function object's 'lam_p' is now `0-by-1` in case of missing parameters.
 
 * WORHP: 1.13
