@@ -1,4 +1,4 @@
-* Matlab specific
+* Matlab/Octave specific (!may affect your existing code)
   * `a(:)=b` now behaves like Matlab builtin matrices when `a` is a CasADi matrix. Before, only the first column of `a` would be touched by this statement. (https://github.com/casadi/casadi/issues/2363)
   * Fixed bug where `MX` constructor treated a numeric row vector as column vector: `MX(zeros(1,4))` (https://github.com/casadi/casadi/issues/2366)
 
