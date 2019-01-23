@@ -1,3 +1,6 @@
+* Matlab specific: `a(:)=b` now behaves like Matlab builtin matrices when `a` is a CasADi matrix. Before, only the first column of `a` would be touched by this statement.
+
+
 * MX and SX Functions, Nlpsol can be serialized now (https://github.com/casadi/casadi/issues/308).
 
 A consequence is that serialization-based parallelization is now possible:
