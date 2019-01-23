@@ -4,6 +4,10 @@
 
 * MX and SX Functions, Nlpsol can be serialized now (https://github.com/casadi/casadi/issues/308).
 
+Simplified Callback interface (Callback https://github.com/casadi/casadi/issues/2271):
+no more work vectors or pointer-based evaluation.
+
+
 A consequence is that serialization-based parallelization is now possible:
 
 Python's `multiprocessing` (cfr https://github.com/casadi/casadi/issues/1942): 
