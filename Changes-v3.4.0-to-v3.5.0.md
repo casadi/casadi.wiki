@@ -61,6 +61,9 @@ y'
 * WORHP: 1.13
 * SNOPT: 7.7
 
+Convenience tools
+
 * Debugging facilities: Function options `print_in`/`print_in` and `dump_in`/`dump_out`
 * `DM.from_file` and `DM.from_file` with a `MatrixMarket` and  `txt` support
 * Helping interaction with codegen: `Function.generate_in`/`Function.nz_from_in`/`Function.nz_to_in`
+* `Function.convert_in`/`Function.convert_out` to switch between list and dictionary arguments/results
