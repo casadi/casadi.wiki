@@ -2,8 +2,12 @@
   * `a(:)=b` now behaves like Matlab builtin matrices when `a` is a CasADi matrix. Before, only the first column of `a` would be touched by this statement. (https://github.com/casadi/casadi/issues/2363)
   * Fixed bug where `MX` constructor treated a numeric row vector as column vector. Now `size(MX(ones(1,4)))` returns `(1,4)` as expected. (https://github.com/casadi/casadi/issues/2366)
 
-* MX and SX Functions, Nlpsol can be serialized now (https://github.com/casadi/casadi/issues/308).
+* MX and SX Functions, Nlpsol and other CasADi Functions can be serialized now (https://github.com/casadi/casadi/issues/308).
 
+```
+f.save('f.casadi')            % Dump any CasADi Function to a file
+f = Function.load('f.casadi') % Loads back in
+``
 Simplified Callback interface (Callback https://github.com/casadi/casadi/issues/2271):
 no more work vectors or pointer-based evaluation.
 
@@ -63,7 +67,10 @@ y'
 
 Convenience tools
 
-* Debugging facilities: Function options `print_in`/`print_in` and `dump_in`/`dump_out`
+* Debugging facilities:
+  - Function options `print_in`/`print_in` print inputs/outputs when numerically evaluating a function
+  - Function option `dump_in`/`dump_out` dumps to the file system
+  - Function option `dump` dumps the function itself (loadable with `Function.load`)
 * `DM.from_file` and `DM.from_file` with a `MatrixMarket` and  `txt` support
 * Helping interaction with codegen: `Function.generate_in`/`Function.nz_from_in`/`Function.nz_to_in`
 * `Function.convert_in`/`Function.convert_out` to switch between list and dictionary arguments/results
