@@ -7,7 +7,7 @@ Here is a report on how to obtain this 'libhsl.so'/'libhsl.dll'.
 
 The following instructions work on Linux/Mac and Msys environment on Windows.
 
- 0.  Make sure that BLAS, LAPACK and a Fortran compiler are installed on your system (on Ubuntu/Debian systems, you can install these by running `sudo apt-get install libblas3gf libblas-dev liblapack3gf liblapack-dev gfortran`).
+ 0.  Make sure that BLAS, LAPACK and a Fortran compiler are installed on your system (on Ubuntu/Debian systems, you can install these by running `sudo apt-get install libblas3gf libblas-dev liblapack3gf liblapack-dev gfortran` and for Ubuntu >= 16.04 'sudo apt-get install libblas3 libblas-dev liblapack3 liblapack-dev gfortran').
  1. Obtain the proprietary source coinhsl package from [http://www.hsl.rl.ac.uk/ipopt/](http://www.hsl.rl.ac.uk/ipopt/). When filling out the forms, please mention that you plan to use the routines with Ipopt/CasADi. Note that, unfortunately, we cannot guarantee the stability of using the newer linear solvers (MA57, MA77, MA86 and MA97 that are only free for academics) since HSL has not granted us any maintenance license.
  2. `wget http://glaros.dtc.umn.edu/gkhome/fetch/sw/metis/OLD/metis-4.0.3.tar.gz`
  3. `tar -xvf metis-4.0.3.tar.gz`
