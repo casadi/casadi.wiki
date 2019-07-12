@@ -49,7 +49,27 @@ y'
 
 
 # Opti
- * Using Opti with together `max_iter` is more natural now. No need to try/catch
+ * Using Opti together with `max_iter` is more natural now. No need to try/catch
+ * One can now easily obtain a parametric solution as a CasADi Function from an Opti instance:
+```python
+opti = Opti()
+x = opti.variable()
+y = opti.variable()
+p = opti.parameter()
+      
+opti.minimize(y**2+sin(x-y-p)**2)
+opti.subject_to(x+y>=1)
+      
+opti.solver(nlpsolver,nlpsolver_options)
+
+F = opti.to_function("F",[x,p,opti.lam_g],[x,y])
+      
+r = F(0,0.1,0)
+```
+      
+
+      F = opti.to_function("F",[x,p,opti.lam_g],[x,y])
+
 
 # Code-generation
  * Codegen 'CODEGEN_PREFIX' has been renamed to 'CASADI_CODEGEN_PREFIX'
