@@ -66,10 +66,6 @@ F = opti.to_function("F",[x,p,opti.lam_g],[x,y])
       
 r = F(0,0.1,0)
 ```
-      
-
-      F = opti.to_function("F",[x,p,opti.lam_g],[x,y])
-
 
 # Code-generation
  * Codegen 'CODEGEN_PREFIX' has been renamed to 'CASADI_CODEGEN_PREFIX'
