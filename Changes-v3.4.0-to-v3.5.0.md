@@ -10,33 +10,7 @@ f = Function.load('f.casadi') % Loads back in
 ``
  * Pickling/Matlab saving of objects with CasADi Function members works transparently
  * Serialization means you can easily share models/solvers between Matlab/Python/C++
- * Serialization means that a new type of parallelization is now possible:
-
-Python's `multiprocessing` (cfr [#1942](https://github.com/casadi/casadi/issues/1942)): 
-```python
-from casadi import *
-from multiprocessing import Pool
-
-x = MX.sym("x")
-f = Function("f",[x],[x**2])
-
-p = Pool(3)
-print(p.map(f, [1, 2, 3]))
-```
-Matlab's `parfor` (cfr [#1736](https://github.com/casadi/casadi/issues/1736)): 
-```matlab
-import casadi.*
-
-x = MX.sym('x');
-f = Function('f',{x},{x^2});
-
-y = zeros(5,1); 
-parfor i=1:5
-  y(i) = full(f(i));
-end
-
-y'
-```
+ * Serialization allows a new [type of parallelization](https://web.casadi.org/blog/parfor/)
 
 # Expressions
  * `MX` supports slicing with `MX` now (symbolic indexing).
