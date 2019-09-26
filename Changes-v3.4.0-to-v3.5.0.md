@@ -57,7 +57,7 @@ y'
  * All CasADi Functions support timing information now (`print_time` default ON for QP and NLP solvers). Use `record_time` to make timings available through `f.stats()` without printing them.
  * Low-overhead Callback eval support was [changed](https://github.com/casadi/casadi/issues/2271) to `eval_buffer`
  * You can now evaluate CasADi Functions from C (example `c_api_usage.cpp`) without requiring code-generation. This makes it possible to embed CasADi computations in Fortran, Julia, FMI, ...
-   
+ * `FunctionInternal::finalize` no longer takes options dict.
 
 # Python specific
  * Overhead-less CasADi Function evaluation API [added](https://github.com/casadi/casadi/commit/3e9919e9195e8f057d09cd9bcc4f7fa59e6fc104#diff-ad1e1bf2c8d8bef2a0f3b3b85331ffd0R2491) through Python memoryviews
@@ -105,11 +105,13 @@ r = F(0,0.1,0)
 
 
 # Solvers
+ * Sundials was patched to support multi-threading
  * WORHP was bumped to v1.13
  * SNOPT was bumped to v7.7
  * SuperSCS (conic solver) was added
  * OSQP (QP solver) was added
  * CBC (LP solver) was added
+ 
  * SQP Method
    * `regularize_margin` option was added
    * `regularize` (bool) option was removed. To get the effect of `regularize=true`, specify `convexify_strategy='regularize'`. Other strategies include clipping eigenvalues.
@@ -117,13 +119,8 @@ r = F(0,0.1,0)
  * CPLEX and Gurobi got support for sos constraints
  * Conic/qpsol interface extended for semidefinite programming and SOCP 
    * Solvers supporting SOCP: `Gurobi`, `SuperSCS`, `CPLEX`
-
-* CLP interface now accepts options.
-* Sundials was patched to fully support multi-threading
-* `FunctionInternal::finalize` no longer takes options dict.
-* Newton Rootfinder now supports a `line_search` option (default ON) 
-* Rootfinder now throws an exception by default ('error_on_fail' option true) when failing to converge
-
+ * Newton Rootfinder now supports a `line_search` option (default true) 
+ * Rootfinder now throws an exception by default ('error_on_fail' option true) when failing to converge
 
 # Convenience tools
 * Debugging facilities:
