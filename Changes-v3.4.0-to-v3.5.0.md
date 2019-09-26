@@ -11,7 +11,7 @@ f = Function.load('f.casadi') % Loads back in
  * Low-overhead Callback eval support was [changed](https://github.com/casadi/casadi/issues/2271) to `eval_buffer`
  * `FunctionInternal::finalize` no longer takes options dict.
  * Options `always_inline` and `never_inline` were added
- * Options `is_diff_in` and `is_diff_out`
+ * Options `is_diff_in` and `is_diff_out` were added
 
 # CasADi expressions
  * `MX` supports slicing with `MX` now (symbolic indexing).
