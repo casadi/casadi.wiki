@@ -63,11 +63,10 @@ y'
  * Overhead-less CasADi Function evaluation API [added](https://github.com/casadi/casadi/commit/3e9919e9195e8f057d09cd9bcc4f7fa59e6fc104#diff-ad1e1bf2c8d8bef2a0f3b3b85331ffd0R2491) through Python memoryviews
  * Similar functionality in Callbacks
 
-# Matlab/Octave specific (!may affect your existing code)
-  * `a(:)=b` now behaves like Matlab builtin matrices when `a` is a CasADi matrix. Before, only the first column of `a` would be touched by this statement. ([#2363](https://github.com/casadi/casadi/issues/2363))
-  * Fixed bug where `MX` constructor treated a numeric row vector as column vector. Now `size(MX(ones(1,4)))` returns `(1,4)` as expected. ([#2366](https://github.com/casadi/casadi/issues/2366))
+# Matlab/Octave specific
+  * **breaking**: `a(:)=b` now behaves like Matlab builtin matrices when `a` is a CasADi matrix. Before, only the first column of `a` would be touched by this statement. ([#2363](https://github.com/casadi/casadi/issues/2363))
+  * **breaking**: Fixed bug where `MX` constructor treated a numeric row vector as column vector. Now `size(MX(ones(1,4)))` returns `(1,4)` as expected. ([#2366](https://github.com/casadi/casadi/issues/2366))
   * Can now use spy directly on `DM`,`MX`,`SX`
-  * Fixed bug where `MX(a-matlab-row-vector)` produced a CasADi column vector
 
 # Opti
  * Using Opti together with `max_iter` is more natural now: use `solve_limited()` to avoid exceptions to be raised when iterations or time runs out. No need to try/catch.
@@ -90,7 +89,7 @@ r = F(0,0.1,0)
   * Opti supports conic problems now: `Opti('conic')`
 
 # Code-generation
- * Codegen API has changes related to thread-local memory:
+ * **breaking**: Codegen API has changes related to thread-local memory:
    * `void* mem` changed to `int mem`
    * `alloc_mem`, `init_mem`, `free_mem` have been purged. `checkout` and `release` replace them.
 ```
@@ -112,14 +111,14 @@ r = F(0,0.1,0)
  * OSQP (QP solver) was added
  * CBC (LP solver) was added
  
- * SQP Method
+ * **breaking**: SQP Method
    * `regularize_margin` option was added
    * `regularize` (bool) option was removed. To get the effect of `regularize=true`, specify `convexify_strategy='regularize'`. Other strategies include clipping eigenvalues.
    * line search was reverted from a custom designed thing, to standard textbook L1
  * CPLEX and Gurobi got support for sos constraints
  * Conic/qpsol interface extended for semidefinite programming and SOCP 
    * Solvers supporting SOCP: `Gurobi`, `SuperSCS`, `CPLEX`
- * Newton Rootfinder now supports a `line_search` option (default true) 
+ * **breaking**: Newton Rootfinder now supports a `line_search` option (default true) 
  * Rootfinder now throws an exception by default ('error_on_fail' option true) when failing to converge
 
 # Convenience tools
