@@ -75,6 +75,7 @@ y'
   * `a(:)=b` now behaves like Matlab builtin matrices when `a` is a CasADi matrix. Before, only the first column of `a` would be touched by this statement. ([#2363](https://github.com/casadi/casadi/issues/2363))
   * Fixed bug where `MX` constructor treated a numeric row vector as column vector. Now `size(MX(ones(1,4)))` returns `(1,4)` as expected. ([#2366](https://github.com/casadi/casadi/issues/2366))
   * Can now use spy directly on `DM`,`MX`,`SX`
+  * Fixed bug where `MX(a-matlab-row-vector)` produced a CasADi column vector
 
 
 
@@ -133,17 +134,11 @@ r = F(0,0.1,0)
  * CPLEX and Gurobi got support for sos constraints
 
 
-
-# Matlab
- * Fixed bug where `MX(a-matlab-row-vector)` produced a CasADi column vector
-
-
-Convenience tools
-
+# Convenience tools
 * Debugging facilities:
   - Function options `print_in`/`print_in` print inputs/outputs when numerically evaluating a function
   - Function option `dump_in`/`dump_out` dumps to the file system
   - Function option `dump` dumps the function itself (loadable with `Function.load`)
-* `DM.from_file` and `DM.from_file` with a `MatrixMarket` and  `txt` support
-* Helping interaction with codegen: `Function.generate_in`/`Function.nz_from_in`/`Function.nz_to_in`
+* `DM.from_file` and `DM.to_file` with a `MatrixMarket` and  `txt` support
+* Helping interaction with codegen with `main=true`: `Function.generate_in`/`Function.nz_from_in`/`Function.nz_to_in` to help creating input text files.
 * `Function.convert_in`/`Function.convert_out` to switch between list and dictionary arguments/results
