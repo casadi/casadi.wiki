@@ -42,15 +42,6 @@ y'
  * `MX` supports slicing with `MX` now (symbolic indexing).
 
 # C API
- * Codegen API has changed
-   * `void* mem` changed to `int mem`
-   * `alloc_mem`, `init_mem`, `free_mem` have been purged. `checkout` and `release` replace them.
-   * 
-```
-  int mem = checkout();
-  eval(arg, res, iw, w, mem);
-  release(mem);
-```
 
  * You can now evaluate CasADi Functions from C (example `c_api_usage.cpp`) without requiring code-generation. This makes it possible to embed CasADi computations in Fortran, Julia, FMI, ...
    
@@ -111,6 +102,14 @@ r = F(0,0.1,0)
   * Opti supports conic problems now: `Opti('conic')`
 
 # Code-generation
+ * Codegen API has changes related to thread-local memory:
+   * `void* mem` changed to `int mem`
+   * `alloc_mem`, `init_mem`, `free_mem` have been purged. `checkout` and `release` replace them.
+```
+  int mem = checkout();
+  eval(arg, res, iw, w, mem);
+  release(mem);
+```
  * Codegen 'CODEGEN_PREFIX' has been renamed to 'CASADI_CODEGEN_PREFIX'
  * QP solvers (QRQP, OSQP) and SqpMethod codegenerate now. This means that embedded MPC with CasADi is now more practical.
  * Runge-Kutta and Collocation Integrator objects can be inlined into code-generatable MX Function with the 'simplify' option.
