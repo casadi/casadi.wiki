@@ -1,17 +1,12 @@
-* Matlab/Octave specific (!may affect your existing code)
-  * `a(:)=b` now behaves like Matlab builtin matrices when `a` is a CasADi matrix. Before, only the first column of `a` would be touched by this statement. (https://github.com/casadi/casadi/issues/2363)
-  * Fixed bug where `MX` constructor treated a numeric row vector as column vector. Now `size(MX(ones(1,4)))` returns `(1,4)` as expected. (https://github.com/casadi/casadi/issues/2366)
-
-* Almost all CasADi Functions can be serialized now (https://github.com/casadi/casadi/issues/308).
-
+# Serialize/deserialize
+ * CasADi Functions can be serialized now (https://github.com/casadi/casadi/issues/308).
 ```
 f.save('f.casadi')            % Dump any CasADi Function to a file
 f = Function.load('f.casadi') % Loads back in
 ``
-
-
-
-A consequence is that serialization-based parallelization is now possible:
+ * Pickling/Matlab saving of objects with CasADi Function members works transparently
+ * Serialization means you can easily share models/solvers between Matlab/Python/C++
+ * Serialization means that a new type of parallelization is now possible:
 
 Python's `multiprocessing` (cfr https://github.com/casadi/casadi/issues/1942): 
 ```python
@@ -38,6 +33,19 @@ end
 
 y'
 ```
+
+# C API
+ * You can now evaluate CasADi Functions from C (example `c_api_usage.cpp`) without requiring code-generation. This makes it possible to embed CasADi computations in Fortran, Julia, FMI, ...
+   
+   
+
+
+* Matlab/Octave specific (!may affect your existing code)
+  * `a(:)=b` now behaves like Matlab builtin matrices when `a` is a CasADi matrix. Before, only the first column of `a` would be touched by this statement. (https://github.com/casadi/casadi/issues/2363)
+  * Fixed bug where `MX` constructor treated a numeric row vector as column vector. Now `size(MX(ones(1,4)))` returns `(1,4)` as expected. (https://github.com/casadi/casadi/issues/2366)
+
+
+
 
 * Simplified Callback interface (Callback https://github.com/casadi/casadi/issues/2271):
 no more work vectors or pointer-based evaluation.
@@ -72,7 +80,7 @@ r = F(0,0.1,0)
 # Code-generation
  * Codegen 'CODEGEN_PREFIX' has been renamed to 'CASADI_CODEGEN_PREFIX'
  * QRQP QP solver and SqpMethod codegenerate now. This means that embedded MPC with CasADi is now more practical.
- * Runge-Kutta and Collocation Integrator objects can be inlined into code-generatable MX Function with 'simplify' option.
+ * Runge-Kutta and Collocation Integrator objects can be inlined into code-generatable MX Function with the 'simplify' option.
 
 
  * Issue #2364: 
