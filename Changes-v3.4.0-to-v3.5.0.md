@@ -1,6 +1,19 @@
-# Serialize/deserialize
+# CasADi Functions
+  * CasADi Functions can be serialized now ([#308](https://github.com/casadi/casadi/issues/308)).
+```
+f.save('f.casadi')            % Dump any CasADi Function to a file
+f = Function.load('f.casadi') % Loads back in
+```
+   This enables easy sharing of models/solver isntances beteen Matlab/Python/C++ cross-platform, and enables a form of [parallelization](https://web.casadi.org/blog/parfor/)
+ * You can now evaluate CasADi Functions from C (example `c_api_usage.cpp`) without requiring code-generation. This makes it possible to embed CasADi computations in Fortran, Julia, FMI, ...
+ * All CasADi Functions support timing information now (`print_time` default ON for QP and NLP solvers). Use `record_time` to make timings available through `f.stats()` without printing them.
+ * `map` with reduce arguments now has an efficient implementation (no copying/repmat)
+ * Low-overhead Callback eval support was [changed](https://github.com/casadi/casadi/issues/2271) to `eval_buffer`
+ * `FunctionInternal::finalize` no longer takes options dict.
+ * Options `always_inline` and `never_inline` were added
+ * Options `is_diff_in` and `is_diff_out`
 
-# Expressions
+# CasADi expressions
  * `MX` supports slicing with `MX` now (symbolic indexing).
  * Issue [#2364](https://github.com/casadi/casadi/issues/2364): 
    - **breaking**: `veccat` of an empty list now returns `0-by-1` instead of `0-by-0`.
@@ -10,22 +23,7 @@
 # Interpolation functionality
  * Support for parametric (=changeable only, but not differentiable) grid and/or coefficients for linear/spline interpolation
    * for `interpolant`, new constructors where added that takes dimensions instead of concrete vectors
- * Support for symbolic grid and coefficients for linear interpolation (set `inline` option to true).
-
-# CasADi Functions
-  * CasADi Functions can be serialized now ([#308](https://github.com/casadi/casadi/issues/308)).
-```
-f.save('f.casadi')            % Dump any CasADi Function to a file
-f = Function.load('f.casadi') % Loads back in
-```
-   This enables easy sharing of models/solver isntances beteen Matlab/Python/C++ cross-platform, and enables a form of [parallelization](https://web.casadi.org/blog/parfor/)
- * Options `always_inline` and `never_inline` were added
- * Options `is_diff_in` and `is_diff_out`
- * `map` with reduce arguments now has an efficient implementation (no copying/repmat)
- * All CasADi Functions support timing information now (`print_time` default ON for QP and NLP solvers). Use `record_time` to make timings available through `f.stats()` without printing them.
- * Low-overhead Callback eval support was [changed](https://github.com/casadi/casadi/issues/2271) to `eval_buffer`
- * You can now evaluate CasADi Functions from C (example `c_api_usage.cpp`) without requiring code-generation. This makes it possible to embed CasADi computations in Fortran, Julia, FMI, ...
- * `FunctionInternal::finalize` no longer takes options dict.
+ * Support for symbolic (differentiable) grid and coefficients for linear interpolation (set `inline` option to true).
 
 # Python specific
  * Overhead-less CasADi Function evaluation API [added](https://github.com/casadi/casadi/commit/3e9919e9195e8f057d09cd9bcc4f7fa59e6fc104#diff-ad1e1bf2c8d8bef2a0f3b3b85331ffd0R2491) through Python memoryviews
@@ -37,7 +35,7 @@ f = Function.load('f.casadi') % Loads back in
   * Can now use spy directly on `DM`,`MX`,`SX`
 
 # Opti
- * Using Opti together with `max_iter` is more natural now: use `solve_limited()` to avoid exceptions to be raised when iterations or time runs out. No need to try/catch.
+ * Opti supports conic problems now: `Opti('conic')`
  * One can now easily obtain a parametric solution as a CasADi Function from an Opti instance:
 ```python
 opti = Opti()
@@ -54,7 +52,7 @@ F = opti.to_function("F",[x,p,opti.lam_g],[x,y])
       
 r = F(0,0.1,0)
 ```
-  * Opti supports conic problems now: `Opti('conic')`
+  * Using Opti together with `max_iter` is more natural now: use `solve_limited()` to avoid exceptions to be raised when iterations or time runs out. No need to try/catch.
 
 # Code-generation
  * **breaking**: Codegen API has changes related to thread-local memory:
@@ -68,8 +66,6 @@ r = F(0,0.1,0)
  * Codegen 'CODEGEN_PREFIX' has been renamed to 'CASADI_CODEGEN_PREFIX'
  * QP solvers (QRQP, OSQP) and SqpMethod codegenerate now. This means that embedded MPC with CasADi is now more practical.
  * Runge-Kutta and Collocation Integrator objects can be inlined into code-generatable MX Function with the 'simplify' option.
-
-
 
 # Solvers
  * Sundials was patched to support multi-threading
