@@ -1,7 +1,3 @@
-Sort changes vs new features
-
-
-
 # Serialize/deserialize
  * CasADi Functions can be serialized now ([#308](https://github.com/casadi/casadi/issues/308)).
 ```
