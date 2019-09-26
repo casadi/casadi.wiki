@@ -41,14 +41,10 @@ y'
 # Expressions
  * `MX` supports slicing with `MX` now (symbolic indexing).
  * Issue [#2364](https://github.com/casadi/casadi/issues/2364): 
-   - `veccat` of an empty list now returns `0-by-1` instead of `0-by-0`.
+   - **breaking**: `veccat` of an empty list now returns `0-by-1` instead of `0-by-0`.
    - `jtimes` output dimensions have changed when any of the arguments is empty.
    - NLP function object's 'lam_p' is now `0-by-1` in case of missing parameters.
 
-# C API
-
- * You can now evaluate CasADi Functions from C (example `c_api_usage.cpp`) without requiring code-generation. This makes it possible to embed CasADi computations in Fortran, Julia, FMI, ...
-   
 # Interpolation functionality
  * Support for parametric (=changeable only, but not differentiable) grid and/or coefficients for linear/spline interpolation
    * for `interpolant`, new constructors where added that takes dimensions instead of concrete vectors
@@ -60,7 +56,8 @@ y'
  * `map` with reduce arguments now has an efficient implementation (no copying/repmat)
  * All CasADi Functions support timing information now (`print_time` default ON for QP and NLP solvers). Use `record_time` to make timings available through `f.stats()` without printing them.
  * Low-overhead Callback eval support was [changed](https://github.com/casadi/casadi/issues/2271) to `eval_buffer`
-
+ * You can now evaluate CasADi Functions from C (example `c_api_usage.cpp`) without requiring code-generation. This makes it possible to embed CasADi computations in Fortran, Julia, FMI, ...
+   
 
 # Python specific
  * Overhead-less CasADi Function evaluation API [added](https://github.com/casadi/casadi/commit/3e9919e9195e8f057d09cd9bcc4f7fa59e6fc104#diff-ad1e1bf2c8d8bef2a0f3b3b85331ffd0R2491) through Python memoryviews
@@ -71,19 +68,6 @@ y'
   * Fixed bug where `MX` constructor treated a numeric row vector as column vector. Now `size(MX(ones(1,4)))` returns `(1,4)` as expected. ([#2366](https://github.com/casadi/casadi/issues/2366))
   * Can now use spy directly on `DM`,`MX`,`SX`
   * Fixed bug where `MX(a-matlab-row-vector)` produced a CasADi column vector
-
-
-
-
-  
-* Conic/qpsol interface extended for semidefinite programming and SOCP 
-  * Supported solvers: Gurobi
-* CLP interface now accepts options.
-* Sundials was patched to fully support multi-threading
-* `FunctionInternal::finalize` no longer takes options dict.
-* Newton Rootfinder now supports a `line_search` option (default ON) 
-* Rootfinder now throws an exception by default ('error_on_fail' option true) when failing to converge
-
 
 # Opti
  * Using Opti together with `max_iter` is more natural now: use `solve_limited()` to avoid exceptions to be raised when iterations or time runs out. No need to try/catch.
@@ -131,6 +115,14 @@ r = F(0,0.1,0)
    * `regularize` (bool) option was removed. To get the effect of `regularize=true`, specify `convexify_strategy='regularize'`. Other strategies include clipping eigenvalues.
    * line search was reverted from a custom designed thing, to standard textbook L1
  * CPLEX and Gurobi got support for sos constraints
+ * Conic/qpsol interface extended for semidefinite programming and SOCP 
+   * Solvers supporting SOCP: `Gurobi`, `SuperSCS`, `CPLEX`
+
+* CLP interface now accepts options.
+* Sundials was patched to fully support multi-threading
+* `FunctionInternal::finalize` no longer takes options dict.
+* Newton Rootfinder now supports a `line_search` option (default ON) 
+* Rootfinder now throws an exception by default ('error_on_fail' option true) when failing to converge
 
 
 # Convenience tools
