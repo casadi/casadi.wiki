@@ -3,7 +3,7 @@ Sort changes vs new features
 
 
 # Serialize/deserialize
- * CasADi Functions can be serialized now (https://github.com/casadi/casadi/issues/308).
+ * CasADi Functions can be serialized now ([#308](https://github.com/casadi/casadi/issues/308)).
 ```
 f.save('f.casadi')            % Dump any CasADi Function to a file
 f = Function.load('f.casadi') % Loads back in
@@ -12,7 +12,7 @@ f = Function.load('f.casadi') % Loads back in
  * Serialization means you can easily share models/solvers between Matlab/Python/C++
  * Serialization means that a new type of parallelization is now possible:
 
-Python's `multiprocessing` (cfr https://github.com/casadi/casadi/issues/1942): 
+Python's `multiprocessing` (cfr [#1942](https://github.com/casadi/casadi/issues/1942)): 
 ```python
 from casadi import *
 from multiprocessing import Pool
@@ -23,7 +23,7 @@ f = Function("f",[x],[x**2])
 p = Pool(3)
 print(p.map(f, [1, 2, 3]))
 ```
-Matlab's `parfor` (cfr https://github.com/casadi/casadi/issues/1736): 
+Matlab's `parfor` (cfr [#1736](https://github.com/casadi/casadi/issues/1736)): 
 ```matlab
 import casadi.*
 
@@ -64,20 +64,21 @@ y'
  * Options `is_diff_in` and `is_diff_out`
  * `map` with reduce arguments now has an efficient implementation (no copying/repmat)
  * All CasADi Functions support timing information now (`print_time` default ON for QP and NLP solvers). Use `record_time` to make timings available through `f.stats()` without printing them.
+ * Low-overhead Callback eval support was [changed](https://github.com/casadi/casadi/issues/2271) to `eval_buffer`
+
 
 # Python specific
- * Overhead-less CasADi Function evaluation API added through Python memoryviews (see https://github.com/casadi/casadi/commit/3e9919e9195e8f057d09cd9bcc4f7fa59e6fc104#diff-ad1e1bf2c8d8bef2a0f3b3b85331ffd0R2491)
+ * Overhead-less CasADi Function evaluation API [added](https://github.com/casadi/casadi/commit/3e9919e9195e8f057d09cd9bcc4f7fa59e6fc104#diff-ad1e1bf2c8d8bef2a0f3b3b85331ffd0R2491) through Python memoryviews
  * Similar functionality in Callbacks
 
 # Matlab/Octave specific (!may affect your existing code)
-  * `a(:)=b` now behaves like Matlab builtin matrices when `a` is a CasADi matrix. Before, only the first column of `a` would be touched by this statement. (https://github.com/casadi/casadi/issues/2363)
-  * Fixed bug where `MX` constructor treated a numeric row vector as column vector. Now `size(MX(ones(1,4)))` returns `(1,4)` as expected. (https://github.com/casadi/casadi/issues/2366)
+  * `a(:)=b` now behaves like Matlab builtin matrices when `a` is a CasADi matrix. Before, only the first column of `a` would be touched by this statement. ([#2363](https://github.com/casadi/casadi/issues/2363))
+  * Fixed bug where `MX` constructor treated a numeric row vector as column vector. Now `size(MX(ones(1,4)))` returns `(1,4)` as expected. ([#2366](https://github.com/casadi/casadi/issues/2366))
   * Can now use spy directly on `DM`,`MX`,`SX`
 
 
 
-* Simplified Callback interface (Callback https://github.com/casadi/casadi/issues/2271):
-no more work vectors or pointer-based evaluation.
+
   
 * Conic/qpsol interface extended for semidefinite programming and SOCP 
   * Supported solvers: Gurobi
