@@ -7,7 +7,7 @@ Sort changes vs new features
 ```
 f.save('f.casadi')            % Dump any CasADi Function to a file
 f = Function.load('f.casadi') % Loads back in
-``
+```
  * Pickling/Matlab saving of objects with CasADi Function members works transparently
  * Serialization means you can easily share models/solvers between Matlab/Python/C++
  * Serialization allows a new [type of parallelization](https://web.casadi.org/blog/parfor/)
