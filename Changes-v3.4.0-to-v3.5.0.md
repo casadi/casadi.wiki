@@ -59,7 +59,7 @@ no more work vectors or pointer-based evaluation.
 
 
 # Opti
- * Using Opti together with `max_iter` is more natural now. No need to try/catch
+ * Using Opti together with `max_iter` is more natural now: use `solve_limited()` to avoid exceptions to be raised when iterations or time runs out. No need to try/catch.
  * One can now easily obtain a parametric solution as a CasADi Function from an Opti instance:
 ```python
 opti = Opti()
@@ -76,6 +76,7 @@ F = opti.to_function("F",[x,p,opti.lam_g],[x,y])
       
 r = F(0,0.1,0)
 ```
+  * Opti supports conic problems now: `Opti('conic')`
 
 # Code-generation
  * Codegen 'CODEGEN_PREFIX' has been renamed to 'CASADI_CODEGEN_PREFIX'
