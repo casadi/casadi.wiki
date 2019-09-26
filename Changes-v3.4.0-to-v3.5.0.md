@@ -40,6 +40,10 @@ y'
 
 # Expressions
  * `MX` supports slicing with `MX` now (symbolic indexing).
+ * Issue [#2364](https://github.com/casadi/casadi/issues/2364): 
+   - `veccat` of an empty list now returns `0-by-1` instead of `0-by-0`.
+   - `jtimes` output dimensions have changed when any of the arguments is empty.
+   - NLP function object's 'lam_p' is now `0-by-1` in case of missing parameters.
 
 # C API
 
@@ -115,10 +119,6 @@ r = F(0,0.1,0)
  * Runge-Kutta and Collocation Integrator objects can be inlined into code-generatable MX Function with the 'simplify' option.
 
 
- * Issue #2364: 
-   - `veccat` of an empty list now returns `0-by-1` instead of `0-by-0`.
-   - `jtimes` output dimensions have changed when any of the arguments is empty.
-   - NLP function object's 'lam_p' is now `0-by-1` in case of missing parameters.
 
 # Solvers
  * WORHP was bumped to v1.13
