@@ -2,14 +2,13 @@
   * `a(:)=b` now behaves like Matlab builtin matrices when `a` is a CasADi matrix. Before, only the first column of `a` would be touched by this statement. (https://github.com/casadi/casadi/issues/2363)
   * Fixed bug where `MX` constructor treated a numeric row vector as column vector. Now `size(MX(ones(1,4)))` returns `(1,4)` as expected. (https://github.com/casadi/casadi/issues/2366)
 
-* MX and SX Functions, Nlpsol and other CasADi Functions can be serialized now (https://github.com/casadi/casadi/issues/308).
+* Almost all CasADi Functions can be serialized now (https://github.com/casadi/casadi/issues/308).
 
 ```
 f.save('f.casadi')            % Dump any CasADi Function to a file
 f = Function.load('f.casadi') % Loads back in
 ``
-Simplified Callback interface (Callback https://github.com/casadi/casadi/issues/2271):
-no more work vectors or pointer-based evaluation.
+
 
 
 A consequence is that serialization-based parallelization is now possible:
@@ -39,6 +38,9 @@ end
 
 y'
 ```
+
+* Simplified Callback interface (Callback https://github.com/casadi/casadi/issues/2271):
+no more work vectors or pointer-based evaluation.
   
 * Conic/qpsol interface extended for semidefinite programming and SOCP 
   * Supported solvers: Gurobi
