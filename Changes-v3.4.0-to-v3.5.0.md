@@ -39,6 +39,10 @@ y'
    
    
 
+# SQP Method
+ * `regularize_margin` option was added
+ * `regularize` (bool) option was removed. To get the effect of `regularize=true`, specify `convexify_strategy='regularize'`
+
 
 * Matlab/Octave specific (!may affect your existing code)
   * `a(:)=b` now behaves like Matlab builtin matrices when `a` is a CasADi matrix. Before, only the first column of `a` would be touched by this statement. (https://github.com/casadi/casadi/issues/2363)
@@ -55,6 +59,7 @@ no more work vectors or pointer-based evaluation.
 * CLP interface now accepts options.
 * Sundials was patched to fully support multi-threading
 * `FunctionInternal::finalize` no longer takes options dict.
+* Newton Rootfinder now supports a `line_search` option (default ON) 
 * Rootfinder now throws an exception by default ('error_on_fail' option true) when failing to converge
 
 
@@ -80,7 +85,7 @@ r = F(0,0.1,0)
 
 # Code-generation
  * Codegen 'CODEGEN_PREFIX' has been renamed to 'CASADI_CODEGEN_PREFIX'
- * QRQP QP solver and SqpMethod codegenerate now. This means that embedded MPC with CasADi is now more practical.
+ * QP solvers (QRQP, OSQP) and SqpMethod codegenerate now. This means that embedded MPC with CasADi is now more practical.
  * Runge-Kutta and Collocation Integrator objects can be inlined into code-generatable MX Function with the 'simplify' option.
 
 
@@ -89,8 +94,11 @@ r = F(0,0.1,0)
    - `jtimes` output dimensions have changed when any of the arguments is empty.
    - NLP function object's 'lam_p' is now `0-by-1` in case of missing parameters.
 
-* WORHP: 1.13
-* SNOPT: 7.7
+# Interfaces
+ * WORHP was bumped to v1.13
+ * SNOPT was bumped to v7.7
+ * SuperSCS was  added
+ * OSQP was added
 
 Convenience tools
 
