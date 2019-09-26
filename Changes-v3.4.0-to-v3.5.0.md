@@ -1,3 +1,7 @@
+Sort changes vs new features
+
+
+
 # Serialize/deserialize
  * CasADi Functions can be serialized now (https://github.com/casadi/casadi/issues/308).
 ```
@@ -35,19 +39,33 @@ y'
 ```
 
 # C API
+ * Codegen API has changed
+   * `void* mem` changed to `int mem`
+   * `alloc_mem`, `init_mem`, `free_mem` have been purged. `checkout` and `release` replace them.
+   * 
+```
+  int mem = checkout();
+  eval(arg, res, iw, w, mem);
+  release(mem);
+```
+
  * You can now evaluate CasADi Functions from C (example `c_api_usage.cpp`) without requiring code-generation. This makes it possible to embed CasADi computations in Fortran, Julia, FMI, ...
    
-   
+# Interpolation functionality
+ * Support for parametric (=changeable only, but not differentiable) grid and/or coefficients
+   * for `interpolant`, new constructors where added that takes dimensions instead of concrete vectors
 
-# SQP Method
- * `regularize_margin` option was added
- * `regularize` (bool) option was removed. To get the effect of `regularize=true`, specify `convexify_strategy='regularize'`
 
+# CasADi Functions
+ * Options `always_inline` and `never_inline` were added
+ * Options `is_diff_in` and `is_diff_out`
+ * `map` with reduce arguments now has an efficient implementation (no copying/repmat)
+ * All CasADi Functions support timing information now (``)
 
 * Matlab/Octave specific (!may affect your existing code)
   * `a(:)=b` now behaves like Matlab builtin matrices when `a` is a CasADi matrix. Before, only the first column of `a` would be touched by this statement. (https://github.com/casadi/casadi/issues/2363)
   * Fixed bug where `MX` constructor treated a numeric row vector as column vector. Now `size(MX(ones(1,4)))` returns `(1,4)` as expected. (https://github.com/casadi/casadi/issues/2366)
-
+  * Can now use spy directly on `DM`,`MX`,`SX`
 
 
 
@@ -94,11 +112,23 @@ r = F(0,0.1,0)
    - `jtimes` output dimensions have changed when any of the arguments is empty.
    - NLP function object's 'lam_p' is now `0-by-1` in case of missing parameters.
 
-# Interfaces
+# Solvers
  * WORHP was bumped to v1.13
  * SNOPT was bumped to v7.7
- * SuperSCS was  added
- * OSQP was added
+ * SuperSCS (conic solver) was added
+ * OSQP (QP solver) was added
+ * CBC (LP solver) was added
+ * SQP Method
+   * `regularize_margin` option was added
+   * `regularize` (bool) option was removed. To get the effect of `regularize=true`, specify `convexify_strategy='regularize'`. Other strategies include clipping eigenvalues.
+   * line search was reverted from a custom designed thing, to standard textbook L1
+ * CPLEX and Gurobi got support for sos constraints
+
+
+
+# Matlab
+ * Fixed bug where `MX(a-matlab-row-vector)` produced a CasADi column vector
+
 
 Convenience tools
 
