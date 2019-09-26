@@ -1,12 +1,4 @@
 # Serialize/deserialize
- * CasADi Functions can be serialized now ([#308](https://github.com/casadi/casadi/issues/308)).
-```
-f.save('f.casadi')            % Dump any CasADi Function to a file
-f = Function.load('f.casadi') % Loads back in
-```
- * Pickling/Matlab saving of objects with CasADi Function members works transparently
- * Serialization means you can easily share models/solvers between Matlab/Python/C++
- * Serialization allows a new [type of parallelization](https://web.casadi.org/blog/parfor/)
 
 # Expressions
  * `MX` supports slicing with `MX` now (symbolic indexing).
@@ -21,6 +13,12 @@ f = Function.load('f.casadi') % Loads back in
  * Support for symbolic grid and coefficients for linear interpolation (set `inline` option to true).
 
 # CasADi Functions
+  * CasADi Functions can be serialized now ([#308](https://github.com/casadi/casadi/issues/308)).
+```
+f.save('f.casadi')            % Dump any CasADi Function to a file
+f = Function.load('f.casadi') % Loads back in
+```
+   This enables easy sharing of models/solver isntances beteen Matlab/Python/C++ cross-platform, and enables a form of [parallelization](https://web.casadi.org/blog/parfor/)
  * Options `always_inline` and `never_inline` were added
  * Options `is_diff_in` and `is_diff_out`
  * `map` with reduce arguments now has an efficient implementation (no copying/repmat)
