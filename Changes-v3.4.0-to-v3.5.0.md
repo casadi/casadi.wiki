@@ -38,6 +38,9 @@ end
 y'
 ```
 
+# Expressions
+ * `MX` supports slicing with `MX` now (symbolic indexing).
+
 # C API
  * Codegen API has changed
    * `void* mem` changed to `int mem`
@@ -52,17 +55,21 @@ y'
  * You can now evaluate CasADi Functions from C (example `c_api_usage.cpp`) without requiring code-generation. This makes it possible to embed CasADi computations in Fortran, Julia, FMI, ...
    
 # Interpolation functionality
- * Support for parametric (=changeable only, but not differentiable) grid and/or coefficients
+ * Support for parametric (=changeable only, but not differentiable) grid and/or coefficients for linear/spline interpolation
    * for `interpolant`, new constructors where added that takes dimensions instead of concrete vectors
-
+ * Support for symbolic grid and coefficients for linear interpolation (set `inline` option to true).
 
 # CasADi Functions
  * Options `always_inline` and `never_inline` were added
  * Options `is_diff_in` and `is_diff_out`
  * `map` with reduce arguments now has an efficient implementation (no copying/repmat)
- * All CasADi Functions support timing information now (``)
+ * All CasADi Functions support timing information now (`print_time` default ON for QP and NLP solvers). Use `record_time` to make timings available through `f.stats()` without printing them.
 
-* Matlab/Octave specific (!may affect your existing code)
+# Python specific
+ * Overhead-less CasADi Function evaluation API added through Python memoryviews (see https://github.com/casadi/casadi/commit/3e9919e9195e8f057d09cd9bcc4f7fa59e6fc104#diff-ad1e1bf2c8d8bef2a0f3b3b85331ffd0R2491)
+ * Similar functionality in Callbacks
+
+# Matlab/Octave specific (!may affect your existing code)
   * `a(:)=b` now behaves like Matlab builtin matrices when `a` is a CasADi matrix. Before, only the first column of `a` would be touched by this statement. (https://github.com/casadi/casadi/issues/2363)
   * Fixed bug where `MX` constructor treated a numeric row vector as column vector. Now `size(MX(ones(1,4)))` returns `(1,4)` as expected. (https://github.com/casadi/casadi/issues/2366)
   * Can now use spy directly on `DM`,`MX`,`SX`
