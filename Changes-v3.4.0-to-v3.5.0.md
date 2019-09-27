@@ -68,6 +68,7 @@ r = F(0,0.1,0)
  * Runge-Kutta and Collocation Integrator objects can be inlined into code-generatable MX Function with the 'simplify' option.
 
 # Solvers
+ * **breaking**: NLP solvers - `bound_consistency`, an option to post-process the primal and dual solution by projecting it on the bounds, introduced in 3.4, was changed to default `off`
  * Sundials was patched to support multi-threading
  * WORHP was bumped to v1.13
  * SNOPT was bumped to v7.7
