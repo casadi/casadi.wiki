@@ -57,6 +57,7 @@ r = F(0,0.1,0)
   * Using Opti together with `max_iter` is more natural now: use `solve_limited()` to avoid exceptions to be raised when iterations or time runs out. No need to try/catch.
 
 # Code-generation
+ * *breaking**: `external` now looks for a `.dylib` file, not `.so`
  * **breaking**: Codegen API has changes related to thread-local memory:
    * `void* mem` changed to `int mem`
    * `alloc_mem`, `init_mem`, `free_mem` have been purged. `checkout` and `release` replace them.
