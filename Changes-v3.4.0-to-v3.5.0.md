@@ -15,7 +15,7 @@ f = Function.load('f.casadi') % Loads back in
 
 # CasADi expressions
  * **breaking**: `IM` type is removed from public API (was used to represent integer sparse matrices). Use `DM` instead.
- * **breaking**: `linspace(0,1,3)` and ``linspace(0.0,1,3)` now both return `[0 0.5 1]` instead of `[0 0 1]` for the former
+ * **breaking**: `linspace(0,1,3)` and `linspace(0.0,1,3)` now both return `[0 0.5 1]` instead of `[0 0 1]` for the former
  * `MX` supports slicing with `MX` now (symbolic indexing).
  * Issue [#2364](https://github.com/casadi/casadi/issues/2364): 
    - **breaking**: `veccat` of an empty list now returns `0-by-1` instead of `0-by-0`.
