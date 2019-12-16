@@ -142,7 +142,11 @@ More advanced usages of callgrind:
  * Profiling jitted/external parts of CasADi needs some extra care. `shell_compiler` issues a dlclose, which makes callgrind ignore the annotated source code. Make sure to dump before the compiled function goes out of scope: `callgrind_control -d`
 
 
-   
+###
+
+LD_PRELOAD=/usr/local/lib/libprofiler.so CPUPROFILE=test.prof python file.py
+pprof --callgrind`which python` > test.callgrind
+kcachegrind test.callgrind
   
 
 see https://docs.kde.org/stable/en/kdesdk/kcachegrind/using-kcachegrind.html for more info
