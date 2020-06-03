@@ -7,7 +7,9 @@ To cite CasADi, please use the following bibtex entry:
   Title = {{CasADi} -- {A} software framework for nonlinear optimization
            and optimal control},
   Journal = {Mathematical Programming Computation},
-  Year = {In Press, 2018},
+  volume={11},
+  pages={1--36},
+  Year = {2019}.
 }
 ```
 
