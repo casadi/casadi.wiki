@@ -9,7 +9,6 @@
 
 Join the course by going to BB (`<link to be inserted>`) and providing your full name as was used in the registration.
 
-Do you have a question?
-Follow this flow-chart: ![flowchart](https://user-images.githubusercontent.com/329032/87351679-13e93300-c55a-11ea-85cb-65ad0f199aa5.png)
+Do you have a question/comment? Don't be shy and ask: ![flowchart](https://user-images.githubusercontent.com/329032/87351679-13e93300-c55a-11ea-85cb-65ad0f199aa5.png)
 
 If you don't get an answer right away, it might be because I'm busy presenting, handling other private questions (questions will be handled in a first-in-first-out queue), or taking a break.
