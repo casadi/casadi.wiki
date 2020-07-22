@@ -13,7 +13,7 @@ Only for linux users:
 
 For all users:
  * CasADi 3.5.2 for Python or Matlab -- https://web.casadi.org/get/
- * A working graphical Ubuntu 18.04 or 20.04 environment (using e.g. [Virtualbox](https://itsfoss.com/install-linux-in-virtualbox/) or [VMware Workstation Player](https://linuxhint.com/install_ubuntu_vmware_workstation/) )
+ * A working graphical Ubuntu 18.04 or 20.04 environment (using e.g. [Virtualbox](https://itsfoss.com/install-linux-in-virtualbox/) or [VMware Workstation Player](https://linuxhint.com/install_ubuntu_vmware_workstation/) ) for an exercise on profiling
 
 For Windows:
  * If you can find a "x64 Native Tools Command Prompt for VS" application in your Start Menu, you are good to go. If not, please install  Visual Studio 2015 or later, making sure to install the components "Build Tools for Visual Studio" or "Visual C++ Components".
