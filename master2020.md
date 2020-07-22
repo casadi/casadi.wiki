@@ -1,11 +1,24 @@
 
 # Before you join the course
 
+## Install software for remotely following the course
+
  * **BB** Blackboard Collaborate Ultra: An up-to-date Google Chrome installation is [recommended](https://help.blackboard.com/Collaborate/Ultra/Participant/Get_Started/Browser_Support).
  * **TV** Teamviewer: [Recent installation](https://www.teamviewer.com/en/download) needed.
 
 Only for linux users:
  * **GM** Google Meet: An up-to-date browser is [required](https://support.google.com/meet/answer/7317473#browsers).
+
+## Install software to be used in the course
+
+For all users:
+ * Virtualbox or VMware Workstation Player
+
+For Windows:
+ * If you can find a "x64 Native Tools Command Prompt for VS" application in your Start Menu, you are good to go. If not, please install  Visual Studio 2015 or later, making sure to install the components "Build Tools for Visual Studio" or "Visual C++ Components".
+
+For Linux/Mac:
+ * A C and C++ compiler: `gcc`/`g++` or `clang`
 
 # During the course
 
