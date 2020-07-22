@@ -13,6 +13,7 @@ Only for linux users:
 
 For all users:
  * Virtualbox or VMware Workstation Player
+ * CasADi 3.5.2 -- https://web.casadi.org/get/
 
 For Windows:
  * If you can find a "x64 Native Tools Command Prompt for VS" application in your Start Menu, you are good to go. If not, please install  Visual Studio 2015 or later, making sure to install the components "Build Tools for Visual Studio" or "Visual C++ Components".
