@@ -26,7 +26,7 @@ For Linux/Mac:
 Join the course by going to BB ([click to join](https://eu.bbcollab.com/guest/7648819b6577486588459985d4d5207c)) and providing your **full name** as was used in the registration.
 Please keep yourself **muted** when not speaking.
 
-Do you have a question/comment? Don't be shy and ask: ![flowchart](https://user-images.githubusercontent.com/329032/87351679-13e93300-c55a-11ea-85cb-65ad0f199aa5.png)
+Do you have a question/comment? Don't be shy and ask: ![flowchart](https://user-images.githubusercontent.com/329032/88489810-0b035300-cf97-11ea-842d-1479ce89e1e0.png)
 
 * If you don't get an answer right away, it might be because I'm busy presenting, handling other private questions (questions will be handled in a first-in-first-out queue), or taking a break.
 * If I am not visible in the camera stream, it may be because I am handling private questions using TV/GM, or taking a break.
