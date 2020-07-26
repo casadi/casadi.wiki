@@ -28,7 +28,7 @@ Please keep yourself **muted** when not speaking.
 
 Do you have a question/comment? Don't be shy and ask: ![flowchart](https://user-images.githubusercontent.com/329032/88489810-0b035300-cf97-11ea-842d-1479ce89e1e0.png)
 
-* If you don't get an answer right away, it might be because I'm busy presenting, handling other private questions (questions will be handled in a first-in-first-out queue), or taking a break.
+* If you don't get an answer on chat right away, it might be because I'm busy presenting, handling other private questions (questions will be handled in a first-in-first-out queue), or taking a break.
 * If I am not visible in the camera stream, it may be because I am handling private questions using TV/GM, or taking a break.
 
 
