@@ -23,7 +23,7 @@ For Linux/Mac:
 
 # During the course
 
-Join the course by going to BB (`<link to be inserted>`) and providing your **full name** as was used in the registration.
+Join the course by going to BB ([click to join](https://eu.bbcollab.com/guest/7648819b6577486588459985d4d5207c)) and providing your **full name** as was used in the registration.
 Please keep yourself **muted** when not speaking.
 
 Do you have a question/comment? Don't be shy and ask: ![flowchart](https://user-images.githubusercontent.com/329032/87351679-13e93300-c55a-11ea-85cb-65ad0f199aa5.png)
