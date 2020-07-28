@@ -17,6 +17,7 @@ For all users:
 
 For Windows:
  * If you can find a "x64 Native Tools Command Prompt for VS" application in your Start Menu, you are good to go. If not, please install  Visual Studio 2015 or later, making sure to install the components "Build Tools for Visual Studio" or "Visual C++ Components".
+ * Also install "SDK libraries" component to have access to "stdio" and "math".
 
 For Linux/Mac:
  * A C and C++ compiler: `gcc`/`g++` or `clang`
