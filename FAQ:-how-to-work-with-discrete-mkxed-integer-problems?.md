@@ -54,5 +54,5 @@ For more elaborate examples, see:
  * https://github.com/casadi/casadi/blob/master/docs/examples/matlab/lotka_volterra_minlp.m
 
 
-If you use `opti`, pending the addition of something like `opti.variable('discrete')`, you can work with the same `discrete` option.
+If you use `opti`, work with the same `discrete` option. Pass it in the option struct/dictionary when declaring 'opti.solver'.
 The decision variables passed on to nlpsol/qpsol internally are in the order of `opti.variable` declarations.
