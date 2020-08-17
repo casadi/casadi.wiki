@@ -1,0 +1,53 @@
+Use the `discrete` option to specify which of your decision variables is discrete.
+As value of the option, use a vector of booleans (Matlab) or list of booleans (Python).
+This list/vector needs to be as long as there are (scalarized) decision variables.
+
+Supported plugins, as of 3.5.1:
+
+Nlpsol:
+
+* Bonmin
+* Knitro
+
+Conic/qpsol:
+
+* Cplex
+* Gurobi
+* Mosek
+* CbC
+
+Python example:
+```python
+from casadi import*
+
+x = MX.sym("x")
+y = MX.sym("y")
+
+solver = nlpsol("solver", "bonmin", {"x": vertcat(x,y), "f": (x-1.3)**2+(y-1.4)**2},{"discrete": [True,False]})
+res = solver(x0=0)
+print(res["x"])
+```
+
+Matlab example:
+
+```matlab
+import casadi.*
+
+x = MX.sym('x');
+y = MX.sym('y');
+
+prob = struct;
+prob.x = [x;y];
+prob.f = (x-1.3)^2+(y-1.4)^2;
+
+opts = struct;
+opts.discrete = [true false];
+
+solver = nlpsol('solver', 'bonmin', prob, opts);
+
+res = solver('x0',0);
+res.x
+```
+
+If you use `opti`, pending the addition of something like `opti.variable('discrete')`, you can work with the same `discrete` option.
+The decision variables passed on to nlpsol/qpsol internally are in the order of `opti.variable` declarations.
