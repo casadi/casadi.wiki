@@ -1,0 +1,1 @@
+ * Fast and flexible physics-based battery models in Python  https://github.com/pybamm-team/PyBaMM
