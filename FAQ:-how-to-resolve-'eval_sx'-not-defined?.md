@@ -15,3 +15,9 @@ Whenever you encounter the error "'eval_sx' not defined ...",
 it means you are directly/indirectly requesting MX to be expanded into SX for an MX node that does not allow it.
 
 Check for the source of expansion in the description above, and adapt your code such that no expansion is performed.
+
+Examples of unexpandable things:
+ * A third-party library call like a Lapack factorization or matrix exponential (written in fortran)
+
+
+I really, really need to expand. There is an [open issue](https://github.com/casadi/casadi/issues/1869) to introduce call-nodes in SX. Don't hold your breath..
