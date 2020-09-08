@@ -3,12 +3,12 @@ Starting from CasADi 3.5.5, the release notes contain necessary information in t
 For example:
 | software        | version  | library | license env | build env  |
 | ------------- |:-------------:| -----:|---:| -----:|
-| IPOPT      | 3.12.3 | shipped | / | / |
-| SNOPT    | 7.7 | libsnopt7.so/snopt7.dll |  SNOPT_LICENSE | SNOPT |
-| WORHP    | 1.13 | libworhp.so/worhp.dll  | WORHP_LICENSE_FILE | WORHP |
-| KNITRO    | 10.3 | libknitro1030.so/knitro1032.dll | / | KNITRO |
-| CPLEX     | windows/mac: 12.8.0, linux:12.6.3 |  libcplex1263.so /  libcplex1280.dll | ILOG_LICENSE_FILE |  CPLEX |
-| GUROBI |  6.5.0 |   libgurobi65.so/gurobi65.dll | GRB_LICENSE_FILE | GUROBI_HOME |
+| ipopt      | 3.12.3 | shipped | / | / |
+| snopt    | 7.7 | libsnopt7.so/snopt7.dll |  SNOPT_LICENSE | SNOPT |
+| worhp    | 1.13 | libworhp.so/worhp.dll  | WORHP_LICENSE_FILE | WORHP |
+| knitro    | 10.3 | libknitro1030.so/knitro1032.dll | / | KNITRO |
+| cplex     | windows/mac: 12.8.0, linux:12.6.3 |  libcplex1263.so /  libcplex1280.dll | ILOG_LICENSE_FILE |  CPLEX |
+| gurobi |  6.5.0 |   libgurobi65.so/gurobi65.dll | GRB_LICENSE_FILE | GUROBI_HOME |
 
  * When you do `nlpsol('solver','<software>',...)`, CasADi attempts to load in a shared library named `libcasadi_nlpsol_<software>.so` (linux)/ `libcasadi_nlpsol_<software>.dll` (windows)/ `libcasadi_nlpsol_<software>.dylib` (mac) (or 'conic' instead of 'nlpsol' when it's a QP/structured convex solver). Your copy of CasADi likely has this file lying around. It is just an interface file though, which in turn depends on the actual third-party library. The loading fails when that library is not found.
 
