@@ -17,7 +17,7 @@ For example:
    In practice, amend/set environmental variable `LD_LIBRARY_PATH` (linux), `PATH` (windows) or `DYLD_LIBRARY_PATH` (mac) with the folder on your computer that contains the `.so`/`.dll`/`.dylib`.
    It is not enough to update this environmental variable in an already-running Python/Matlab session. You need to start a fresh session from an environment that already correct. Do inspect with `getenv` (Matlab)/`os.environ` (Python) that the variable was correctly set.
    If you have a slightly differently versioned library at your disposal, you *might* get lucky renaming it to the expected _library_
-   The table is manually updated and might have mistakes in it. You can verify exactly which library your copy of CasADi requires by inspecting e.g. `libcasadi_nlpsol_worhp.so` with `ldd` (linux), or `libcasadi_nlpsol_worhp.dll` with `depends.exe`, or `libcasadi_nlpsol_worhp.dylib` with `otool -L`.
+   The table is manually updated and might have mistakes in it. You can verify exactly which library your copy of CasADi requires by inspecting the interface library e.g. `libcasadi_nlpsol_worhp.so` with `ldd` (linux), or `libcasadi_nlpsol_worhp.dll` with `depends.exe`, or `libcasadi_nlpsol_worhp.dylib` with `otool -L`.
    The third-party library itself may have further dependencies that need to be in the search path. To be sure, check with the above-mentioned inspection tools.
  * For some software, a license file should be declared by means of an environmental variable named _license var_.
  * For source builds, you need to run cmake from an environment that declares the corresponding _build env_
