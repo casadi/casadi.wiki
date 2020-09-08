@@ -21,4 +21,4 @@ For example:
    The third-party library itself may have further dependencies that need to be in the search path. To be sure, check with the above-mentioned inspection tools.
  * For some software, a license file should be declared by means of an environmental variable named _license var_.
  * For source builds, you need to run cmake from an environment that declares the corresponding _build env_
-   If things fail, do have a look into e.g. `<casadi_source>/cmake/FindWORHP.cmake` to see which libraries and headers need to be found in which location (HINT).
+   If things fail, do have a look into e.g. `<casadi_source>/cmake/Find<software>.cmake` to see which libraries and headers need to be found in which location (HINT).
