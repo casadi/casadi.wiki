@@ -10,7 +10,7 @@ For example:
 | CPLEX     | windows/mac: 12.8.0, linux:12.6.3 |  libcplex1263.so /  libcplex1280.dll | ILOG_LICENSE_FILE |  CPLEX |
 | GUROBI |  6.5.0 |   libgurobi65.so/gurobi65.dll | GRB_LICENSE_FILE | GUROBI_HOME |
 
- * When you do `nlpsol('solver','ipopt',...)`, CasADi attempt to load in `libcasadi_nlpsol_ipopt.so` (linux)/ `libcasadi_nlpsol_ipopt.dll` (windows)/ `libcasadi_nlpsol_ipopt.dylib` (mac). Your copy of CasADi likely has this file lying around. It is just an interface file, which in turn depends on the actual third-party library. The loading fails when that library is not found.
+ * When you do `nlpsol('solver','worhp',...)`, CasADi attempt to load in `libcasadi_nlpsol_ipopt.so` (linux)/ `libcasadi_nlpsol_ipopt.dll` (windows)/ `libcasadi_nlpsol_ipopt.dylib` (mac). Your copy of CasADi likely has this file lying around. It is just an interface file, which in turn depends on the actual third-party library. The loading fails when that library is not found.
 
  * CasADi should be run from an environment where the corresponding table entry _library_ is found.
 
