@@ -11,10 +11,11 @@ For example:
 | GUROBI |  6.5.0 |   libgurobi65.so/gurobi65.dll | GRB_LICENSE_FILE | GUROBI_HOME |
 
  * CasADi should be run from an environment where the corresponding _library_ is found.
+
    In practice, amend/set environmental variable LD_LIBRARY_PATH (linux), PATH (windows) or DYLD_LIBRARY_PATH (mac) with the folder on your computer that contains the `.so`/`.dll`/`.dylib`.
    It may not be enough to update this environmental variable in an already-running Python/Matlab session. You probably need to start a fresh session from an environment that already declares these.
    If you have a slightly differently versioned library at your disposal, you *might* get lucky renaming it to the expected _library_
    The table is manually updated and might have mistakes in it. You can verify exactly which library your copy of CasADi requires by inspecting e.g. `libcasadi_nlpsol_worhp.so` with `ldd` (linux), or `libcasadi_nlpsol_worhp.dll` with `depends.exe`, or `libcasadi_nlpsol_worhp.dylib` with `otool -L`.
    The library itself my have further dependencies that need to be in the search path. To be sure, check with the above-mentioned inspection tools.
- * For some software a license file should be declared by means of an environmental variable named _license var_.
+ * For some software, a license file should be declared by means of an environmental variable named _license var_.
  * For source builds, you need to run cmake from an environment that declares the corresponding _build env_
