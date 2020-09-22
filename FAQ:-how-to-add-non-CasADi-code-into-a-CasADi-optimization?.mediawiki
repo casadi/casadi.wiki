@@ -1,7 +1,7 @@
 =The problem=
 
 
-For example, consider the case where you want to use [gamma](https://en.wikipedia.org/wiki/Gamma_function) in your problem:
+For example, consider the case where you want to use [https://en.wikipedia.org/wiki/Gamma_function gamma] in your problem:
 ```matlab
 opti = casadi.Opti();
 
