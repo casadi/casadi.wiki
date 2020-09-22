@@ -1,7 +1,7 @@
-=The problem=
+# The problem
 
 
-For example, consider the case where you want to use [https://en.wikipedia.org/wiki/Gamma_function gamma] in your problem:
+For example, consider the case where you want to use [gamma](https://en.wikipedia.org/wiki/Gamma_function) in your problem:
 ```matlab
 opti = casadi.Opti();
 
@@ -21,7 +21,7 @@ Now, this code will fail with `RuntimeError: .../casadi/core/mx_node.cpp:385: 't
 
 Why does it fail? Because CasADi developers have not implemented `gamma` to work with CasADi symbolic types. `gamma` only works with numbers, so you are stuck here.
 
-=The solution=
+# The solution
 The trick is to embed custom numerical-only code into a CasADi expression graph.
 You can do this by subclassing from `casadi.Callback`:
 
@@ -89,9 +89,9 @@ sol = opti.solve();
 
 This should solve.
 
-= Extras =
+# Extras
 
-== More inputs ==
+## More inputs
 If your custom code needs more than a single input or output, you should add the method `get_n_in`/`get_n_out` to your class.
 
 For example, if you would want 3 inputs, add the following to the class definition in Matlab:
@@ -107,7 +107,7 @@ def get_n_in(self):
    return 3
 ```
 
-== Matrix inputs ==
+## Matrix inputs
 If your custom code needs matrix-valued inputs/outputs as opposed to scalar, you should add the method `get_sparsity_in`/`get_sparsity_out`
 
 For example, if you want to work with a 3-by-3 matrix as first input, add the following to the class definition in Matlab:
@@ -120,15 +120,15 @@ end
 ```
 
 or Python:
-```
+```python
 def get_sparsity_in(self, i):
   if i==0:
     return casadi.Sparsity.dense(3,3)
 ```
 
-== Derivatives ==
+## Derivatives
 We used the option `enable_fd` here to tell CasADi that it should use finite-differentiation on the `mygamma` function. For the other components of the CasADi expression graph (e.g. the `sin(x)`), CasADi will still be doing automatic differentiation.
 By overloading other `Callback` methods, you could also add exact derivatives for your piece of code.
 
-== Issues ==
+## Issues
 You may get the error `Callback object has been deleted` if `mygamma` workspace variable goes out of scope or is overwritten before you solve the optimization. To avoid this, always keep a reference to `mygamma` (e.g. assign it to a variable with a unique name, make it a global variable, ...) 
