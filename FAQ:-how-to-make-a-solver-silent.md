@@ -15,3 +15,5 @@ options = struct;
 options.print_time = false;
 options.ipopt.print_level = 0;
 ```
+
+Other descriptions: suppress solver output, no printing, restrict printing, reduced verbosity
