@@ -2,6 +2,7 @@ Options for nonlinear programming solvers are passed in the form of a (possibly 
 
 Using plain casadi:
 `solver = nlpsol('ipopt',options)`
+
 Using [Opti](https://web.casadi.org/docs/#document-opti):
 `opti.solver('ipopt',options)`
 
