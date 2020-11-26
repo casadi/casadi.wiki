@@ -1,6 +1,6 @@
 Requires installation of `ccache`
 
-```
+```python
 from casadi import *
 
 x = MX.sym("x")
