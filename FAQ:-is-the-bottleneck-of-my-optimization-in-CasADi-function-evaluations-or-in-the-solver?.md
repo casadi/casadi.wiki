@@ -22,8 +22,8 @@ as opposed to 'proc' time which sums the total time spent across all cpus involv
 
 ## Where is my bottleneck?
 The `nlp_*` parts are _helper CasADi Functions_ that were created by CasADi to answer questions that the solver might ask.
-In this case, the solver asked 26 times for the value of the objective, 27 times for a gradient of the objective, and 25 times for the Hessian of the Lagrangian. The total amount of time spent in these Function evaluations was '1.28+3.87+69.97 ms = 75.12 ms'.
+In this case, the solver asked 26 times for the value of the objective, 27 times for a gradient of the objective, and 25 times for the Hessian of the Lagrangian. The total amount of time spent in these Function evaluations was `1.28+3.87+69.97 ms = 75.12 ms`.
 
-The time spent in Ipopt is '88.01 - 75.12 ms = 12.35 ms.'
+The time spent in Ipopt is `88.01 - 75.12 ms = 12.35 ms.`
 
-As a consequence, the bottleneck is in CasADi, and options 'expand' and/or 'jit' might be appropriate for speeding up.
+As a consequence, the bottleneck is in CasADi, and options `expand` and/or `jit` might be appropriate for speeding up.
