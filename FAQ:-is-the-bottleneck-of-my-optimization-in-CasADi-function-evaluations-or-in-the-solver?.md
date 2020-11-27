@@ -19,6 +19,9 @@ or upfront memory allocations associated with the standard CasADi Function call 
 ## t_wall versus t_proc
 What you most likely care about is the 'wall' time, i.e. the time that elapsed on a clock on the wall while your script was running,
 as opposed to 'proc' time which sums the total time spent across all cpus involved in making computations for your script.
+They typically differ when you [parallelize](https://web.casadi.org/docs/#map). On Windows, 'proc' and 'wall' time are reported the same, [incorrectly](https://github.com/casadi/casadi/issues/2559).
+The timing that Ipopt itself shows corresponds to 'proc'.
+
 
 ## Where is my bottleneck?
 The `nlp_*` parts are _helper CasADi Functions_ that were created by CasADi to answer questions that the solver might ask.
