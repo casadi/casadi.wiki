@@ -21,4 +21,5 @@ Examples of unexpandable things:
      The default call to `solve` (as in `A\B`) and `inv` use an unexpandable algorithm. To change to an expandable algorithm, introduced`'symbolicqr'` as second argument (e.g. `inv(M,'symbolicqr')`).
 
 
-I really, really need to expand. There is an [open issue](https://github.com/casadi/casadi/issues/1869) to introduce call-nodes in SX. Don't hold your breath..
+## I really, really need to expand.
+There is an [open issue](https://github.com/casadi/casadi/issues/1869) to introduce call-nodes in SX. Don't hold your breath..
