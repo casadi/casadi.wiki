@@ -18,7 +18,7 @@ Check for the source of expansion in the description above, and adapt your code 
 
 Examples of unexpandable things:
  * A third-party library call like a Lapack factorization or matrix exponential (written in fortran)
-     The default call to `solve` (as in `A\B`) and `inv` use an unexpandable algorithm. To change to an expandable algorithm, introduced`'symbolicqr'` as second argument (e.g. `inv(M,'symbolicqr')`).
+     The default call to `solve` (as in `A\B`) and `inv` (as in `A^(-1)`) use an unexpandable algorithm. To change to an expandable algorithm, introduced`'symbolicqr'` as second argument (e.g. `inv(M,'symbolicqr')`).
 
 
 ## I really, really need to expand.
