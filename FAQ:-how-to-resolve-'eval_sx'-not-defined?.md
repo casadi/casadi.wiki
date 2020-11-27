@@ -14,7 +14,7 @@ or call an SX-defined Function with MX (this creates a call node in the MX graph
 Whenever you encounter the error "'eval_sx' not defined ...",
 it means you are directly/indirectly requesting MX to be expanded into SX for an MX node that does not allow it.
 
-Check for the source of expansion in the description above, and adapt your code such that no expansion is performed.
+Check for the source of expansion in the description above, and adapt your code to an expandable form, or such that no expansion is performed.
 
 Examples of unexpandable things:
  * A third-party library call like a Lapack factorization or matrix exponential (written in fortran)
