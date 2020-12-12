@@ -26,6 +26,7 @@ jit_options = {"flags": ["-O3"], "verbose": True}
 options = {"jit": True, "compiler": "shell", "jit_options": jit_options
 ```
 
-See also: [jit caching](FAQ:-how-to-make-jit-not-recompile-when-problem-is-unchanged)
+See also: https://github.com/casadi/casadi/blob/master/docs/examples/python/nlp_codegen.py
+See also: [jit caching](https://github.com/casadi/casadi/wiki/FAQ:-how-to-make-jit-not-recompile-when-problem-is-unchanged)
 
 
