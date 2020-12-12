@@ -29,4 +29,4 @@ In this case, the solver asked 26 times for the value of the objective, 27 times
 
 The time spent in Ipopt is `88.01 - 75.12 ms = 12.35 ms.`
 
-As a consequence, the bottleneck is in CasADi, and options `expand` and/or [jit](FAQ:-how-to-perform-jit-for-function-evaluations-of-my-optimization-problem%3F) might be appropriate for speeding up, or using [parallel map](https://web.casadi.org/docs/#map)
+As a consequence, the bottleneck is in CasADi, and options `expand` and/or [jit](https://github.com/casadi/casadi/wiki/FAQ:-how-to-perform-jit-for-function-evaluations-of-my-optimization-problem%3F) might be appropriate for speeding up, or using [parallel map](https://web.casadi.org/docs/#map)
