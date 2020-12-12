@@ -1,6 +1,6 @@
 ## Function::factory
 
-* Hessian blocks are now symmetric by default instead of returning only the upper triangular part. Prefix with `:triu` to get the old behavior.
+* Hessian blocks are now symmetric by default instead of returning only the upper triangular part. Prefix with `:triu` to get the old behavior. Cf. #2696.
 
 ## DaeBuilder
 
