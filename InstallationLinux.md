@@ -146,7 +146,7 @@ If you want to compile and install casadi to local path, without interfering wit
 without using `sudo`, i.e. for developing purposes, you can run for example the following command: 
 ```
 cd build
-cmake -DWITH_LINT=ON -DWITH_IPOPT=ON -DWITH_PYTHON=ON  -DWITH_DEEPBIND=ON -DPYTHON_PREFIX=../lib -DCMAKE_INSTALL_PREFIX=../lib  ..
+cmake -DWITH_PYTHON=ON -DPYTHON_PREFIX=../lib -DCMAKE_INSTALL_PREFIX=../lib  ..
 
 make -j$(nproc) install
 ```
