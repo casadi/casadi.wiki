@@ -161,7 +161,7 @@ using the command about the path would be `<casadi-repo>/lib`
 once activated the virtualenv a portable oneliner would be:
 ```
 cd .. # go back to casadi repo main directory
-echo "$(pwd)/lib" >> $(python -c 'import site, os; print(os.path.join(site.getsitepackages()[0],"easy_install.pth"))')
+echo "$(pwd)/lib" >> $(python -c 'import site, os; print(os.path.join(site.getsitepackages()[0],"easy-install.pth"))')
 ```
 
 This will create a link between the compiled python module and the virtualenv
