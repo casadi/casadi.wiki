@@ -152,7 +152,7 @@ make -j$(nproc) install
 ```
 This will place the compiled library and the Python module in the local `./lib`.
 
-If you are using a python virtualenv you can create a file called `easy_install.pth` in the following path:
+If you are using a python virtualenv you can create a file called `easy-install.pth` in the following path:
 ```
 <virtualenv-folder>/lib/<python-version>/site-packages/
 ```
