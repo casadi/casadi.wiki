@@ -1,10 +1,15 @@
 ## Function::factory
 
-* Hessian blocks are now symmetric by default instead of returning only the upper triangular part. Prefix with `:triu` to get the old behavior. Cf. [#2696](https://github.com/casadi/casadi/issues/2696).
+* Hessian blocks are now symmetric by default instead of returning only the upper triangular part. Prefix with `:triu` to get the old behavior.
+* Multiple Jacobian and/or Hessian blocks can now be calculated more efficiently. Rather than calculating the blocks separately, calculation is done for multiple blocks at once, whenever possible.
+
+Cf. [#2696](https://github.com/casadi/casadi/issues/2696).
 
 ## DaeBuilder
 
-The dependent parameters `d` and local dependent variables `w` have been replaced by the single dependent variables `v`.
+* The dependent parameters `d` and local dependent variables `w` have been replaced by the single dependent variables `v`.
+* The DaeBuilder::create function has been reimplemented and now uses the updated Function::factory support (above).
+
 
 ## Triangular solve triangular solve nodes in MX
 
