@@ -19,7 +19,7 @@ x = casadi.solve(A, b)
 ```c++
 // C++
 casadi::MX A = casadi::MX.sym("A", casadi::Sparsity::upper(2));
-casadi::MX b = casadi.MX.sym("b", 2);
-casadi::MX x = solve(A, b);  // for argument-dependent lookup or MX::solve(A, b) for static function
+casadi::MX b = casadi::MX::sym("b", 2);
+casadi::MX x = solve(A, b);  // for argument-dependent lookup, alternatively casadi::MX::solve(A, b) for static function
 ```
 Cf. [#2688](https://github.com/casadi/casadi/issues/2688).
