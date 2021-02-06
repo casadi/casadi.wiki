@@ -23,7 +23,7 @@ options.jit_options.verbose = true;
 
 ```python
 jit_options = {"flags": ["-O3"], "verbose": True}
-options = {"jit": True, "compiler": "shell", "jit_options": jit_options
+options = {"jit": True, "compiler": "shell", "jit_options": jit_options}
 ```
 
 See also:
