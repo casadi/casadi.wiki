@@ -1,7 +1,7 @@
 Options for nonlinear programming solvers are passed in the form of a (possibly nested) dictionary (Python) or struct (Matlab).
 
 Using plain casadi:
-`solver = nlpsol('ipopt',options)`
+`solver = nlpsol('solver_name','ipopt',nlp,options)`
 
 Using [Opti](https://web.casadi.org/docs/#document-opti):
 `opti.solver('ipopt',options)`
