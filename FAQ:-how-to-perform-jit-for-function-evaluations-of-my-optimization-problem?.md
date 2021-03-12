@@ -26,8 +26,8 @@ jit_options = {"flags": ["-O3"], "verbose": True}
 options = {"jit": True, "compiler": "shell", "jit_options": jit_options}
 ```
 
-On Linux.Mac, this will call `gcc`, and on Windows `cl.exe`.
-For Windows:Matlab/Python will need to be started from an environment that has Visual Studio compiler set up. For example, launch Matlab/Python from `x64 Native Tools Command Propmt for VS` (Requires Visual C++ components or Build Tools for Visual Studio, available from Visual Studio installer. You also need SDK libraries in order to access stdio and math.). 
+On Linux/Mac, this just work if you have `gcc` installed.
+For Windows, Matlab/Python will need to be started from an environment that has Visual Studio compiler set up. For example, launch Matlab/Python from `x64 Native Tools Command Propmt for VS` (Requires Visual C++ components or Build Tools for Visual Studio, available from Visual Studio installer. You also need SDK libraries in order to access stdio and math.). 
 
 See also:
  * [nlp_codegen example](https://github.com/casadi/casadi/blob/master/docs/examples/python/nlp_codegen.py)
