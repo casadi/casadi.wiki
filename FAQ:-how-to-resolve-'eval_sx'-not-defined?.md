@@ -17,7 +17,7 @@ it means you are directly/indirectly requesting MX to be expanded into SX for an
 Check for the source of expansion in the description above, and adapt your code to an expandable form, or such that no expansion is performed.
 
 Examples of unexpandable things:
- * A third-party library call like a Lapack factorization or matrix exponential (written in fortran)
+ * A third-party library call like a Lapack factorization or matrix exponential (written in fortran), or a call to Cvodes.
      The default call to `solve` (as in `A\B`) and `inv` (as in `A^(-1)`) use an unexpandable algorithm. To change to an expandable algorithm, introduced`'symbolicqr'` as second argument (e.g. `inv(M,'symbolicqr')`).
 
 
