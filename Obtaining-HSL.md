@@ -12,7 +12,7 @@ The following instructions work on Linux/Mac and Msys environment on Windows.
  2. `wget http://glaros.dtc.umn.edu/gkhome/fetch/sw/metis/OLD/metis-4.0.3.tar.gz`
  3. `tar -xvf metis-4.0.3.tar.gz`
  4. Unpack the coinhsl package and navigate into the resutling coinhsl sources folder.
- 5. `mv ../metis-4.0.3 .`
+ 5. `mv ../metis-4.0.3 .` (For OSX in `loadmetis/loadmetis.c` change `#define SHLIBEXT "so"` to `#define SHLIBEXT "dylib"`)
  6. `$> ./configure --prefix=(where_you_want_to_install) LIBS="-llapack" --with-blas="-L/usr/lib -lblas" CXXFLAGS="-g -O2 -fopenmp" FCFLAGS="-g -O2 -fopenmp" CFLAGS="-g -O2 -fopenmp"` (For Windows, make sure to use forward slashes in paths. Also for Windows, you probably need to compile and include -lcoinblas and -lcoinlapack as well.)
  7. `$> make`
  8. `$> make install`
