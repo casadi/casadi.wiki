@@ -11,8 +11,7 @@ You can add two numbers with a simple trick
 ```Matlab
 1+1
 ```
-
-### CasADi 2.4 or lower
+### Older CasADi: 2.4 or lower
 
 ```python
 plus(1,1)
