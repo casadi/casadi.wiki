@@ -1,4 +1,6 @@
-# How to add two numbers?
+# Simple recipes
+
+## How to add two numbers?
 
 You can add two numbers with a simple trick
 
@@ -10,7 +12,7 @@ You can add two numbers with a simple trick
 1+1
 ```
 
-## CasADi 2.4 or lower
+### CasADi 2.4 or lower
 
 ```python
 plus(1,1)
@@ -19,3 +21,7 @@ plus(1,1)
 ```Matlab
 plus(1,1)
 ```
+
+# Involved recipes
+
+## How to speed up my Function
