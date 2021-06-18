@@ -1,3 +1,5 @@
+This a cookbook/list of how-to's. Feel free to add more.
+
 # Simple recipes
 
 ## How to add two numbers?
