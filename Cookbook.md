@@ -23,4 +23,14 @@ plus(1,1)
 
 # Involved recipes
 
+## How to transform a Casadi array to a Numpy array
+```python
+import casadi as cs
+import numpy as np
+
+casadi_array = cs.DM([1,2,3,4,5])
+numpy_array_1 = np.array(casadi_array)
+numpy_array_2 = np.array(casadi_array).squeeze()
+```
+
 ## How to speed up my Function
