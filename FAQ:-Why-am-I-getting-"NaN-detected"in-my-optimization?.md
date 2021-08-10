@@ -34,7 +34,7 @@ Maybe a reformulation can help (e.g. get rid of a square root), or some extra co
 
 ## Debugging
 
-If you suspect `sqrt(xˆ2+yˆ2)`to be a problem, you could monitor it: `sqrt(printme(xˆ2+yˆ2,0))` (Matlab) or `(x**2+y**2).printme(0)` (Python). When the numerical evaluation starts, you will see floating point results prepended with "0". The integer `0` serves as an identifier to distinguish between multiple instances of printme.
+If you suspect `sqrt(xˆ2+yˆ2)`to be a problem, you could monitor it: replace it by `sqrt(printme(xˆ2+yˆ2,0))` (Matlab) or `(x**2+y**2).printme(0)` (Python) in the symbolic construction of Optimization problem. When the numerical evaluation starts, you will see floating point results prepended with "0". The integer `0` serves as an identifier to distinguish between multiple instances of printme.
 
 
 The error message typically tells you row and column of the constraint Jacobian.
