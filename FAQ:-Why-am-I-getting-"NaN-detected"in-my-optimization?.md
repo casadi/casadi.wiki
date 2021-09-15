@@ -1,6 +1,6 @@
 ## What does it mean?
 
-NaN are typically produced by division-by-zero or functions evaluated outside their domain (e.g. square root of a negative number).
+NaN are typically produced by division-by-zero or functions evaluated outside their domain (e.g. square root of a negative number, arcsin of a number greater than 1, logarithm of a negative number, ...).
 
 ## At iteration 0
 The following is a very common case:
