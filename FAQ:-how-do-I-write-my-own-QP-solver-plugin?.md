@@ -1,3 +1,5 @@
+Here is a vague description that you may follow, pattern-matching off of an example: the osqp plugin.
+
 # Create a subclass of Conic:
 https://github.com/casadi/casadi/blob/3.5.5/casadi/interfaces/osqp/osqp_interface.cpp
 https://github.com/casadi/casadi/blob/3.5.5/casadi/interfaces/osqp/osqp_interface.hpp
