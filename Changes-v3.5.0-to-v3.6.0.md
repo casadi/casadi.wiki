@@ -28,3 +28,6 @@ casadi::MX b = casadi::MX::sym("b", 2);
 casadi::MX x = solve(A, b);  // for argument-dependent lookup, alternatively casadi::MX::solve(A, b) for static function
 ```
 Cf. [#2688](https://github.com/casadi/casadi/issues/2688).
+
+## DAE index reduction support (Pantelides structural algorithm)
+See https://github.com/casadi/casadi/blob/3.6.0/docs/examples/python/dae_reduced_index.py
