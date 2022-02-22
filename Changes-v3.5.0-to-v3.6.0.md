@@ -1,3 +1,8 @@
+## Operations with better numerical properties
+hypot(x,y) = sqrt(x*x+y*y)
+log1p(x) = log(1+x)
+expm1(x) = exp(x-1)
+
 ## Function::factory
 
 * Hessian blocks are now symmetric by default instead of returning only the upper triangular part. Prefix with `:triu` to get the old behavior.
