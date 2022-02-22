@@ -1,7 +1,8 @@
 ## Operations with better numerical properties
-hypot(x,y) = sqrt(x*x+y*y)
-log1p(x) = log(1+x)
-expm1(x) = exp(x-1)
+Added SX/MX/DM operations:
+* `hypot(x,y) = sqrt(x*x+y*y)`
+* `log1p(x) = log(1+x)`
+* `expm1(x) = exp(x-1)`
 
 ## Function::factory
 
