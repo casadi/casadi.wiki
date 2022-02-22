@@ -1,8 +1,13 @@
-## Operations with better numerical properties
-Added SX/MX/DM operations [#1595](https://github.com/casadi/casadi/issues/1595).
+## Operations
+Added SX/MX/DM operations [#1595](https://github.com/casadi/casadi/issues/1595):
 * `hypot(x,y) = sqrt(x*x+y*y)`
 * `log1p(x) = log(1+x)`
 * `expm1(x) = exp(x-1)`
+
+* AD rule of `fmin/`fmax` is now symmetric:
+```jacobian(fmin(x,y),vertcat(x,y))``` used to be [1 0] for x==y. Now yields [0.5 0.5].
+* Added codegeneration and AD rules for `mmin`/`mmax`
+
 
 ## Function::factory
 
