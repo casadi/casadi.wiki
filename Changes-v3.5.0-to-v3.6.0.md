@@ -1,5 +1,5 @@
 ## Operations with better numerical properties
-Added SX/MX/DM operations:
+Added SX/MX/DM operations [#1595](https://github.com/casadi/casadi/issues/1595).
 * `hypot(x,y) = sqrt(x*x+y*y)`
 * `log1p(x) = log(1+x)`
 * `expm1(x) = exp(x-1)`
