@@ -8,6 +8,7 @@ Added SX/MX/DM operations [#1595](https://github.com/casadi/casadi/issues/1595):
 ```jacobian(fmin(x,y),vertcat(x,y))``` used to be [1 0] for x==y. Now yields [0.5 0.5].
 * Added codegeneration and AD rules for `mmin`/`mmax`
 
+* Added `logsumexp` which behaves like `log(sum(exp(x)))` but is numerically more accurate (and no overflow issues).
 
 ## Function::factory
 
