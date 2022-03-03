@@ -45,3 +45,4 @@ See https://github.com/casadi/casadi/blob/3.6.0/docs/examples/python/dae_reduced
 
 ## Bugfixes
  * Eigen-reflect/eigen-clip incorrect [#2896](https://github.com/casadi/casadi/issues/2896)
+ * Avoid truncation in printing [#2452](https://github.com/casadi/casadi/issues/2452)
