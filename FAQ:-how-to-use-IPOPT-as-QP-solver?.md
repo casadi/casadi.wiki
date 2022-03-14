@@ -1,5 +1,6 @@
 useful options:
 
+```
 opts.jit = true;
 opts.compiler = 'shell';
 opts.jit_options.compiler = 'gcc';
@@ -19,3 +20,4 @@ opts.qpsol_options.nlpsol_options.ipopt.print_level = 0;
 %opts.qpsol_options.nlpsol_options.print_time = false;
 opts.qpsol_options.nlpsol_options.ipopt.linear_solver = 'ma27';
 opts.qpsol_options.print_time = true;
+```
