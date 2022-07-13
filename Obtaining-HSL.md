@@ -22,11 +22,14 @@ The following instructions work on Linux/Mac and Msys environment on Windows.
 
 #### MacOS procedure
 Preliminary: make sure have `brew`, a packet manager for MacOS.
+
 0.  Run
 ```
 brew install gcc
 brew install gfortran
+brew install metis
 ```
+The libraries `blas` and `lapack` are already shipped in MacOS in the Accelerate Framework.
 1. Obtain the proprietary source coinhsl package from [http://www.hsl.rl.ac.uk/ipopt/](http://www.hsl.rl.ac.uk/ipopt/). When filling out the forms, please mention that you plan to use the routines with Ipopt/CasADi. Note that, unfortunately, we cannot guarantee the stability of using the newer linear solvers (MA57, MA77, MA86 and MA97 that are only free for academics) since HSL has not granted us any maintenance license.
 2. From [coin-or-ipopt-guide](https://coin-or.github.io/Ipopt/INSTALL.html#EXTERNALCODE) follow the instructions **HSL (Harwell Subroutines Library)**. Therefore run
 ```
@@ -46,6 +49,13 @@ alias cc=/usr/local/bin/gcc-11
 ./configure --prefix=(where_you_want_to_install) LIBS="-llapack" --with-blas="-L/usr/lib -lblas" CXXFLAGS="-g -O2" FCFLAGS="-g -O2 " CFLAGS="-g -O2" --with-metis-cflags=-I/usr/local/Cellar/metis/5.1.0/include --with-metis-lflags="-L/usr/local/Cellar/metis/5.1.0/lib -lmetis"
 make
 make install
+```
+**Remark:** the flag `-fopenmp` has been removed from the `./configure` because was creating issue during compilation. 
+Nevertheless, for single-core HSL routines (e.g. `ma57`) the computation performance won't be affected. Please update this guide if you can solve this issue. 
+
+5. Create a symbolic link from `libcoinhsl.dylib` to `libhsl.dylib`:
+```
+ln -s (hsl_install_directory)/libcoinhsl.so (hsl_install_directory)/libhsl.so
 ```
 
 ### Option 2: Obtain pre-compiled binaries
