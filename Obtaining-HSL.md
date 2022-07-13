@@ -20,6 +20,34 @@ The following instructions work on Linux/Mac and Msys environment on Windows.
 
     `$> ln -s (hsl_install_directory)/libcoinhsl.so (hsl_install_directory)/libhsl.so`
 
+#### MacOS procedure
+Preliminary: make sure have `brew`, a packet manager for MacOS.
+0.  Run
+```
+brew install gcc
+brew install gfortran
+```
+1. Obtain the proprietary source coinhsl package from [http://www.hsl.rl.ac.uk/ipopt/](http://www.hsl.rl.ac.uk/ipopt/). When filling out the forms, please mention that you plan to use the routines with Ipopt/CasADi. Note that, unfortunately, we cannot guarantee the stability of using the newer linear solvers (MA57, MA77, MA86 and MA97 that are only free for academics) since HSL has not granted us any maintenance license.
+2. From [coin-or-ipopt-guide](https://coin-or.github.io/Ipopt/INSTALL.html#EXTERNALCODE) follow the instructions **HSL (Harwell Subroutines Library)**. Therefore run
+```
+git clone https://github.com/coin-or-tools/ThirdParty-HSL.git
+cd ThirdParty-HSL
+```
+3. Unpack the HSL sources archive, move and rename the resulting directory so that it becomes `ThirdParty-HSL/coinhsl`.
+4. Add the following lines to your Bash profile (e.g. `.zshrc`) in order to compile with `gcc` (MacOS deafult is `clang`).
+```
+export CC=/usr/local/bin/gcc-11
+export CXX=/usr/local/bin/g++-11
+alias gcc=/usr/local/bin/gcc-11
+alias cc=/usr/local/bin/gcc-11
+```
+4. Run
+```
+./configure --prefix=(where_you_want_to_install) LIBS="-llapack" --with-blas="-L/usr/lib -lblas" CXXFLAGS="-g -O2" FCFLAGS="-g -O2 " CFLAGS="-g -O2" --with-metis-cflags=-I/usr/local/Cellar/metis/5.1.0/include --with-metis-lflags="-L/usr/local/Cellar/metis/5.1.0/lib -lmetis"
+make
+make install
+```
+
 ### Option 2: Obtain pre-compiled binaries
 
 Obtain pre-compiled libraries as a tar/zip file from http://www.hsl.rl.ac.uk/ipopt/
