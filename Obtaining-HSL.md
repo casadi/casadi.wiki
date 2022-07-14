@@ -55,8 +55,10 @@ Nevertheless, for single-core HSL routines (e.g. `ma57`) the computation perform
 
 5. Create a symbolic link from `libcoinhsl.dylib` to `libhsl.dylib`:
 ```
-ln -s (hsl_install_directory)/libcoinhsl.so (hsl_install_directory)/libhsl.so
+ln -s (hsl_install_directory)/libcoinhsl.dylib (hsl_install_directory)/libhsl.dylib
 ```
+
+6. Restore your Bash profile by deleting the rows added at point 4.
 
 ### Option 2: Obtain pre-compiled binaries
 
