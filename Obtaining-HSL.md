@@ -21,6 +21,8 @@ The following instructions work on Linux/Mac and Msys environment on Windows.
     `$> ln -s (hsl_install_directory)/libcoinhsl.so (hsl_install_directory)/libhsl.so`
 
 #### MacOS procedure
+_Tested on MacOS 12.3.1 - Intel core i5_
+
 Preliminary: make sure have `brew`, a packet manager for MacOS.
 
 0.  Run
