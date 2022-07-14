@@ -44,7 +44,7 @@ export CXX=/usr/local/bin/g++-11
 alias gcc=/usr/local/bin/gcc-11
 alias cc=/usr/local/bin/gcc-11
 ```
-4. Run
+4. Open a new terminal in order to make effective the changes of your Bash profile. Then, run
 ```
 ./configure --prefix=(where_you_want_to_install) LIBS="-llapack" --with-blas="-L/usr/lib -lblas" CXXFLAGS="-g -O2" FCFLAGS="-g -O2 " CFLAGS="-g -O2" --with-metis-cflags=-I/usr/local/Cellar/metis/5.1.0/include --with-metis-lflags="-L/usr/local/Cellar/metis/5.1.0/lib -lmetis"
 make
