@@ -46,12 +46,10 @@ alias cc=/usr/local/bin/gcc-11
 ```
 4. Open a new terminal in order to make effective the changes of your Bash profile. Then, run
 ```
-./configure --prefix=(where_you_want_to_install) LIBS="-llapack" --with-blas="-L/usr/lib -lblas" CXXFLAGS="-g -O2" FCFLAGS="-g -O2 " CFLAGS="-g -O2" --with-metis-cflags=-I/usr/local/Cellar/metis/5.1.0/include --with-metis-lflags="-L/usr/local/Cellar/metis/5.1.0/lib -lmetis"
+./configure --prefix=(where_you_want_to_install)  --with-metis-cflags=-I/usr/local/Cellar/metis/5.1.0/include --with-metis-lflags="-L/usr/local/Cellar/metis/5.1.0/lib -lmetis" CXXFLAGS="-g -O2 -fopenmp" FCFLAGS="-g -O2 -fopenmp" CFLAGS="-g -O2 -fopenmp" LDFLAGS="-fopenmp"
 make
 make install
 ```
-**Remark:** the flag `-fopenmp` has been removed from the `./configure` because was creating issue during compilation. 
-Nevertheless, for single-core HSL routines (e.g. `ma57`) the computation performance won't be affected. Please update this guide if you can solve this issue. 
 
 5. Create a symbolic link from `libcoinhsl.dylib` to `libhsl.dylib`:
 ```
