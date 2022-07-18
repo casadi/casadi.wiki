@@ -7,8 +7,8 @@ Unpack into some place like `C:\Users\me\Ipopt-3.13.3-win64-msvs2019-md` (this s
 Get a copy of CasADi source, e.g. from https://github.com/casadi/casadi/archive/refs/tags/3.5.5.zip
 Create a `run.bat` with the following contents:
 ```
-echo "Must be run in a prompt context that defines vcvars."
-echo "For example in 'x64 Native Tools Command Prompt for VS 2019'"
+@echo Must be run in a prompt context that defines vcvars.
+@echo For example in 'x64 Native Tools Command Prompt for VS 2019'
 
 cmake -G "Visual Studio 16 2019" -A x64 -B build -DWITH_IPOPT=ON -DIPOPT_LIBRARIES:FILEPATH="C:/Users/me/Ipopt-3.13.3-win64-msvs2019-md/Ipopt-3.13.3-win64-msvs2019-md/lib/ipopt.dll.lib" -DIPOPT_INCLUDE_DIRS:PATH="C:/Users/me/Ipopt-3.13.3-win64-msvs2019-md/Ipopt-3.13.3-win64-msvs2019-md/include/coin-or"  -DCMAKE_INSTALL_PREFIX:PATH="C:/Users/me/casadi_install"
 cmake --build build --config Release
