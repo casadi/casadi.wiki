@@ -1,13 +1,12 @@
 # Get Ipopt binaries
-Get the md variant from https://github.com/coin-or/Ipopt/releases/tag/releases%2F3.13.3
-
-Unpack into some place like `C:\Users\me\Ipopt-3.13.3-win64-msvs2019-md` (this should contain a subfolder named `Ipopt-3.13.3-win64-msvs2019-md`)
+ * Get the md variant from https://github.com/coin-or/Ipopt/releases/tag/releases%2F3.13.3
+ * Unpack into some place like `C:\Users\me\Ipopt-3.13.3-win64-msvs2019-md` (this should contain a subfolder named `Ipopt-3.13.3-win64-msvs2019-md`)
 
 # Compile CasADi
 Goal: get a VS-compatible IPOPT-enabled CasADi installation in `C:\Users\me\casadi_install`.
 
-Get a copy of CasADi source, e.g. from https://github.com/casadi/casadi/archive/refs/tags/3.5.5.zip
-Create a `run.bat` with the following contents:
+* Get a copy of CasADi source, e.g. from https://github.com/casadi/casadi/archive/refs/tags/3.5.5.zip
+* Create a `run.bat` with the following contents:
 ```
 @echo Must be run in a prompt context that defines vcvars.
 @echo For example in 'x64 Native Tools Command Prompt for VS 2019'
@@ -17,14 +16,14 @@ cmake --build build --config Release
 cmake --install build --prefix C:\Users\me\casadi_install
 ```
 
-Run this file inside a "x64 Native Tools Command Prompt for VS 2019"
+* Run this file inside a "x64 Native Tools Command Prompt for VS 2019"
 
 # Compile a CasADi C++ example
 Goal: get a `casadi_demo.exe` to run succesfully.
 
-Make a local copy of https://github.com/casadi/casadi/tree/3.5.5/docs/examples/cplusplus/cmake_find_package
-Add an extra line `install(TARGETS casadi_demo RUNTIME DESTINATION . LIBRARY DESTINATION .)` to `CMakeLists.txt` if absent.
-Create a `run.bat` with the following contents:
+* Make a local copy of https://github.com/casadi/casadi/tree/3.5.5/docs/examples/cplusplus/cmake_find_package
+* Add an extra line `install(TARGETS casadi_demo RUNTIME DESTINATION . LIBRARY DESTINATION .)` to `CMakeLists.txt` if absent.
+* Create a `run.bat` with the following contents:
 ```
 @echo Must be run in a prompt context that defines vcvars.
 @echo For example in 'x64 Native Tools Command Prompt for VS 2019'
@@ -39,4 +38,4 @@ set PATH=%PATH%;C:\Users\me\casadi_install\casadi;C:\Users\me\Ipopt-3.13.3-win64
 casadi_demo.exe
 ```
 
-Run this file inside a "x64 Native Tools Command Prompt for VS 2019"
+* Run this file inside a "x64 Native Tools Command Prompt for VS 2019"
