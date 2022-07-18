@@ -13,7 +13,7 @@ Goal: get a VS-compatible IPOPT-enabled CasADi installation in `C:\Users\me\casa
 
 cmake -G "Visual Studio 16 2019" -A x64 -B build -DWITH_IPOPT=ON -DIPOPT_LIBRARIES:FILEPATH="C:/Users/me/Ipopt-3.13.3-win64-msvs2019-md/Ipopt-3.13.3-win64-msvs2019-md/lib/ipopt.dll.lib" -DIPOPT_INCLUDE_DIRS:PATH="C:/Users/me/Ipopt-3.13.3-win64-msvs2019-md/Ipopt-3.13.3-win64-msvs2019-md/include/coin-or"  -DCMAKE_INSTALL_PREFIX:PATH="C:/Users/me/casadi_install"
 cmake --build build --config Release
-cmake --install build --prefix C:\Users\me\casadi_install
+cmake --install build
 ```
 
 * Run this file inside a "x64 Native Tools Command Prompt for VS 2019"
