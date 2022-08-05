@@ -5,8 +5,8 @@
 # Compile CasADi
 Goal: get a VS-compatible IPOPT-enabled CasADi installation in `C:\Users\me\casadi_install`.
 
-* Get a copy of CasADi source, e.g. from https://github.com/casadi/casadi/archive/refs/tags/3.5.5.zip
-* Create a `run.bat` with the following contents:
+* Get a copy of CasADi source, e.g. from https://github.com/casadi/casadi/archive/refs/tags/3.5.5.zip and unpack it in a folder.
+* In that same source folder (check that `README.md` exists to be sure you are in the correct folder), create a `run.bat` with the following contents:
 ```
 @echo Must be run in a prompt context that defines vcvars.
 @echo For example in 'x64 Native Tools Command Prompt for VS 2019'
@@ -16,7 +16,7 @@ cmake --build build --config Release
 cmake --install build
 ```
 
-* Run this file inside a "x64 Native Tools Command Prompt for VS 2019"
+* Run this file inside a "x64 Native Tools Command Prompt for VS 2019" from within that same source folder.
 
 # Compile a CasADi C++ example
 Goal: get a `casadi_demo.exe` to run succesfully.
