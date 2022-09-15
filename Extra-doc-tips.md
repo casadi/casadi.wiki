@@ -1,1 +1,1 @@
-_To edit, see [writing tips](wiki/Extra-doc-tips)_.
+_To edit, see [writing tips](Extra-doc-tips)_.
