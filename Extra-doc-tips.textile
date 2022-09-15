@@ -1,1 +1,1 @@
-test
+_To edit, see [writing tips](wiki/Extra-doc-tips)_.
