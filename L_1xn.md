@@ -9,7 +9,7 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1xn
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L1084
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L1090
 > 
 >    Implementation: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1027-L1027

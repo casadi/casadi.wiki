@@ -13,7 +13,7 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1yb
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L1308
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L1314
 > 
 >    Implementation: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1882-L1887

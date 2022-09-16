@@ -25,12 +25,20 @@
 > 
 >    ::
 > 
+>    >>> print vertsplit(SX.sym("a",4))
+> 
+>    ::
+> 
 >      [SX(a_0), SX(a_1), SX(a_2), SX(a_3)]
 > 
 > 
 > 
 > 
 > 
+> 
+>    ::
+> 
+>    >>> print vertsplit(SX.sym("a",4),2)
 > 
 >    ::
 > 
@@ -43,6 +51,10 @@
 >    will have a size smaller than  incr.
 > 
 > 
+> 
+>    ::
+> 
+>    >>> print vertsplit(DM([0,1,2,3,4]),2)
 > 
 >    ::
 > 

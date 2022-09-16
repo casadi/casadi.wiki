@@ -1,7 +1,7 @@
 
 # Standard documentation for `MX.n_primitives`:
 > 
->      Get the number of primitives for  MXFunction inputs/outputs.
+>      Get the number of primitives for MXFunction inputs/outputs.
 > 
 >      n_primitives(self) -> int
 > 

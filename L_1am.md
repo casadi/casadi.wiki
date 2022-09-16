@@ -35,7 +35,7 @@
 >    numerically zero.
 >     The sparsity pattern, which is reference counted and 
 >    cached, can be 
->    accessed with  Sparsity&  sparsity()
+>    accessed with Sparsity&  sparsity()
 >    Joel Andersson
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1am

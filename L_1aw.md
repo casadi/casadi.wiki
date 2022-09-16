@@ -1,5 +1,5 @@
 
-# Standard documentation for `GenMX.dim`:
+# Standard documentation for `GenDM.dim`,`GenSX.dim`,`GenMX.dim`:
 > 
 >      Get string representation of dimensions.
 > 
@@ -14,7 +14,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L131
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1121-L1123
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1150-L1152
 > 
 > 
 > 

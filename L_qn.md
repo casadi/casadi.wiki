@@ -6,8 +6,9 @@
 >      is_valid_input(self) -> bool
 > 
 > 
->    Valid inputs for MXFunctions are combinations of  Reshape, concatenations 
->    and  SymbolicMX
+>    Valid inputs for MXFunctions are combinations of Reshape, 
+>    concatenations 
+>    and SymbolicMX
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_qn
 > 

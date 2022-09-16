@@ -1,7 +1,7 @@
 
 # Standard documentation for `MX.mapping`:
 > 
->      Get an IM representation of a  GetNonzeros or  SetNonzeros node.
+>      Get an IM representation of a GetNonzeros or SetNonzeros node.
 > 
 >      mapping(self) -> IM
 > 

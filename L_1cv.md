@@ -1,20 +1,22 @@
 
-# Standard documentation for `tangent`:
+# Standard documentation for `jacobian`:
 > 
 >      Calculate Jacobian.
 > 
->      tangent(DM ex, DM arg) -> DM
->      tangent(SX ex, SX arg) -> SX
->      tangent(MX ex, MX arg) -> MX
+>      jacobian(DM ex, DM arg, dict opts) -> DM
+>      jacobian(SX ex, SX arg, dict opts) -> SX
+>      jacobian(MX ex, MX arg, dict opts) -> MX
 > 
+> 
+>    Sparse matrix
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1cv
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L786
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L794
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L786-L788
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L794-L797
 > 
 > 
 > 

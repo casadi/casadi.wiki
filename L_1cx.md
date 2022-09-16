@@ -11,10 +11,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1cx
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L809
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L836
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L809-L813
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L836-L840
 > 
 > 
 > 

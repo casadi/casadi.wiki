@@ -1,9 +1,9 @@
 
-# Standard documentation for `convexify`:
+# Standard documentation for `MX_bspline_dual`:
 > 
 >      Find first nonzero, returned as row index.
 > 
->      convexify(MX H, dict opts) -> MX
+>      bspline_dual([float] x, [[float]] knots, [int] degree, dict opts) -> DM
 > 
 > 
 >    If failed, returns the number of rows
@@ -11,10 +11,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_r7
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L772
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L765
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L772-L775
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L765-L770
 > 
 > 
 > 

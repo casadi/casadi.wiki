@@ -1,5 +1,5 @@
 
-# Standard documentation for `GenMX.nnz`:
+# Standard documentation for `GenDM.nnz`,`GenSX.nnz`,`GenMX.nnz`:
 > 
 >      Get the number of (structural) non-zero elements.
 > 
@@ -12,7 +12,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L84
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1076-L1078
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1105-L1107
 > 
 > 
 > 

@@ -1,5 +1,5 @@
 
-# Standard documentation for `GenMX.columns`:
+# Standard documentation for `GenDM.columns`,`GenSX.columns`,`GenMX.columns`:
 > 
 >      Get the number of columns, Octave-style syntax.
 > 

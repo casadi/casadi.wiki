@@ -1,5 +1,29 @@
 
-# Standard documentation for `ldl`:
+# Standard documentation for `Sparsity.ldl`,`ldl`:
+> 
+>      Symbolic LDL factorization.
+> 
+>      ldl(self, bool amd) -> (Sparsity , [int] OUTPUT)
+> 
+> 
+>    Returns the sparsity pattern of L^T
+> 
+>    The implementation is a modified version of LDL Copyright(c) Timothy 
+>    A. 
+>    Davis, 2005-2013 Licensed as a derivative work under the GNU LGPL
+> 
+>    Extra doc: https://github.com/casadi/casadi/wiki/L_d3
+> 
+>    Doc source: 
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L823
+> 
+>    Implementation: 
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.cpp#L597-L627
+> 
+> 
+> 
+> 
+>    
 > 
 >      Symbolic LDL factorization.
 > 

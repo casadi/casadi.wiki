@@ -1,7 +1,7 @@
 
 # Standard documentation for `matrix_expand`:
 > 
->      Expand  MX graph to  SXFunction call.
+>      Expand  MX graph to SXFunction call.
 > 
 >      matrix_expand(MX e, [MX] boundary, dict options) -> MX
 >      matrix_expand([MX] e, [MX] boundary, dict options) -> [MX]

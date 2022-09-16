@@ -1,5 +1,5 @@
 
-# Standard documentation for `GenMX.size1`:
+# Standard documentation for `GenDM.size1`,`GenSX.size1`,`GenMX.size1`:
 > 
 >      Get the first dimension (i.e. number of rows)
 > 
@@ -12,7 +12,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L109
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1101-L1103
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1130-L1132
 > 
 > 
 > 

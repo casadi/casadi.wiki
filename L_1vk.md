@@ -8,7 +8,8 @@
 > 
 >    scheme.
 > 
->    example: schemeEntry("x_opt") -> returns NLPSOL_X if  FunctionInternal 
+>    example: schemeEntry("x_opt") -> returns NLPSOL_X if 
+>    FunctionInternal 
 >    adheres to SCHEME_NLPINput
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1vk

@@ -1,5 +1,26 @@
 
-# Standard documentation for `fmod`:
+# Standard documentation for `mod`,`fmod`:
+> 
+>      Remainder after division: (x,y) -> mod(x,y)
+> 
+>      mod(float x, float y) -> float
+>      mod(DM x, DM y) -> DM
+>      mod(SX x, SX y) -> SX
+>      mod(MX x, MX y) -> MX
+> 
+> 
+>    Extra doc: https://github.com/casadi/casadi/wiki/L_pq
+> 
+>    Doc source: 
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_expression.hpp#L595
+> 
+>    Implementation: 
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_expression.hpp#L595-L597
+> 
+> 
+> 
+> 
+>    
 > 
 >      Remainder after division: (x,y) -> mod(x,y)
 > 

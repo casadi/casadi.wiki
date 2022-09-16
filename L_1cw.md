@@ -20,10 +20,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1cw
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L800
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L827
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L800-L803
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L827-L830
 > 
 > 
 > 

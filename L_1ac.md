@@ -1,5 +1,5 @@
 
-# Standard documentation for `SX.export_code`:
+# Standard documentation for `DM.export_code`,`SX.export_code`:
 > 
 >      [INTERNAL] 
 > 
@@ -25,7 +25,7 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1ac
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1219
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1220
 > 
 > 
 > 

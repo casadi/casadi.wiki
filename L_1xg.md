@@ -11,7 +11,7 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1xg
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L1041
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L1047
 > 
 >    Implementation: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1671-L1677

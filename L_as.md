@@ -8,12 +8,13 @@
 > 
 >    easily-maintained memory management.
 > 
->    To use the class, both the  SharedObject class (the public class), and the  
->    SharedObjectInternal class (the internal class) must be inherited from. It 
->    can be done in 
->    two different files and together with memory management, 
->    this approach
->     provides a clear distinction of which methods of the class 
+>    To use the class, both the  SharedObject class (the public class), and the 
+>    SharedObjectInternal class (the 
+>    internal class) must be inherited from. It 
+>    can be done in two 
+>    different files and together with memory management, 
+>    this approach 
+>    provides a clear distinction of which methods of the class 
 >    are to be 
 >    considered "public", i.e. methods for public use that can be 
 > 
@@ -40,14 +41,17 @@
 >    explicitly. This 
 >    will give a shared pointer instance.
 > 
->    In an inheritance hierarchy, you can cast down automatically, e.g. ( 
->    SXFunction is a child class of  Function):  SXFunction derived(...);  
+>    In an inheritance hierarchy, you can cast down automatically, e.g. 
+> 
+>    (SXFunction is a child class of  Function): SXFunction derived(...);  
 >    Function base = derived;
 > 
 >    To cast up, use the shared_cast template function, which works 
 >    analogously 
->    to dynamic_cast, static_cast, const_cast etc, e.g.:  SXFunction 
->    derived(...);  Function base = derived;  SXFunction derived_from_base = 
+>    to dynamic_cast, static_cast, const_cast etc, e.g.: 
+>    SXFunction 
+>    derived(...);  Function base = derived; SXFunction derived_from_base = 
+> 
 >    shared_cast<SXFunction>(base);
 > 
 >    A failed shared_cast will result in a null pointer (cf. dynamic_cast)

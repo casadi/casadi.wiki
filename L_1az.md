@@ -1,5 +1,5 @@
 
-# Standard documentation for `GenMX.is_empty`:
+# Standard documentation for `GenDM.is_empty`,`GenSX.is_empty`,`GenMX.is_empty`:
 > 
 >      Check if the sparsity is empty, i.e. if one of the dimensions is zero.
 > 

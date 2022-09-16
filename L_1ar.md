@@ -1,5 +1,5 @@
 
-# Standard documentation for `GenMX.numel`:
+# Standard documentation for `GenDM.numel`,`GenSX.numel`,`GenMX.numel`:
 > 
 >      Get the number of elements.
 > 
@@ -12,7 +12,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L104
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1096-L1098
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1125-L1127
 > 
 > 
 > 

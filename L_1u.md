@@ -1,5 +1,28 @@
 
-# Standard documentation for `OptiAdvanced.symvar`:
+# Standard documentation for `symvar`,`OptiAdvanced.symvar`:
+> 
+>      Get symbols present in expression.
+> 
+>      symvar(DM x) -> [DM]
+>      symvar(SX x) -> [SX]
+>      symvar(MX x) -> [MX]
+> 
+> 
+>    Returned vector is ordered according to the order of  variable()/parameter()
+>     calls used to create the variables
+> 
+>    Extra doc: https://github.com/casadi/casadi/wiki/L_1u
+> 
+>    Doc source: 
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.hpp#L497
+> 
+>    Implementation: 
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.cpp#L440-L446
+> 
+> 
+> 
+> 
+>    
 > 
 >      Get symbols present in expression.
 > 

@@ -1,5 +1,5 @@
 
-# Standard documentation for `GenMX.size2`:
+# Standard documentation for `GenDM.size2`,`GenSX.size2`,`GenMX.size2`:
 > 
 >      Get the second dimension (i.e. number of columns)
 > 
@@ -12,7 +12,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L119
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1106-L1108
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1135-L1137
 > 
 > 
 > 

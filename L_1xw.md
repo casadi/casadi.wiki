@@ -12,7 +12,7 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1xw
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L1138
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L1144
 > 
 >    Implementation: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1599-L1601

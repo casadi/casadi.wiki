@@ -1,5 +1,23 @@
 
-# Standard documentation for `shared`:
+# Standard documentation for `WeakRef.shared`,`shared`:
+> 
+>      Get a shared (owning) reference.
+> 
+>      shared(self) -> SharedObject
+> 
+> 
+>    Extra doc: https://github.com/casadi/casadi/wiki/L_b0
+> 
+>    Doc source: 
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/shared_object.hpp#L198
+> 
+>    Implementation: 
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/shared_object.cpp#L142-L148
+> 
+> 
+> 
+> 
+>    
 > 
 >      Get a shared (owning) reference.
 > 

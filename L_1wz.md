@@ -12,7 +12,7 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1wz
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L896
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L902
 > 
 >    Implementation: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1238-L1242
@@ -34,7 +34,7 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1wz
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L896
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L902
 > 
 >    Implementation: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1238-L1242

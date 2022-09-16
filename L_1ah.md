@@ -1,5 +1,5 @@
 
-# Standard documentation for `SX.serialize`:
+# Standard documentation for `DM.serialize`,`SX.serialize`:
 > 
 >      Serialize an object.
 > 
@@ -10,7 +10,7 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1ah
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1249
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1250
 > 
 > 
 > 
@@ -27,7 +27,7 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1ae
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1234
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1235
 > 
 > 
 > 
@@ -47,7 +47,7 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1ah
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1249
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1250
 > 
 > 
 > 

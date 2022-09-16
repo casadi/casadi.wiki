@@ -1,5 +1,23 @@
 
-# Standard documentation for `unite`:
+# Standard documentation for `Sparsity.unite`,`unite`:
+> 
+>      Union of two sparsity patterns.
+> 
+>      unite(self, Sparsity y) -> Sparsity
+> 
+> 
+>    Extra doc: https://github.com/casadi/casadi/wiki/L_cm
+> 
+>    Doc source: 
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L598
+> 
+>    Implementation: 
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.cpp#L389-L391
+> 
+> 
+> 
+> 
+>    
 > 
 >      Union of two sparsity patterns.
 > 

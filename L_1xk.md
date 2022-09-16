@@ -1,7 +1,7 @@
 
 # Standard documentation for `Function.instructions_sx`:
 > 
->      Get the SX node corresponding to all instructions ( SXFunction)
+>      Get the SX node corresponding to all instructions (SXFunction)
 > 
 >      instructions_sx(self) -> SX
 > 
@@ -13,7 +13,7 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1xk
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L1066
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L1072
 > 
 >    Implementation: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1655-L1661

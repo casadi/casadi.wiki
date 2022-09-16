@@ -1,5 +1,5 @@
 
-# Standard documentation for `GenMX.size`:
+# Standard documentation for `GenDM.size`,`GenSX.size`,`GenMX.size`:
 > 
 >      Get the size along a particular dimensions.
 > 
@@ -13,7 +13,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L141
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1116-L1118
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1145-L1147
 > 
 > 
 > 
@@ -33,7 +33,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L141
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1116-L1118
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1145-L1147
 > 
 > 
 > 
@@ -56,7 +56,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L136
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1111-L1113
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1140-L1142
 > 
 > 
 > 

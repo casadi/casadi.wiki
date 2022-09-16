@@ -17,11 +17,12 @@
 > 
 >    The  MX class is designed to have identical syntax with the Matrix<> 
 >    template
->     class, and uses DM (i.e.  Matrix<double>) as its internal 
->    representation of the values at a node. By keeping 
->    the syntaxes identical, 
->    it is possible to switch from one class to the
->     other, as well as inlining  
+>     class, and uses DM (i.e. Matrix<double>) as its internal 
+> 
+>    representation of the values at a node. By keeping the syntaxes 
+>    identical, 
+>    it is possible to switch from one class to the other, as 
+>    well as inlining  
 >    MX functions to  SXElem functions.
 > 
 >    Note that an operation is always "lazy", making a matrix 
