@@ -37,7 +37,7 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_d6
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L869
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L870
 > 
 >    Implementation: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.cpp#L679-L681

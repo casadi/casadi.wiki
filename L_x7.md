@@ -9,10 +9,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_x7
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/simulator.hpp#L186
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/simulator.hpp#L188
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/simulator.hpp#L186-L186
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/simulator.hpp#L188-L188
 > 
 > 
 > 

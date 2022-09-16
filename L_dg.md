@@ -20,7 +20,7 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_dg
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L1004
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L1005
 > 
 >    Implementation: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.cpp#L567-L581

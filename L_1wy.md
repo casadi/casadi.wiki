@@ -8,9 +8,11 @@
 > 
 >    output.
 > 
->    \seealso generate_in \seealso convert_out to convert between 
->    dict/map
->     and vector
+>    See: 
+>     generate_in
+> 
+>    See: 
+>     convert_out to convert between dict/map and vector
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1wy
 > 
@@ -33,9 +35,11 @@
 >    Export an output file that can be checked with generated C code 
 >    output.
 > 
->    \seealso generate_in \seealso convert_out to convert between 
->    dict/map
->     and vector
+>    See: 
+>     generate_in
+> 
+>    See: 
+>     convert_out to convert between dict/map and vector
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1wy
 > 
@@ -61,9 +65,11 @@
 >    Export an output file that can be checked with generated C code 
 >    output.
 > 
->    \seealso generate_in \seealso convert_out to convert between 
->    dict/map
->     and vector
+>    See: 
+>     generate_in
+> 
+>    See: 
+>     convert_out to convert between dict/map and vector
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1wy
 > 

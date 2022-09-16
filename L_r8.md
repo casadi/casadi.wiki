@@ -11,10 +11,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_r8
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L696
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L695
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L696-L698
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L695-L697
 > 
 > 
 > 

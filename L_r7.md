@@ -11,10 +11,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_r7
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L773
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L772
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L773-L776
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L772-L775
 > 
 > 
 > 

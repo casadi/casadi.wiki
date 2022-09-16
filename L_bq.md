@@ -14,7 +14,7 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_bq
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L323
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L324
 > 
 >    Implementation: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.cpp#L133-L135

@@ -14,10 +14,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_rc
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L742
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L741
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L742-L746
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L741-L745
 > 
 > 
 > 

@@ -13,7 +13,7 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_bs
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L338
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L339
 > 
 >    Implementation: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.cpp#L145-L147

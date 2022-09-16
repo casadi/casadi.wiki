@@ -11,10 +11,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1ab
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1199
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1200
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1199-L1201
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1200-L1202
 > 
 > 
 > 
@@ -31,10 +31,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1ab
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1193
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1194
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1193-L1196
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1194-L1197
 > 
 > 
 > 
@@ -54,10 +54,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1ab
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1199
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1200
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1199-L1201
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1200-L1202
 > 
 > 
 > 
@@ -78,7 +78,7 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1ab
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1197
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1198
 > 
 > 
 > 

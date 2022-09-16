@@ -10,7 +10,7 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1ah
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1248
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1249
 > 
 > 
 > 
@@ -27,7 +27,7 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1ae
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1233
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1234
 > 
 > 
 > 
@@ -47,7 +47,7 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1ah
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1248
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1249
 > 
 > 
 > 

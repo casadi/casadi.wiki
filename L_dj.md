@@ -22,7 +22,7 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_dj
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L1033
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L1034
 > 
 >    Implementation: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.cpp#L754-L757

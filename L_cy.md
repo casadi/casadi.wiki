@@ -9,7 +9,7 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_cy
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L742
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L743
 > 
 >    Implementation: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.cpp#L281-L283

@@ -8,9 +8,11 @@
 > 
 >    main.
 > 
->    \seealso generate_out \seealso convert_in to convert between 
->    dict/map
->     and vector
+>    See: 
+>     generate_out
+> 
+>    See: 
+>     convert_in to convert between dict/map and vector
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1wx
 > 
@@ -33,9 +35,11 @@
 >    Export an input file that can be passed to generate C code with a 
 >    main.
 > 
->    \seealso generate_out \seealso convert_in to convert between 
->    dict/map
->     and vector
+>    See: 
+>     generate_out
+> 
+>    See: 
+>     convert_in to convert between dict/map and vector
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1wx
 > 
@@ -61,9 +65,11 @@
 >    Export an input file that can be passed to generate C code with a 
 >    main.
 > 
->    \seealso generate_out \seealso convert_in to convert between 
->    dict/map
->     and vector
+>    See: 
+>     generate_out
+> 
+>    See: 
+>     convert_in to convert between dict/map and vector
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1wx
 > 

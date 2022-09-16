@@ -9,7 +9,7 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_ri
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L826
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L825
 > 
 >    Implementation: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L830-L832

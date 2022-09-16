@@ -11,7 +11,7 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_rg
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L811
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L810
 > 
 >    Implementation: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L700-L705

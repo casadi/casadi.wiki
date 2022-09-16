@@ -17,7 +17,7 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_cn
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L614
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L615
 > 
 >    Implementation: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.cpp#L398-L400

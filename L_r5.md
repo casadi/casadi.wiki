@@ -25,7 +25,7 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_r5
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L521
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L520
 > 
 >    Implementation: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L647-L653

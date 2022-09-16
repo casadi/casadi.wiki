@@ -9,10 +9,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_re
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L790
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L789
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L790-L792
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L789-L791
 > 
 > 
 > 

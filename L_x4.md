@@ -9,10 +9,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_x4
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/simulator.hpp#L170
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/simulator.hpp#L173
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/simulator.hpp#L170-L170
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/simulator.hpp#L173-L173
 > 
 > 
 > 

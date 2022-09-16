@@ -9,7 +9,7 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_rn
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L857
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L856
 > 
 >    Implementation: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L2171-L2177

@@ -17,7 +17,7 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_ch
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L515
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L516
 > 
 >    Implementation: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.cpp#L721-L723
@@ -43,7 +43,7 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_ch
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L515
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L516
 > 
 >    Implementation: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.cpp#L721-L723
@@ -68,7 +68,7 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_cf
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L495
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L496
 > 
 >    Implementation: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.cpp#L247-L249
@@ -93,7 +93,7 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_cg
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L505
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L506
 > 
 >    Implementation: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.cpp#L260-L263

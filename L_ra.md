@@ -14,10 +14,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_ra
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L717
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L716
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L717-L721
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L716-L720
 > 
 > 
 > 

@@ -12,7 +12,7 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_ce
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L488
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L489
 > 
 >    Implementation: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.cpp#L195-L240

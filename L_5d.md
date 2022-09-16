@@ -1,10 +1,11 @@
 
 # Standard documentation for `DaeBuilder.name`:
 > 
->      Name of instance.
+>      [INTERNAL] 
 > 
 >      name(self) -> str
 > 
+>    Name of instance.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_5d
 > 

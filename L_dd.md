@@ -19,7 +19,7 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_dd
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L972
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L973
 > 
 >    Implementation: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.cpp#L737-L739

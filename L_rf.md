@@ -13,10 +13,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_rf
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L799
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L798
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L799-L801
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L798-L800
 > 
 > 
 > 

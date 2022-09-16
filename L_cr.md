@@ -20,7 +20,7 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_cr
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L1040
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L1041
 > 
 >    Implementation: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.cpp#L771-L773

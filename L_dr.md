@@ -10,10 +10,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_dr
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L1118
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L1119
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L1118-L1120
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L1119-L1121
 > 
 > 
 > 
@@ -30,10 +30,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_dq
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L1111
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L1112
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L1111-L1113
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L1112-L1114
 > 
 > 
 > 
@@ -53,10 +53,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_dr
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L1118
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L1119
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L1118-L1120
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity.hpp#L1119-L1121
 > 
 > 
 > 
