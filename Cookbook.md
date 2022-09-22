@@ -1,5 +1,9 @@
 This a cookbook/list of how-to's. Feel free to add more.
 
+# Speedup 
+
+[[JIT]]
+
 # Simple recipes
 
 ## How to add two numbers?
