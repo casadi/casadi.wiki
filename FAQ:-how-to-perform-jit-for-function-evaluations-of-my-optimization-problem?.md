@@ -29,6 +29,16 @@ options = {"jit": True, "compiler": "shell", "jit_options": jit_options}
 On Linux/Mac, this just work if you have `gcc` installed.
 For Windows, Matlab/Python will need to be started from an environment that has Visual Studio compiler set up. For example, launch Matlab/Python from `x64 Native Tools Command Propmt for VS` (Requires Visual C++ components or Build Tools for Visual Studio, available from Visual Studio installer. You also need SDK libraries in order to access stdio and math.). 
 
+Which compiler flags to use to make it really fast?  
+A good choice for GCC is `-Ofast -march=native`.
+
+JIT has additional options like
+```matlab
+opts.jit_cleanup = false;
+opts.jit_temp_suffix = false;
+```
+TODO what do they mean?
+
 See also:
  * [nlp_codegen example](https://github.com/casadi/casadi/blob/master/docs/examples/python/nlp_codegen.py)
  * [jit caching](https://github.com/casadi/casadi/wiki/FAQ:-how-to-make-jit-not-recompile-when-problem-is-unchanged)
