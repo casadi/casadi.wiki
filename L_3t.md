@@ -49,11 +49,12 @@
 
 # Example
 ```python
+import casadi as cs
 a = cs.DM(list(list(10 * j + i + 1 for i in range(10)) for j in range(10)))
 ```
+a is given as:
 ```
-a = DM(
-[[1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 
+DM([[1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 
  [11, 12, 13, 14, 15, 16, 17, 18, 19, 20], 
  [21, 22, 23, 24, 25, 26, 27, 28, 29, 30], 
  [31, 32, 33, 34, 35, 36, 37, 38, 39, 40], 
@@ -70,12 +71,12 @@ Split the matrix into two matrices with size 5 x 5:
 cs.diagsplit(a, 5)
 ```
 ```
-[DM(
-[[1, 2, 3, 4, 5], 
+[DM([[1, 2, 3, 4, 5], 
  [11, 12, 13, 14, 15], 
  [21, 22, 23, 24, 25], 
  [31, 32, 33, 34, 35], 
- [41, 42, 43, 44, 45]]), DM(
+ [41, 42, 43, 44, 45]]),
+DM(
 [[56, 57, 58, 59, 60], 
  [66, 67, 68, 69, 70], 
  [76, 77, 78, 79, 80], 
@@ -83,23 +84,23 @@ cs.diagsplit(a, 5)
  [96, 97, 98, 99, 100]])]
 ```
 
-Split the matrix into two matrices with size 3 x 3:
+Split the matrix into three matrices with size 3 x 3:
 ```python
 cs.diagsplit(a, 3)
 ```
 ```
-[DM(
-[[1, 2, 3], 
- [11, 12, 13], 
- [21, 22, 23]]), DM(
-[[34, 35, 36], 
- [44, 45, 46], 
- [54, 55, 56]]), DM(
-[[67, 68, 69], 
- [77, 78, 79], 
- [87, 88, 89]]), DM(100)]
+[DM([[1, 2, 3], 
+    [11, 12, 13], 
+    [21, 22, 23]]),
+ DM([[34, 35, 36], 
+     [44, 45, 46], 
+     [54, 55, 56]]),
+ DM([[67, 68, 69], 
+     [77, 78, 79], 
+     [87, 88, 89]]),
+ DM(100)]
 ```
-_Note: their is a remainder matrix with size 1x1._
+_Note: there is a remainder matrix with a size 1x1._
 
 Split the matrix into matrices of size 3x2:
 ```python
