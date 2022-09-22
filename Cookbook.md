@@ -1,5 +1,7 @@
 This a cookbook/list of how-to's. Feel free to add more.
 
+⚠️ Important: add links between pages.
+
 # Speedup 
 
 [[FAQ: how to use JIT]]
