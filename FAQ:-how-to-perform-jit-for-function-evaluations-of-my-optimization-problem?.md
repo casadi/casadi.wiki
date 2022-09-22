@@ -30,7 +30,8 @@ On Linux/Mac, this just work if you have `gcc` installed.
 For Windows, Matlab/Python will need to be started from an environment that has Visual Studio compiler set up. For example, launch Matlab/Python from `x64 Native Tools Command Propmt for VS` (Requires Visual C++ components or Build Tools for Visual Studio, available from Visual Studio installer. You also need SDK libraries in order to access stdio and math.). 
 
 Which compiler flags to use to make it really fast?  
-A good choice for GCC is `-Ofast -march=native`.
+A good choice for GCC is `-Ofast -march=native`.  
+TODO why.
 
 JIT has additional options like
 ```matlab
