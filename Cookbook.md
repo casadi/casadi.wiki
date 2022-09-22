@@ -2,7 +2,7 @@ This a cookbook/list of how-to's. Feel free to add more.
 
 # Speedup 
 
-[[JIT]]
+[[FAQ: how to use JIT]]
 
 # Simple recipes
 
