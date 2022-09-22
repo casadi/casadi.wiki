@@ -27,7 +27,7 @@
 
 Evaluate an SX or MX expression and returns the result as a DM variable if the expression doesn't contain any symbols.
 
-# Example:
+# Example
 
 ```
 a = cs.MX([1,2])
