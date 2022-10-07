@@ -6,4 +6,4 @@ There is a low overhead buffer API to evaluate CasADi Functions from Python here
 
 https://github.com/casadi/casadi/blob/master/test/python/function.py#L2541
 
-TODO write up how to use that. 
+FAQTODO write up how to use that. 
