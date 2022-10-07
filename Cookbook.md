@@ -20,11 +20,11 @@ This a cookbook/list of how-to's. Feel free to add more.
 [[FAQ: How and when to use expand()?]]  
 [[FAQ: How to use map() and mapaccum() to speed up calculations?]]  
 
+## JIT (just-in-time compilation)
+
 [[FAQ: how to perform jit for function evaluations of my optimization problem?]]  
 [[FAQ: how to make jit not recompile when problem is unchanged]]  
 [[FAQ: is the bottleneck of my optimization in CasADi function evaluations or in the solver?]]  
-
-TODO add already existing FAQ pages
 
 # Debugging
 
