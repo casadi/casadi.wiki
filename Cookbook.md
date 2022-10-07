@@ -87,4 +87,4 @@ This a cookbook/list of how-to's. Feel free to add more.
 Concepts to work with the cookbook:
 - Add links between pages as much as possible.
 
-[[TODO for cookbook]]
+[[TODO list for Cookbook]]
