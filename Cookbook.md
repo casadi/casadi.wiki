@@ -16,8 +16,10 @@ TODO add already existing FAQ pages
 [[FAQ: cannot evaluate ... since variables ... are free]]  
 [[FAQ: how to resolve 'eval_sx' not defined?]]  
 [[FAQ: Unrecognized function or variable 'casadiMEX']]  
+[[FAQ: Why am I getting "NaN detected"in my optimization?]]  
 
 ## Solvers
+[[FAQ: which solvers are available in CasADi?]]  
 [[FAQ: how do I write my own QP solver plugin?]]  
 [[FAQ: how to get third party solvers to work?]]  
 [[FAQ: how to make a solver silent]]  
@@ -36,9 +38,6 @@ TODO add already existing FAQ pages
 [[FAQ: How to transform a Casadi matrix to a Numpy array]]  
 [[FAQ: what is the difference between SX and MX?]]  
 
-## How to add two numbers?
-[[FAQ: How to add two numbers?]]
-
 # Involved recipes
 
 ## How to transform a Casadi matrix to a Numpy array
@@ -46,3 +45,7 @@ TODO add already existing FAQ pages
 # TODO 
 
 Organize these: https://github.com/casadi/casadi/wiki/FAQ
+
+# Editing this page
+1. Add FAQ item here (keep two spaces at the end of each line, that is CRLF in Markdown)
+2. Save page, click the red link to add your page
