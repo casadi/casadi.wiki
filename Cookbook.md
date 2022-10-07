@@ -75,15 +75,10 @@ This a cookbook/list of how-to's. Feel free to add more.
 [[FAQ: How to check if a matrix element is a structural zero?]]  
 [[FAQ: When do zeros become structural?]]  
 [[FAQ: When creating an MX or SX symbol, why do we have to give the name of a variable as a string argument?]]  
-[[FAQ: What is the most effective way to convert between casadi.DM and torch.tensor (pytorch) other than using numpy in between?]]
+[[FAQ: What is the most effective way to convert between casadi.DM and torch.tensor (pytorch) other than using numpy in between?]]  
 [[FAQ: In MATLAB, what is the difference between size, length and numel?]]
-# Involved recipes
 
-## How to transform a Casadi matrix to a Numpy array
 
-# TODO 
-
-Organize these: https://github.com/casadi/casadi/wiki/FAQ
 
 # Editing this page
 1. Add FAQ item here (keep two spaces at the end of each line, that is CRLF in Markdown)
@@ -91,3 +86,5 @@ Organize these: https://github.com/casadi/casadi/wiki/FAQ
 
 Concepts to work with the cookbook:
 - Add links between pages as much as possible.
+
+[[TODO for cookbook]]
