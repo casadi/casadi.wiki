@@ -89,4 +89,4 @@ This a cookbook/list of how-to's. Feel free to add more.
 Concepts to work with the onboarding guide:
 - Add links between pages as much as possible.
 - You can find a list of FAQTODO items [🔍 here](https://github.com/casadi/casadi/search?q=FAQTODO&type=wikis): feel free to contribute at those places.
-- [[FAQTODO tasks for oraganizing the Cookbook]]
+- [[FAQTODO tasks for organizing the Onboarding Guide]]
