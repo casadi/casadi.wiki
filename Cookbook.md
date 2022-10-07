@@ -12,73 +12,73 @@ This a cookbook/list of how-to's. Feel free to add more.
 - [ask support from the developers directly](https://web.casadi.org/support/): they are open to industrial and academic cooperations
 
 # Speedup 
-[[FAQ: general speedup tricks]]  
-[[FAQ: Warmstarting with IPOPT]]  
-[[FAQ: How to parallelize linear solvers?]]  
-[[FAQ: How to generate a MEX file?]]  
-[[FAQ: How to generate C code?]]  
-[[FAQ: How and when to use expand()?]]  
-[[FAQ: How to use map() and mapaccum() to speed up calculations?]]  
+- [[FAQ: general speedup tricks]]  
+- [[FAQ: Warmstarting with IPOPT]]  
+- [[FAQ: How to parallelize linear solvers?]]  
+- [[FAQ: How to generate a MEX file?]]  
+- [[FAQ: How to generate C code?]]  
+- [[FAQ: How and when to use expand()?]]  
+- [[FAQ: How to use map() and mapaccum() to speed up calculations?]]  
 
 ## JIT (just-in-time compilation)
 
-[[FAQ: how to perform jit for function evaluations of my optimization problem?]]  
-[[FAQ: how to make jit not recompile when problem is unchanged]]  
-[[FAQ: is the bottleneck of my optimization in CasADi function evaluations or in the solver?]]  
+- [[FAQ: how to perform jit for function evaluations of my optimization problem?]]  
+- [[FAQ: how to make jit not recompile when problem is unchanged]]  
+- [[FAQ: is the bottleneck of my optimization in CasADi function evaluations or in the solver?]]  
 
 # Debugging
 
-[[FAQ: How to tell which CasADi version am I using?]]
-[[FAQ: How to print out the whole expression graph?]]
-[[FAQ: How to print an object with details? (str)]]
-[[FAQ: How to print values of a subexpression during optimization? (printme)]]
+- [[FAQ: How to tell which CasADi version am I using?]]
+- [[FAQ: How to print out the whole expression graph?]]
+- [[FAQ: How to print an object with details? (str)]]
+- [[FAQ: How to print values of a subexpression during optimization? (printme)]]
 
 ## Hangs 
 
-[[FAQ: Ipopt hangs, how to debug it?]]
-[[FAQ: In MATLAB I cannot stop the optimization with Ctrl+C, what to do?]]  
-[[FAQ: How to debug it if the optimization would hang?]]  
+- [[FAQ: Ipopt hangs, how to debug it?]]
+- [[FAQ: In MATLAB I cannot stop the optimization with Ctrl+C, what to do?]]  
+- [[FAQ: How to debug it if the optimization would hang?]]  
 
 ## Error messages
-[[FAQ: cannot evaluate ... since variables ... are free]]  
-[[FAQ: how to resolve 'eval_sx' not defined?]]  
-[[FAQ: Unrecognized function or variable 'casadiMEX']]  
-[[FAQ: Why am I getting "NaN detected"in my optimization?]]  
-[[FAQ: how to resolve: MATLAB has encountered an error and needs to close]]
-[[FAQ: how to resolve: restoration failed]]
+- [[FAQ: cannot evaluate ... since variables ... are free]]  
+- [[FAQ: how to resolve 'eval_sx' not defined?]]  
+- [[FAQ: Unrecognized function or variable 'casadiMEX']]  
+- [[FAQ: Why am I getting "NaN detected"in my optimization?]]  
+- [[FAQ: how to resolve: MATLAB has encountered an error and needs to close]]
+- [[FAQ: how to resolve: restoration failed]]
 
 ## Solvers
-[[FAQ: which solvers are available in CasADi?]]  
-[[FAQ: how do I write my own QP solver plugin?]]  
-[[FAQ: how to get third party solvers to work?]]  
-[[FAQ: how to make a solver silent]]  
-[[FAQ: how to pass options to solvers]]  
+- [[FAQ: which solvers are available in CasADi?]]  
+- [[FAQ: how do I write my own QP solver plugin?]]  
+- [[FAQ: how to get third party solvers to work?]]  
+- [[FAQ: how to make a solver silent]]  
+- [[FAQ: how to pass options to solvers]]  
 ### Ipopt
-[[FAQ: how to use IPOPT as QP solver?]]  
-[[FAQ: how do I learn more about how Ipopt works?]]  
+- [[FAQ: how to use IPOPT as QP solver?]]  
+- [[FAQ: how do I learn more about how Ipopt works?]]  
 
 ## Optimization related tricks
-[[FAQ: quick introuction to optimization via YouTube videos]]
-[[FAQ: optimization related courses that use CasADi]] 
-[[FAQ: how to add non CasADi code into a CasADi optimization?]]  
+- [[FAQ: quick introuction to optimization via YouTube videos]]
+- [[FAQ: optimization related courses that use CasADi]] 
+- [[FAQ: how to add non CasADi code into a CasADi optimization?]]  
 
 
 ## Miscellaneous
-[[FAQ: Where do I find the very latest CasADi version?]]  
-[[FAQ: What kind of math functions can I use on CasADi objects?]]  
-[[FAQ: how to work with discrete mixed integer problems?]]  
+- [[FAQ: Where do I find the very latest CasADi version?]]  
+- [[FAQ: What kind of math functions can I use on CasADi objects?]]  
+- [[FAQ: how to work with discrete mixed integer problems?]]  
 
 ### Matrix manipulation, data types
-[[FAQ: How to add two numbers?]]  
-[[FAQ: How to transform a Casadi matrix to a Numpy array]]  
-[[FAQ: what is the difference between SX and MX?]]  
-[[FAQ: What’s the difference between a casadi.Function and an MX expression?]]  
-[[FAQ: How to check if a matrix element is a structural zero?]]  
-[[FAQ: When do zeros become structural?]]  
-[[FAQ: When creating an MX or SX symbol, why do we have to give the name of a variable as a string argument?]]  
-[[FAQ: What is the most effective way to convert between casadi.DM and torch.tensor (pytorch) other than using numpy in between?]]  
-[[FAQ: In MATLAB, what is the difference between size, length and numel?]]  
-[[FAQ: What kind of CAS operations does CasADi support?]]
+- [[FAQ: How to add two numbers?]]  
+- [[FAQ: How to transform a Casadi matrix to a Numpy array]]  
+- [[FAQ: what is the difference between SX and MX?]]  
+- [[FAQ: What’s the difference between a casadi.Function and an MX expression?]]  
+- [[FAQ: How to check if a matrix element is a structural zero?]]  
+- [[FAQ: When do zeros become structural?]]  
+- [[FAQ: When creating an MX or SX symbol, why do we have to give the name of a variable as a string argument?]]  
+- [[FAQ: What is the most effective way to convert between casadi.DM and torch.tensor (pytorch) other than using numpy in between?]]  
+- [[FAQ: In MATLAB, what is the difference between size, length and numel?]]  
+- [[FAQ: What kind of CAS operations does CasADi support?]]
 
 # Editing this page
 1. Add FAQ item here (keep two spaces at the end of each line, that is CRLF in Markdown)
