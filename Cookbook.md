@@ -12,13 +12,13 @@ This a cookbook/list of how-to's. Feel free to add more.
 - [ask support from the developers directly](https://web.casadi.org/support/): they are open to industrial and academic cooperations
 
 # Speedup 
-[[FAQ: general speedup tricks]]
-[[FAQ: Warmstarting with IPOPT]]
-[[FAQ: How to parallelize linear solvers?]]
-[[FAQ: How to generate a MEX file?]]
-[[FAQ: How to generate C code?]]
-[[FAQ: How and when to use expand()?]]
-[[FAQ: How to use map() and mapaccum() to speed up calculations?]]
+[[FAQ: general speedup tricks]]  
+[[FAQ: Warmstarting with IPOPT]]  
+[[FAQ: How to parallelize linear solvers?]]  
+[[FAQ: How to generate a MEX file?]]  
+[[FAQ: How to generate C code?]]  
+[[FAQ: How and when to use expand()?]]  
+[[FAQ: How to use map() and mapaccum() to speed up calculations?]]  
 
 [[FAQ: how to perform jit for function evaluations of my optimization problem?]]  
 [[FAQ: how to make jit not recompile when problem is unchanged]]  
