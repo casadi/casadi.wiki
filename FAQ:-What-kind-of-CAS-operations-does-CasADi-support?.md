@@ -23,10 +23,6 @@ FAQTODO example
 
 ## subst
 
-![image](https://user-images.githubusercontent.com/5903408/194490285-63ce5c02-369c-4550-9b8e-e758fb9615fe.png)
+FAQTODO
 
-FAQTODO #1: can you replace x^3 (an expression) or just x (a variable)?  
-FAQTODO #2: is it called subst() or substitute()?  
-FAQTODO #3: what is it in python / MATLAB? called the same? examples in both languages  
-FAQTODO #4: does it work for both MX/SX?  
 
