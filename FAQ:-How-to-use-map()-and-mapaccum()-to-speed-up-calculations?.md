@@ -20,7 +20,7 @@ To get started, you should watch the [Yacoda Training lecture about map and mapa
 - if you `mapaccum()` for one sample only: check if it returns an `SXFunction`, then there is no performance overhead.
 - `.map(100001, 'thread', 4)` shall calculate the first 100000 elements in parallel and take the last 1 separately (small overhead).
 - FAQTODO will `map()` and `mapaccum()` be also code generated? In what cases?
-- `mapaccum`: beware if you use it for simulation of a state space model, that simulation might “blow up”, see again [this video]((https://youtu.be/4na776RaUDs?t=306).
+- `mapaccum`: beware if you use it for simulation of a state space model, that simulation might “blow up”, see again [this video](https://youtu.be/4na776RaUDs?t=306).
 
 
 
