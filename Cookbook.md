@@ -1,14 +1,14 @@
 This a cookbook/list of how-to's. Feel free to add more.
 
-# Other sources of information regarding CasADi
+## Other sources of information regarding CasADi
 
 - [CasADi documentation](https://web.casadi.org/docs/)
 - [CasADi user's guide PDF](http://casadi.sourceforge.net/users_guide/casadi-users_guide.pdf)
 - [A video training course by Joris Gillis](https://yacoda-training.teachable.com/)
+- [Workshop course materials](https://web.casadi.org/events/)
 - [[FAQ: a list of papers, presentations by the CasADi authors]]
 - [CasADi mailing list](https://groups.google.com/g/casadi-users)
 - [ask support from the developers directly](https://web.casadi.org/support/): they are open to industrial and academic cooperations
-
 
 # Speedup 
 [[FAQ: how to perform jit for function evaluations of my optimization problem?]]  
