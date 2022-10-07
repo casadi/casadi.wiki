@@ -12,6 +12,7 @@ This a cookbook/list of how-to's. Feel free to add more.
 - [ask support from the developers directly](https://web.casadi.org/support/): they are open to industrial and academic cooperations
 
 # Speedup 
+[[FAQ: general speedup tricks]]
 [[FAQ: Warmstarting with IPOPT]]
 [[FAQ: How to parallelize linear solvers?]]
 [[FAQ: How to generate a MEX file?]]
