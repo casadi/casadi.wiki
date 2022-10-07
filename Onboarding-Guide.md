@@ -65,7 +65,7 @@ This a cookbook/list of how-to's. Feel free to add more.
 - [[FAQ: how to add non CasADi code into a CasADi optimization?]]  
 
 ## Miscellaneous
-- [[FAQ: a one-pager to explain what is CasADi (and what it is not)]]
+- [[FAQ: A one-pager to explain what is CasADi (and what it is not)]]
 - [[FAQ: Where do I find the very latest CasADi version?]]  
 - [[FAQ: What kind of math functions can I use on CasADi objects?]]  
 - [[FAQ: how to work with discrete mixed integer problems?]]  
