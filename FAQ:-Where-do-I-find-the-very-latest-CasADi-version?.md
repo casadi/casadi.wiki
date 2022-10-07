@@ -1,0 +1,1 @@
+https://github.com/casadi/casadi/releases/tag/nightly-develop
