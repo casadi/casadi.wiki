@@ -1,0 +1,2 @@
+- This is the main paper to cite: https://web.casadi.org/publications/
+- [Joris Gillis: For-loop equivalents and massive parallelization in CasADi](https://www.syscop.de/files/2015ws/events/Joris%20Gillis%20Talk%2019.07.16.pdf)
