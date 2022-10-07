@@ -2,15 +2,15 @@ This a cookbook/list of how-to's. Feel free to add more.
 
 ## List of sources of information regarding CasADi
 
-- [CasADi documentation](https://web.casadi.org/docs/)
-- [CasADi Python API](https://web.casadi.org/python-api/index2.html) with links to editable wiki pages for each function
-- [CasADi user's guide PDF](http://casadi.sourceforge.net/users_guide/casadi-users_guide.pdf)
-- [A video training course by Joris Gillis](https://yacoda-training.teachable.com/)
-- [Workshop course materials](https://web.casadi.org/events/)
+- [📖 CasADi documentation](https://web.casadi.org/docs/)
+- [📖 CasADi Python API](https://web.casadi.org/python-api/index2.html) with links to editable wiki pages for each function
+- [📖 CasADi user's guide PDF](http://casadi.sourceforge.net/users_guide/casadi-users_guide.pdf)
+- [📽 A video training course by Joris Gillis](https://yacoda-training.teachable.com/)
+- [📔 Workshop course materials](https://web.casadi.org/events/)
 - [[FAQ: a list of papers, presentations by the CasADi authors]]
-- [CasADi mailing list](https://groups.google.com/g/casadi-users)
+- [📫 CasADi mailing list](https://groups.google.com/g/casadi-users)
 - this wiki, you can search on the right in the FAQ items
-- [ask support from the developers directly](https://web.casadi.org/support/): they are open to industrial and academic cooperations
+- [📫 ask support from the developers directly](https://web.casadi.org/support/): they are open to industrial and academic cooperations
 
 # Speedup 
 - [[FAQ: general speedup tricks]]  
@@ -85,7 +85,7 @@ This a cookbook/list of how-to's. Feel free to add more.
 1. Add FAQ item here
 2. Save page, click the relevant red link to add your page
 
-Concepts to work with the cookbook:
+Concepts to work with the onboarding guide:
 - Add links between pages as much as possible.
 - You can find a list of FAQTODO items [🔍 here](https://github.com/casadi/casadi/search?q=FAQTODO&type=wikis): feel free to contribute at those places.
 - [[FAQTODO tasks for oraganizing the Cookbook]]
