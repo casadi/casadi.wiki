@@ -7,6 +7,7 @@ This a cookbook/list of how-to's. Feel free to add more.
 - [📖 CasADi user's guide PDF](http://casadi.sourceforge.net/users_guide/casadi-users_guide.pdf)
 - [⏯ A video training course by Joris Gillis](https://yacoda-training.teachable.com/)
 - [📔 Workshop course materials](https://web.casadi.org/events/)
+- [[FAQ: courses that use CasADi]]
 - [[FAQ: a list of papers, presentations by the CasADi authors]]
 - [📫 CasADi mailing list](https://groups.google.com/g/casadi-users)
 - 👉 this wiki, you can search on the right in the FAQ items
