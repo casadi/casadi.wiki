@@ -77,7 +77,7 @@ This a cookbook/list of how-to's. Feel free to add more.
 [[FAQ: When creating an MX or SX symbol, why do we have to give the name of a variable as a string argument?]]  
 [[FAQ: What is the most effective way to convert between casadi.DM and torch.tensor (pytorch) other than using numpy in between?]]  
 [[FAQ: In MATLAB, what is the difference between size, length and numel?]]
-
+[[FAQ: What kind of CAS operations does CasADi support?]]
 
 
 # Editing this page
