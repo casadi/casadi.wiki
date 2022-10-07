@@ -57,10 +57,10 @@ This a cookbook/list of how-to's. Feel free to add more.
 [[FAQ: how to use IPOPT as QP solver?]]  
 [[FAQ: how do I learn more about how Ipopt works?]]  
 
-
-
 ## Optimization related tricks
+[[FAQ: quick introuction to optimization via YouTube videos]]
 [[FAQ: how to add non CasADi code into a CasADi optimization?]]  
+
 
 ## Miscellaneous
 [[FAQ: Where do I find the very latest CasADi version?]]  
@@ -76,9 +76,8 @@ This a cookbook/list of how-to's. Feel free to add more.
 [[FAQ: When do zeros become structural?]]  
 [[FAQ: When creating an MX or SX symbol, why do we have to give the name of a variable as a string argument?]]  
 [[FAQ: What is the most effective way to convert between casadi.DM and torch.tensor (pytorch) other than using numpy in between?]]  
-[[FAQ: In MATLAB, what is the difference between size, length and numel?]]
+[[FAQ: In MATLAB, what is the difference between size, length and numel?]]  
 [[FAQ: What kind of CAS operations does CasADi support?]]
-
 
 # Editing this page
 1. Add FAQ item here (keep two spaces at the end of each line, that is CRLF in Markdown)
