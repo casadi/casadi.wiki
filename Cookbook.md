@@ -1,6 +1,14 @@
 This a cookbook/list of how-to's. Feel free to add more.
 
-⚠️ Important: add links between pages.
+# Main sources of information regarding CasADi
+
+- [CasADi documentation](https://web.casadi.org/docs/)
+- this wiki
+- [CasADi user's guide PDF](http://casadi.sourceforge.net/users_guide/casadi-users_guide.pdf)
+- [A video training course by Joris Gillis](https://yacoda-training.teachable.com/)
+- Papers [TODO add a list of them here]
+- [CasADi mailing list](https://groups.google.com/g/casadi-users)
+- [ask support from the developers directly](https://web.casadi.org/support/): they are open to industrial and academic cooperations
 
 
 # Speedup 
@@ -26,17 +34,26 @@ TODO add already existing FAQ pages
 [[FAQ: how to pass options to solvers]]  
 ### Ipopt
 [[FAQ: how to use IPOPT as QP solver?]]  
+[[FAQ: how do I learn more about how Ipopt works?]]  
+
+
 
 ## Optimization related tricks
 [[FAQ: how to add non CasADi code into a CasADi optimization?]]  
 
 ## Miscellaneous
+[[FAQ: Where do I find the very latest CasADi version?]]  
+[[FAQ: What kind of math functions can I use on CasADi objects?]]  
 [[FAQ: how to work with discrete mixed integer problems?]]  
 
 ### Matrix manipulation, data types
 [[FAQ: How to add two numbers?]]  
 [[FAQ: How to transform a Casadi matrix to a Numpy array]]  
 [[FAQ: what is the difference between SX and MX?]]  
+[[What’s the difference between a casadi.Function and an MX expression?]]  
+[[How to check if a matrix element is a structural zero?]]  
+[[When do zeros become structural?]]  
+[[When creating an MX or SX symbol, why do we have to give the name of a variable as a string argument?]]  
 
 # Involved recipes
 
@@ -49,3 +66,6 @@ Organize these: https://github.com/casadi/casadi/wiki/FAQ
 # Editing this page
 1. Add FAQ item here (keep two spaces at the end of each line, that is CRLF in Markdown)
 2. Save page, click the red link to add your page
+
+Concepts to work with the cookbook:
+- Add links between pages as much as possible.
