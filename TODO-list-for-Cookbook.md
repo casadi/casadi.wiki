@@ -1,0 +1,1 @@
+- Organize these into subpages: https://github.com/casadi/casadi/wiki/FAQ
