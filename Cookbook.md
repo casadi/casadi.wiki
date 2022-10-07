@@ -6,11 +6,14 @@ This a cookbook/list of how-to's. Feel free to add more.
 
 # Speedup 
 
-[[FAQ: how to use JIT]]
+[[FAQ: How to use JIT]]
 
 TODO add already existing FAQ pages
 
-# Simple recipes
+# Miscellaneous
+
+[[FAQ: How to add two numbers]]
+[[FAQ: How to transform a Casadi matrix to a Numpy array]]
 
 ## How to add two numbers?
 
@@ -56,4 +59,3 @@ With squeeze it is:
 ```python
 numpy_array_2[0]
 ```
-## How to speed up my Function
