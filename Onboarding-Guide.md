@@ -60,6 +60,7 @@ This a cookbook/list of how-to's. Feel free to add more.
 - [[FAQ: how do I learn more about how Ipopt works?]]  
 
 ## Optimization related tricks
+- [[FAQ: a one-pager to explain what is CasADi (and what it is not)]]
 - [[FAQ: quick introuction to optimization via YouTube videos]]
 - [[FAQ: courses that use CasADi]] 
 - [[FAQ: how to add non CasADi code into a CasADi optimization?]]  
