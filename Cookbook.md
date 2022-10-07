@@ -2,60 +2,47 @@ This a cookbook/list of how-to's. Feel free to add more.
 
 ⚠️ Important: add links between pages.
 
- 
 
 # Speedup 
-
-[[FAQ: How to use JIT]]
+[[FAQ: how to perform jit for function evaluations of my optimization problem?]]  
+[[FAQ: how to make jit not recompile when problem is unchanged]]  
+[[FAQ: is the bottleneck of my optimization in CasADi function evaluations or in the solver?]]  
 
 TODO add already existing FAQ pages
 
-# Miscellaneous
+# Debugging
 
-[[FAQ: How to add two numbers]]
-[[FAQ: How to transform a Casadi matrix to a Numpy array]]
+## Error messages
+[[FAQ: cannot evaluate ... since variables ... are free]]  
+[[FAQ: how to resolve 'eval_sx' not defined?]]  
+[[FAQ: Unrecognized function or variable 'casadiMEX']]  
+
+## Solvers
+[[FAQ: how do I write my own QP solver plugin?]]  
+[[FAQ: how to get third party solvers to work?]]  
+[[FAQ: how to make a solver silent]]  
+[[FAQ: how to pass options to solvers]]  
+### Ipopt
+[[FAQ: how to use IPOPT as QP solver?]]  
+
+## Optimization related tricks
+[[FAQ: how to add non CasADi code into a CasADi optimization?]]  
+
+## Miscellaneous
+[[FAQ: how to work with discrete mixed integer problems?]]  
+
+### Matrix manipulation, data types
+[[FAQ: How to add two numbers?]]  
+[[FAQ: How to transform a Casadi matrix to a Numpy array]]  
+[[FAQ: what is the difference between SX and MX?]]  
 
 ## How to add two numbers?
-
-You can add two numbers with a simple trick
-
-```python
-1+1
-```
-
-```Matlab
-1+1
-```
-### Older CasADi: 2.4 or lower
-
-```python
-plus(1,1)
-```
-
-```Matlab
-plus(1,1)
-```
+[[FAQ: How to add two numbers?]]
 
 # Involved recipes
 
 ## How to transform a Casadi matrix to a Numpy array
-```python
-import casadi as cs
-import numpy as np
 
-casadi_array = cs.DM([1,2,3,4,5])
-numpy_array_1 = np.array(casadi_array)
-print(numpy_array_1)
-print()
-numpy_array_2 = np.array(casadi_array).squeeze()
-print(numpy_array_2)
-```
-Numpy distinguishes between 0D, 1D, and 2D arrays. np.array on a Casadi matrix always gives a 2D numpy array. Calling squeeze() removes the unit dimension. 
-If you want to access the first element without squeeze call:
-```python
-numpy_array_1[0][0]
-```
-With squeeze it is:
-```python
-numpy_array_2[0]
-```
+# TODO 
+
+Organize these: https://github.com/casadi/casadi/wiki/FAQ
