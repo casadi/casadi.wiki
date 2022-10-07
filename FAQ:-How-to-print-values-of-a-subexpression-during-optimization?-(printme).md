@@ -2,8 +2,6 @@ When is it useful:
 
 It allows you to print out a number during the function evaluation of the graph.
 
-(FAQTODO during forward or backward or both?) 
-
 See an example here: 
 
 http://casadi.sourceforge.net/api/internal/d3/d2b/misc_2printme_8py-example.html
