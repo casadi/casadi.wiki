@@ -1,0 +1,2 @@
+- First, the Teachable courses listed here: https://yacoda-training.teachable.com/
+- Courses of Moritz Diehl usually have videos and course materials available, and they use CasADi: https://www.syscop.de/teaching
