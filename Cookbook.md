@@ -1,6 +1,6 @@
 This a cookbook/list of how-to's. Feel free to add more.
 
-## Other sources of information regarding CasADi
+## List of sources of information regarding CasADi
 
 - [CasADi documentation](https://web.casadi.org/docs/)
 - [CasADi user's guide PDF](http://casadi.sourceforge.net/users_guide/casadi-users_guide.pdf)
@@ -8,9 +8,17 @@ This a cookbook/list of how-to's. Feel free to add more.
 - [Workshop course materials](https://web.casadi.org/events/)
 - [[FAQ: a list of papers, presentations by the CasADi authors]]
 - [CasADi mailing list](https://groups.google.com/g/casadi-users)
+- this wiki, you can search on the right in the FAQ items
 - [ask support from the developers directly](https://web.casadi.org/support/): they are open to industrial and academic cooperations
 
 # Speedup 
+[[FAQ: Warmstarting with IPOPT]]
+[[FAQ: How to parallelize linear solvers?]]
+[[FAQ: How to generate a MEX file?]]
+[[FAQ: How to generate C code?]]
+[[FAQ: How and when to use expand()?]]
+[[FAQ: How to use map() and mapaccum() to speed up calculations?]]
+
 [[FAQ: how to perform jit for function evaluations of my optimization problem?]]  
 [[FAQ: how to make jit not recompile when problem is unchanged]]  
 [[FAQ: is the bottleneck of my optimization in CasADi function evaluations or in the solver?]]  
@@ -19,11 +27,24 @@ TODO add already existing FAQ pages
 
 # Debugging
 
+[[FAQ: How to tell which CasADi version am I using?]]
+[[FAQ: How to print out the whole expression graph?]]
+[[FAQ: How to print an object with details? (str)]]
+[[FAQ: How to print values of a subexpression during optimization? (printme)]]
+
+## Hangs 
+
+[[FAQ: Ipopt hangs, how to debug it?]]
+[[FAQ: In MATLAB I cannot stop the optimization with Ctrl+C, what to do?]]  
+[[FAQ: How to debug it if the optimization would hang?]]  
+
 ## Error messages
 [[FAQ: cannot evaluate ... since variables ... are free]]  
 [[FAQ: how to resolve 'eval_sx' not defined?]]  
 [[FAQ: Unrecognized function or variable 'casadiMEX']]  
 [[FAQ: Why am I getting "NaN detected"in my optimization?]]  
+[[FAQ: how to resolve: MATLAB has encountered an error and needs to close]]
+[[FAQ: how to resolve: restoration failed]]
 
 ## Solvers
 [[FAQ: which solvers are available in CasADi?]]  
@@ -54,7 +75,7 @@ TODO add already existing FAQ pages
 [[FAQ: When do zeros become structural?]]  
 [[FAQ: When creating an MX or SX symbol, why do we have to give the name of a variable as a string argument?]]  
 [[FAQ: What is the most effective way to convert between casadi.DM and torch.tensor (pytorch) other than using numpy in between?]]
-
+[[FAQ: In MATLAB, what is the difference between size, length and numel?]]
 # Involved recipes
 
 ## How to transform a Casadi matrix to a Numpy array
