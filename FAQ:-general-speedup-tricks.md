@@ -30,6 +30,8 @@ e = cse(c + a)
 ```
 Total number of operations: 3, since it recognizes that `b*x` is assigned to `a`.
 
+FAQTODO: move this to a page on CSE
+
 ## Regularization
 
 Not really a casadi tip, but make sure your optimization problem is regularized to speed up convergence.
