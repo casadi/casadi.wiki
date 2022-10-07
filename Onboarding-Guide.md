@@ -82,8 +82,8 @@ This a cookbook/list of how-to's. Feel free to add more.
 - [[FAQ: What kind of CAS operations does CasADi support?]]
 
 # Editing this page
-1. Add FAQ item here (keep two spaces at the end of each line, that is CRLF in Markdown)
-2. Save page, click the red link to add your page
+1. Add FAQ item here
+2. Save page, click the relevant red link to add your page
 
 Concepts to work with the cookbook:
 - Add links between pages as much as possible.
