@@ -49,10 +49,11 @@ TODO add already existing FAQ pages
 [[FAQ: How to add two numbers?]]  
 [[FAQ: How to transform a Casadi matrix to a Numpy array]]  
 [[FAQ: what is the difference between SX and MX?]]  
-[[What’s the difference between a casadi.Function and an MX expression?]]  
-[[How to check if a matrix element is a structural zero?]]  
-[[When do zeros become structural?]]  
-[[When creating an MX or SX symbol, why do we have to give the name of a variable as a string argument?]]  
+[[FAQ: What’s the difference between a casadi.Function and an MX expression?]]  
+[[FAQ: How to check if a matrix element is a structural zero?]]  
+[[FAQ: When do zeros become structural?]]  
+[[FAQ: When creating an MX or SX symbol, why do we have to give the name of a variable as a string argument?]]  
+[[FAQ: What is the most effective way to convert between casadi.DM and torch.tensor (pytorch) other than using numpy in between?]]
 
 # Involved recipes
 
