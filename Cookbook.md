@@ -59,7 +59,7 @@ This a cookbook/list of how-to's. Feel free to add more.
 
 ## Optimization related tricks
 - [[FAQ: quick introuction to optimization via YouTube videos]]
-- [[FAQ: optimization related courses that use CasADi]] 
+- [[FAQ: courses that use CasADi]] 
 - [[FAQ: how to add non CasADi code into a CasADi optimization?]]  
 
 
