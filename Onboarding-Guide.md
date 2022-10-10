@@ -73,6 +73,7 @@ This a cookbook/list of how-to's. Feel free to add more.
 ### Matrix manipulation, data types
 - [[FAQ: How to add two numbers?]]  
 - [[FAQ: How to transform a Casadi matrix to a Numpy array]]  
+- [[FAQ: How to convert a Sympy expression to CasADi and back?]]
 - [[FAQ: what is the difference between SX and MX?]]  
 - [[FAQ: What’s the difference between a casadi.Function and an MX expression?]]  
 - [[FAQ: How to check if a matrix element is a structural zero?]]  
