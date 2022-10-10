@@ -15,6 +15,8 @@ DM(9)
 >>> g(3)
 ```
 
+The saved functions will only contain ASCII small letters from `a` to `z`, it's basically a plain text file and can be transmitted accordingly (you can even send it to a colleague in a chat window 😊).
+
 Tip: you can also save an `nlpsol` or a `rootfinder` object (FAQTODO double check this)
 
 FAQTODO add a MATLAB example
