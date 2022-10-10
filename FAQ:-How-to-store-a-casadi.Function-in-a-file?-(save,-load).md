@@ -17,6 +17,8 @@ DM(9)
 
 The saved functions will only contain ASCII small letters from `a` to `z`, it's basically a plain text file and can be transmitted accordingly (you can even send it to a colleague in a chat window 😊).
 
+The encoding used is defined here: https://github.com/casadi/casadi/blob/402fe583f0d3cf1fc77d1e1ac933f75d86083124/casadi/core/serializing_stream.cpp#L178
+
 Tip: you can also save an `nlpsol` or a `rootfinder` object (FAQTODO double check this)
 
 FAQTODO add a MATLAB example
