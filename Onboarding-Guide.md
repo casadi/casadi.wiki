@@ -72,7 +72,7 @@ This a cookbook/list of how-to's. Feel free to add more.
 
 ### Matrix manipulation, data types
 - [[FAQ: How to add two numbers?]]  
-- [[FAQ: How to load and save a casadi.Function from/to a file?]] 
+- [[FAQ: How to store a casadi.Function in a file? (save, load)]] 
 - [[FAQ: How to transform a Casadi matrix to a Numpy array]]  
 - [[FAQ: How to convert a Sympy expression to CasADi and back?]]
 - [[FAQ: how to transform a CasADi expression to pure MATLAB?]]
