@@ -1,0 +1,2 @@
+- sympy2casadi: https://gist.github.com/jgillis/80bb594a6c8fcf55891d1d88b12b68b8
+- casadi2sympy: FAQTODO
