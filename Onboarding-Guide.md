@@ -89,7 +89,7 @@ This a cookbook/list of how-to's. Feel free to add more.
 - [[FAQ: In MATLAB, what is the difference between size, length and numel?]]  
 - [[FAQ: What kind of CAS operations does CasADi support?]]
 ### Opti
-- [[FAQ: What is the difference between an Opti.variable and casadi.MX? Can I mix the two?]]
+- [[FAQ: What is the difference between an Opti.variable and casadi.MX.sym? Can I mix the two?]]
 - [[FAQ: What are the limitations of Opti?]]
 - [[FAQ: How to clear the constraints that I specified earlier?]]
 
