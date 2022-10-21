@@ -1,3 +1,5 @@
+This is especially useful and important to mention, when communicating with developers (e.g. sending bug reports).
+
 ```matlab
 >> casadi.CasadiMeta.version
 
