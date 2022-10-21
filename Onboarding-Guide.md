@@ -90,6 +90,7 @@ This a cookbook/list of how-to's. Feel free to add more.
 ### Opti
 - [[FAQ: What is the difference between an Opti.variable and casadi.MX? Can I mix the two?]]
 - [[FAQ: What are the limitations of Opti?]]
+- [[FAQ: How to clear the constraints that I specified earlier?]]
 
 ## Examples explained with pictures
 
