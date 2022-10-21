@@ -63,7 +63,7 @@ This a cookbook/list of how-to's. Feel free to add more.
 - [[FAQ: Ipopt is for nonlinear programming (NLP). Can I use it also for LLS, NLS, QP, etc. problems?]]  
 
 ## Optimization related tricks
-- [[FAQ: quick introuction to optimization via YouTube videos]]
+- [[FAQ: quick introduction to optimization via YouTube videos]]
 - [[FAQ: courses that use CasADi]] 
 - [[FAQ: how to add non CasADi code into a CasADi optimization?]]  
 
