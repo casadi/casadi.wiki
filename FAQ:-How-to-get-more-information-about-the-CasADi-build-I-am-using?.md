@@ -1,7 +1,6 @@
 Type `casadi.CasadiMeta.` and press <kbd>Tab</kbd> to see all options.
 
 ```
- 
 >> casadi.CasadiMeta.build_type
 
 ans =
@@ -89,5 +88,4 @@ ans =
 ans =
 
     '3.5.5'
-
 ```
