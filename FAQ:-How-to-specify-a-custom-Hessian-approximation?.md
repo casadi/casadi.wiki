@@ -1,4 +1,4 @@
-In practice, you may want to use e.g. a Gauss-Newton Hessian appoximation that will reduce the computational burden if calculating the exact Hessian is too expensive in your use case. 
+In practice, you may want to use e.g. a Gauss-Newton Hessian approximation that will reduce the computational burden if calculating the exact Hessian is too expensive in your use case. 
 
 You can find an example on how to do that here:
 
@@ -27,3 +27,15 @@ hessLag = casadi.Function('nlp_hess_l',io,{'x','p','lam_f','lam_g'}, {'hess_gamm
 opts.hess_lag = hessLag;
 solver = casadi.nlpsol('solver','ipopt', nlp, opts);
 ```
+
+The input scheme of a custom Hessian is to be interpreted as:
+ * `x`: the decision variables
+ * `p`: fixed parameters of the problem
+ * `lam_f`: a scalar quantity that scales the contribution of the objective into the Hessian of the Lagrangian
+ * `lam_g`: multipliers associated with constraints
+
+The output of a custom Hessian is solver-specific. For Ipopt, only a triangular part is needed (hence `triu` in the above example), while for `sqpmethod`, the full Hessian is required.
+
+A custom Hessian that does the same as the default one would be:
+`hessian(lam_f*f + dot(lam_g, g), x)`
+
