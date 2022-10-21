@@ -47,4 +47,4 @@ b =
 opti2_x_2
 ```
 
-(In most cases, you would only have one `opti` instance though.)
+(In most cases, you would only have one `Opti` instance though.)
