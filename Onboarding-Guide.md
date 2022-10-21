@@ -60,6 +60,7 @@ This a cookbook/list of how-to's. Feel free to add more.
 ### Ipopt
 - [[FAQ: how to use IPOPT as QP solver?]]  
 - [[FAQ: how do I learn more about how Ipopt works?]]  
+- [[FAQ: Ipopt is for nonlinear programming (NLP). Can I use it also for LLS, NLS, etc. problems?]]  
 
 ## Optimization related tricks
 - [[FAQ: quick introuction to optimization via YouTube videos]]
