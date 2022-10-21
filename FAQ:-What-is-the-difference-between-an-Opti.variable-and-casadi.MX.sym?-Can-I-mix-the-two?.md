@@ -48,3 +48,13 @@ opti2_x_2
 ```
 
 (In most cases, you would only have one `Opti` instance though.)
+
+Indeed, combining `opti.variable`-s will result in an MX expression:
+
+```
+>> class(a+b)
+
+ans =
+
+    'casadi.MX'
+```
