@@ -28,7 +28,7 @@ opts.hess_lag = hessLag;
 solver = casadi.nlpsol('solver','ipopt', nlp, opts);
 ```
 
-# Expected input/output of a Custom Hessian
+# Expected input/output of a custom Hessian
 
 The input scheme of a custom Hessian is to be interpreted as:
  * `x`: the decision variables
