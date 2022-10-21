@@ -21,3 +21,5 @@ opts.qpsol_options.nlpsol_options.ipopt.print_level = 0;
 opts.qpsol_options.nlpsol_options.ipopt.linear_solver = 'ma27';
 opts.qpsol_options.print_time = true;
 ```
+
+But see also: [[FAQ: Ipopt is for nonlinear programming (NLP). Can I use it also for LLS, NLS, QP, etc. problems?]]
