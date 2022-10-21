@@ -12,6 +12,7 @@ This is because Opti doesn't know what that symbol is for, is it a decision vari
 
 Another difference for `Opti.variable` items that their name inside the expressions is always like: `opti_<# instance>_x_<# variable>`, for example:
 
+```
 >> opti1 = casadi.Opti()
 opti = 
 
