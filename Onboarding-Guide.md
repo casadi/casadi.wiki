@@ -69,6 +69,7 @@ This a cookbook/list of how-to's. Feel free to add more.
 - [[FAQ: Where do I find the very latest CasADi version?]]  
 - [[FAQ: What kind of math functions can I use on CasADi objects?]]  
 - [[FAQ: how to work with discrete mixed integer problems?]]  
+- [[FAQ: How to specify a custom Hessian approximation?]] 
 
 ### Matrix manipulation, data types
 - [[FAQ: How to add two numbers?]]  
