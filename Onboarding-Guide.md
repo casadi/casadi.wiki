@@ -32,6 +32,7 @@ This a cookbook/list of how-to's. Feel free to add more.
 # Debugging
 
 - [[FAQ: How to tell which CasADi version am I using?]]
+- [[FAQ: How to get more information about the CasADi build I am using?]]
 - [[FAQ: How to print out the whole expression graph?]]
 - [[FAQ: How to print an object with details? (str)]]
 - [[FAQ: How to print values of a subexpression during optimization? (printme)]]
