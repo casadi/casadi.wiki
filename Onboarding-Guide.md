@@ -57,7 +57,7 @@ This a cookbook/list of how-to's. Feel free to add more.
 - [[FAQ: how to get third party solvers to work?]]  
 - [[FAQ: how to make a solver silent]]  
 - [[FAQ: how to pass options to solvers]]  
-- [[FAQ: How to get the details about solver iterations after optimization? (to see how the objective, parameters, etc. have changed)]]
+- [[FAQ: How to get the details about solver iterations? (to see how the objective, parameters, etc. have changed)]]
 ### Ipopt
 - [[FAQ: how to use IPOPT as QP solver?]]  
 - [[FAQ: how do I learn more about how Ipopt works?]]  
