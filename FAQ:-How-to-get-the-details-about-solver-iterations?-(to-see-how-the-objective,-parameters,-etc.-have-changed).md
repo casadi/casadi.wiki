@@ -2,7 +2,7 @@ After calling the solver, check `solver.stats`:
 
 ```matlab
 casadi.nlpsol('solver','ipopt', nlp, opts);
-sol = solver(█);
+sol = solver(<your arguments here>);
 sol.stats.iterations
 ```
 
