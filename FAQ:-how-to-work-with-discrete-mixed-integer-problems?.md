@@ -49,6 +49,12 @@ res = solver('x0',0);
 res.x
 ```
 
+The 'discrete' option can be automatically constructed using a cell array of discrete variables as input:
+```
+discrete = {x};
+opts.discrete = which_depends(vertcat(discrete{:}),opti.x); % veccat would be more appropriate but is currently only available in Python
+```
+
 For more elaborate examples, see:
  * https://github.com/casadi/casadi/blob/3.5.3/docs/examples/python/lotka_volterra_minlp.py
  * https://github.com/casadi/casadi/blob/master/docs/examples/matlab/lotka_volterra_minlp.m
