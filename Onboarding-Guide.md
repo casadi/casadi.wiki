@@ -89,6 +89,7 @@ This a cookbook/list of how-to's. Feel free to add more.
 - [[FAQ: What is the most effective way to convert between casadi.DM and torch.tensor (pytorch) other than using numpy in between?]]  
 - [[FAQ: In MATLAB, what is the difference between size, length and numel?]]  
 - [[FAQ: What kind of CAS operations does CasADi support?]]
+- [[FAQ: casadi.DM is to store numerical values. Why is this type needed and what is it good for?]]  
 ### Opti
 - [[FAQ: What is the difference between an Opti.variable and casadi.MX.sym? Can I mix the two?]]
 - [[FAQ: What are the limitations of Opti?]]
