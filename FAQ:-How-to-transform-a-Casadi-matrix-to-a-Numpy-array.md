@@ -1,4 +1,4 @@
-## From CasADi to numpy
+## From CasADi.DM to numpy
 
 TL;DR you can do `np.array(my_casadiDM)`.
 
