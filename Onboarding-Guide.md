@@ -50,6 +50,7 @@ This a cookbook/list of how-to's. Feel free to add more.
 - [[FAQ: Why am I getting "NaN detected"in my optimization?]]  
 - [[FAQ: how to resolve: MATLAB has encountered an error and needs to close]]
 - [[FAQ: how to resolve: restoration failed]]
+- [[FAQ: how to resolve: TypeError: reshape() takes 2 positional arguments but 3 were given]]
 
 ## Solvers
 - [[FAQ: which solvers are available in CasADi?]]  
