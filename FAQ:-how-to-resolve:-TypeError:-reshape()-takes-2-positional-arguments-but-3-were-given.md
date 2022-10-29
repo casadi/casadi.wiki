@@ -1,4 +1,4 @@
-TL;DR the correct way to call reshape is `something.reshape(tuple_with_shape)`. In MATLAB we are used to `reshape(what,size1,size2)` but the Python convention is different (see also below).
+TL;DR the correct way to call reshape is `something.reshape(tuple_with_shape)`. In MATLAB we are used to `reshape(what,size1,size2)` but the Python convention is `what.reshape((size1,size2))`.
 
 ```python
 
