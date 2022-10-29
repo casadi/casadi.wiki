@@ -1,6 +1,6 @@
 ## From CasADi.DM to numpy
 
-TL;DR you can do `np.array(my_casadiDM)`.
+TL;DR you can do `np.array(my_casadi_DM_object)`.
 
 An example:
 
