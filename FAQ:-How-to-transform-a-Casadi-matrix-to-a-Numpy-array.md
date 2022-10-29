@@ -1,3 +1,9 @@
+## From CasADi to numpy
+
+TL;DR you can do `np.array(my_casadiDM)`.
+
+An example:
+
 ```python
 import casadi as cs
 import numpy as np
