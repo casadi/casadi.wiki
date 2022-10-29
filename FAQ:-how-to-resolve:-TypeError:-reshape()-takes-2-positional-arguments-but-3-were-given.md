@@ -12,6 +12,7 @@ DM(
 Traceback (most recent call last):
   File "<stdin>", line 1, in <module>
 TypeError: reshape() takes 2 positional arguments but 3 were given
+
 >>> d.reshape((4,1))
 DM([5, 7, 6, 8])
 ```
