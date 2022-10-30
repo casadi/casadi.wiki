@@ -65,3 +65,7 @@ As the documentation says, if you want to continue working with the numbers and 
 > It is not intended to be used for computationally intensive calculations. For this purpose,
 > use the builtin dense or sparse data types in MATLAB, NumPy or SciPy matrices in
 > Python or an expression template based library such as eigen, ublas or MTL in C++.
+
+This is the example code to do the conversion to NumPy/MATLAB using `full()` or `sparse()`:
+
+![image](https://user-images.githubusercontent.com/5903408/198870169-0b8ec94a-a4bf-4d00-9316-46b481f75209.png)
