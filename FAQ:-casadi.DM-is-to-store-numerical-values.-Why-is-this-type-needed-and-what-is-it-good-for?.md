@@ -15,9 +15,8 @@ r0, q0 = f(1.1,3.3) #at this point 1.1 and 3.3 are automatically converted to DM
 r0, q0 = f(DM(1.1),DM(3.3))
 print(type(r0), r0)  #you get: <class 'casadi.casadi.DM'> [1.1, 1.1]
 print(type(q0), q0)  #you get: <class 'casadi.casadi.DM'> [-0.17352, -0.17352]
+print(type(q0.full()), q0.full()) #you get: <class 'numpy.ndarray'> [[-0.17352026]\n[-0.17352026]] #now we have just converted our DM to numpy so that we can continue working with this matrix
 ```
-
-
 
 How do you know that you are dealing with a `DM` or a Python/MATLAB number? You can check the `type()` (Python) or the `class()` (MATLAB):
 
