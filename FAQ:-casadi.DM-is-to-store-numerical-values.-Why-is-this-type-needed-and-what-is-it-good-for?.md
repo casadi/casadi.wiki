@@ -4,7 +4,7 @@ When you convert a matrix to `casadi.DM`, from then on it will be stored in CasA
 
 E.g. you construct a `casadi.Function` that calculates the `jacobian` of your symbolic expression. 
 This calculation will be done very fast inside CasADi, because of the AD techniques implemented.
-To do that, CasADi stores and handles your numbers internally. *You should convert the numbers back to MATLAB/Python once the calculations are done.*
+To do that, CasADi stores and handles your numbers internally. *You should convert the numbers to MATLAB/Python/NumPy once the calculations are done.*
 
 ```python
 from casadi import *
