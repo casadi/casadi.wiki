@@ -13,8 +13,8 @@ y = MX.sym('y')
 f = Function('f',[x,y], [x,sin(y)*x]) #This is an example function. CasADi is particularly suitable if it involves calculating the derivatives. Here we just calculate some very simple expression.
 r0, q0 = f(1.1,3.3) #at this point 1.1 and 3.3 are automatically converted to DM. This would also work:
 r0, q0 = f(DM(1.1),DM(3.3))
-print(type(r0), r0)
-print(type(q0), q0)
+print(type(r0), r0)  #you get: <class 'casadi.casadi.DM'> [1.1, 1.1]
+print(type(q0), q0)  #you get: <class 'casadi.casadi.DM'> [-0.17352, -0.17352]
 ```
 
 
