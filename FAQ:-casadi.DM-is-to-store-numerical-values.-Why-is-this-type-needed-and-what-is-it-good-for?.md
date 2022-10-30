@@ -6,7 +6,7 @@ E.g. you construct a `casadi.Function` that calculates the `jacobian` of your sy
 This calculation will be done very fast inside CasADi, because of the AD techniques implemented.
 To do that, CasADi stores and handles your numbers internally. *You should convert the numbers back to MATLAB/Python once the calculations are done.*
 
-```
+```python
 from casadi import *
 x = MX.sym('x',2)
 y = MX.sym('y')
