@@ -1,4 +1,4 @@
-When you convert a matrix to `casadi.DM`, from then on it will be stored in CasADi's memory space, in a structure that is suitable for CasADi to do calculations with, quickly and efficiently. This concept is similar to `numpy.array` or `torch.tensor`: to work with these libraries for fast computations, we need to move the numerical values from Python to NumPy's or PyTorch's memory space.
+When you convert a matrix to `casadi.DM`, from then on it will be stored in CasADi's memory space, in a structure that is suitable for CasADi to do calculations with, quickly and efficiently. (This concept is similar to `numpy.array` or `torch.tensor`: to work with these libraries for fast computations, we need to move the numerical values from Python to NumPy's or PyTorch's memory space.)
 
 > DM is mainly used for storing matrices in CasADi and as inputs and outputs of functions.
 
