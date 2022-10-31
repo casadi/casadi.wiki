@@ -51,6 +51,7 @@ This a cookbook/list of how-to's. Feel free to add more.
 - [[FAQ: how to resolve: MATLAB has encountered an error and needs to close]]
 - [[FAQ: how to resolve: restoration failed]]
 - [[FAQ: how to resolve: TypeError: reshape() takes 2 positional arguments but 3 were given]]
+- [[FAQ: Error messages that you get when you use MX() instead of MX.sym()]]
 
 ## Solvers
 - [[FAQ: which solvers are available in CasADi?]]  
