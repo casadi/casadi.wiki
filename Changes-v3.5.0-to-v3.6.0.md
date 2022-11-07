@@ -52,3 +52,5 @@ See https://github.com/casadi/casadi/blob/3.6.0/docs/examples/python/dae_reduced
 | software        | version  | library | license env | build env  |
 | ------------- |:-------------:| -----:|---:| -----:|
 | osqp      | 0.6.2 | shipped | / | / |
+| HPIPM     | b140f36 | shipped | / | / |
+| BLASFEO     | edf92b3 | shipped | / | / |
