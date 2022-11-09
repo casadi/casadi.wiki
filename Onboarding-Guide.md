@@ -93,6 +93,7 @@ This a cookbook/list of how-to's. Feel free to add more.
 - [[FAQ: What kind of CAS operations does CasADi support?]]
 - [[FAQ: casadi.DM is to store numerical values. Why is this type needed and what is it good for?]]  
 - [[FAQ: Is 3 (or more) dimensional data supported in CasADi data structures (e.g. DM)?]]
+- [[FAQ: What is the starting index for CasADi matrices in MATLAB and Python? Is it different?]]
 ### Opti
 - [[FAQ: What is the difference between an Opti.variable and casadi.MX.sym? Can I mix the two?]]
 - [[FAQ: What are the limitations of Opti?]]
