@@ -118,6 +118,9 @@ output[0][0] = @0
 @1 = (@1/@2)
 output[0][1] = @1
 ```
+
+## Interpreting an expression graph printout
+
 This can be interpreted step by step like a program code (see also CasADi's code generation capabilities). 
 
 `@0`, `@1`, etc. are temporary variables.
