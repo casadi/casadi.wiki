@@ -16,7 +16,9 @@ This a cookbook/list of how-to's. Feel free to add more.
 # Installation
 - [[FAQ: how to quickly check that CasADi is working]]
 - [[FAQ: how to resolve on macOS: "casadiMEX.mexmaci64" cannot be opened because the developer cannot be verified]] 
-
+- [[FAQ: Where do I find the very latest CasADi version?]]  
+- [[FAQ: Where do I find the example pack corresponding to my CasADi version?]]
+- [[FAQ: How do I install CasADi permanently on the MATLAB path?]]
 # Speedup 
 - [[FAQ: general speedup tricks]]  
 - [[FAQ: Warmstarting with IPOPT]]  
@@ -77,11 +79,8 @@ This a cookbook/list of how-to's. Feel free to add more.
 
 ## Miscellaneous
 - [[FAQ: A one-pager to explain what is CasADi (and what it is not)]]
-- [[FAQ: Where do I find the very latest CasADi version?]]  
-- [[FAQ: where do I find the example pack corresponding to my version?]]
 - [[FAQ: What kind of math functions can I use on CasADi objects?]]  
 - [[FAQ: how to work with discrete mixed integer problems?]]  
-- [[FAQ: How do I install CasADi permanently on the MATLAB path?]]
 
 ### Matrix manipulation, data types
 - [[FAQ: How to add two numbers?]]  
