@@ -1,5 +1,9 @@
-In MATLAB, `str(object,true)` will print the object with more details (i.e. the expression graph in detail).
-`str(object,false)` will print it with less detail.
+## In MATLAB
+
+In MATLAB, `str(my_casadi_object,true)` will print the object with more details (i.e. the expression graph in detail).
+`str(my_casadi_object,false)` will print it with less detail.
+
+`my_casadi_object` can be a `casadi.Function`, a solver object, etc. This way you can print out its contents:
 
 Example:
 
@@ -54,5 +58,63 @@ ans =
     'solver:(x0[3],p[],lbx[3],ubx[3],lbg,ubg,lam_x0[3],lam_g0)->(x[3],f,g,lam_x[3],lam_g,lam_p[]) IpoptInterface'
 ```
 
+## In Python
 
+In Python, you can use `my_casadi_object.str(True)` to get more info about the contents of your object.
 
+See the example below:
+
+```python
+from casadi import *
+y  = MX.sym('y')
+dy = MX.sym('dy')
+u  = MX.sym('u')
+
+states = vertcat(y,dy);
+controls = u;
+
+M = MX.sym("x")
+c = MX.sym("c")
+k = MX.sym("k")
+k_NL = MX.sym("k_NL")
+
+params = vertcat(M,c,k,k_NL)
+
+rhs = vertcat(dy , (u-k_NL*y**3-k*y-c*dy)/M)
+
+# Form an ode function
+ode = Function('ode',[states,controls,params],[rhs])
+
+print('ode :\n', ode)
+print('ode.str() :\n', ode.str())
+print('ode.str(True) :\n', ode.str(True))
+```
+
+You will get: 
+```
+ode :
+ ode:(i0[2],i1,i2[4])->(o0[2]) MXFunction
+ode.str() :
+ ode:(i0[2],i1,i2[4])->(o0[2]) MXFunction
+ode.str(True) :
+ ode:(i0[2],i1,i2[4])->(o0[2]) MXFunction
+Algorithm:
+@0 = input[0][1]
+output[0][0] = @0
+@1 = input[1][0]
+@2 = input[2][3]
+@3 = input[0][0]
+@4 = 3
+@4 = pow(@3,@4)
+@2 = (@2*@4)
+@1 = (@1-@2)
+@2 = input[2][2]
+@2 = (@2*@3)
+@1 = (@1-@2)
+@2 = input[2][1]
+@2 = (@2*@0)
+@1 = (@1-@2)
+@2 = input[2][0]
+@1 = (@1/@2)
+output[0][1] = @1
+```
