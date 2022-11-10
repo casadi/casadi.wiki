@@ -35,7 +35,7 @@ If you get an error message like this (or some other error message), then it did
 
 ## What to try next
 
-Check out the examples here:
+Try to run one of the examples here:
 
 https://github.com/casadi/casadi/tree/master/docs/examples/python
 https://github.com/casadi/casadi/tree/master/docs/examples/matlab
