@@ -119,6 +119,20 @@ output[0][0] = @0
 output[0][1] = @1
 ```
 
+## Interpreting a function header
+```
+(i0[2],i1,i2[4])->(o0[2]) MXFunction
+```
+
+This means that this is an `MXFunction` that has three inputs named `i0`, `i1` and `i2`, and one output named `o0`. 
+`i0` and `o2` are vectors of size 2. `i1` is a scalar. `i4` is a vector of size 4.
+
+If an object is a 2D matrix, you can also see it, i.e. `o0[2x2]` like this:
+
+```
+Function(ode:(i0[2],i1,i2[4])->(o0[2x2]) MXFunction)
+```
+
 ## Interpreting an expression graph printout
 
 This can be interpreted step by step like a program code (see also CasADi's code generation capabilities). 
