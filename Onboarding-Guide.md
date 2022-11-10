@@ -13,6 +13,10 @@ This a cookbook/list of how-to's. Feel free to add more.
 - 👉 this wiki, you can search on the right in the FAQ items
 - [📫 ask support from the developers directly](https://web.casadi.org/support/): they are open to industrial and academic cooperations
 
+# Installation
+- [[FAQ: how to quickly check that CasADi is working]]
+- [[FAQ: how to resolve on macOS: "casadiMEX.mexmaci64" cannot be opened because the developer cannot be verified]] 
+
 # Speedup 
 - [[FAQ: general speedup tricks]]  
 - [[FAQ: Warmstarting with IPOPT]]  
