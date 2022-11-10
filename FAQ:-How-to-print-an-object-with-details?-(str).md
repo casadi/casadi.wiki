@@ -118,3 +118,17 @@ output[0][0] = @0
 @1 = (@1/@2)
 output[0][1] = @1
 ```
+This can be interpreted step by step like a program code (see also CasADi's code generation capabilities). 
+
+`@0`, `@1`, etc. are temporary variables.
+
+If you draw it step by step, you get the following expression graph (I hope it's correct):
+
+![image](https://user-images.githubusercontent.com/5903408/201154409-240afbf2-48e6-4891-b04b-7938e83a5baa.png)
+
+The items with the apostrophe in my drawing mean that the variable was overwritten in the code. 
+
+If we remove those intermediate variables from the drawing, then we are just with the plain expression graph that shows the dataflow:
+
+![image](https://user-images.githubusercontent.com/5903408/201155191-0b6cfd59-a017-4884-b0c4-0f384cdd5fc3.png)
+
