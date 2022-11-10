@@ -52,6 +52,7 @@ This a cookbook/list of how-to's. Feel free to add more.
 - [[FAQ: how to resolve: restoration failed]]
 - [[FAQ: how to resolve: TypeError: reshape() takes 2 positional arguments but 3 were given]]
 - [[FAQ: Error messages that you get when you use MX() instead of MX.sym()]]
+- [[FAQ: how to resolve on macOS: "casadiMEX.mexmaci64" cannot be opened because the developer cannot be verified]] 
 
 ## Solvers
 - [[FAQ: which solvers are available in CasADi?]]  
