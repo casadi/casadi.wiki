@@ -72,6 +72,7 @@ This a cookbook/list of how-to's. Feel free to add more.
 - [[FAQ: how to use IPOPT as QP solver?]]  
 - [[FAQ: how do I learn more about how Ipopt works?]]  
 - [[FAQ: What is the meaning of the Ipopt printout (objective, inf_pr, inf_du, lg, d, lg(rg), alpha_du, alpha_pr, ls)?]]
+- [[FAQ: Ipopt: the objective is increasing instead of decreasing, how to debug that?]]
 - [[FAQ: Ipopt is for nonlinear programming (NLP). Can I use it also for LLS, NLS, QP, etc. problems?]]  
 
 ## Optimization related tricks
