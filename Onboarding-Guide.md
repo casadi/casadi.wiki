@@ -20,7 +20,6 @@ This a cookbook/list of how-to's. Feel free to add more.
 - [[FAQ: Where do I find the example pack corresponding to my CasADi version?]]
 - [[FAQ: How do I install CasADi permanently on the MATLAB path?]]
 # Speedup 
-Related: [⏯ map, mapaccum](https://yacoda-training.teachable.com/courses/1293195/lectures/29638449) · [⏯ parallelization](https://yacoda-training.teachable.com/courses/1293195/lectures/29639478)
 - [[FAQ: general speedup tricks]]  
 - [[FAQ: Warmstarting with IPOPT]]  
 - [[FAQ: How to parallelize linear solvers?]]  
@@ -31,6 +30,8 @@ Related: [⏯ map, mapaccum](https://yacoda-training.teachable.com/courses/12931
 - [[FAQ: How to specify a custom Hessian approximation?]] 
 
 ## JIT (just-in-time compilation)
+
+Related: [⏯ JIT](https://yacoda-training.teachable.com/courses/1293195/lectures/29639483)
 
 - [[FAQ: how to perform jit for function evaluations of my optimization problem?]]  
 - [[FAQ: how to make jit not recompile when problem is unchanged]]  
