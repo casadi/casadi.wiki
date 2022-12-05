@@ -1,4 +1,4 @@
-See also: [⏯ CasADi callbacks](https://yacoda-training.teachable.com/courses/1293195/lectures/29639481)
+See also: [⏯ CasADi callbacks](https://yacoda-training.teachable.com/courses/1293195/lectures/29639481), [⏯ External](https://yacoda-training.teachable.com/courses/1293195/lectures/29639483)
 
 # The problem
 
