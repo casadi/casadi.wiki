@@ -1,4 +1,4 @@
-See also: [⏯ CasADi callbacks](https://yacoda-training.teachable.com/courses/1293195/lectures/29639481), [⏯ External](https://yacoda-training.teachable.com/courses/1293195/lectures/29639483)
+See also: [⏯ CasADi callbacks](https://yacoda-training.teachable.com/courses/1293195/lectures/29639481), [⏯ External](https://yacoda-training.teachable.com/courses/1293195/lectures/29639483), [📖 User-defined function objects](https://web.casadi.org/docs/#document-custom)
 
 # The problem
 
