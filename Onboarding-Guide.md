@@ -20,6 +20,9 @@ This a cookbook/list of how-to's. Feel free to add more.
 - [[FAQ: Where do I find the example pack corresponding to my CasADi version?]]
 - [[FAQ: How do I install CasADi permanently on the MATLAB path?]]
 # Speedup 
+
+Related: [⏯ map, mapaccum](https://yacoda-training.teachable.com/courses/1293195/lectures/29638449)
+
 - [[FAQ: general speedup tricks]]  
 - [[FAQ: Warmstarting with IPOPT]]  
 - [[FAQ: How to parallelize linear solvers?]]  
