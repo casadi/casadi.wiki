@@ -21,7 +21,7 @@ This a cookbook/list of how-to's. Feel free to add more.
 - [[FAQ: How do I install CasADi permanently on the MATLAB path?]]
 # Speedup 
 
-Related: [⏯ map, mapaccum](https://yacoda-training.teachable.com/courses/1293195/lectures/29638449)
+Related: [⏯ map, mapaccum](https://yacoda-training.teachable.com/courses/1293195/lectures/29638449) · [⏯ parallelization](https://yacoda-training.teachable.com/courses/1293195/lectures/29639478)
 
 - [[FAQ: general speedup tricks]]  
 - [[FAQ: Warmstarting with IPOPT]]  
