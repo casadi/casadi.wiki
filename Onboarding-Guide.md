@@ -84,7 +84,7 @@ Related: [⏯ nlpsol, Ipopt](https://yacoda-training.teachable.com/courses/12696
 
 
 ## Optimization related tricks
-Related: [⏯ NLP](https://yacoda-training.teachable.com/courses/1269601/lectures/29498059)
+Related: [⏯ NLP](https://yacoda-training.teachable.com/courses/1269601/lectures/29498059) · [📖 NLP](https://web.casadi.org/docs/#nonlinear-programming)
 - [[FAQ: quick introduction to optimization via YouTube videos]]
 - [[FAQ: courses that use CasADi]] 
 - [[FAQ: how to add non CasADi code into a CasADi optimization?]]  
