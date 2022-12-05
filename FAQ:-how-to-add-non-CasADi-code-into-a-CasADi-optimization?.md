@@ -1,5 +1,6 @@
-# The problem
+See also: [⏯ CasADi callbacks](https://yacoda-training.teachable.com/courses/1293195/lectures/29639481)
 
+# The problem
 
 For example, consider the case where you want to use [gamma](https://en.wikipedia.org/wiki/Gamma_function) in your problem:
 ```matlab
