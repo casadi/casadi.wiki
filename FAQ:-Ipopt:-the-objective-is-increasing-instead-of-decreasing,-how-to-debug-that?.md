@@ -9,4 +9,5 @@ If `inf_pr` is always `0.00e+00`, then no constraints were specified.
 https://coin-or.github.io/Ipopt/OPTIONS.html#OPT_derivative_test  
 
 Use at least `opts.ipopt.derivative_test = 'first-order'`.  
-If you also check also the second order, if you use any Hessian approximation, that can cause an issue. The check uses finite differences, and it's not perfect anyway, there are settings to tune it. 
+If you also check the second order, if you use any Hessian approximation, that can cause an issue. The check uses finite differences, and it's not perfect anyway, there are settings to tune it. 
+
