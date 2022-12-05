@@ -11,3 +11,11 @@ https://coin-or.github.io/Ipopt/OPTIONS.html#OPT_derivative_test
 Use at least `opts.ipopt.derivative_test = 'first-order'`.  
 If you also check the second order, if you use any Hessian approximation, that can cause an issue. The check uses finite differences, and it's not perfect anyway, there are settings to tune it. 
 
+3. Check the gradient at the initial values of the decision variables:
+
+```MATLAB
+opts.monitor = 'grad_f';
+solver = casadi.nlpsol('solver','ipopt', nlp, opts);
+gf=solver.get_function('nlp_grad_f'); 
+gf(initial_decision_variables,[])
+```
