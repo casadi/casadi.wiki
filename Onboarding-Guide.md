@@ -62,6 +62,7 @@ This a cookbook/list of how-to's. Feel free to add more.
 - [[FAQ: how to resolve on macOS: "casadiMEX.mexmaci64" cannot be opened because the developer cannot be verified]] 
 
 ## Solvers
+Related: [⏯ nlpsol, Ipopt](https://yacoda-training.teachable.com/courses/1269601/lectures/29498067)
 - [[FAQ: which solvers are available in CasADi?]]  
 - [[FAQ: how do I write my own QP solver plugin?]]  
 - [[FAQ: how to get third party solvers to work?]]  
@@ -78,6 +79,7 @@ This a cookbook/list of how-to's. Feel free to add more.
 
 
 ## Optimization related tricks
+Related: [⏯ NLP](https://yacoda-training.teachable.com/courses/1269601/lectures/29498059)
 - [[FAQ: quick introduction to optimization via YouTube videos]]
 - [[FAQ: courses that use CasADi]] 
 - [[FAQ: how to add non CasADi code into a CasADi optimization?]]  
@@ -105,6 +107,7 @@ This a cookbook/list of how-to's. Feel free to add more.
 - [[FAQ: Is 3 (or more) dimensional data supported in CasADi data structures (e.g. DM)?]]
 - [[FAQ: What is the starting index for CasADi matrices in MATLAB and Python? Is it different?]]
 ### Opti
+Related: [⏯ Opti](https://yacoda-training.teachable.com/courses/1269601/lectures/29498138) 
 - [[FAQ: What is the difference between an Opti.variable and casadi.MX.sym? Can I mix the two?]]
 - [[FAQ: What are the limitations of Opti?]]
 - [[FAQ: How to clear the constraints that I specified earlier?]]
