@@ -1,4 +1,11 @@
+## Solvers
+* nlpsol/Opti.solver can now take an option 'detect_simple_bounds' (default False) that will promote general constraints to simple bounds (lbx/ubx).
+
 ## Operations
+* Added Common Subexpression Elimination [#1540](https://github.com/casadi/casadi/issues/1540) for MX and SX.
+  CasADi can now efficiently eliminate redundant computation by inspecting an expression graph and removing redundant nodes.
+
+
 Added SX/MX/DM operations [#1595](https://github.com/casadi/casadi/issues/1595):
 * `hypot(x,y) = sqrt(x*x+y*y)`
 * `log1p(x) = log(1+x)`
