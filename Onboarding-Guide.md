@@ -109,6 +109,7 @@ Related: [⏯ NLP](https://yacoda-training.teachable.com/courses/1269601/lecture
 - [[FAQ: In MATLAB, what is the difference between size, length and numel?]]  
 - [[FAQ: What kind of CAS operations does CasADi support?]]
 - [[FAQ: casadi.DM is to store numerical values. Why is this type needed and what is it good for?]]  
+- [[FAQ: The printout of casadi.DM shows only a few digits. How to print it more accurately?]]  
 - [[FAQ: Is 3 (or more) dimensional data supported in CasADi data structures (e.g. DM)?]]
 - [[FAQ: What is the starting index for CasADi matrices in MATLAB and Python? Is it different?]]
 ### Opti
