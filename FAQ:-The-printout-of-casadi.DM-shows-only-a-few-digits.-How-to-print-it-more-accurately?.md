@@ -16,7 +16,6 @@ DM(3.141592653589793)
 
 The help about it says:
 ```
-set_precision(*args) -> 'void'
 set_precision(int precision)
       Set the 'precision, width & scientific' used in printing and serializing to streams.
 ```
