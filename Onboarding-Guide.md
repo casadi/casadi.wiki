@@ -112,6 +112,7 @@ Related: [⏯ NLP](https://yacoda-training.teachable.com/courses/1269601/lecture
 - [[FAQ: The printout of casadi.DM shows only a few digits. How to print it more accurately?]]  
 - [[FAQ: Is 3 (or more) dimensional data supported in CasADi data structures (e.g. DM)?]]
 - [[FAQ: What is the starting index for CasADi matrices in MATLAB and Python? Is it different?]]
+- [[FAQ: how to make a symbolic matrix numeric?]] (TODO)
 ### Opti
 Related: [⏯ Opti](https://yacoda-training.teachable.com/courses/1269601/lectures/29498138) · [📖 Opti](https://web.casadi.org/docs/#document-opti)
 - [[FAQ: What is the difference between an Opti.variable and casadi.MX.sym? Can I mix the two?]]
