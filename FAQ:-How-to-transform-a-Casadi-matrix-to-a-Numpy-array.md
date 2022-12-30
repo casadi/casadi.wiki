@@ -24,3 +24,5 @@ With `squeeze` it is:
 ```python
 numpy_array_2[0]
 ```
+
+Note: first you need to make sure that the matrix is fully numeric, not symbolic. Use for example `full`, `evalf`, `substitute` to make it numeric.
