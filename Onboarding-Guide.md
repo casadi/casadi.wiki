@@ -19,6 +19,10 @@ This a cookbook/list of how-to's. Feel free to add more.
 - [[FAQ: Where do I find the very latest CasADi version?]]  
 - [[FAQ: Where do I find the example pack corresponding to my CasADi version?]]
 - [[FAQ: How do I install CasADi permanently on the MATLAB path?]]
+
+# Builds
+ - [[FAQ: how can I generate my own binaries on my CasADi fork?]]
+
 # Speedup 
 
 Related: [⏯ map, mapaccum](https://yacoda-training.teachable.com/courses/1293195/lectures/29638449) · [⏯ parallelization](https://yacoda-training.teachable.com/courses/1293195/lectures/29639478)
