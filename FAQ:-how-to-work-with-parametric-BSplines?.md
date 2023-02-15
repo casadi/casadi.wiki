@@ -46,7 +46,7 @@ splineMx=bspline(vSym, coeffSym, {xKnots, yKnots} , [d d], 1, struct());
 splineFunc=casadi.Function('spline',{vSym,coeffSym},{splineMx},struct());
 
 %Use the created spline casadi function
-%z=splineFunc([0.5,0.3333],coeff)
+z=splineFunc([0.5,0.3333],coeff)
 
 %Plot
 XV=reshape(X,1,[]);
