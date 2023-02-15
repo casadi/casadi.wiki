@@ -1,4 +1,4 @@
-TLDR: Use the casadi.bspline class if you need to parameterize a bspline LUT based on it's coeffcients
+TLDR: Use the casadi.bspline class if you need to parameterize a bspline LUT based on its coeffcients
 
 To avoid fitting the spline on every invocation or you want to supply the spline coeffcients as a parameter you can use the parametric bspline class casadi.baspline. In this class the coefficients are parametric (Mx) and the knots are constants. You can thus parameterize your casadi expressions with the bspline coefficients as long as you keep the knots constant or rescale the BSpline basis and coefficients to fit your use-case.
 
