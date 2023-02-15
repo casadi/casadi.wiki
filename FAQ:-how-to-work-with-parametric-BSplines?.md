@@ -63,5 +63,5 @@ ZBsp=reshape(zinterp,size(X));
 surf(X,Y,ZBsp)
 hold on
 mesh(X,Y,Z)
-title('Casadi implementatio of BSpline approximation')
+title('Casadi implementation of BSpline approximation')
 ```
