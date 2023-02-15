@@ -97,6 +97,7 @@ Related: [⏯ NLP](https://yacoda-training.teachable.com/courses/1269601/lecture
 - [[FAQ: A one-pager to explain what is CasADi (and what it is not)]]
 - [[FAQ: What kind of math functions can I use on CasADi objects?]]  
 - [[FAQ: how to work with discrete mixed integer problems?]]  
+- [[FAQ: how to work with parametric BSplines?]]  
 
 ### Matrix manipulation, data types
 - [[FAQ: How to add two numbers?]]  
