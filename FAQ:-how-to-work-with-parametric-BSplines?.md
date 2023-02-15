@@ -13,7 +13,7 @@ Below is a simple matlab example
 %Degree of spline
 d=3;
 
-%Notice that you need to ensure sensible end conditions using for instance by not a knot
+%Notice that you need to ensure sensible end conditions using for instance not a knot
 x=linspace(-1,1,4);
 y=linspace(-1,1,5);
 xKnots = [ones(1,d)*x(1) x ones(1,d)*x(end)];
