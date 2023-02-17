@@ -89,6 +89,10 @@ Cf. [#2688](https://github.com/casadi/casadi/issues/2688).
 ## DAE index reduction support (Pantelides structural algorithm)
 See https://github.com/casadi/casadi/blob/3.6.0/docs/examples/python/dae_reduced_index.py
 
+## Documentation
+ * There was a substantial effort to create an onboarding guide: https://github.com/casadi/casadi/wiki/Onboarding-Guide
+
+
 ## Bugfixes
  * Eigen-reflect/eigen-clip incorrect [#2896](https://github.com/casadi/casadi/issues/2896)
  * Avoid truncation in printing [#2452](https://github.com/casadi/casadi/issues/2452)
