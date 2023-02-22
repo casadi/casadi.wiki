@@ -93,6 +93,7 @@ See https://github.com/casadi/casadi/blob/3.6.0/docs/examples/python/dae_reduced
  * There was a substantial effort to create an onboarding guide: https://github.com/casadi/casadi/wiki/Onboarding-Guide
 
 ## Binaries
+ * Adding Python interfaces for versions 3.10 and 3.11 
  * Adding builds for Mac silicon
  * Added SPRAL linear solver for Ipopt
  * Octave interface will now dynamically couple with the correct versioned `octaveinterp` version, such that the new binaries work with future releases of Octave that increment the `octaveinterp` ABI version number.
