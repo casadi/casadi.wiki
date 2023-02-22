@@ -98,6 +98,7 @@ See https://github.com/casadi/casadi/blob/3.6.0/docs/examples/python/dae_reduced
  * Added SPRAL linear solver for Ipopt
  * Octave interface will now dynamically couple with the correct versioned `octaveinterp` version, such that the new binaries work with future releases of Octave that increment the `octaveinterp` ABI version number.
  * Added QP solvers HPIPM, Proxqp, Highs
+ * CPLEX interface will dynamically load `libcplex<CPLEX_VERSION>`, where CPLEX_VERSION is read from environmental variables.
 
 ## Bugfixes
  * Eigen-reflect/eigen-clip incorrect [#2896](https://github.com/casadi/casadi/issues/2896)
