@@ -100,9 +100,13 @@ See https://github.com/casadi/casadi/blob/3.6.0/docs/examples/python/dae_reduced
  * Added QP solvers HPIPM, Proxqp, Highs
  * CPLEX interface will dynamically load `libcplex<CPLEX_VERSION>`, where CPLEX_VERSION is read from environmental variables.
 
+## Breaking changes
+ * `SX`/`MX` `Function` construction with free variables (i.e. symbols used in the output expressions that are not declared as inputs) now fails immediately unless the `allow_free` option is used.
+
 ## Bugfixes
  * Eigen-reflect/eigen-clip incorrect [#2896](https://github.com/casadi/casadi/issues/2896)
  * Avoid truncation in printing [#2452](https://github.com/casadi/casadi/issues/2452)
+ * Flaw in codegen with MX if_else
 
 # Plugin versions
 | software        | version  | library | license env | build env  |
