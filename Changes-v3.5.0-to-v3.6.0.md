@@ -92,6 +92,10 @@ See https://github.com/casadi/casadi/blob/3.6.0/docs/examples/python/dae_reduced
 ## Documentation
  * There was a substantial effort to create an onboarding guide: https://github.com/casadi/casadi/wiki/Onboarding-Guide
 
+## CLI
+ * There is now a casadi command line interface, `casadi-cli`
+ * At the moment, functionality is very limited, just `eval_dump`, to evaluate Function that have been dumped to the disk (options `dump`,`dump_in`)
+
 ## Binaries
  * Adding Python interfaces for versions 3.10 and 3.11 
  * Adding builds for Mac silicon
