@@ -62,6 +62,9 @@ Added SX/MX/DM operations [#1595](https://github.com/casadi/casadi/issues/1595):
 
 Cf. [#2696](https://github.com/casadi/casadi/issues/2696).
 
+## Function::find
+ * Can be used to retrieve Functions in a hierarchy.
+
 ## DaeBuilder
 
 * The dependent parameters `d` and local dependent variables `w` have been replaced by the single dependent variables `v`.
