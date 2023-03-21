@@ -70,6 +70,8 @@ Cf. [#2696](https://github.com/casadi/casadi/issues/2696).
 * The dependent parameters `d` and local dependent variables `w` have been replaced by the single dependent variables `v`.
 * The DaeBuilder::create function has been reimplemented and now uses the updated Function::factory support (above).
 
+##
+ * `Function` objects with an `external` call can now be codegenerated.
 
 ## Triangular solve triangular solve nodes in MX
 
