@@ -113,6 +113,14 @@ See https://github.com/casadi/casadi/blob/3.6.0/docs/examples/python/dae_reduced
  * `SX`/`MX` `Function` construction with free variables (i.e. symbols used in the output expressions that are not declared as inputs) now fails immediately unless the `allow_free` option is used.
  * Serialization: files saved with CasADi 3.5.5 will load in CasADi 3.6.0 (unittested), except for Functions that include a 'mumps' linear solver since serialization of this solver was deficient.
 
+## Low level API
+ * **breaking** New API part for Jacobian sparsity (relevant for advanced use through `external` or `Callback`:
+
+```cpp
+bool has_jac_sparsity(casadi_int oind, casadi_int iind) const override;
+Sparsity get_jac_sparsity(casadi_int oind, casadi_int iind, bool symmetric) const override;
+```
+
 ## Bugfixes
  * Eigen-reflect/eigen-clip incorrect [#2896](https://github.com/casadi/casadi/issues/2896)
  * Avoid truncation in printing [#2452](https://github.com/casadi/casadi/issues/2452)
