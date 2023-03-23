@@ -114,7 +114,7 @@ See https://github.com/casadi/casadi/blob/3.6.0/docs/examples/python/dae_reduced
  * Serialization: files saved with CasADi 3.5.5 will load in CasADi 3.6.0 (unittested), except for Functions that include a 'mumps' linear solver since serialization of this solver was deficient.
 
 ## Low level API
- * **breaking** New API part for Jacobian sparsity (relevant for advanced use through `external` or `Callback`:
+ * **breaking** Changed API part for Jacobian sparsity (relevant for advanced use through `external` or `Callback`:
 
 ```cpp
 bool has_jac_sparsity(casadi_int oind, casadi_int iind) const override;
