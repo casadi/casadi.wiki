@@ -54,6 +54,7 @@ Added SX/MX/DM operations [#1595](https://github.com/casadi/casadi/issues/1595):
 * Added codegeneration and AD rules for `mmin`/`mmax`
 
 * Added `logsumexp` which behaves like `log(sum(exp(x)))` but is numerically more accurate (and no overflow issues).
+ * **breaking** `vertcat`/`vcat`,`horzcat`/`hcat`, etc now return a `DM` type instead of a `Sparsity` type
 
 ## Function::factory
 
