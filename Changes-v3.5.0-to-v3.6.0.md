@@ -114,7 +114,7 @@ See https://github.com/casadi/casadi/blob/3.6.0/docs/examples/python/dae_reduced
 
 ## Breaking changes
  * **breaking** `SX`/`MX` `Function` construction with free variables (i.e. symbols used in the output expressions that are not declared as inputs) now fails immediately unless the `allow_free` option is used.
- * **breaking** `SX`/`MX` `Function` construction now fails if there are duplicates in input names or output names, unless the `allow_duplicate_io_names` option is used.
+ * **breaking** `SX`/`MX` `Function` construction now fails if there are duplicates in input names or output names, unless the `allow_duplicate_io_names` option is used [#2604](https://github.com/casadi/casadi/issues/2604).
  * **breaking** Serialization: files saved with CasADi 3.5.5 will load in CasADi 3.6.0 (unittested), except for Functions that include a 'mumps' linear solver since serialization of this solver was deficient, and except for Functions that include an Integrator.
  * **breaking** `custom_jacobian` semantics changed. The Function must now return individual blocks (Jacobian of an output w.r.t. to an input)
 
