@@ -50,6 +50,7 @@ Added SX/MX/DM operations [#1595](https://github.com/casadi/casadi/issues/1595):
 * `log1p(x) = log(1+x)`
 * `expm1(x) = exp(x-1)`
 
+* Added operation `remainder` with the semantics of the [C operation](https://cplusplus.com/reference/cmath/remainder/)
 * AD rule of `fmin/`fmax` is now symmetric:
 ```jacobian(fmin(x,y),vertcat(x,y))``` used to be [1 0] for x==y. Now yields [0.5 0.5].
 * Added codegeneration and AD rules for `mmin`/`mmax`
