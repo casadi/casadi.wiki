@@ -125,7 +125,7 @@ Sparsity get_jac_sparsity(casadi_int oind, casadi_int iind, bool symmetric) cons
  * Eigen-reflect/eigen-clip incorrect [#2896](https://github.com/casadi/casadi/issues/2896)
  * Avoid truncation in printing [#2452](https://github.com/casadi/casadi/issues/2452)
  * Flaw in codegen with MX if_else
- * **breaking** `0^0` now returns 1 in MX [#2690](https://github.com/casadi/casadi/issues/2690)
+ * **breaking** `0^0` now returns `1` in MX [#2690](https://github.com/casadi/casadi/issues/2690)
 
 # Plugin versions
 | software        | version  | library | license env | build env  |
