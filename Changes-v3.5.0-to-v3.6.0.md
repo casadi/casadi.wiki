@@ -133,3 +133,5 @@ Sparsity get_jac_sparsity(casadi_int oind, casadi_int iind, bool symmetric) cons
 | osqp      | 0.6.2 | shipped | / | / |
 | HPIPM     | b140f36 | shipped | / | / |
 | BLASFEO     | edf92b3 | shipped | / | / |
+
+KNITRO on linux crashes with a segmentation fault without `LD_PRELOAD=<knitro_lin_path>/libiomp5.so`.
