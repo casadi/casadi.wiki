@@ -41,10 +41,10 @@ cd ThirdParty-HSL
 3. Unpack the HSL sources archive, move and rename the resulting directory so that it becomes `ThirdParty-HSL/coinhsl`.
 4. Add the following lines to your Bash profile (e.g. `.zshrc`) in order to compile with `gcc` (MacOS deafult is `clang`).
 ```
-export CC=/usr/local/bin/gcc-11
-export CXX=/usr/local/bin/g++-11
-alias gcc=/usr/local/bin/gcc-11
-alias cc=/usr/local/bin/gcc-11
+export CC=/usr/local/bin/gcc-12
+export CXX=/usr/local/bin/g++-12
+alias gcc=/usr/local/bin/gcc-12
+alias cc=/usr/local/bin/gcc-12
 ```
 4. Open a new terminal in order to make effective the changes of your Bash profile. Then, run
 ```
