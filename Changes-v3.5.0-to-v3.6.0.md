@@ -57,6 +57,7 @@ Added SX/MX/DM operations [#1595](https://github.com/casadi/casadi/issues/1595):
 
 * Added `logsumexp` which behaves like `log(sum(exp(x)))` but is numerically more accurate (and no overflow issues).
  * **breaking** `vertcat`/`vcat`,`horzcat`/`hcat`, etc now return a `DM` type instead of a `Sparsity` type  [#2549](https://github.com/casadi/casadi/issues/2549)
+* **breaking** CasADi-Matlab `mod` has been renamed to `rem`, because its numerical behaviour is like the builtin-Matlab `rem`. The builtin-Matlab `mod` has no CasADi counterpart.
 
 ## Function::factory
 
