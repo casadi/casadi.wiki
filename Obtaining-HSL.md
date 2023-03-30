@@ -55,7 +55,7 @@ make install
 
 5. Create a symbolic link from `libcoinhsl.dylib` to `libhsl.dylib`:
 ```
-ln -s (hsl_install_directory)/libcoinhsl.dylib (hsl_install_directory)/libhsl.dylib
+ln -s (hsl_install_directory)/lib/libcoinhsl.dylib (hsl_install_directory)/lib/libhsl.dylib
 ```
 
 6. Restore your Bash profile by deleting the rows added at point 4.
