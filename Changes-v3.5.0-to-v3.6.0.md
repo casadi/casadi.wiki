@@ -78,7 +78,7 @@ Cf. [#2688](https://github.com/casadi/casadi/issues/2688).
 bool has_jac_sparsity(casadi_int oind, casadi_int iind) const override;
 Sparsity get_jac_sparsity(casadi_int oind, casadi_int iind, bool symmetric) const override;
 ```
- * `Function.find` Can be used to retrieve Functions in a hierarchy.
+ * `Function.find_function` Can be used to retrieve Functions in a hierarchy.
  * Avoid truncation in printing [#2452](https://github.com/casadi/casadi/issues/2452)
 
 # Code-generation
