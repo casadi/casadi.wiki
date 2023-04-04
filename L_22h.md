@@ -57,6 +57,10 @@
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_21u
 > 
+>    Linsol with CSparseCholesky Interface
+> 
+>    Extra doc: https://github.com/casadi/casadi/wiki/L_22s
+> 
 > 
 > 
 >    --------------------------------------------------------------------------------
@@ -69,6 +73,10 @@
 >    Linsol with CSparse Interface
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_21t
+> 
+>    Linsol with CSparse Interface
+> 
+>    Extra doc: https://github.com/casadi/casadi/wiki/L_22r
 > 
 > 
 > 

@@ -16,10 +16,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1yb
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L1314
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L1319
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1891-L1896
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1901-L1906
 > 
 > 
 > 
