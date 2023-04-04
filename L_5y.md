@@ -1,10 +1,13 @@
 
 # Standard documentation for `DaeBuilder.when_cond`:
 > 
->      When statement: triggering condition.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      when_cond(self) -> [MX]
 > 
+>    When statement: triggering condition.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_5y
 > 

@@ -1,12 +1,15 @@
 
 # Standard documentation for `MX_inf`:
 > 
->      create a matrix with all inf
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      inf(int nrow, int ncol) -> MX
 >      inf((int,int) rc) -> MX
 >      inf(Sparsity sp) -> MX
 > 
+>    create a matrix with all inf
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_r2
 > 
@@ -14,7 +17,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L408
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L555-L557
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L554-L556
 > 
 > 
 > 
@@ -26,6 +29,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    create a matrix with all inf
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_r2
@@ -34,7 +38,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L407
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L551-L553
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L550-L552
 > 
 > 
 > 
@@ -49,6 +53,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    create a matrix with all inf
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_r2
@@ -57,7 +62,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L408
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L555-L557
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L554-L556
 > 
 > 
 > 
@@ -72,6 +77,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    create a matrix with all inf
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_r2
@@ -80,7 +86,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L406
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L559-L561
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L558-L560
 > 
 > 
 > 

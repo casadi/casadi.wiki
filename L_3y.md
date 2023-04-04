@@ -3,6 +3,8 @@
 > 
 >      Transpose.
 > 
+>    ::
+> 
 >      transpose(Sparsity X) -> Sparsity
 >      transpose(DM X) -> DM
 >      transpose(SX X) -> SX

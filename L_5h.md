@@ -1,10 +1,13 @@
 
 # Standard documentation for `DaeBuilder.z`:
 > 
->      Algebraic variables.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      z(self) -> [str]
 > 
+>    Algebraic variables.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_5h
 > 

@@ -1,10 +1,13 @@
 
 # Standard documentation for `Function.instruction_output`:
 > 
->      Location in the work vector for the output of the instruction.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      instruction_output(self, int k) -> [int]
 > 
+>    Location in the work vector for the output of the instruction.
 > 
 >    (SXFunction/MXFunction)
 > 
@@ -14,7 +17,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L1059
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1687-L1693
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1695-L1701
 > 
 > 
 > 

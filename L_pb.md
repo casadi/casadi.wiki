@@ -3,6 +3,8 @@
 > 
 >      Hyperbolic cosine: x -> cosh(x)
 > 
+>    ::
+> 
 >      cosh(float x) -> float
 >      cosh(DM x) -> DM
 >      cosh(SX x) -> SX

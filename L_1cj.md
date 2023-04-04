@@ -3,6 +3,8 @@
 > 
 >      Create a switch.
 > 
+>    ::
+> 
 >      conditional(DM ind, [DM] x, DM x_default, bool short_circuit) -> DM
 >      conditional(SX ind, [SX] x, SX x_default, bool short_circuit) -> SX
 >      conditional(MX ind, [MX] x, MX x_default, bool short_circuit) -> MX
@@ -24,10 +26,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1cj
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L642
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L647
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L642-L645
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L647-L650
 > 
 > 
 > 

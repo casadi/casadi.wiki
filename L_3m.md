@@ -3,6 +3,8 @@
 > 
 >      Construct a matrix from 4 blocks.
 > 
+>    ::
+> 
 >      blockcat([[DM]] v) -> DM
 >      blockcat([[SX]] v) -> SX
 >      blockcat([[MX]] v) -> MX

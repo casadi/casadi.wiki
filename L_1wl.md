@@ -1,9 +1,13 @@
 
 # Standard documentation for `Function.slice`:
 > 
->      returns a new function with a selection of inputs/outputs of the 
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      slice(self, str name, [int] order_in, [int] order_out, dict opts) -> Function
+> 
+>    returns a new function with a selection of inputs/outputs of the
 > 
 >    original
 > 
@@ -13,7 +17,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L754
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L713-L720
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L715-L722
 > 
 > 
 > 

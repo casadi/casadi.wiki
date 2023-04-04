@@ -3,6 +3,8 @@
 > 
 >      Helper function, get offsets corresponding to a vector of matrices.
 > 
+>    ::
+> 
 >      offset([Sparsity] v, bool vert) -> [int]
 >      offset([DM] v, bool vert) -> [int]
 >      offset([SX] v, bool vert) -> [int]

@@ -1,9 +1,12 @@
 
 # Standard documentation for `OptiSol`:
 > 
->      A simplified interface for NLP modeling/solving.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 > 
+>    A simplified interface for NLP modeling/solving.
 > 
 >    This class offers a view with solution retrieval facilities The API is
 > 

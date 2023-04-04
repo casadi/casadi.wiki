@@ -1,11 +1,15 @@
 
 # Standard documentation for `Function.generate_in`:
 > 
->      Export an input file that can be passed to generate C code with a 
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      generate_in(self, str fname) -> [DM]
 >      generate_in(self, str fname, [DM] arg)
 > 
+>    Export an input file that can be passed to generate C code with 
+>    a 
 >    main.
 > 
 >    See: 
@@ -20,7 +24,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L855
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1174-L1182
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1176-L1186
 > 
 > 
 > 
@@ -32,7 +36,9 @@
 > 
 > 
 > 
->    Export an input file that can be passed to generate C code with a 
+>    [INTERNAL] 
+>    Export an input file that can be passed to generate C code with 
+>    a 
 >    main.
 > 
 >    See: 
@@ -47,7 +53,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L855
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1174-L1182
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1176-L1186
 > 
 > 
 > 
@@ -62,7 +68,9 @@
 > 
 > 
 > 
->    Export an input file that can be passed to generate C code with a 
+>    [INTERNAL] 
+>    Export an input file that can be passed to generate C code with 
+>    a 
 >    main.
 > 
 >    See: 
@@ -77,7 +85,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L854
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1144-L1157
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1146-L1159
 > 
 > 
 > 

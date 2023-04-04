@@ -3,6 +3,8 @@
 > 
 >      Arc tangent: x -> atan(x)
 > 
+>    ::
+> 
 >      atan(float x) -> float
 >      atan(DM x) -> DM
 >      atan(SX x) -> SX

@@ -1,11 +1,14 @@
 
 # Standard documentation for `Function.name_out`:
 > 
->      Get output scheme name by index.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      name_out(self) -> [str]
 >      name_out(self, int ind) -> str
 > 
+>    Get output scheme name by index.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1vj
 > 
@@ -13,7 +16,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L325
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L949-L955
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L951-L957
 > 
 > 
 > 
@@ -25,6 +28,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get output scheme name by index.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1vj
@@ -33,7 +37,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L325
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L949-L955
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L951-L957
 > 
 > 
 > 
@@ -48,6 +52,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get output scheme.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1vh
@@ -56,7 +61,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L315
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L921-L923
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L923-L925
 > 
 > 
 > 

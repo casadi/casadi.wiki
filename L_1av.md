@@ -1,10 +1,13 @@
 
 # Standard documentation for `GenDM.columns`,`GenSX.columns`,`GenMX.columns`:
 > 
->      Get the number of columns, Octave-style syntax.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      columns(self) -> int
 > 
+>    Get the number of columns, Octave-style syntax.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1av
 > 

@@ -3,6 +3,8 @@
 > 
 >      Logical greater or equal to: (x,y) -> x <= y.
 > 
+>    ::
+> 
 >      ge(float x, float y) -> float
 >      ge(DM x, DM y) -> DM
 >      ge(SX x, SX y) -> SX

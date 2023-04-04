@@ -1,10 +1,13 @@
 
 # Standard documentation for `DaeBuilder.nd`:
 > 
->      Dependent parameters.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      nd(self) -> int
 > 
+>    Dependent parameters.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_6c
 > 

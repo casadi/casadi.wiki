@@ -3,6 +3,8 @@
 > 
 >      Matrix divide (cf. slash '/' in MATLAB)
 > 
+>    ::
+> 
 >      mrdivide(DM x, DM y) -> DM
 >      mrdivide(SX x, SX y) -> SX
 >      mrdivide(MX x, MX y) -> MX

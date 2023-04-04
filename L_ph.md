@@ -3,6 +3,8 @@
 > 
 >      Base-10 logarithm: x -> log10(x)
 > 
+>    ::
+> 
 >      log10(float x) -> float
 >      log10(DM x) -> DM
 >      log10(SX x) -> SX

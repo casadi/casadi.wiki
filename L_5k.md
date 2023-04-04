@@ -1,10 +1,13 @@
 
 # Standard documentation for `DaeBuilder.quad`:
 > 
->      Quadrature equations.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      quad(self) -> [MX]
 > 
+>    Quadrature equations.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_5k
 > 

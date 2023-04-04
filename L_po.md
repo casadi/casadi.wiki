@@ -3,6 +3,8 @@
 > 
 >      Sign function:
 > 
+>    ::
+> 
 >      sign(float x) -> float
 >      sign(DM x) -> DM
 >      sign(SX x) -> SX

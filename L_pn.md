@@ -3,6 +3,8 @@
 > 
 >      Inverse error function: x -> erfinv(x)
 > 
+>    ::
+> 
 >      erfinv(float x) -> float
 >      erfinv(DM x) -> DM
 >      erfinv(SX x) -> SX

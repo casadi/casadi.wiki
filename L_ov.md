@@ -3,6 +3,8 @@
 > 
 >      Logical equal to: (x,y) -> x == y.
 > 
+>    ::
+> 
 >      eq(float x, float y) -> float
 >      eq(DM x, DM y) -> DM
 >      eq(SX x, SX y) -> SX

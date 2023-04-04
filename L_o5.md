@@ -1,10 +1,13 @@
 
 # Standard documentation for `Callback.construct`:
 > 
->      Construct internal object.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      construct(self, str name, dict opts)
 > 
+>    Construct internal object.
 > 
 >    This is the step that actually construct the internal object, as the 
 >    class 
@@ -18,7 +21,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/callback.hpp#L78
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/callback.cpp#L38-L44
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/callback.cpp#L36-L42
 > 
 > 
 > 

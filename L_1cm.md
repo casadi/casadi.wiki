@@ -3,6 +3,8 @@
 > 
 >      Substitute variable var with expression expr in multiple expressions.
 > 
+>    ::
+> 
 >      substitute(DM ex, DM v, DM vdef) -> DM
 >      substitute([DM] ex, [DM] v, [DM] vdef) -> [DM]
 >      substitute(SX ex, SX v, SX vdef) -> SX
@@ -14,10 +16,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1cm
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L668
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L673
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L668-L671
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L673-L676
 > 
 > 
 > 

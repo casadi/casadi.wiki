@@ -1,10 +1,13 @@
 
 # Standard documentation for `Callback.eval`:
 > 
->      Evaluate numerically, using temporary matrices and work vectors.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      eval(self, [DM] arg) -> [DM]
 > 
+>    Evaluate numerically, using temporary matrices and work vectors.
 > 
 >    This signature is not thread-safe. For guaranteed thread-safety, use  
 >    eval_buffer
@@ -15,7 +18,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/callback.hpp#L106
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/callback.cpp#L62-L64
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/callback.cpp#L60-L62
 > 
 > 
 > 

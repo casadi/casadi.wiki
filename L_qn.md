@@ -1,10 +1,13 @@
 
 # Standard documentation for `MX.is_valid_input`:
 > 
->      Check if matrix can be used to define function inputs.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      is_valid_input(self) -> bool
 > 
+>    Check if matrix can be used to define function inputs.
 > 
 >    Valid inputs for MXFunctions are combinations of Reshape, 
 >    concatenations 
@@ -16,7 +19,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L297
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L898-L900
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L897-L899
 > 
 > 
 > 

@@ -1,10 +1,13 @@
 
 # Standard documentation for `GenDM.dim`,`GenSX.dim`,`GenMX.dim`:
 > 
->      Get string representation of dimensions.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      dim(self, bool with_nz) -> str
 > 
+>    Get string representation of dimensions.
 > 
 >    The representation is e.g. "4x5" or "4x5,10nz"
 > 
@@ -14,7 +17,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L131
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1150-L1152
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1164-L1166
 > 
 > 
 > 

@@ -1,10 +1,13 @@
 
 # Standard documentation for `simpleRK`:
 > 
->      Construct an explicit Runge-Kutta integrator.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      simpleRK(Function f, int N, int order) -> Function
 > 
+>    Construct an explicit Runge-Kutta integrator.
 > 
 >    The constructed function has three inputs, corresponding to initial 
 >    state 
@@ -27,10 +30,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1sr
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/integration_tools.hpp#L132
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/integration_tools.hpp#L128
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/integration_tools.cpp#L132-L191
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/integration_tools.cpp#L128-L187
 > 
 > 
 > 

@@ -1,10 +1,13 @@
 
 # Standard documentation for `DaeBuilder.ode`:
 > 
->      Ordinary differential equations (ODE)
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      ode(self) -> [MX]
 > 
+>    Ordinary differential equations (ODE)
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_5g
 > 

@@ -1,10 +1,13 @@
 
 # Standard documentation for `DaeBuilder.when_lhs`:
 > 
->      When statement: left-hand-side.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      when_lhs(self) -> [MX]
 > 
+>    When statement: left-hand-side.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_5z
 > 

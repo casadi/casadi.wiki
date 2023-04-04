@@ -3,6 +3,8 @@
 > 
 >      Absolute value: x -> abs(x)
 > 
+>    ::
+> 
 >      fabs(float x) -> float
 >      fabs(DM x) -> DM
 >      fabs(SX x) -> SX

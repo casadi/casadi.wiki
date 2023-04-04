@@ -1,9 +1,12 @@
 
 # Standard documentation for `Callback`:
 > 
->      Callback function functionality.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 > 
+>     Callback function functionality.
 > 
 >    This class provides a public API to the FunctionInternal class that 
 >    can be 

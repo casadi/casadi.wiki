@@ -1,10 +1,13 @@
 
 # Standard documentation for `Function.instruction_MX`:
 > 
->      Get the  MX node corresponding to an instruction (MXFunction)
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      instruction_MX(self, int k) -> MX
 > 
+>    Get the  MX node corresponding to an instruction (MXFunction)
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1xj
 > 
@@ -12,7 +15,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L1064
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1647-L1653
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1655-L1661
 > 
 > 
 > 

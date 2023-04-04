@@ -1,20 +1,20 @@
 
 # Standard documentation for `DM_rand`,`SX_rand`:
 > 
->      Create a matrix with uniformly distributed random numbers.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      rand(int nrow, int ncol) -> DM
 >      rand((int,int) rc) -> DM
 >      rand(Sparsity sp) -> DM
 > 
+>    Create a matrix with uniformly distributed random numbers.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1ab
 > 
 >    Doc source: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1201
-> 
->    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1201-L1203
 > 
 > 
 > 
@@ -37,15 +37,13 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Create a matrix with uniformly distributed random numbers.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1ab
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1195
-> 
->    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1195-L1198
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1197
 > 
 > 
 > 
@@ -60,15 +58,13 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Create a matrix with uniformly distributed random numbers.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1ab
 > 
 >    Doc source: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1201
-> 
->    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1201-L1203
 > 
 > 
 > 
@@ -78,20 +74,20 @@
 > 
 >    
 > 
->      Create a matrix with uniformly distributed random numbers.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      rand(int nrow, int ncol) -> SX
 >      rand((int,int) rc) -> SX
 >      rand(Sparsity sp) -> SX
 > 
+>    Create a matrix with uniformly distributed random numbers.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1ab
 > 
 >    Doc source: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1201
-> 
->    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1201-L1203
 > 
 > 
 > 
@@ -114,15 +110,13 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Create a matrix with uniformly distributed random numbers.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1ab
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1195
-> 
->    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1195-L1198
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1197
 > 
 > 
 > 
@@ -137,15 +131,13 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Create a matrix with uniformly distributed random numbers.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1ab
 > 
 >    Doc source: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1201
-> 
->    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1201-L1203
 > 
 > 
 > 

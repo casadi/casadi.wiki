@@ -3,6 +3,8 @@
 > 
 >      Arc sine: x -> asin(x)
 > 
+>    ::
+> 
 >      asin(float x) -> float
 >      asin(DM x) -> DM
 >      asin(SX x) -> SX

@@ -3,6 +3,8 @@
 > 
 >      [INTERNAL] 
 > 
+>    ::
+> 
 >      name(self) -> str
 > 
 >    Name of instance.

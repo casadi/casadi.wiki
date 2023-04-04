@@ -1,12 +1,15 @@
 
 # Standard documentation for `Function.numel_out`:
 > 
->      Get number of output elements.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      numel_out(self) -> int
 >      numel_out(self, int ind) -> int
 >      numel_out(self, str oname) -> int
 > 
+>    Get number of output elements.
 > 
 >    For a particular output or for all of the outputs
 > 
@@ -28,6 +31,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get number of output elements.
 > 
 >    For a particular output or for all of the outputs
@@ -38,7 +42,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L302
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L829-L831
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L831-L833
 > 
 > 
 > 
@@ -53,6 +57,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get number of output elements.
 > 
 >    For a particular output or for all of the outputs
@@ -63,7 +68,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L303
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L845-L847
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L847-L849
 > 
 > 
 > 
@@ -78,6 +83,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get number of output elements.
 > 
 >    For a particular output or for all of the outputs

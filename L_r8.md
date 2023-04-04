@@ -3,6 +3,8 @@
 > 
 >      Find first nonzero.
 > 
+>    ::
+> 
 >      low(MX v, MX p, dict options) -> MX
 > 
 > 
@@ -11,10 +13,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_r8
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L695
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L699
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L695-L697
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L699-L701
 > 
 > 
 > 

@@ -1,10 +1,13 @@
 
 # Standard documentation for `Function.n_instructions`:
 > 
->      Number of instruction in the algorithm (SXFunction/MXFunction)
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      n_instructions(self) -> int
 > 
+>    Number of instruction in the algorithm (SXFunction/MXFunction)
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1xe
 > 
@@ -12,7 +15,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L1035
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1639-L1645
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1647-L1653
 > 
 > 
 > 

@@ -1,10 +1,13 @@
 
 # Standard documentation for `MX.n_primitives`:
 > 
->      Get the number of primitives for MXFunction inputs/outputs.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      n_primitives(self) -> int
 > 
+>    Get the number of primitives for MXFunction inputs/outputs.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_qo
 > 
@@ -12,7 +15,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L302
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L902-L904
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L901-L903
 > 
 > 
 > 

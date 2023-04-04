@@ -1,10 +1,13 @@
 
 # Standard documentation for `Function.oracle`:
 > 
->      Get oracle.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      oracle(self) -> Function
 > 
+>    Get oracle.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1vu
 > 
@@ -12,7 +15,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L407
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1816-L1822
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1825-L1831
 > 
 > 
 > 

@@ -1,10 +1,13 @@
 
 # Standard documentation for `Opti.solve_limited`:
 > 
->      Crunch the numbers; solve the problem.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      solve_limited(self) -> OptiSol
 > 
+>    Crunch the numbers; solve the problem.
 > 
 >    Allows the solver to return without error when an iteration or time 
 >    limit 
@@ -16,7 +19,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.hpp#L212
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.cpp#L163-L169
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.cpp#L161-L167
 > 
 > 
 > 

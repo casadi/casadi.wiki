@@ -1,10 +1,13 @@
 
 # Standard documentation for `MX.is_transpose`:
 > 
->      Is the expression a transpose?
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      is_transpose(self) -> bool
 > 
+>    Is the expression a transpose?
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_qy
 > 
@@ -12,7 +15,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L359
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L958-L960
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L957-L959
 > 
 > 
 > 

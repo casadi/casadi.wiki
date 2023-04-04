@@ -3,6 +3,8 @@
 > 
 >      Get symbols present in expression.
 > 
+>    ::
+> 
 >      symvar(DM x) -> [DM]
 >      symvar(SX x) -> [SX]
 >      symvar(MX x) -> [MX]
@@ -14,22 +16,25 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1u
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.hpp#L497
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.hpp#L525
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.cpp#L440-L446
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.cpp#L432-L438
 > 
 > 
 > 
 > 
 >    
 > 
->      Get symbols present in expression.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      symvar(self) -> [MX]
 >      symvar(self, MX expr) -> [MX]
 >      symvar(self, MX expr, casadi::VariableType type) -> [MX]
 > 
+>    Get symbols present in expression.
 > 
 >    Returned vector is ordered according to the order of  variable()/parameter()
 >     calls used to create the variables
@@ -37,10 +42,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1u
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.hpp#L497
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.hpp#L525
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.cpp#L440-L446
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.cpp#L432-L438
 > 
 > 
 > 
@@ -52,6 +57,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get symbols present in expression.
 > 
 >    Returned vector is ordered according to the order of  variable()/parameter()
@@ -60,10 +66,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1u
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.hpp#L495
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.hpp#L523
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.cpp#L424-L430
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.cpp#L416-L422
 > 
 > 
 > 
@@ -78,6 +84,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get symbols present in expression.
 > 
 >    Returned vector is ordered according to the order of  variable()/parameter()
@@ -86,10 +93,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1u
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.hpp#L496
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.hpp#L524
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.cpp#L432-L438
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.cpp#L424-L430
 > 
 > 
 > 
@@ -104,6 +111,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get symbols present in expression.
 > 
 >    Returned vector is ordered according to the order of  variable()/parameter()
@@ -112,10 +120,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1u
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.hpp#L497
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.hpp#L525
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.cpp#L440-L446
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.cpp#L432-L438
 > 
 > 
 > 

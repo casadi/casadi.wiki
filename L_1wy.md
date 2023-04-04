@@ -1,10 +1,14 @@
 
 # Standard documentation for `Function.generate_out`:
 > 
->      Export an output file that can be checked with generated C code 
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      generate_out(self, str fname) -> [DM]
 >      generate_out(self, str fname, [DM] arg)
+> 
+>    Export an output file that can be checked with generated C code
 > 
 >    output.
 > 
@@ -20,7 +24,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L866
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1184-L1192
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1188-L1198
 > 
 > 
 > 
@@ -32,7 +36,9 @@
 > 
 > 
 > 
->    Export an output file that can be checked with generated C code 
+>    [INTERNAL] 
+>    Export an output file that can be checked with generated C code
+> 
 >    output.
 > 
 >    See: 
@@ -47,7 +53,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L866
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1184-L1192
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1188-L1198
 > 
 > 
 > 
@@ -62,7 +68,9 @@
 > 
 > 
 > 
->    Export an output file that can be checked with generated C code 
+>    [INTERNAL] 
+>    Export an output file that can be checked with generated C code
+> 
 >    output.
 > 
 >    See: 
@@ -77,7 +85,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L865
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1159-L1172
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1161-L1174
 > 
 > 
 > 

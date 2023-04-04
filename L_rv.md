@@ -1,10 +1,13 @@
 
 # Standard documentation for `CodeGenerator.generate`:
 > 
->      Generate file(s)
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      generate(self, str prefix) -> str
 > 
+>    Generate file(s)
 > 
 >    The "prefix" argument will be prepended to the generated files and 
 >    may be
@@ -16,7 +19,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/code_generator.hpp#L66
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/code_generator.cpp#L384-L429
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/code_generator.cpp#L388-L433
 > 
 > 
 > 

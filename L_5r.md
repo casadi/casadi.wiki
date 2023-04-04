@@ -1,10 +1,13 @@
 
 # Standard documentation for `DaeBuilder.d`:
 > 
->      Dependent parameters.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      d(self) -> [str]
 > 
+>    Dependent parameters.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_5r
 > 

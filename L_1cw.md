@@ -3,6 +3,8 @@
 > 
 >      Calculate the Jacobian and multiply by a vector from the right.
 > 
+>    ::
+> 
 >      jtimes(DM ex, DM arg, DM v, bool tr) -> DM
 >      jtimes(SX ex, SX arg, SX v, bool tr) -> SX
 >      jtimes(MX ex, MX arg, MX v, bool tr) -> MX
@@ -20,10 +22,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1cw
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L827
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L832
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L827-L830
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L832-L835
 > 
 > 
 > 

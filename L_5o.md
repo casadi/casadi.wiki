@@ -1,10 +1,13 @@
 
 # Standard documentation for `DaeBuilder.p`:
 > 
->      Parameters.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      p(self) -> [str]
 > 
+>    Parameters.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_5o
 > 

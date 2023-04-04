@@ -3,6 +3,8 @@
 > 
 >      Common subexpression elimination.
 > 
+>    ::
+> 
 >      cse(DM e) -> DM
 >      cse([DM] e) -> [DM]
 >      cse([SX] e) -> [SX]
@@ -14,10 +16,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1cp
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L697
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L702
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L697-L699
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L702-L704
 > 
 > 
 > 

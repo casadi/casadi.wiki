@@ -1,10 +1,13 @@
 
 # Standard documentation for `DaeBuilder.y`:
 > 
->      Output variables.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      y(self) -> [str]
 > 
+>     Output variables.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_5l
 > 

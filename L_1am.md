@@ -1,10 +1,13 @@
 
 # Standard documentation for `GenericMatrixCommon`:
 > 
->      Matrix base class.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      GenericMatrixCommon() -> 
 > 
+>     Matrix base class.
 > 
 >    This is a common base class for  MX and Matrix<>, introducing a uniform 
 >    syntax and implementing common 

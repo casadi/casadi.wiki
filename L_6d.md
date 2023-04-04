@@ -1,10 +1,13 @@
 
 # Standard documentation for `DaeBuilder.nw`:
 > 
->      Dependent variables.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      nw(self) -> int
 > 
+>    Dependent variables.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_6d
 > 

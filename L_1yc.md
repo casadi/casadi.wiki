@@ -1,10 +1,13 @@
 
 # Standard documentation for `FunctionBuffer.set_res`:
 > 
->      Set output buffer for ouput i.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      set_res(self, int i, memoryview(rw) a, casadi_int size)
 > 
+>    Set output buffer for ouput i.
 > 
 >    mem.set_res(0, memoryview(a))
 > 
@@ -16,7 +19,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L1323
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1888-L1893
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1897-L1902
 > 
 > 
 > 

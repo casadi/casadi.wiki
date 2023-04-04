@@ -3,6 +3,8 @@
 > 
 >      Tangent: x -> tan(x)
 > 
+>    ::
+> 
 >      tan(float x) -> float
 >      tan(DM x) -> DM
 >      tan(SX x) -> SX

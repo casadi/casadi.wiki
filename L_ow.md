@@ -3,6 +3,8 @@
 > 
 >      Logical not equal to: (x,y) -> x != y.
 > 
+>    ::
+> 
 >      ne(float x, float y) -> float
 >      ne(DM x, DM y) -> DM
 >      ne(SX x, SX y) -> SX

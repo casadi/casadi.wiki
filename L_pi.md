@@ -3,6 +3,8 @@
 > 
 >      Precision variant for natural logarithm: x -> log(x+1)
 > 
+>    ::
+> 
 >      log1p(float x) -> float
 >      log1p(DM x) -> DM
 >      log1p(SX x) -> SX

@@ -1,10 +1,13 @@
 
 # Standard documentation for `Opti.stats`:
 > 
->      Get statistics.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      stats(self) -> dict
 > 
+>    Get statistics.
 > 
 >    nlpsol stats are passed as-is. No stability can be guaranteed about 
 >    this 
@@ -16,7 +19,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.hpp#L234
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.cpp#L196-L202
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.cpp#L194-L200
 > 
 > 
 > 

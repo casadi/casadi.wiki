@@ -1,10 +1,13 @@
 
 # Standard documentation for `OptiSol.stats`:
 > 
->      Get statistics.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      stats(self) -> dict
 > 
+>    Get statistics.
 > 
 >    nlpsol stats are passed as-is. No stability can be guaranteed about 
 >    this 
@@ -13,10 +16,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1w
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.hpp#L607
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.hpp#L635
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.cpp#L780-L782
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.cpp#L772-L774
 > 
 > 
 > 

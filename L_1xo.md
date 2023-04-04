@@ -1,10 +1,13 @@
 
 # Standard documentation for `Function.sz_iw`:
 > 
->      Get required length of iw field.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      sz_iw(self) -> size_t
 > 
+>    Get required length of iw field.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1xo
 > 
@@ -12,7 +15,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L1095
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1029-L1029
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1031-L1031
 > 
 > 
 > 

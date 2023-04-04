@@ -1,10 +1,13 @@
 
 # Standard documentation for `GenDM.rows`,`GenSX.rows`,`GenMX.rows`:
 > 
->      Get the number of rows, Octave-style syntax.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      rows(self) -> int
 > 
+>    Get the number of rows, Octave-style syntax.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1at
 > 

@@ -1,20 +1,23 @@
 
 # Standard documentation for `Callback.get_n_out`:
 > 
->      Get the number of outputs.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      get_n_out(self) -> int
 > 
+>    Get the number of outputs.
 > 
 >    This function is called during construction.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_ob
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/callback.hpp#L129
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/callback.hpp#L136
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/callback.cpp#L70-L72
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/callback.cpp#L68-L70
 > 
 > 
 > 

@@ -3,6 +3,8 @@
 > 
 >      Logical less or equal to: (x,y) -> x <= y.
 > 
+>    ::
+> 
 >      le(float x, float y) -> float
 >      le(DM x, DM y) -> DM
 >      le(SX x, SX y) -> SX

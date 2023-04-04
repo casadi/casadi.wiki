@@ -1,11 +1,14 @@
 
 # Standard documentation for `Function.size1_out`,`Function.size2_out`,`Function.size_out`:
 > 
->      Get output dimension.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      size1_out(self, int ind) -> int
 >      size1_out(self, str oname) -> int
 > 
+>    Get output dimension.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1vb
 > 
@@ -25,6 +28,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get output dimension.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1vb
@@ -33,7 +37,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L253
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L801-L803
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L803-L805
 > 
 > 
 > 
@@ -48,6 +52,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get output dimension.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1vb
@@ -66,11 +71,14 @@
 > 
 >    
 > 
->      Get output dimension.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      size2_out(self, int ind) -> int
 >      size2_out(self, str oname) -> int
 > 
+>    Get output dimension.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1vb
 > 
@@ -90,6 +98,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get output dimension.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1vb
@@ -98,7 +107,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L255
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L805-L807
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L807-L809
 > 
 > 
 > 
@@ -113,6 +122,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get output dimension.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1vb
@@ -131,11 +141,14 @@
 > 
 >    
 > 
->      Get output dimension.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      size_out(self, int ind) -> (int,int)
 >      size_out(self, str oname) -> (int,int)
 > 
+>    Get output dimension.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1vb
 > 
@@ -155,6 +168,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get output dimension.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1vb
@@ -163,7 +177,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L257
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L813-L815
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L815-L817
 > 
 > 
 > 
@@ -178,6 +192,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get output dimension.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1vb

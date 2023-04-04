@@ -1,10 +1,13 @@
 
 # Standard documentation for `Function.instructions_sx`:
 > 
->      Get the SX node corresponding to all instructions (SXFunction)
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      instructions_sx(self) -> SX
 > 
+>    Get the SX node corresponding to all instructions (SXFunction)
 > 
 >    Note: input and output instructions have no SX representation. This 
 >    method 
@@ -16,7 +19,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L1072
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1655-L1661
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1663-L1669
 > 
 > 
 > 

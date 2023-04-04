@@ -1,10 +1,13 @@
 
 # Standard documentation for `Function.mapsum`:
 > 
->      Evaluate symbolically in parallel and sum (matrix graph)
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      mapsum(self, [MX] x, str parallelization) -> [MX]
 > 
+>    Evaluate symbolically in parallel and sum (matrix graph)
 > 
 >    Parameters:
 >    -----------
@@ -18,7 +21,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L642
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L722-L729
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L724-L731
 > 
 > 
 > 

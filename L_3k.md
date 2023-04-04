@@ -3,6 +3,8 @@
 > 
 >      split vertically, retaining fixed-sized groups of rows
 > 
+>    ::
+> 
 >      vertsplit(Sparsity v, int incr) -> [Sparsity]
 >      vertsplit(DM v, int incr) -> [DM]
 >      vertsplit(SX v, int incr) -> [SX]
@@ -25,10 +27,7 @@
 > 
 >    ::
 > 
->    >>> print vertsplit(SX.sym("a",4))
-> 
->    ::
-> 
+>      >>> print vertsplit(SX.sym("a",4))
 >      [SX(a_0), SX(a_1), SX(a_2), SX(a_3)]
 > 
 > 
@@ -38,10 +37,7 @@
 > 
 >    ::
 > 
->    >>> print vertsplit(SX.sym("a",4),2)
-> 
->    ::
-> 
+>      >>> print vertsplit(SX.sym("a",4),2)
 >      [SX([a_0, a_1]), SX([a_2, a_3])]
 > 
 > 
@@ -54,10 +50,7 @@
 > 
 >    ::
 > 
->    >>> print vertsplit(DM([0,1,2,3,4]),2)
-> 
->    ::
-> 
+>      >>> print vertsplit(DM([0,1,2,3,4]),2)
 >      [DM([0, 1]), DM([2, 3]), DM(4)]
 > 
 > 

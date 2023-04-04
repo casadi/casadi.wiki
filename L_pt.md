@@ -3,6 +3,8 @@
 > 
 >      Smallest of two values: (x,y) -> min(x,y)
 > 
+>    ::
+> 
 >      fmin(float x, float y) -> float
 >      fmin(DM x, DM y) -> DM
 >      fmin(SX x, SX y) -> SX
@@ -12,10 +14,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_pt
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_expression.hpp#L634
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_expression.hpp#L672
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_expression.hpp#L634-L636
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_expression.hpp#L672-L674
 > 
 > 
 > 

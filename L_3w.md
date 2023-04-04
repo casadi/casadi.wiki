@@ -3,6 +3,8 @@
 > 
 >      Matrix product of n matrices.
 > 
+>    ::
+> 
 >      mtimes([Sparsity] args) -> Sparsity
 >      mtimes([DM] args) -> DM
 >      mtimes([SX] args) -> SX

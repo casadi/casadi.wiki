@@ -1,10 +1,13 @@
 
 # Standard documentation for `MX.enlarge`:
 > 
->      Enlarge matrix.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      enlarge(self, int nrow, int ncol, [int] rr, [int] cc, bool ind1)
 > 
+>    Enlarge matrix.
 > 
 >    Make the matrix larger by inserting empty rows and columns, keeping 
 >    the 
@@ -16,7 +19,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L211
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L619-L627
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L618-L626
 > 
 > 
 > 

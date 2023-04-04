@@ -1,10 +1,13 @@
 
 # Standard documentation for `DaeBuilder.ddef`:
 > 
->      Definitions of dependent parameters.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      ddef(self) -> [MX]
 > 
+>    Definitions of dependent parameters.
 > 
 >    Interdependencies are allowed but must be non-cyclic.
 > 

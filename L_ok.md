@@ -1,40 +1,46 @@
 
 # Standard documentation for `Callback.has_jac_sparsity`,`Callback.get_jac_sparsity`:
 > 
->      Return sparsity of Jacobian of all input elements.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      has_jac_sparsity(self, int oind, int iind) -> bool
 > 
+>    Return sparsity of Jacobian of all input elements.
 > 
 >    with respect to all output elements
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_ok
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/callback.hpp#L211
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/callback.hpp#L218
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/callback.hpp#L211-L211
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/callback.hpp#L218-L218
 > 
 > 
 > 
 > 
 >    
 > 
->      Return sparsity of Jacobian of all input elements.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      get_jac_sparsity(self, int oind, int iind, bool symmetric) -> Sparsity
 > 
+>    Return sparsity of Jacobian of all input elements.
 > 
 >    with respect to all output elements
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_ok
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/callback.hpp#L212
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/callback.hpp#L219
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/callback.hpp#L212-L213
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/callback.hpp#L219-L220
 > 
 > 
 > 

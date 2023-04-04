@@ -1,21 +1,24 @@
 
 # Standard documentation for `Opti.callback_class`:
 > 
->      Helper methods for callback()
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      callback_class(self)
 >      callback_class(self, OptiCallback callback)
 > 
+>    Helper methods for callback()
 > 
 >    Do not use directly.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1p
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.hpp#L381
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.hpp#L409
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.cpp#L373-L385
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.cpp#L371-L377
 > 
 > 
 > 
@@ -27,6 +30,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Helper methods for callback()
 > 
 >    Do not use directly.
@@ -34,10 +38,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1p
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.hpp#L381
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.hpp#L409
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.cpp#L373-L385
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.cpp#L371-L377
 > 
 > 
 > 
@@ -52,6 +56,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Helper methods for callback()
 > 
 >    Do not use directly.
@@ -59,10 +64,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1p
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.hpp#L380
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.hpp#L408
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.cpp#L365-L371
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.cpp#L363-L369
 > 
 > 
 > 

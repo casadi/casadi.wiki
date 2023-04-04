@@ -1,10 +1,13 @@
 
 # Standard documentation for `Opti.dual`:
 > 
->      get the dual variable
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      dual(self, MX m) -> MX
 > 
+>    get the dual variable
 > 
 >    m must be a constraint expression. The returned value is still a 
 >    symbolic 
@@ -13,10 +16,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1h
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.hpp#L258
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.hpp#L262
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.cpp#L236-L242
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.cpp#L234-L240
 > 
 > 
 > 

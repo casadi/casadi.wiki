@@ -1,11 +1,14 @@
 
 # Standard documentation for `Function.is_diff_in`,`Function.is_diff_out`:
 > 
->      Get differentiability of inputs/output.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      is_diff_in(self) -> [bool]
 >      is_diff_in(self, int ind) -> bool
 > 
+>    Get differentiability of inputs/output.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1vt
 > 
@@ -13,7 +16,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L390
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1005-L1011
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1007-L1013
 > 
 > 
 > 
@@ -25,6 +28,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get differentiability of inputs/output.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1vt
@@ -33,7 +37,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L390
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1005-L1011
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1007-L1013
 > 
 > 
 > 
@@ -48,6 +52,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get differentiability of inputs/output.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1vt
@@ -56,7 +61,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L388
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L989-L995
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L991-L997
 > 
 > 
 > 
@@ -66,11 +71,14 @@
 > 
 >    
 > 
->      Get differentiability of inputs/output.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      is_diff_out(self) -> [bool]
 >      is_diff_out(self, int ind) -> bool
 > 
+>    Get differentiability of inputs/output.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1vt
 > 
@@ -78,7 +86,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L391
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1013-L1019
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1015-L1021
 > 
 > 
 > 
@@ -90,6 +98,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get differentiability of inputs/output.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1vt
@@ -98,7 +107,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L391
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1013-L1019
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1015-L1021
 > 
 > 
 > 
@@ -113,6 +122,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get differentiability of inputs/output.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1vt
@@ -121,7 +131,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L389
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L997-L1003
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L999-L1005
 > 
 > 
 > 

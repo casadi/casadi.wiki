@@ -1,10 +1,13 @@
 
 # Standard documentation for `Callback.init`:
 > 
->      Initialize the object.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      init(self)
 > 
+>    Initialize the object.
 > 
 >    This function is called after the object construction (for the whole 
 >    class 

@@ -1,10 +1,13 @@
 
 # Standard documentation for `Function.is_a`:
 > 
->      Check if the function is of a particular type.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      is_a(self, str type, bool recursive) -> bool
 > 
+>    Check if the function is of a particular type.
 > 
 >    Optionally check if name matches one of the base classes (default 
 >    true)
@@ -15,7 +18,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L1144
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1599-L1601
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1607-L1609
 > 
 > 
 > 

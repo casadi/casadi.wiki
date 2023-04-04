@@ -3,6 +3,8 @@
 > 
 >      Hyperbolic sin: x -> sinh(x)
 > 
+>    ::
+> 
 >      sinh(float x) -> float
 >      sinh(DM x) -> DM
 >      sinh(SX x) -> SX

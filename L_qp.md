@@ -1,10 +1,13 @@
 
 # Standard documentation for `MX.primitives`:
 > 
->      Get primitives.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      primitives(self) -> [MX]
 > 
+>    Get primitives.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_qp
 > 
@@ -12,7 +15,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L307
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L906-L912
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L905-L911
 > 
 > 
 > 

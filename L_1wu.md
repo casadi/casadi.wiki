@@ -1,11 +1,14 @@
 
 # Standard documentation for `Function.generate`:
 > 
->      Export / Generate C code for the function.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      generate(self, dict opts) -> str
 >      generate(self, str fname, dict opts) -> str
 > 
+>    Export / Generate C code for the function.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1wv
 > 
@@ -13,7 +16,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L840
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1130-L1132
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1132-L1134
 > 
 > 
 > 
@@ -25,6 +28,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Export / Generate C code for the function.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1wv
@@ -33,7 +37,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L840
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1130-L1132
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1132-L1134
 > 
 > 
 > 
@@ -48,12 +52,16 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Export / Generate C code for the function.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1wu
 > 
 >    Doc source: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L835
+> 
+>    Implementation: 
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1136-L1140
 > 
 > 
 > 

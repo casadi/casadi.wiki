@@ -1,18 +1,21 @@
 
 # Standard documentation for `integrator_n_out`:
 > 
->      Get the number of integrator outputs.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      integrator_n_out() -> int
 > 
+>    Get the number of integrator outputs.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_7g
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/integrator.hpp#L106
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/integrator.hpp#L203
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/integrator.cpp#L106-L108
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/integrator.cpp#L203-L205
 > 
 > 
 > 

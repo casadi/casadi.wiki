@@ -1,18 +1,21 @@
 
 # Standard documentation for `conic_option_info`:
 > 
->      Get documentation for a particular option.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      conic_option_info(str name, str op) -> str
 > 
+>    Get documentation for a particular option.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1em
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/conic.hpp#L537
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/conic.hpp#L550
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/conic.cpp#L537-L539
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/conic.cpp#L550-L552
 > 
 > 
 > 

@@ -1,9 +1,12 @@
 
 # Standard documentation for `CodeGenerator`:
 > 
->      Helper class for C code generation.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 > 
+>    Helper class for C code generation.
 > 
 >    Joel Andersson
 > 

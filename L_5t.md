@@ -1,10 +1,13 @@
 
 # Standard documentation for `DaeBuilder.w`:
 > 
->      Dependent variables.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      w(self) -> [str]
 > 
+>    Dependent variables.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_5t
 > 

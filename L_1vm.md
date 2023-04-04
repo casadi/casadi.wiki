@@ -1,10 +1,13 @@
 
 # Standard documentation for `Function.default_in`:
 > 
->      Get default input value.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      default_in(self, int ind) -> float
 > 
+>    Get default input value.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1vm
 > 
@@ -12,7 +15,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L346
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1416-L1418
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1423-L1425
 > 
 > 
 > 

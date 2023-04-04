@@ -1,10 +1,13 @@
 
 # Standard documentation for `MX.is_zero`:
 > 
->      check if zero (note that false negative answers are possible)
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      is_zero(self) -> bool
 > 
+>    check if zero (note that false negative answers are possible)
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_qv
 > 
@@ -12,7 +15,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L344
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L942-L948
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L941-L947
 > 
 > 
 > 

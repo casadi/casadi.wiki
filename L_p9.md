@@ -3,6 +3,8 @@
 > 
 >      Hyperbolic tangent: x -> tanh(x)
 > 
+>    ::
+> 
 >      tanh(float x) -> float
 >      tanh(DM x) -> DM
 >      tanh(SX x) -> SX

@@ -1,10 +1,13 @@
 
 # Standard documentation for `MX.is_one`:
 > 
->      check if zero (note that false negative answers are possible)
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      is_one(self) -> bool
 > 
+>    check if zero (note that false negative answers are possible)
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_qw
 > 
@@ -12,7 +15,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L349
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L950-L952
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L949-L951
 > 
 > 
 > 

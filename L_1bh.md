@@ -3,6 +3,8 @@
 > 
 >      Performs 1d linear interpolation.
 > 
+>    ::
+> 
 >      interp1d([float] x, DM v, [float] xq, str mode, bool equidistant) -> DM
 >      interp1d([float] x, SX v, [float] xq, str mode, bool equidistant) -> SX
 >      interp1d([float] x, MX v, [float] xq, str mode, bool equidistant) -> MX

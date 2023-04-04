@@ -3,6 +3,8 @@
 > 
 >      split horizontally, retaining fixed-sized groups of columns
 > 
+>    ::
+> 
 >      horzsplit(Sparsity v, int incr) -> [Sparsity]
 >      horzsplit(DM v, int incr) -> [DM]
 >      horzsplit(SX v, int incr) -> [SX]

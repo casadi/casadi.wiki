@@ -3,6 +3,8 @@
 > 
 >      Substitute multiple expressions in graph.
 > 
+>    ::
+> 
 >      graph_substitute(MX ex, [MX] v, [MX] vdef) -> MX
 >      graph_substitute([MX] ex, [MX] v, [MX] vdef) -> [MX]
 > 
@@ -14,10 +16,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_ra
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L716
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L720
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L716-L720
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L720-L724
 > 
 > 
 > 

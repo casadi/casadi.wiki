@@ -3,6 +3,8 @@
 > 
 >      Inverse hyperbolic sin: x -> asinh(x)
 > 
+>    ::
+> 
 >      asinh(float x) -> float
 >      asinh(DM x) -> DM
 >      asinh(SX x) -> SX

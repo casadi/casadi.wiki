@@ -1,10 +1,13 @@
 
 # Standard documentation for `DaeBuilder.u`:
 > 
->      Free controls.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      u(self) -> [str]
 > 
+>    Free controls.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_5n
 > 

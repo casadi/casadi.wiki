@@ -3,6 +3,8 @@
 > 
 >      Cosine: x -> cos(x)
 > 
+>    ::
+> 
 >      cos(float x) -> float
 >      cos(DM x) -> DM
 >      cos(SX x) -> SX

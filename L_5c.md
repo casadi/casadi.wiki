@@ -1,9 +1,13 @@
 
 # Standard documentation for `DaeBuilder`:
 > 
->      A symbolic representation of a differential-algebraic equations model.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 > 
+>    A symbolic representation of a differential-algebraic equations 
+>    model.
 > 
 >    Variables:
 >    ==========

@@ -3,6 +3,8 @@
 > 
 >      Arc cosine: x -> acos(x)
 > 
+>    ::
+> 
 >      acos(float x) -> float
 >      acos(DM x) -> DM
 >      acos(SX x) -> SX

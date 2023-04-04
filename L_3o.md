@@ -3,6 +3,8 @@
 > 
 >      chop up into blocks
 > 
+>    ::
+> 
 >      blocksplit(Sparsity x, int vert_incr, int horz_incr) -> [[Sparsity]]
 >      blocksplit(DM x, int vert_incr, int horz_incr) -> [[DM]]
 >      blocksplit(SX x, int vert_incr, int horz_incr) -> [[SX]]

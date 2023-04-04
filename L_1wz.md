@@ -1,31 +1,12 @@
 
 # Standard documentation for `Function.export_code`:
 > 
->      Export function in specific language.
-> 
->      export_code(self, str lang, dict options) -> str
->      export_code(self, str lang, str fname, dict options)
-> 
-> 
->    Only allowed for (a subset of) SX/MX Functions
-> 
->    Extra doc: https://github.com/casadi/casadi/wiki/L_1wz
-> 
->    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L902
-> 
->    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1238-L1242
-> 
-> 
-> 
->    .......
+>      [INTERNAL] 
 > 
 >    ::
 > 
->      export_code(self, str lang, dict options)
-> 
-> 
+>      export_code(self, str lang, dict options) -> str
+>      export_code(self, str lang, str fname, dict options)
 > 
 >    Export function in specific language.
 > 
@@ -37,7 +18,30 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L902
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1238-L1242
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1244-L1248
+> 
+> 
+> 
+>    .......
+> 
+>    ::
+> 
+>      export_code(self, str lang, dict options)
+> 
+> 
+> 
+>    [INTERNAL] 
+>    Export function in specific language.
+> 
+>    Only allowed for (a subset of) SX/MX Functions
+> 
+>    Extra doc: https://github.com/casadi/casadi/wiki/L_1wz
+> 
+>    Doc source: 
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L902
+> 
+>    Implementation: 
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1244-L1248
 > 
 > 
 > 
@@ -52,6 +56,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Export function in specific language.
 > 
 >    Only allowed for (a subset of) SX/MX Functions
@@ -62,7 +67,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L875
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1199-L1203
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1205-L1209
 > 
 > 
 > 

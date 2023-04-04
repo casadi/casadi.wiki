@@ -1,9 +1,13 @@
 
 # Standard documentation for `simpleIRK`:
 > 
->      Construct an implicit Runge-Kutta integrator using a collocation 
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      simpleIRK(Function f, int N, int order, str scheme, str solver, dict solver_options) -> Function
+> 
+>    Construct an implicit Runge-Kutta integrator using a collocation
 > 
 >    scheme.
 > 
@@ -37,10 +41,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1ss
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/integration_tools.hpp#L293
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/integration_tools.hpp#L289
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/integration_tools.cpp#L293-L358
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/integration_tools.cpp#L289-L354
 > 
 > 
 > 

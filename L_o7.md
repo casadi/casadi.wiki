@@ -1,10 +1,13 @@
 
 # Standard documentation for `Callback.finalize`:
 > 
->      Finalize the object.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      finalize(self)
 > 
+>    Finalize the object.
 > 
 >    This function is called after the construction and init steps are 
 > 

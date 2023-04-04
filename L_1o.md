@@ -1,51 +1,56 @@
 
 # Standard documentation for `Opti.update_user_dict`:
 > 
+>      [INTERNAL] 
+> 
+>    ::
+> 
+>      update_user_dict(self, MX m, dict meta)
+>      update_user_dict(self, [MX] m, dict meta)
 > 
 > 
->    update_user_dict(self, MX m, dict meta)
->    update_user_dict(self, [MX] m, dict meta)
+>    .......
 > 
+>    ::
 > 
->  .......
-> 
->  ::
-> 
->    update_user_dict(self, [MX] m, dict meta)
-> 
-> 
-> 
->  .............
-> 
-> 
->  .......
-> 
->  ::
-> 
->    update_user_dict(self, MX m, dict meta)
+>      update_user_dict(self, MX m, dict meta)
 > 
 > 
 > 
->  add user data
+>    [INTERNAL] 
+>    add user data
 > 
->  Add arbitrary data in the form of a dictionary to symbols or 
->  constraints
+>    Add arbitrary data in the form of a dictionary to symbols or 
+>    constraints
 > 
->  Extra doc: https://github.com/casadi/casadi/wiki/L_1o
+>    Extra doc: https://github.com/casadi/casadi/wiki/L_1o
 > 
->  Doc source: 
->  https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.hpp#L360
+>    Doc source: 
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.hpp#L388
 > 
->  Implementation: 
->  https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.cpp#L387-L393
-> 
-> 
-> 
->  .............
+>    Implementation: 
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.cpp#L379-L385
 > 
 > 
 > 
->  
+>    .............
+> 
+> 
+>    .......
+> 
+>    ::
+> 
+>      update_user_dict(self, [MX] m, dict meta)
+> 
+> 
+> 
+>    [INTERNAL] 
+> 
+>    .............
+> 
+> 
+> 
+>    
 
 # Extra documentation
 

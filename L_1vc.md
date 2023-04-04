@@ -1,12 +1,15 @@
 
 # Standard documentation for `Function.nnz_in`:
 > 
->      Get number of input nonzeros.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      nnz_in(self) -> int
 >      nnz_in(self, int ind) -> int
 >      nnz_in(self, str iname) -> int
 > 
+>    Get number of input nonzeros.
 > 
 >    For a particular input or for all of the inputs
 > 
@@ -28,6 +31,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get number of input nonzeros.
 > 
 >    For a particular input or for all of the inputs
@@ -38,7 +42,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L269
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L817-L819
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L819-L821
 > 
 > 
 > 
@@ -53,6 +57,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get number of input nonzeros.
 > 
 >    For a particular input or for all of the inputs
@@ -63,7 +68,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L270
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L833-L835
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L835-L837
 > 
 > 
 > 
@@ -78,6 +83,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get number of input nonzeros.
 > 
 >    For a particular input or for all of the inputs

@@ -1,10 +1,13 @@
 
 # Standard documentation for `DaeBuilder.init_rhs`:
 > 
->      Initial conditions, right-hand-side.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      init_rhs(self) -> [MX]
 > 
+>    Initial conditions, right-hand-side.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_5x
 > 

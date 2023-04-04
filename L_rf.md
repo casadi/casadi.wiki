@@ -3,6 +3,8 @@
 > 
 >      Evaluates the expression numerically.
 > 
+>    ::
+> 
 >      evalf(DM x) -> DM
 >      evalf(SX x) -> DM
 >      evalf(MX x) -> DM
@@ -13,10 +15,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_rf
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L798
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L802
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L798-L800
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L802-L804
 > 
 > 
 > 
@@ -25,23 +27,5 @@
 
 # Extra documentation
 
-Evaluate an SX or MX expression and returns the result as a DM variable if the expression doesn't contain any symbols.
+_To edit, see [writing tips](Extra-doc-tips)_.
 
-# Example
-
-```
-a = cs.MX([1,2])
-b = cs.exp(a)
-```
-```
-b.to_DM()
-```
-This throws an exception since b is not yet evaluated.
-
-```
-cs.evalf(b)
-```
-Result: DM([2.71828, 7.38906])
-
-
-`

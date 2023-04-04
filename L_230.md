@@ -1,9 +1,12 @@
 
 # Standard documentation for `Linsol`:
 > 
->      Linear solver.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 > 
+>    Linear solver.
 > 
 >    Create a solver for linear systems of equations Solves the linear 
 >    system 
@@ -36,7 +39,7 @@
 > 
 >    Note: some of the plugins in this list might not be available on your 
 > 
->    system. Also, there might be extra plugins available to you that are 
+>    system.  Also, there might be extra plugins available to you that are 
 >    not 
 >    listed here. You can obtain their documentation with   
 >    Linsol.doc("myextraplugin")
@@ -54,10 +57,6 @@
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_21u
 > 
->    Linsol with CSparseCholesky Interface
-> 
->    Extra doc: https://github.com/casadi/casadi/wiki/L_22s
-> 
 > 
 > 
 >    --------------------------------------------------------------------------------
@@ -70,10 +69,6 @@
 >    Linsol with CSparse Interface
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_21t
-> 
->    Linsol with CSparse Interface
-> 
->    Extra doc: https://github.com/casadi/casadi/wiki/L_22r
 > 
 > 
 > 

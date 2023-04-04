@@ -3,6 +3,8 @@
 > 
 >      Inverse hyperbolic cosine: x -> acosh(x)
 > 
+>    ::
+> 
 >      acosh(float x) -> float
 >      acosh(DM x) -> DM
 >      acosh(SX x) -> SX

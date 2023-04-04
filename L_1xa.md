@@ -1,10 +1,13 @@
 
 # Standard documentation for `Function.free_sx`:
 > 
->      Get all the free variables of the function.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      free_sx(self) -> [SX]
 > 
+>    Get all the free variables of the function.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1xa
 > 
@@ -12,7 +15,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L1014
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1603-L1609
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1611-L1617
 > 
 > 
 > 

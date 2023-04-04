@@ -1,10 +1,13 @@
 
 # Standard documentation for `DaeBuilder.nc`:
 > 
->      Named constants.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      nc(self) -> int
 > 
+>    Named constants.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_6b
 > 

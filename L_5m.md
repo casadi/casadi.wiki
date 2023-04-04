@@ -1,10 +1,13 @@
 
 # Standard documentation for `DaeBuilder.ydef`:
 > 
->      Definitions of output variables.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      ydef(self) -> [MX]
 > 
+>    Definitions of output variables.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_5m
 > 

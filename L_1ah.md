@@ -1,16 +1,19 @@
 
 # Standard documentation for `DM.serialize`,`SX.serialize`:
 > 
->      Serialize an object.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      serialize(self) -> str
 >      serialize(self, casadi::SerializingStream & s)
 > 
+>    Serialize an object.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1ah
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1250
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1249
 > 
 > 
 > 
@@ -18,16 +21,17 @@
 > 
 >    ::
 > 
->      serialize(self)
+>      serialize(self, casadi::SerializingStream & s)
 > 
 > 
 > 
->    Serialize.
+>    [INTERNAL] 
+>    Serialize an object.
 > 
->    Extra doc: https://github.com/casadi/casadi/wiki/L_1ae
+>    Extra doc: https://github.com/casadi/casadi/wiki/L_1ah
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1235
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1249
 > 
 > 
 > 
@@ -38,16 +42,17 @@
 > 
 >    ::
 > 
->      serialize(self, casadi::SerializingStream & s)
+>      serialize(self)
 > 
 > 
 > 
->    Serialize an object.
+>    [INTERNAL] 
+>    Serialize.
 > 
->    Extra doc: https://github.com/casadi/casadi/wiki/L_1ah
+>    Extra doc: https://github.com/casadi/casadi/wiki/L_1ae
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1250
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/matrix_decl.hpp#L1234
 > 
 > 
 > 

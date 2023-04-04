@@ -1,12 +1,15 @@
 
 # Standard documentation for `Function.numel_in`:
 > 
->      Get number of input elements.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      numel_in(self) -> int
 >      numel_in(self, int ind) -> int
 >      numel_in(self, str iname) -> int
 > 
+>    Get number of input elements.
 > 
 >    For a particular input or for all of the inputs
 > 
@@ -28,6 +31,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get number of input elements.
 > 
 >    For a particular input or for all of the inputs
@@ -38,7 +42,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L291
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L825-L827
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L827-L829
 > 
 > 
 > 
@@ -53,6 +57,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get number of input elements.
 > 
 >    For a particular input or for all of the inputs
@@ -63,7 +68,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L292
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L841-L843
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L843-L845
 > 
 > 
 > 
@@ -78,6 +83,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get number of input elements.
 > 
 >    For a particular input or for all of the inputs

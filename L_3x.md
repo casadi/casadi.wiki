@@ -3,6 +3,8 @@
 > 
 >      Multiply-accumulate operation.
 > 
+>    ::
+> 
 >      mac(Sparsity X, Sparsity Y, Sparsity Z) -> Sparsity
 >      mac(DM X, DM Y, DM Z) -> DM
 >      mac(SX X, SX Y, SX Z) -> SX

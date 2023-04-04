@@ -1,18 +1,21 @@
 
 # Standard documentation for `dple_n_in`:
 > 
->      Get the number of QP solver inputs.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      dple_n_in() -> int
 > 
+>    Get the number of QP solver inputs.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1ng
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/dple.hpp#L132
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/dple.hpp#L131
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/dple.cpp#L132-L134
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/dple.cpp#L131-L133
 > 
 > 
 > 

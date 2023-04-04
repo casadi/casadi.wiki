@@ -1,12 +1,15 @@
 
 # Standard documentation for `Function.nnz_out`:
 > 
->      Get number of output nonzeros.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      nnz_out(self) -> int
 >      nnz_out(self, int ind) -> int
 >      nnz_out(self, str oname) -> int
 > 
+>    Get number of output nonzeros.
 > 
 >    For a particular output or for all of the outputs
 > 
@@ -28,6 +31,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get number of output nonzeros.
 > 
 >    For a particular output or for all of the outputs
@@ -38,7 +42,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L280
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L821-L823
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L823-L825
 > 
 > 
 > 
@@ -53,6 +57,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get number of output nonzeros.
 > 
 >    For a particular output or for all of the outputs
@@ -63,7 +68,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L281
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L837-L839
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L839-L841
 > 
 > 
 > 
@@ -78,6 +83,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get number of output nonzeros.
 > 
 >    For a particular output or for all of the outputs

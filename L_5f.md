@@ -1,10 +1,13 @@
 
 # Standard documentation for `DaeBuilder.x`:
 > 
->      Differential states.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      x(self) -> [str]
 > 
+>    Differential states.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_5f
 > 

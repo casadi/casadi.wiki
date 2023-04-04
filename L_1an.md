@@ -1,10 +1,13 @@
 
 # Standard documentation for `GenDM.nnz`,`GenSX.nnz`,`GenMX.nnz`:
 > 
->      Get the number of (structural) non-zero elements.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      nnz(self) -> int
 > 
+>    Get the number of (structural) non-zero elements.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1an
 > 
@@ -12,7 +15,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L84
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1105-L1107
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1119-L1121
 > 
 > 
 > 

@@ -1,10 +1,13 @@
 
 # Standard documentation for `collocation_coeff`:
 > 
->      Obtain collocation interpolating matrices.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      collocation_coeff([float] tau) -> (DM OUTPUT, DM OUTPUT, DM OUTPUT)
 > 
+>    Obtain collocation interpolating matrices.
 > 
 >    A collocation method poses a polynomial Pi that interpolates exactly 
 > 
@@ -72,10 +75,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1sq
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/integration_tools.hpp#L237
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/integration_tools.hpp#L233
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/integration_tools.cpp#L237-L291
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/integration_tools.cpp#L233-L287
 > 
 > 
 > 

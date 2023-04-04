@@ -3,6 +3,8 @@
 > 
 >      [INTERNAL] 
 > 
+>    ::
+> 
 >      SparsityInterfaceCommon() -> 
 > 
 >    Sparsity interface class.

@@ -3,6 +3,8 @@
 > 
 >      Computes the nullspace of a matrix A.
 > 
+>    ::
+> 
 >      nullspace(DM A) -> DM
 >      nullspace(SX A) -> SX
 >      nullspace(MX A) -> MX
@@ -17,10 +19,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1cb
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L574
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L579
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L574-L576
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L579-L581
 > 
 > 
 > 

@@ -3,6 +3,8 @@
 > 
 >      Sine: x -> sin(x)
 > 
+>    ::
+> 
 >      sin(float x) -> float
 >      sin(DM x) -> DM
 >      sin(SX x) -> SX

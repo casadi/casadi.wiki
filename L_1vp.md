@@ -1,10 +1,13 @@
 
 # Standard documentation for `Function.nominal_in`:
 > 
->      Get nominal input value.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      nominal_in(self, int ind) -> [float]
 > 
+>    Get nominal input value.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1vp
 > 
@@ -12,7 +15,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L361
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1428-L1430
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1435-L1437
 > 
 > 
 > 

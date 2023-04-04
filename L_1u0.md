@@ -1,43 +1,23 @@
 
 # Standard documentation for `rootfinder_in`:
 > 
->      Get rootfinder input scheme name by index.
-> 
->      rootfinder_in() -> [str]
->      rootfinder_in(int ind) -> str
-> 
-> 
->    Extra doc: https://github.com/casadi/casadi/wiki/L_1u0
-> 
->    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/rootfinder.hpp#L48
-> 
->    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/rootfinder.cpp#L48-L55
-> 
-> 
-> 
->    .......
+>      [INTERNAL] 
 > 
 >    ::
 > 
->      rootfinder_in(int ind)
-> 
-> 
+>      rootfinder_in() -> [str]
+>      rootfinder_in(int ind) -> str
 > 
 >    Get rootfinder input scheme name by index.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1u0
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/rootfinder.hpp#L48
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/rootfinder.hpp#L47
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/rootfinder.cpp#L48-L55
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/rootfinder.cpp#L47-L54
 > 
-> 
-> 
->    .............
 > 
 > 
 >    .......
@@ -48,15 +28,40 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get rootfinder input scheme.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1ty
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/rootfinder.hpp#L36
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/rootfinder.hpp#L35
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/rootfinder.cpp#L36-L40
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/rootfinder.cpp#L35-L39
+> 
+> 
+> 
+>    .............
+> 
+> 
+>    .......
+> 
+>    ::
+> 
+>      rootfinder_in(int ind)
+> 
+> 
+> 
+>    [INTERNAL] 
+>    Get rootfinder input scheme name by index.
+> 
+>    Extra doc: https://github.com/casadi/casadi/wiki/L_1u0
+> 
+>    Doc source: 
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/rootfinder.hpp#L47
+> 
+>    Implementation: 
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/rootfinder.cpp#L47-L54
 > 
 > 
 > 

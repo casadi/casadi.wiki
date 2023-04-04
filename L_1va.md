@@ -1,11 +1,14 @@
 
 # Standard documentation for `Function.size1_in`,`Function.size2_in`,`Function.size_in`:
 > 
->      Get input dimension.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      size1_in(self, int ind) -> int
 >      size1_in(self, str iname) -> int
 > 
+>    Get input dimension.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1va
 > 
@@ -25,6 +28,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get input dimension.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1va
@@ -33,7 +37,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L239
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L793-L795
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L795-L797
 > 
 > 
 > 
@@ -48,6 +52,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get input dimension.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1va
@@ -66,11 +71,14 @@
 > 
 >    
 > 
->      Get input dimension.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      size2_in(self, int ind) -> int
 >      size2_in(self, str iname) -> int
 > 
+>    Get input dimension.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1va
 > 
@@ -90,6 +98,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get input dimension.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1va
@@ -98,7 +107,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L241
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L797-L799
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L799-L801
 > 
 > 
 > 
@@ -113,6 +122,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get input dimension.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1va
@@ -131,11 +141,14 @@
 > 
 >    
 > 
->      Get input dimension.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      size_in(self, int ind) -> (int,int)
 >      size_in(self, str iname) -> (int,int)
 > 
+>    Get input dimension.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1va
 > 
@@ -155,6 +168,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get input dimension.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1va
@@ -163,7 +177,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L243
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L809-L811
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L811-L813
 > 
 > 
 > 
@@ -178,6 +192,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get input dimension.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1va

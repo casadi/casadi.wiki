@@ -1,10 +1,13 @@
 
 # Standard documentation for `SharedObject`:
 > 
->      SharedObject implements a reference counting framework similar for efficient
+>      [INTERNAL] 
+> 
+>    ::
 > 
 > 
->     and.
+>     SharedObject implements a reference counting framework similar 
+>    for efficient and.
 > 
 >    easily-maintained memory management.
 > 

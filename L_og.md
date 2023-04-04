@@ -1,18 +1,21 @@
 
 # Standard documentation for `Callback.uses_output`:
 > 
->      Do the derivative functions need nondifferentiated outputs?
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      uses_output(self) -> bool
 > 
+>    Do the derivative functions need nondifferentiated outputs?
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_og
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/callback.hpp#L162
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/callback.hpp#L169
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/callback.cpp#L90-L92
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/callback.cpp#L88-L90
 > 
 > 
 > 

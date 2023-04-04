@@ -1,10 +1,13 @@
 
 # Standard documentation for `MX.split_primitives`:
 > 
->      Split up an expression along symbolic primitives.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      split_primitives(self, MX x) -> [MX]
 > 
+>    Split up an expression along symbolic primitives.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_qq
 > 
@@ -12,7 +15,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L312
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L914-L920
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L913-L919
 > 
 > 
 > 

@@ -3,6 +3,8 @@
 > 
 >      Check if two nodes are equivalent up to a given depth.
 > 
+>    ::
+> 
 >      is_equal(float x, float y, int depth) -> bool
 >      is_equal(DM x, DM y, int depth) -> bool
 >      is_equal(SX x, SX y, int depth) -> bool
@@ -21,10 +23,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_pv
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_expression.hpp#L665
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_expression.hpp#L703
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_expression.hpp#L665-L667
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_expression.hpp#L703-L705
 > 
 > 
 > 

@@ -1,47 +1,15 @@
 
 # Standard documentation for `Function.map`:
 > 
->      Map with reduction.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      map(self, int n, str parallelization) -> Function
 >      map(self, int n, [bool] reduce_in, [bool] reduce_out, dict opts) -> Function
 >      map(self, int n, str parallelization, int max_num_threads) -> Function
 >      map(self, str name, str parallelization, int n, [str] reduce_in, [str] reduce_out, dict opts) -> Function
 >      map(self, str name, str parallelization, int n, [int] reduce_in, [int] reduce_out, dict opts) -> Function
-> 
-> 
->    A subset of the inputs are non-repeated and a subset of the outputs 
->    summed 
->    up.
-> 
->    Extra doc: https://github.com/casadi/casadi/wiki/L_1wk
-> 
->    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L745
-> 
->    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L603-L609
-> 
-> 
-> 
->    .......
-> 
->    ::
-> 
->      map(self, int n, str parallelization, int max_num_threads)
-> 
-> 
-> 
->    .............
-> 
-> 
->    .......
-> 
->    ::
-> 
->      map(self, int n, [bool] reduce_in, [bool] reduce_out, dict opts)
-> 
-> 
 > 
 >    Map with reduction.
 > 
@@ -55,7 +23,32 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L745
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L603-L609
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L605-L611
+> 
+> 
+> 
+>    .......
+> 
+>    ::
+> 
+>      map(self, int n, [bool] reduce_in, [bool] reduce_out, dict opts)
+> 
+> 
+> 
+>    [INTERNAL] 
+>    Map with reduction.
+> 
+>    A subset of the inputs are non-repeated and a subset of the outputs 
+>    summed 
+>    up.
+> 
+>    Extra doc: https://github.com/casadi/casadi/wiki/L_1wk
+> 
+>    Doc source: 
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L745
+> 
+>    Implementation: 
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L605-L611
 > 
 > 
 > 
@@ -70,6 +63,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Map with reduction.
 > 
 >    A subset of the inputs are non-repeated and a subset of the outputs 
@@ -80,6 +74,9 @@
 > 
 >    Doc source: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L741
+> 
+>    Implementation: 
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L636-L643
 > 
 > 
 > 
@@ -94,6 +91,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Map with reduction.
 > 
 >    A subset of the inputs are non-repeated and a subset of the outputs 
@@ -105,7 +103,23 @@
 >    Doc source: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L737
 > 
+>    Implementation: 
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L613-L634
 > 
+> 
+> 
+>    .............
+> 
+> 
+>    .......
+> 
+>    ::
+> 
+>      map(self, int n, str parallelization, int max_num_threads)
+> 
+> 
+> 
+>    [INTERNAL] 
 > 
 >    .............
 > 
@@ -118,6 +132,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Create a mapped version of this function.
 > 
 >    Suppose the function has a signature of:
@@ -160,7 +175,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L726
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L675-L710
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L677-L712
 > 
 > 
 > 

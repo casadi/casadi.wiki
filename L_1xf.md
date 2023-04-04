@@ -1,10 +1,13 @@
 
 # Standard documentation for `Function.instruction_id`:
 > 
->      Identifier index of the instruction (SXFunction/MXFunction)
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      instruction_id(self, int k) -> int
 > 
+>    Identifier index of the instruction (SXFunction/MXFunction)
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1xf
 > 
@@ -12,7 +15,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L1040
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1663-L1669
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1671-L1677
 > 
 > 
 > 

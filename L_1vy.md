@@ -1,10 +1,13 @@
 
 # Standard documentation for `Function.print_dimensions`:
 > 
->      Print dimensions of inputs and outputs.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      print_dimensions(self)
 > 
+>    Print dimensions of inputs and outputs.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1vy
 > 
@@ -12,7 +15,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L432
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1093-L1095
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1095-L1097
 > 
 > 
 > 

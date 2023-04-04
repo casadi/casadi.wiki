@@ -3,6 +3,8 @@
 > 
 >      Elementwise division: (x,y) -> x ./ y.
 > 
+>    ::
+> 
 >      rdivide(float x, float y) -> float
 >      rdivide(DM x, DM y) -> DM
 >      rdivide(SX x, SX y) -> SX

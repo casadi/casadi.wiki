@@ -1,28 +1,9 @@
 
-# Standard documentation for `mod`,`fmod`:
+# Standard documentation for `fmod`:
 > 
->      Remainder after division: (x,y) -> mod(x,y)
+>      Remainder after division: (x,y) -> fmod(x,y)
 > 
->      mod(float x, float y) -> float
->      mod(DM x, DM y) -> DM
->      mod(SX x, SX y) -> SX
->      mod(MX x, MX y) -> MX
-> 
-> 
->    Extra doc: https://github.com/casadi/casadi/wiki/L_pq
-> 
->    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_expression.hpp#L595
-> 
->    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_expression.hpp#L595-L597
-> 
-> 
-> 
-> 
->    
-> 
->      Remainder after division: (x,y) -> mod(x,y)
+>    ::
 > 
 >      fmod(float x, float y) -> float
 >      fmod(DM x, DM y) -> DM
@@ -30,13 +11,34 @@
 >      fmod(MX x, MX y) -> MX
 > 
 > 
->    Extra doc: https://github.com/casadi/casadi/wiki/L_pq
+>    This  Function follows the convention of 
+>    https://en.cppreference.com/w/c/numeric/math/fmod
+> 
+>    Notably:
+>    fmod(5,3) -> 2
+> 
+>    fmod(5,-3) -> 2
+> 
+>    fmod(-5,3) -> -2
+> 
+>    fmod(-5,-3) -> -2
+> 
+>    This is equivalent to Python's numpy.fmod and Matlab's rem.
+> 
+>    \seealso remainder
+> 
+>    ::
+> 
+>      Extra doc: https://github.com/casadi/casadi/wiki/L_pq 
+> 
+> 
+> 
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_expression.hpp#L601
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_expression.hpp#L613
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_expression.hpp#L601-L603
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_expression.hpp#L613-L615
 > 
 > 
 > 

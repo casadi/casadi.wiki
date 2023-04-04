@@ -3,6 +3,8 @@
 > 
 >      Round down to nearest integer: x -> floor(x)
 > 
+>    ::
+> 
 >      floor(float x) -> float
 >      floor(DM x) -> DM
 >      floor(SX x) -> SX

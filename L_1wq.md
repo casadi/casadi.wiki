@@ -1,10 +1,13 @@
 
 # Standard documentation for `Function.forward`:
 > 
->      Get a function that calculates  nfwd forward derivatives.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      forward(self, int nfwd) -> Function
 > 
+>    Get a function that calculates  nfwd forward derivatives.
 > 
 > 
 > 
@@ -24,15 +27,13 @@
 >        with the same value, then multiple references to the same function will be returned.
 > 
 > 
-> 
-> 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1wq
 > 
 >    Doc source: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L800
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1077-L1083
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1079-L1085
 > 
 > 
 > 

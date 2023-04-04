@@ -1,10 +1,13 @@
 
 # Standard documentation for `MX.join_primitives`:
 > 
->      Join an expression along symbolic primitives.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      join_primitives(self, [MX] v) -> MX
 > 
+>    Join an expression along symbolic primitives.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_qr
 > 
@@ -12,7 +15,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L317
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L922-L928
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L921-L927
 > 
 > 
 > 

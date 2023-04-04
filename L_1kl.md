@@ -1,10 +1,13 @@
 
 # Standard documentation for `Linsol.rank`:
 > 
->      Matrix rank.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      rank(self, DM A) -> int
 > 
+>     Matrix rank.
 > 
 >    Not available for all solvers
 > 
@@ -14,7 +17,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/linsol.hpp#L126
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/linsol.cpp#L177-L182
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/linsol.cpp#L176-L181
 > 
 > 
 > 

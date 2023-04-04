@@ -3,6 +3,8 @@
 > 
 >      Error function: x -> erf(x)
 > 
+>    ::
+> 
 >      erf(float x) -> float
 >      erf(DM x) -> DM
 >      erf(SX x) -> SX

@@ -3,6 +3,8 @@
 > 
 >      Elementwise exponential: x -> exp(x)
 > 
+>    ::
+> 
 >      exp(float x) -> float
 >      exp(DM x) -> DM
 >      exp(SX x) -> SX

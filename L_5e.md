@@ -1,10 +1,13 @@
 
 # Standard documentation for `DaeBuilder.t`:
 > 
->      Independent variable (usually time)
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      t(self) -> MX
 > 
+>    Independent variable (usually time)
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_5e
 > 

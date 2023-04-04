@@ -1,11 +1,15 @@
 
 # Standard documentation for `Function.jac_sparsity`:
 > 
->      Get, if necessary generate, the sparsity of a single Jacobian block.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      jac_sparsity(self, bool compact) -> [Sparsity]
 >      jac_sparsity(self, int oind, int iind, bool compact) -> Sparsity
 > 
+>    Get, if necessary generate, the sparsity of a single Jacobian 
+>    block.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1wt
 > 
@@ -13,7 +17,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L830
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L909-L915
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L911-L917
 > 
 > 
 > 
@@ -25,6 +29,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get, if necessary generate, the sparsity of all Jacobian blocks.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1ws
@@ -33,7 +38,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L825
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L898-L907
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L900-L909
 > 
 > 
 > 
@@ -48,7 +53,9 @@
 > 
 > 
 > 
->    Get, if necessary generate, the sparsity of a single Jacobian block.
+>    [INTERNAL] 
+>    Get, if necessary generate, the sparsity of a single Jacobian 
+>    block.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1wt
 > 
@@ -56,7 +63,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L830
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L909-L915
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L911-L917
 > 
 > 
 > 

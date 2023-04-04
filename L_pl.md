@@ -3,6 +3,8 @@
 > 
 >      Round up to nearest integer: x -> ceil(x)
 > 
+>    ::
+> 
 >      ceil(float x) -> float
 >      ceil(DM x) -> DM
 >      ceil(SX x) -> SX

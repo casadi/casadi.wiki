@@ -1,10 +1,13 @@
 
 # Standard documentation for `Linsol.neig`:
 > 
->      Number of negative eigenvalues.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      neig(self, DM A) -> int
 > 
+>    Number of negative eigenvalues.
 > 
 >    Not available for all solvers
 > 
@@ -14,7 +17,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/linsol.hpp#L119
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/linsol.cpp#L166-L171
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/linsol.cpp#L165-L170
 > 
 > 
 > 

@@ -1,9 +1,12 @@
 
 # Standard documentation for `Function`:
 > 
->      Function object.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 > 
+>     Function object.
 > 
 >    A  Function instance is a general multiple-input, multiple-output function 
 >    where 
@@ -34,11 +37,12 @@
 >    |                  |                 | directional      |                  |
 >    |                  |                 | derivatives, the |                  |
 >    |                  |                 | condition ad_wei |                  |
->    |                  |                 | ght*nf<=(1-ad_we |                  |
->    |                  |                 | ight)*na is used |                  |
->    |                  |                 | where nf and na  |                  |
->    |                  |                 | are estimates of |                  |
->    |                  |                 | the number of    |                  |
+>    |                  |                 | ght*nf<=(1-      |                  |
+>    |                  |                 | ad_weight)*na is |                  |
+>    |                  |                 | used where nf    |                  |
+>    |                  |                 | and na are       |                  |
+>    |                  |                 | estimates of the |                  |
+>    |                  |                 | number of        |                  |
 >    |                  |                 | forward/reverse  |                  |
 >    |                  |                 | mode directional |                  |
 >    |                  |                 | derivatives      |                  |
@@ -95,6 +99,17 @@
 >    |                  |                 | experimental.    |                  |
 >    |                  |                 | Syntax may break |                  |
 >    |                  |                 | often.           |                  |
+>    +------------------+-----------------+------------------+------------------+
+>    | der_options      | OT_DICT         | Default options  | casadi::Function |
+>    |                  |                 | to be used to    | Internal         |
+>    |                  |                 | populate         |                  |
+>    |                  |                 | forward_options, |                  |
+>    |                  |                 | reverse_options, |                  |
+>    |                  |                 | and              |                  |
+>    |                  |                 | jacobian_options |                  |
+>    |                  |                 | before those     |                  |
+>    |                  |                 | options are      |                  |
+>    |                  |                 | merged in.       |                  |
 >    +------------------+-----------------+------------------+------------------+
 >    | derivative_of    | OT_FUNCTION     | The function is  | casadi::Function |
 >    |                  |                 | a derivative of  | Internal         |
@@ -189,6 +204,11 @@
 >    |                  |                 | mode AD - if     |                  |
 >    |                  |                 | available.       |                  |
 >    |                  |                 | [default: true]  |                  |
+>    +------------------+-----------------+------------------+------------------+
+>    | error_on_fail    | OT_BOOL         | Throw exceptions | casadi::ProtoFun |
+>    |                  |                 | when function    | ction            |
+>    |                  |                 | evaluation fails |                  |
+>    |                  |                 | (default true).  |                  |
 >    +------------------+-----------------+------------------+------------------+
 >    | fd_method        | OT_STRING       | Method for       | casadi::Function |
 >    |                  |                 | finite           | Internal         |
@@ -362,21 +382,21 @@
 >    |                  |                 | outputs          |                  |
 >    |                  |                 | [default: false] |                  |
 >    +------------------+-----------------+------------------+------------------+
->    | print_time       | OT_BOOL         | print            | casadi::Function |
->    |                  |                 | information      | Internal         |
+>    | print_time       | OT_BOOL         | print            | casadi::ProtoFun |
+>    |                  |                 | information      | ction            |
 >    |                  |                 | about execution  |                  |
 >    |                  |                 | time. Implies    |                  |
 >    |                  |                 | record_time.     |                  |
 >    +------------------+-----------------+------------------+------------------+
->    | record_time      | OT_BOOL         | record           | casadi::Function |
->    |                  |                 | information      | Internal         |
+>    | record_time      | OT_BOOL         | record           | casadi::ProtoFun |
+>    |                  |                 | information      | ction            |
 >    |                  |                 | about execution  |                  |
 >    |                  |                 | time, for        |                  |
 >    |                  |                 | retrieval with   |                  |
 >    |                  |                 | stats() .        |                  |
 >    +------------------+-----------------+------------------+------------------+
->    | regularity_check | OT_BOOL         | Throw exceptions | casadi::Function |
->    |                  |                 | when NaN or Inf  | Internal         |
+>    | regularity_check | OT_BOOL         | Throw exceptions | casadi::ProtoFun |
+>    |                  |                 | when NaN or Inf  | ction            |
 >    |                  |                 | appears during   |                  |
 >    |                  |                 | evaluation       |                  |
 >    +------------------+-----------------+------------------+------------------+
@@ -393,8 +413,8 @@
 >    |                  |                 | additional       |                  |
 >    |                  |                 | information      |                  |
 >    +------------------+-----------------+------------------+------------------+
->    | verbose          | OT_BOOL         | Verbose          | casadi::Function |
->    |                  |                 | evaluation  for  | Internal         |
+>    | verbose          | OT_BOOL         | Verbose          | casadi::ProtoFun |
+>    |                  |                 | evaluation  for  | ction            |
 >    |                  |                 | debugging        |                  |
 >    +------------------+-----------------+------------------+------------------+
 > 

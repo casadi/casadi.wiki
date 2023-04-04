@@ -1,20 +1,23 @@
 
 # Standard documentation for `Callback.get_sparsity_in`:
 > 
->      Get the sparsity of an input.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      get_sparsity_in(self, int i) -> Sparsity
 > 
+>    Get the sparsity of an input.
 > 
 >    This function is called during construction.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_oc
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/callback.hpp#L136
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/callback.hpp#L143
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/callback.cpp#L74-L76
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/callback.cpp#L72-L74
 > 
 > 
 > 

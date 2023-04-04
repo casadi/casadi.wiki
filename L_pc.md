@@ -3,6 +3,8 @@
 > 
 >      Inverse hyperbolic tangent: x -> atanh(x)
 > 
+>    ::
+> 
 >      atanh(float x) -> float
 >      atanh(DM x) -> DM
 >      atanh(SX x) -> SX

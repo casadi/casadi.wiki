@@ -1,10 +1,13 @@
 
 # Standard documentation for `DaeBuilder.c`:
 > 
->      Named constants.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      c(self) -> [str]
 > 
+>    Named constants.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_5p
 > 

@@ -1,11 +1,14 @@
 
 # Standard documentation for `Function.index_in`:
 > 
->      Find the index for a string describing a particular entry of an input 
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      index_in(self, str name) -> int
 > 
-> 
+>    Find the index for a string describing a particular entry of an 
+>    input 
 >    scheme.
 > 
 >    example: schemeEntry("x_opt") -> returns NLPSOL_X if 
@@ -18,7 +21,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L333
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L925-L931
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L927-L933
 > 
 > 
 > 

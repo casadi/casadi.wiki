@@ -1,10 +1,13 @@
 
 # Standard documentation for `MX.get_output`:
 > 
->      Get an output.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      get_output(self, int oind) -> MX
 > 
+>    Get an output.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_ql
 > 
@@ -12,7 +15,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L246
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L846-L848
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L845-L847
 > 
 > 
 > 

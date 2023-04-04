@@ -1,10 +1,13 @@
 
 # Standard documentation for `StringSerializer.encode`:
 > 
->      Returns a string that holds the serialized objects.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      encode(self) -> str
 > 
+>    Returns a string that holds the serialized objects.
 > 
 >    As a side effect, this method clears the internal buffer
 > 
@@ -14,7 +17,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/serializer.hpp#L211
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/serializer.cpp#L86-L91
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/serializer.cpp#L85-L90
 > 
 > 
 > 

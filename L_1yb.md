@@ -1,10 +1,13 @@
 
 # Standard documentation for `FunctionBuffer.set_arg`:
 > 
->      Set input buffer for input i.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      set_arg(self, int i, memoryview(ro) a, casadi_int size)
 > 
+>    Set input buffer for input i.
 > 
 >    mem.set_arg(0, memoryview(a))
 > 
@@ -16,7 +19,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L1314
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1882-L1887
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1891-L1896
 > 
 > 
 > 

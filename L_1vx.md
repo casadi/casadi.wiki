@@ -1,10 +1,13 @@
 
 # Standard documentation for `Function.which_depends`:
 > 
->      Which variables enter with some order.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      which_depends(self, str s_in, [str] s_out, int order, bool tr) -> [bool]
 > 
+>    Which variables enter with some order.
 > 
 >    Parameters:
 >    -----------
@@ -21,7 +24,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L425
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1745-L1751
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1753-L1760
 > 
 > 
 > 

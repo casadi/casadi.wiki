@@ -1,10 +1,13 @@
 
 # Standard documentation for `DaeBuilder.alg`:
 > 
->      Algebraic equations.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      alg(self) -> [MX]
 > 
+>    Algebraic equations.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_5i
 > 

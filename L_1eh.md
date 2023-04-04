@@ -1,19 +1,22 @@
 
 # Standard documentation for `conic_out`:
 > 
->      Get output scheme name by index.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      conic_out() -> [str]
 >      conic_out(int ind) -> str
 > 
+>    Get output scheme name by index.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1eh
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/conic.hpp#L92
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/conic.hpp#L91
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/conic.cpp#L92-L101
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/conic.cpp#L91-L100
 > 
 > 
 > 
@@ -25,15 +28,16 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get output scheme name by index.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1eh
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/conic.hpp#L92
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/conic.hpp#L91
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/conic.cpp#L92-L101
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/conic.cpp#L91-L100
 > 
 > 
 > 
@@ -48,15 +52,16 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get QP solver output scheme of QP solvers.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1ef
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/conic.hpp#L67
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/conic.hpp#L66
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/conic.cpp#L67-L71
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/conic.cpp#L66-L70
 > 
 > 
 > 

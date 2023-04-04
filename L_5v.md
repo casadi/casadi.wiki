@@ -1,10 +1,13 @@
 
 # Standard documentation for `DaeBuilder.aux`:
 > 
->      Auxiliary variables: Used e.g. to define functions.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      aux(self) -> [MX]
 > 
+>    Auxiliary variables: Used e.g. to define functions.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_5v
 > 

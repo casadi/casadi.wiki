@@ -1,38 +1,46 @@
 
 # Standard documentation for `Callback.has_jacobian`,`Callback.get_jacobian`:
 > 
->      Return Jacobian of all input elements with respect to all output 
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      has_jacobian(self) -> bool
+> 
+>    Return Jacobian of all input elements with respect to all output
 > 
 >    elements.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_oh
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/callback.hpp#L168
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/callback.hpp#L175
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/callback.cpp#L94-L96
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/callback.cpp#L92-L94
 > 
 > 
 > 
 > 
 >    
 > 
->      Return Jacobian of all input elements with respect to all output 
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      get_jacobian(self, str name, [str] inames, [str] onames, dict opts) -> Function
+> 
+>    Return Jacobian of all input elements with respect to all output
 > 
 >    elements.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_oh
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/callback.hpp#L169
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/callback.hpp#L176
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/callback.cpp#L99-L104
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/callback.cpp#L97-L102
 > 
 > 
 > 

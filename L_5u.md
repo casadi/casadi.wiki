@@ -1,10 +1,13 @@
 
 # Standard documentation for `DaeBuilder.wdef`:
 > 
->      Dependent variables and corresponding definitions.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      wdef(self) -> [MX]
 > 
+>    Dependent variables and corresponding definitions.
 > 
 >    Interdependencies are allowed but must be non-cyclic.
 > 

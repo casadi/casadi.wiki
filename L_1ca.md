@@ -3,6 +3,8 @@
 > 
 >      Inner product of two matrices.
 > 
+>    ::
+> 
 >      dot(DM x, DM y) -> DM
 >      dot(SX x, SX y) -> SX
 >      dot(MX x, MX y) -> MX
@@ -13,10 +15,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1ca
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L560
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L565
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L560-L562
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L565-L567
 > 
 > 
 > 

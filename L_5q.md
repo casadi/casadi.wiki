@@ -1,10 +1,13 @@
 
 # Standard documentation for `DaeBuilder.cdef`:
 > 
->      Definitions of named constants.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      cdef(self) -> [MX]
 > 
+>    Definitions of named constants.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_5q
 > 

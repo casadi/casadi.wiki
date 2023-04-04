@@ -1,10 +1,13 @@
 
 # Standard documentation for `MX.is_eye`:
 > 
->      check if identity
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      is_eye(self) -> bool
 > 
+>    check if identity
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_qu
 > 
@@ -12,7 +15,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L339
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L938-L940
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L937-L939
 > 
 > 
 > 

@@ -3,6 +3,8 @@
 > 
 >      Computes the Moore-Penrose pseudo-inverse.
 > 
+>    ::
+> 
 >      pinv(DM A) -> DM
 >      pinv(SX A) -> SX
 >      pinv(MX A) -> MX
@@ -18,10 +20,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1cu
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L762
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L767
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L762-L765
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L767-L770
 > 
 > 
 > 

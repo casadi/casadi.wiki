@@ -1,10 +1,13 @@
 
 # Standard documentation for `Opti.solver`:
 > 
->      Set a solver.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      solver(self, str solver, dict plugin_options, dict solver_options)
 > 
+>    Set a solver.
 > 
 >    Parameters:
 >    -----------
@@ -30,7 +33,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.hpp#L178
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.cpp#L113-L121
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.cpp#L111-L119
 > 
 > 
 > 

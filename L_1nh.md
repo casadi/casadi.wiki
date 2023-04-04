@@ -1,18 +1,21 @@
 
 # Standard documentation for `dple_n_out`:
 > 
->      Get the number of QP solver outputs.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      dple_n_out() -> int
 > 
+>    Get the number of QP solver outputs.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1nh
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/dple.hpp#L136
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/dple.hpp#L135
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/dple.cpp#L136-L138
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/dple.cpp#L135-L137
 > 
 > 
 > 

@@ -1,10 +1,13 @@
 
 # Standard documentation for `MX.is_minus_one`:
 > 
->      check if zero (note that false negative answers are possible)
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      is_minus_one(self) -> bool
 > 
+>    check if zero (note that false negative answers are possible)
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_qx
 > 
@@ -12,7 +15,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L354
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L954-L956
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L953-L955
 > 
 > 
 > 

@@ -3,6 +3,8 @@
 > 
 >      Calculate Jacobian.
 > 
+>    ::
+> 
 >      jacobian(DM ex, DM arg, dict opts) -> DM
 >      jacobian(SX ex, SX arg, dict opts) -> SX
 >      jacobian(MX ex, MX arg, dict opts) -> MX
@@ -13,10 +15,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1cv
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L794
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L799
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L794-L797
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L799-L802
 > 
 > 
 > 

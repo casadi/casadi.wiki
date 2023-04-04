@@ -3,6 +3,8 @@
 > 
 >      Natural logarithm: x -> log(x)
 > 
+>    ::
+> 
 >      log(float x) -> float
 >      log(DM x) -> DM
 >      log(SX x) -> SX

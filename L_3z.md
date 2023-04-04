@@ -3,6 +3,8 @@
 > 
 >      make a vector
 > 
+>    ::
+> 
 >      vec(Sparsity a) -> Sparsity
 >      vec(DM a) -> DM
 >      vec(SX a) -> SX

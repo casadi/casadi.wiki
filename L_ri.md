@@ -1,18 +1,21 @@
 
 # Standard documentation for `MX.mapping`:
 > 
->      Get an IM representation of a GetNonzeros or SetNonzeros node.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      mapping(self) -> IM
 > 
+>    Get an IM representation of a GetNonzeros or SetNonzeros node.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_ri
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L825
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L866
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L830-L832
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L829-L831
 > 
 > 
 > 

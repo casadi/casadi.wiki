@@ -3,6 +3,8 @@
 > 
 >      Elementwise multiplication: (x,y) -> x .* y.
 > 
+>    ::
+> 
 >      times(float x, float y) -> float
 >      times(DM x, DM y) -> DM
 >      times(SX x, SX y) -> SX

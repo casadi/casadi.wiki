@@ -1,10 +1,13 @@
 
 # Standard documentation for `Opti.copy`:
 > 
->      Get a copy of the.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      copy(self) -> Opti
 > 
+>    Get a copy of the.
 > 
 >    The copy is effectively a deep copy: Updating the state of the copy 
 >    does 
@@ -13,10 +16,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1n
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.hpp#L352
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.hpp#L380
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.cpp#L747-L749
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.cpp#L739-L741
 > 
 > 
 > 

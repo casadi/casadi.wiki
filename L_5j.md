@@ -1,10 +1,13 @@
 
 # Standard documentation for `DaeBuilder.q`:
 > 
->      Quadrature states.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      q(self) -> [str]
 > 
+>    Quadrature states.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_5j
 > 

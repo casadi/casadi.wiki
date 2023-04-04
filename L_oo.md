@@ -3,6 +3,8 @@
 > 
 >      Subtraction: (x,y) -> x - y.
 > 
+>    ::
+> 
 >      minus(float x, float y) -> float
 >      minus(DM x, DM y) -> DM
 >      minus(SX x, SX y) -> SX

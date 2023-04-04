@@ -1,10 +1,13 @@
 
 # Standard documentation for `StringDeserializer.decode`:
 > 
->      Sets the string to deserialize objects from.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      decode(self, str string)
 > 
+>    Sets the string to deserialize objects from.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_7s
 > 
@@ -12,7 +15,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/serializer.hpp#L240
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/serializer.cpp#L92-L97
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/serializer.cpp#L91-L96
 > 
 > 
 > 

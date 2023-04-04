@@ -1,22 +1,25 @@
 
 # Standard documentation for `GenDM_zeros`,`GenSX_zeros`,`GenMX_zeros`:
 > 
->      Create a dense matrix or a matrix with specified sparsity with all 
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      zeros(int nrow, int ncol) -> DM
 >      zeros((int,int) rc) -> DM
 >      zeros(Sparsity sp) -> DM
 > 
->    entries 
->    zero.
+>    Create a dense matrix or a matrix with specified sparsity with 
+>    all 
+>    entries zero.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1dh
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1073
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1087
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1073-L1075
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1087-L1089
 > 
 > 
 > 
@@ -28,17 +31,18 @@
 > 
 > 
 > 
->    Create a dense matrix or a matrix with specified sparsity with all 
->    entries 
->    zero.
+>    [INTERNAL] 
+>    Create a dense matrix or a matrix with specified sparsity with 
+>    all 
+>    entries zero.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1dh
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1069
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1083
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1069-L1071
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1083-L1085
 > 
 > 
 > 
@@ -53,17 +57,18 @@
 > 
 > 
 > 
->    Create a dense matrix or a matrix with specified sparsity with all 
->    entries 
->    zero.
+>    [INTERNAL] 
+>    Create a dense matrix or a matrix with specified sparsity with 
+>    all 
+>    entries zero.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1dh
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1073
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1087
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1073-L1075
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1087-L1089
 > 
 > 
 > 
@@ -78,17 +83,18 @@
 > 
 > 
 > 
->    Create a dense matrix or a matrix with specified sparsity with all 
->    entries 
->    zero.
+>    [INTERNAL] 
+>    Create a dense matrix or a matrix with specified sparsity with 
+>    all 
+>    entries zero.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1dh
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1072
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1086
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1072-L1072
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1086-L1086
 > 
 > 
 > 
@@ -98,22 +104,25 @@
 > 
 >    
 > 
->      Create a dense matrix or a matrix with specified sparsity with all 
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      zeros(int nrow, int ncol) -> SX
 >      zeros((int,int) rc) -> SX
 >      zeros(Sparsity sp) -> SX
 > 
->    entries 
->    zero.
+>    Create a dense matrix or a matrix with specified sparsity with 
+>    all 
+>    entries zero.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1dh
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1073
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1087
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1073-L1075
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1087-L1089
 > 
 > 
 > 
@@ -125,17 +134,18 @@
 > 
 > 
 > 
->    Create a dense matrix or a matrix with specified sparsity with all 
->    entries 
->    zero.
+>    [INTERNAL] 
+>    Create a dense matrix or a matrix with specified sparsity with 
+>    all 
+>    entries zero.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1dh
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1069
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1083
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1069-L1071
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1083-L1085
 > 
 > 
 > 
@@ -150,17 +160,18 @@
 > 
 > 
 > 
->    Create a dense matrix or a matrix with specified sparsity with all 
->    entries 
->    zero.
+>    [INTERNAL] 
+>    Create a dense matrix or a matrix with specified sparsity with 
+>    all 
+>    entries zero.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1dh
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1073
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1087
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1073-L1075
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1087-L1089
 > 
 > 
 > 
@@ -175,17 +186,18 @@
 > 
 > 
 > 
->    Create a dense matrix or a matrix with specified sparsity with all 
->    entries 
->    zero.
+>    [INTERNAL] 
+>    Create a dense matrix or a matrix with specified sparsity with 
+>    all 
+>    entries zero.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1dh
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1072
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1086
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1072-L1072
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1086-L1086
 > 
 > 
 > 
@@ -195,22 +207,25 @@
 > 
 >    
 > 
->      Create a dense matrix or a matrix with specified sparsity with all 
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      zeros(int nrow, int ncol) -> MX
 >      zeros((int,int) rc) -> MX
 >      zeros(Sparsity sp) -> MX
 > 
->    entries 
->    zero.
+>    Create a dense matrix or a matrix with specified sparsity with 
+>    all 
+>    entries zero.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1dh
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1073
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1087
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1073-L1075
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1087-L1089
 > 
 > 
 > 
@@ -222,17 +237,18 @@
 > 
 > 
 > 
->    Create a dense matrix or a matrix with specified sparsity with all 
->    entries 
->    zero.
+>    [INTERNAL] 
+>    Create a dense matrix or a matrix with specified sparsity with 
+>    all 
+>    entries zero.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1dh
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1069
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1083
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1069-L1071
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1083-L1085
 > 
 > 
 > 
@@ -247,17 +263,18 @@
 > 
 > 
 > 
->    Create a dense matrix or a matrix with specified sparsity with all 
->    entries 
->    zero.
+>    [INTERNAL] 
+>    Create a dense matrix or a matrix with specified sparsity with 
+>    all 
+>    entries zero.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1dh
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1073
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1087
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1073-L1075
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1087-L1089
 > 
 > 
 > 
@@ -272,17 +289,18 @@
 > 
 > 
 > 
->    Create a dense matrix or a matrix with specified sparsity with all 
->    entries 
->    zero.
+>    [INTERNAL] 
+>    Create a dense matrix or a matrix with specified sparsity with 
+>    all 
+>    entries zero.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1dh
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1072
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1086
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1072-L1072
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1086-L1086
 > 
 > 
 > 

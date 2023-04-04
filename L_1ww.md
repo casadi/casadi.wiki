@@ -1,10 +1,13 @@
 
 # Standard documentation for `Function.generate_dependencies`:
 > 
->      Export / Generate C code for the dependency function.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      generate_dependencies(self, str fname, dict opts) -> str
 > 
+>    Export / Generate C code for the dependency function.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1ww
 > 
@@ -12,7 +15,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L845
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1140-L1142
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1142-L1144
 > 
 > 
 > 

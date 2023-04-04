@@ -1,16 +1,22 @@
 
 # Standard documentation for `Function.sparsity_in`:
 > 
->      Get sparsity of a given input.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      sparsity_in(self, int ind) -> Sparsity
 >      sparsity_in(self, str iname) -> Sparsity
 > 
+>    Get sparsity of a given input.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1vr
 > 
 >    Doc source: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L373
+> 
+>    Implementation: 
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L967-L973
 > 
 > 
 > 
@@ -22,6 +28,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get sparsity of a given input.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1vr
@@ -30,7 +37,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L372
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L957-L963
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L959-L965
 > 
 > 
 > 
@@ -45,12 +52,16 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Get sparsity of a given input.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1vr
 > 
 >    Doc source: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L373
+> 
+>    Implementation: 
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L967-L973
 > 
 > 
 > 

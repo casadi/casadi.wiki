@@ -1,10 +1,13 @@
 
 # Standard documentation for `MX.sparsity`:
 > 
->      Get an owning reference to the sparsity pattern.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      sparsity(self) -> Sparsity
 > 
+>    Get an owning reference to the sparsity pattern.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_qd
 > 

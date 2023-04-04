@@ -3,6 +3,8 @@
 > 
 >      Logical greater than: (x,y) -> x > y.
 > 
+>    ::
+> 
 >      gt(float x, float y) -> float
 >      gt(DM x, DM y) -> DM
 >      gt(SX x, SX y) -> SX

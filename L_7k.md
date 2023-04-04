@@ -1,9 +1,12 @@
 
 # Standard documentation for `XmlFile`:
 > 
->      XML parser.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 > 
+>    XML parser.
 > 
 >    Can be used for parsing XML files into CasADi data structures.
 > 

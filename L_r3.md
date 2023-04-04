@@ -1,12 +1,15 @@
 
 # Standard documentation for `MX_nan`:
 > 
->      create a matrix with all nan
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      nan(int nrow, int ncol) -> MX
 >      nan((int,int) rc) -> MX
 >      nan(Sparsity sp) -> MX
 > 
+>    create a matrix with all nan
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_r3
 > 
@@ -14,7 +17,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L417
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L567-L569
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L566-L568
 > 
 > 
 > 
@@ -26,6 +29,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    create a matrix with all nan
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_r3
@@ -34,7 +38,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L416
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L563-L565
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L562-L564
 > 
 > 
 > 
@@ -49,6 +53,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    create a matrix with all nan
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_r3
@@ -57,7 +62,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L417
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L567-L569
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L566-L568
 > 
 > 
 > 
@@ -72,6 +77,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    create a matrix with all nan
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_r3
@@ -80,7 +86,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L415
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L571-L573
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L570-L572
 > 
 > 
 > 

@@ -1,10 +1,13 @@
 
 # Standard documentation for `MX.monitor`:
 > 
->      Monitor an expression.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      monitor(self, str comment) -> MX
 > 
+>    Monitor an expression.
 > 
 >    Returns itself, but with the side effect of printing the nonzeros 
 >    along 
@@ -13,10 +16,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_rh
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L817
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L858
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L707-L709
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L706-L708
 > 
 > 
 > 

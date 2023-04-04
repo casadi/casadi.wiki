@@ -1,10 +1,13 @@
 
 # Standard documentation for `MX.serialize`:
 > 
->      Serialize an object.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      serialize(self, casadi::SerializingStream & s)
 > 
+>    Serialize an object.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_qz
 > 
@@ -12,7 +15,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L379
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L803-L805
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L802-L804
 > 
 > 
 > 

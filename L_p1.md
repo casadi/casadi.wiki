@@ -3,6 +3,8 @@
 > 
 >      Square root: x -> sqrt(x)
 > 
+>    ::
+> 
 >      sqrt(float x) -> float
 >      sqrt(DM x) -> DM
 >      sqrt(SX x) -> SX

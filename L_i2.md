@@ -1,32 +1,13 @@
 
 # Standard documentation for `external`:
 > 
->      Load a just-in-time compiled external function.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      external(str name, dict opts) -> Function
 >      external(str name, Importer li, dict opts) -> Function
 >      external(str name, str bin_name, dict opts) -> Function
-> 
-> 
->    File name given
-> 
->    Extra doc: https://github.com/casadi/casadi/wiki/L_i2
-> 
->    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/external.hpp#L42
-> 
->    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/external.cpp#L42-L45
-> 
-> 
-> 
->    .......
-> 
->    ::
-> 
->      external(str name, Importer li, dict opts)
-> 
-> 
 > 
 >    Load a just-in-time compiled external function.
 > 
@@ -42,9 +23,6 @@
 > 
 > 
 > 
->    .............
-> 
-> 
 >    .......
 > 
 >    ::
@@ -53,6 +31,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Load an external function from a shared library.
 > 
 >    Parameters:
@@ -88,6 +67,7 @@
 > 
 > 
 > 
+>    [INTERNAL] 
 >    Load an external function from a shared library.
 > 
 >    Parameters:
@@ -110,6 +90,32 @@
 > 
 >    Implementation: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/external.cpp#L51-L54
+> 
+> 
+> 
+>    .............
+> 
+> 
+>    .......
+> 
+>    ::
+> 
+>      external(str name, Importer li, dict opts)
+> 
+> 
+> 
+>    [INTERNAL] 
+>    Load a just-in-time compiled external function.
+> 
+>    File name given
+> 
+>    Extra doc: https://github.com/casadi/casadi/wiki/L_i2
+> 
+>    Doc source: 
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/external.hpp#L42
+> 
+>    Implementation: 
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/external.cpp#L42-L45
 > 
 > 
 > 

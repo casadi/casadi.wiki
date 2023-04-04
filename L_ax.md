@@ -1,9 +1,12 @@
 
 # Standard documentation for `WeakRef`:
 > 
->      Weak reference type.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 > 
+>    Weak reference type.
 > 
 >    A weak reference to a  SharedObject
 >    Joel Andersson

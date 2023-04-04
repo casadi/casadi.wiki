@@ -1,10 +1,13 @@
 
 # Standard documentation for `MX.n_out`:
 > 
->      Number of outputs.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      n_out(self) -> int
 > 
+>    Number of outputs.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_qk
 > 
@@ -12,7 +15,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L241
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L842-L844
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L841-L843
 > 
 > 
 > 

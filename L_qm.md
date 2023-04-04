@@ -1,10 +1,13 @@
 
 # Standard documentation for `MX.n_dep`:
 > 
->      Get the number of dependencies of a binary  SXElem.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      n_dep(self) -> int
 > 
+>    Get the number of dependencies of a binary  SXElem.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_qm
 > 
@@ -12,7 +15,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.hpp#L251
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L735-L737
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/mx.cpp#L734-L736
 > 
 > 
 > 

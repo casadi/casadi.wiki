@@ -1,10 +1,13 @@
 
 # Standard documentation for `collocation_points`:
 > 
->      Obtain collocation points of specific order and scheme.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      collocation_points(int order, str scheme) -> [float]
 > 
+>    Obtain collocation points of specific order and scheme.
 > 
 >    Parameters:
 >    -----------
@@ -18,10 +21,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1so
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/integration_tools.hpp#L124
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/integration_tools.hpp#L120
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/integration_tools.cpp#L124-L126
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/integration_tools.cpp#L120-L122
 > 
 > 
 > 

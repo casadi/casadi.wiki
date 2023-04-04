@@ -3,6 +3,8 @@
 > 
 >      Construct second-order-convex.
 > 
+>    ::
+> 
 >      soc(DM x, DM y) -> DM
 >      soc(SX x, SX y) -> SX
 >      soc(MX x, MX y) -> MX

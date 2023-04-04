@@ -3,6 +3,8 @@
 > 
 >      Precision variant for elementwise exponential: x -> exp(x)-1.
 > 
+>    ::
+> 
 >      expm1(float x) -> float
 >      expm1(DM x) -> DM
 >      expm1(SX x) -> SX

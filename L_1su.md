@@ -1,11 +1,14 @@
 
 # Standard documentation for `dae_map_semi_expl`:
 > 
->      Turn a reduced DAE into a semi explicit form suitable for CasADi 
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      dae_map_semi_expl(dict:SX dae, dict:SX dae_red) -> (dict:SX , Function OUTPUT, Function OUTPUT)
 >      dae_map_semi_expl(dict:MX dae, dict:MX dae_red) -> (dict:MX , Function OUTPUT, Function OUTPUT)
 > 
+>    Turn a reduced DAE into a semi explicit form suitable for CasADi
 > 
 >    integrator.
 > 
@@ -57,7 +60,8 @@
 > 
 > 
 > 
->    Turn a reduced DAE into a semi explicit form suitable for CasADi 
+>    [INTERNAL] 
+>    Turn a reduced DAE into a semi explicit form suitable for CasADi
 > 
 >    integrator.
 > 
@@ -112,7 +116,8 @@
 > 
 > 
 > 
->    Turn a reduced DAE into a semi explicit form suitable for CasADi 
+>    [INTERNAL] 
+>    Turn a reduced DAE into a semi explicit form suitable for CasADi
 > 
 >    integrator.
 > 

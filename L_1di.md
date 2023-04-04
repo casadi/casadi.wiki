@@ -1,22 +1,25 @@
 
 # Standard documentation for `GenDM_ones`,`GenSX_ones`,`GenMX_ones`:
 > 
->      Create a dense matrix or a matrix with specified sparsity with all 
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      ones(int nrow, int ncol) -> DM
 >      ones((int,int) rc) -> DM
 >      ones(Sparsity sp) -> DM
 > 
->    entries 
->    one.
+>    Create a dense matrix or a matrix with specified sparsity with 
+>    all 
+>    entries one.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1di
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1086
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1100
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1086-L1088
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1100-L1102
 > 
 > 
 > 
@@ -28,17 +31,18 @@
 > 
 > 
 > 
->    Create a dense matrix or a matrix with specified sparsity with all 
->    entries 
->    one.
+>    [INTERNAL] 
+>    Create a dense matrix or a matrix with specified sparsity with 
+>    all 
+>    entries one.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1di
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1082
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1096
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1082-L1084
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1096-L1098
 > 
 > 
 > 
@@ -53,17 +57,18 @@
 > 
 > 
 > 
->    Create a dense matrix or a matrix with specified sparsity with all 
->    entries 
->    one.
+>    [INTERNAL] 
+>    Create a dense matrix or a matrix with specified sparsity with 
+>    all 
+>    entries one.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1di
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1086
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1100
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1086-L1088
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1100-L1102
 > 
 > 
 > 
@@ -78,17 +83,18 @@
 > 
 > 
 > 
->    Create a dense matrix or a matrix with specified sparsity with all 
->    entries 
->    one.
+>    [INTERNAL] 
+>    Create a dense matrix or a matrix with specified sparsity with 
+>    all 
+>    entries one.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1di
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1085
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1099
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1085-L1085
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1099-L1099
 > 
 > 
 > 
@@ -98,22 +104,25 @@
 > 
 >    
 > 
->      Create a dense matrix or a matrix with specified sparsity with all 
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      ones(int nrow, int ncol) -> SX
 >      ones((int,int) rc) -> SX
 >      ones(Sparsity sp) -> SX
 > 
->    entries 
->    one.
+>    Create a dense matrix or a matrix with specified sparsity with 
+>    all 
+>    entries one.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1di
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1086
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1100
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1086-L1088
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1100-L1102
 > 
 > 
 > 
@@ -125,17 +134,18 @@
 > 
 > 
 > 
->    Create a dense matrix or a matrix with specified sparsity with all 
->    entries 
->    one.
+>    [INTERNAL] 
+>    Create a dense matrix or a matrix with specified sparsity with 
+>    all 
+>    entries one.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1di
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1082
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1096
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1082-L1084
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1096-L1098
 > 
 > 
 > 
@@ -150,17 +160,18 @@
 > 
 > 
 > 
->    Create a dense matrix or a matrix with specified sparsity with all 
->    entries 
->    one.
+>    [INTERNAL] 
+>    Create a dense matrix or a matrix with specified sparsity with 
+>    all 
+>    entries one.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1di
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1086
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1100
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1086-L1088
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1100-L1102
 > 
 > 
 > 
@@ -175,17 +186,18 @@
 > 
 > 
 > 
->    Create a dense matrix or a matrix with specified sparsity with all 
->    entries 
->    one.
+>    [INTERNAL] 
+>    Create a dense matrix or a matrix with specified sparsity with 
+>    all 
+>    entries one.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1di
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1085
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1099
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1085-L1085
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1099-L1099
 > 
 > 
 > 
@@ -195,22 +207,25 @@
 > 
 >    
 > 
->      Create a dense matrix or a matrix with specified sparsity with all 
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      ones(int nrow, int ncol) -> MX
 >      ones((int,int) rc) -> MX
 >      ones(Sparsity sp) -> MX
 > 
->    entries 
->    one.
+>    Create a dense matrix or a matrix with specified sparsity with 
+>    all 
+>    entries one.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1di
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1086
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1100
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1086-L1088
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1100-L1102
 > 
 > 
 > 
@@ -222,17 +237,18 @@
 > 
 > 
 > 
->    Create a dense matrix or a matrix with specified sparsity with all 
->    entries 
->    one.
+>    [INTERNAL] 
+>    Create a dense matrix or a matrix with specified sparsity with 
+>    all 
+>    entries one.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1di
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1082
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1096
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1082-L1084
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1096-L1098
 > 
 > 
 > 
@@ -247,17 +263,18 @@
 > 
 > 
 > 
->    Create a dense matrix or a matrix with specified sparsity with all 
->    entries 
->    one.
+>    [INTERNAL] 
+>    Create a dense matrix or a matrix with specified sparsity with 
+>    all 
+>    entries one.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1di
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1086
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1100
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1086-L1088
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1100-L1102
 > 
 > 
 > 
@@ -272,17 +289,18 @@
 > 
 > 
 > 
->    Create a dense matrix or a matrix with specified sparsity with all 
->    entries 
->    one.
+>    [INTERNAL] 
+>    Create a dense matrix or a matrix with specified sparsity with 
+>    all 
+>    entries one.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1di
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1085
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1099
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1085-L1085
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L1099-L1099
 > 
 > 
 > 

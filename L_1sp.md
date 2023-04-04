@@ -1,10 +1,13 @@
 
 # Standard documentation for `collocation_interpolators`:
 > 
->      Obtain collocation interpolating matrices.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      collocation_interpolators([float] tau) -> ([[float]] OUTPUT, [float] OUTPUT)
 > 
+>    Obtain collocation interpolating matrices.
 > 
 >    A collocation method poses a polynomial Pi that interpolates exactly 
 > 
@@ -54,10 +57,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1sp
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/integration_tools.hpp#L193
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/integration_tools.hpp#L189
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/integration_tools.cpp#L193-L235
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/integration_tools.cpp#L189-L231
 > 
 > 
 > 

@@ -1,18 +1,21 @@
 
 # Standard documentation for `expm_n_out`:
 > 
->      Get the number of expm solver outputs.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      expm_n_out() -> int
 > 
+>    Get the number of expm solver outputs.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_rt
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/expm.hpp#L54
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/expm.hpp#L53
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/expm.cpp#L54-L56
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/expm.cpp#L53-L55
 > 
 > 
 > 

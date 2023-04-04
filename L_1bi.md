@@ -3,6 +3,8 @@
 > 
 >      Matrix power x^n.
 > 
+>    ::
+> 
 >      mpower(DM x, DM n) -> DM
 >      mpower(SX x, SX n) -> SX
 >      mpower(MX x, MX n) -> MX

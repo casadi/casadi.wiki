@@ -1,10 +1,13 @@
 
 # Standard documentation for `Function.instruction_input`:
 > 
->      Locations in the work vector for the inputs of the instruction.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      instruction_input(self, int k) -> [int]
 > 
+>    Locations in the work vector for the inputs of the instruction.
 > 
 >    (SXFunction/MXFunction)
 > 
@@ -14,7 +17,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L1047
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1671-L1677
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1679-L1685
 > 
 > 
 > 

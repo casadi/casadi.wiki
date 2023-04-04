@@ -1,10 +1,13 @@
 
 # Standard documentation for `Function.reverse`:
 > 
->      Get a function that calculates  nadj adjoint derivatives.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      reverse(self, int nadj) -> Function
 > 
+>    Get a function that calculates  nadj adjoint derivatives.
 > 
 > 
 > 
@@ -26,15 +29,13 @@
 >        with the same value, then multiple references to the same function will be returned.
 > 
 > 
-> 
-> 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1wr
 > 
 >    Doc source: 
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L820
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1085-L1091
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1087-L1093
 > 
 > 
 > 

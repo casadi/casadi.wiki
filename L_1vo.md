@@ -1,10 +1,13 @@
 
 # Standard documentation for `Function.min_in`:
 > 
->      Get smallest input value.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      min_in(self, int ind) -> float
 > 
+>    Get smallest input value.
 > 
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1vo
 > 
@@ -12,7 +15,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/function.hpp#L356
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1424-L1426
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/function.cpp#L1431-L1433
 > 
 > 
 > 

@@ -1,12 +1,15 @@
 
 # Standard documentation for `dae_init_gen`:
 > 
->      Obtain a generator  Function for producing consistent initial guesses of a 
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      dae_init_gen(dict:SX dae, dict:SX dae_red, str init_solver, dict:DM init_strength, dict init_solver_options) -> Function
 >      dae_init_gen(dict:MX dae, dict:MX dae_red, str init_solver, dict:DM init_strength, dict init_solver_options) -> Function
 > 
->    reduced DAE.
+>    Obtain a generator  Function for producing consistent initial 
+>    guesses of a reduced DAE.
 > 
 >    Parameters:
 >    -----------
@@ -75,8 +78,9 @@
 > 
 > 
 > 
->    Obtain a generator  Function for producing consistent initial guesses of a 
->    reduced DAE.
+>    [INTERNAL] 
+>    Obtain a generator  Function for producing consistent initial 
+>    guesses of a reduced DAE.
 > 
 >    Parameters:
 >    -----------
@@ -148,8 +152,9 @@
 > 
 > 
 > 
->    Obtain a generator  Function for producing consistent initial guesses of a 
->    reduced DAE.
+>    [INTERNAL] 
+>    Obtain a generator  Function for producing consistent initial 
+>    guesses of a reduced DAE.
 > 
 >    Parameters:
 >    -----------

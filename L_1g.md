@@ -1,10 +1,13 @@
 
 # Standard documentation for `Opti.return_status`:
 > 
->      Get return status of solver.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      return_status(self) -> str
 > 
+>    Get return status of solver.
 > 
 > 
 > 
@@ -21,7 +24,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.hpp#L242
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.cpp#L204-L210
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.cpp#L202-L208
 > 
 > 
 > 

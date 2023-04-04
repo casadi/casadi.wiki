@@ -3,6 +3,8 @@
 > 
 >      Return a column-wise summation of elements.
 > 
+>    ::
+> 
 >      sum2(Sparsity x) -> Sparsity
 >      sum2(DM x) -> DM
 >      sum2(SX x) -> SX
@@ -12,10 +14,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_4q
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity_interface.hpp#L547
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity_interface.hpp#L554
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity_interface.hpp#L547-L547
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/sparsity_interface.hpp#L554-L554
 > 
 > 
 > 

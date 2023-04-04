@@ -1,10 +1,13 @@
 
 # Standard documentation for `Opti.minimize`:
 > 
->      Set objective.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 >      minimize(self, MX f)
 > 
+>    Set objective.
 > 
 >    Objective must be a scalar. Default objective: 0 When method is called
 > 
@@ -16,7 +19,7 @@
 >    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.hpp#L133
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.cpp#L84-L90
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/optistack.cpp#L82-L88
 > 
 > 
 > 

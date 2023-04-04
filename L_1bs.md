@@ -3,6 +3,8 @@
 > 
 >      Scaled version of logsumexp.
 > 
+>    ::
+> 
 >      logsumexp(DM a) -> DM
 >      logsumexp(SX a) -> SX
 >      logsumexp(MX a) -> MX
@@ -16,10 +18,10 @@
 >    Extra doc: https://github.com/casadi/casadi/wiki/L_1bs
 > 
 >    Doc source: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L446
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L451
 > 
 >    Implementation: 
->    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L446-L449
+>    https://github.com/casadi/casadi/blob/develop/casadi/core/generic_matrix.hpp#L451-L454
 > 
 > 
 > 

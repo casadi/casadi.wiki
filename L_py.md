@@ -1,9 +1,12 @@
 
 # Standard documentation for `MX`:
 > 
->      MX -  Matrix expression.
+>      [INTERNAL] 
+> 
+>    ::
 > 
 > 
+>     MX -  Matrix expression.
 > 
 >    The  MX class is used to build up trees made up from MXNodes. It is a more 
 > 

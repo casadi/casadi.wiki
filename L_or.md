@@ -3,6 +3,8 @@
 > 
 >      Logical less than: (x,y) -> x < y.
 > 
+>    ::
+> 
 >      lt(float x, float y) -> float
 >      lt(DM x, DM y) -> DM
 >      lt(SX x, SX y) -> SX
