@@ -1,3 +1,60 @@
+# Install
+
+Grab a binary from the table:
+<table>
+  <tr><th></th><th>Windows</th><th>Linux</th><th>Mac classic (High Sierra or above)</th><th>Mac M1</th></tr>
+  <tr>
+    <th>Matlab</th>
+    <td><a href="https://github.com/casadi/casadi/releases/download/3.6.0/casadi-3.6.0-windows64-matlab2018b.zip">R2018b</a> or later</td>
+    <td><a href="https://github.com/casadi/casadi/releases/download/3.6.0/casadi-3.6.0-linux64-matlab2018b.zip">R2018b</a> or later</td>
+    <td><a href="https://github.com/casadi/casadi/releases/download/3.6.0/casadi-3.6.0-osx64-matlab2018b.zip">R2018b</a> or later</td>
+    <td><a href="https://github.com/casadi/casadi/releases/download/3.6.0/casadi-3.6.0-osx_arm64-matlab2018b.zip">R2018b</a> or later</td>
+  </tr>
+  <tr>
+    <th>Octave</th>
+    <td><a href="https://github.com/casadi/casadi/releases/download/3.6.0/casadi-3.6.0-windows64-octave7.3.0.zip">6.2.0</a> or later</td>
+    <td><a href="https://github.com/casadi/casadi/releases/download/3.6.0/casadi-3.6.0-linux64-octave7.3.0.zip">6.2.0</a> or later</td>
+    <td><a href="https://github.com/casadi/casadi/releases/download/3.6.0/casadi-3.6.0-osx64-octave7.3.0.zip">6.2.0</a> or later</td>
+    <td><a href="https://github.com/casadi/casadi/releases/download/3.6.0/casadi-3.6.0-osx_arm64-octave7.3.0.zip">6.2.0</a> or later</td>
+  </tr>
+  <tr>
+    <th>Python</th>
+    <td colspan="4"><code>pip install casadi</code> (needs <code>pip -V</code>>=8.1)</td>
+  </tr>
+</table>
+
+For Matlab/Octave, unzip in your home directory and adapt the path:
+<pre>
+<code>
+addpath('&lt;yourpath>/casadi-3.6.0-windows64-matlab2018b')
+</code>
+</pre>
+
+Check your installation:
+<table>
+<tr><th>Matlab/Octave</th><th>Python</th><tr>
+<tr><td>
+<pre>
+<code>
+import casadi.*
+x = MX.sym('x')
+disp(jacobian(sin(x),x))
+</code>
+</pre>
+</td><td>
+
+<pre>
+<code>
+from casadi import *
+x = MX.sym("x")
+print(jacobian(sin(x),x))
+</code>
+</pre>
+</td></tr>
+</table>
+
+Get started with the [example pack](https://github.com/casadi/casadi/releases/download/3.6.0/casadi-example_pack-v3.6.0.zip).
+
 # Troubleshooting
 
  * KNITRO on linux crashes with a segmentation fault without `LD_PRELOAD=<knitro_lin_path>/libiomp5.so`.
