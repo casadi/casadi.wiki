@@ -1,4 +1,11 @@
-# Symbolic expressions
+# Troubleshooting
+
+ * KNITRO on linux crashes with a segmentation fault without `LD_PRELOAD=<knitro_lin_path>/libiomp5.so`.
+ * Callbacks with one argument are broken in Matlab CasADi
+
+# Release notes
+
+## Symbolic expressions
  * Added SX/MX/DM operations [#1595](https://github.com/casadi/casadi/issues/1595):
     * `hypot(x,y) = sqrt(x*x+y*y)`
     * `log1p(x) = log(1+x)`
@@ -12,7 +19,7 @@
  * **breaking** CasADi-Matlab `mod` has been renamed to `rem`, because its numerical behaviour is like the builtin-Matlab `rem`. The builtin-Matlab `mod` has no CasADi counterpart. CasADi-Python `mod` has been removed, because its numerical behaviour is not like `numpy.mod`. [#2767](https://github.com/casadi/casadi/issues/2767). `numpy.mod` has no counterpart in CasADi; only `fmod` is equivalent.
  * DAE index reduction support (Pantelides structural algorithm) See https://github.com/casadi/casadi/blob/3.6.0/docs/examples/python/dae_reduced_index.py
  * Fixed flaw in codegen with MX if_else
-## Common subexpression elimination
+### Common subexpression elimination
  * Added Common Subexpression Elimination [#1540](https://github.com/casadi/casadi/issues/1540) for MX and SX.
   CasADi can now efficiently eliminate redundant computation by inspecting an expression graph and removing redundant nodes.
 
@@ -50,7 +57,7 @@ output[0][0] = @1
 
 The technique scales favorably for large graphs.
 
-## Triangular solve triangular solve nodes in MX
+### Triangular solve triangular solve nodes in MX
 MX how has atomic support for solving upper and lower triangular linear systems without allocating any linear solver instance. The operation handles the case with unity diagonal separately for efficiency and supports C code generation. To use the feature, call `casadi.solve(A, b)` (Python or MATLAB/Octave)
 ```python
 # Python
@@ -68,7 +75,7 @@ casadi::MX x = solve(A, b);  // for argument-dependent lookup, alternatively cas
 Cf. [#2688](https://github.com/casadi/casadi/issues/2688).
 
 
-# Function
+## Function
  * **breaking** `SX`/`MX` `Function` construction with free variables (i.e. symbols used in the output expressions that are not declared as inputs) now fails immediately unless the `allow_free` option is used.
  * **breaking** `SX`/`MX` `Function` construction now fails if there are duplicates in input names or output names, unless the `allow_duplicate_io_names` option is used [#2604](https://github.com/casadi/casadi/issues/2604).
  * **breaking** Serialization: files saved with CasADi 3.5.5 will load in CasADi 3.6.0 (unittested), except for Functions that include a 'mumps' linear solver since serialization of this solver was deficient, and except for Functions that include an Integrator.
@@ -81,18 +88,18 @@ Sparsity get_jac_sparsity(casadi_int oind, casadi_int iind, bool symmetric) cons
  * `Function.find_function` Can be used to retrieve Functions in a hierarchy.
  * Avoid truncation in printing [#2452](https://github.com/casadi/casadi/issues/2452)
 
-# Code-generation
+## Code-generation
  * `Function` objects with an `external` call can now be codegenerated.
  * `mmin`/`mmax` now support codegeneration
  
-# Solvers/plugins
+## Solvers/plugins
  * `nlpsol`/`Opti.solver` can now take an option 'detect_simple_bounds' (default `False`) that will promote general constraints to simple bounds (lbx/ubx).
  * Added SPRAL linear solver for Ipopt
  * Added QP solvers HPIPM, Proxqp, Highs
  * CPLEX interface will dynamically load `libcplex<CPLEX_VERSION>`, where CPLEX_VERSION is read from environmental variables. Same strategy for `Gurobi`.
  * SqpMethod Eigen-reflect/eigen-clip incorrect [#2896](https://github.com/casadi/casadi/issues/2896)
 
-## Generalized integrator support
+### Generalized integrator support
 The `Integrator` class, which solves initial-value problems in ODEs and DAEs has been thoroughly refactored. Changes include:
  * The integrator class now has a much more mature support for returning the IVP solution at multiple time points. It can now be obtained by providing a time grid to the `integrator` constructor. Unlike before, this support should now work in combination with forward/adjoint sensitivity analysis (to any order) and sparsity pattern calculations. Cf. [#2823](https://github.com/casadi/casadi/issues/2823).
  * The integrator class now includes support for a piecewise constant control (`u`). The interface will keep track of changes to `u` and avoid integrating past such changes; for the Sundials (CVODES/IDAS) interfaces by setting a "stop time", for fixed step integrators by aligning the integration points with the grid points. Cf. [#3025](https://github.com/casadi/casadi/issues/3025). Development versions of CasADi included support for this in a dedicated class, called `Simulator`, but this class has now been removed and the functionality has been ported to the `Integrator` class.
@@ -101,12 +108,12 @@ The `Integrator` class, which solves initial-value problems in ODEs and DAEs has
  * The `backward states` are no longer part of the DAE formulation. They are now derived from a user specified number of sensitivity equations (`nadj`). This is a slight restriction in the possible problem formulations, but on the other hand allows for a much better exploitation of adjoint sensitivity structure. The the backward states remain in the integrator class function inputs and outputs, but have now been renamed to align with their meaning; `adj_xf` means the adjoint seeds corresponding to `xf` (before they were called `rx0`), `adj_p` are the adjoint sensitivities corresponding to `p` (before called `rqf` and so on.
 * An option `scale_abstol` has been added to the Sundials integrators. If this is set to true, nominal values for the differential state and algebraic variables will be passed on to the solver. Cf. [#3046](https://github.com/casadi/casadi/issues/3046)
 
-# Function factory
+## Function factory
  * **breaking*** Hessian blocks are now symmetric by default instead of returning only the upper triangular part. Prefix with `triu:` to get the old behavior.
  * **breaking** Multiple Jacobian and/or Hessian blocks can now be calculated more efficiently. Rather than calculating the blocks separately, calculation is done for multiple blocks at once, whenever possible.
    Cf. [#2696](https://github.com/casadi/casadi/issues/2696).
 
-# DaeBuilder / FMI interoperability
+## DaeBuilder / FMI interoperability
 
 * The dependent parameters `d` and local dependent variables `w` have been replaced by the single dependent variables `v`.
 * The DaeBuilder::create function has been reimplemented and now uses the updated Function::factory support (above).
@@ -114,26 +121,26 @@ The `Integrator` class, which solves initial-value problems in ODEs and DAEs has
 * New binary interface to standard FMI, including analytic validated first derivatives and validated hybrid second derivatives, cf. [#2779](https://github.com/casadi/casadi/issues/2779)
 * The Integrator class has been refactored to efficiently support non-symbolic DAEs, including from FMI - see below.
 
-# Binaries
+## Binaries
  * Adding Python interfaces for versions 3.10 and 3.11 
  * Adding builds for Mac silicon
  * Octave interface will now dynamically couple with the correct versioned `octaveinterp` version, such that the new binaries work with future releases of Octave that increment the `octaveinterp` ABI version number.
 
-# CLI
- * There is now a casadi command line interface, `casadi-cli`. At the moment, functionality is very limited, just `eval_dump`, to evaluate Function that have been dumped to the disk (options `dump`,`dump_in`)
+## CLI
+ * There is now a CasADi command line interface, `casadi-cli`. At the moment, functionality is very limited, just `eval_dump`, to evaluate Function that have been dumped to the disk (options `dump`,`dump_in`)
 
-# Documentation
+## Documentation
  * There was a substantial effort to create an onboarding guide: https://github.com/casadi/casadi/wiki/Onboarding-Guide
 
-# Building
+## Building
  * Source builds are no longer dependent on SWIG since Python and Matlab interface files generated by SWIG are now shipped in source archives.
  * Source builds can now build and integrate a range third-party open-source solver automatically. E.g. `-DWITH_IPOPT=ON -DWITH_BUILD_REQUIRED=ON`
  * Source builds can now use mockups for a range of third-party commercial solvers. E.g. `-DWITH_CPLEX=ON -DWITH_MOCKUP_CPLEX=ON`
  * Source packages for python `pip` are now available
 
-# Plugin versions used in binaries
+## Plugin versions used in binaries
 
-## 3.6.0
+### 3.6.0
 
  * dynamic-loading, Compile with support for dynamic loading of FMU libraries
  * sundials-interface, Interface to the ODE/DAE integrator suite SUNDIALS.
@@ -183,5 +190,3 @@ The `Integrator` class, which solves initial-value problems in ODEs and DAEs has
  * highs-interface, Interface to the MILP / QP solver HiGHS.
  * proxqp-interface, Interface to QP solver PROXQP.
  * ampl-interface, Interface to the AMPL solver library.
-
-KNITRO on linux crashes with a segmentation fault without `LD_PRELOAD=<knitro_lin_path>/libiomp5.so`.
