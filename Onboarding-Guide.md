@@ -3,9 +3,10 @@ This a cookbook/list of how-to's. Feel free to add more.
 ## List of sources of information regarding CasADi
 
 - [📖 CasADi documentation](https://web.casadi.org/docs/)
-- [📖 CasADi Python API](https://web.casadi.org/python-api/index2.html) with links to editable wiki pages for each function
-- [📖 CasADi user's guide PDF](http://casadi.sourceforge.net/users_guide/casadi-users_guide.pdf)
+- [📖 CasADi Python API](https://web.casadi.org/python-api/index.html) with links to editable wiki pages for each function
+- [📖 CasADi user's guide PDF](https://github.com/casadi/casadi/releases/download/3.6.0/casadi-users_guide-v3.6.0.pdf)
 - [⏯ A video training course by Joris Gillis](https://yacoda-training.teachable.com/)
+- [⏯ A youtube channel](https://www.youtube.com/@jorisgillis4017)
 - [📔 Workshop course materials](https://web.casadi.org/events/)
 - [[FAQ: courses that use CasADi]]
 - [[FAQ: a list of papers, presentations by the CasADi authors]]
