@@ -53,6 +53,7 @@ Related: [⏯ JIT](https://yacoda-training.teachable.com/courses/1293195/lecture
 - [[FAQ: How to print an object with details? (str)]]
 - [[FAQ: How to interpret the printout of an expression graph?]]
 - [[FAQ: How to print values of a subexpression during optimization? (printme)]]
+- [[FAQ: How to debug regressions in numerical solvers when updating CasADi?]]
 
 ## Hangs 
 
