@@ -1,0 +1,1 @@
+The .github/workflow/binaries.yml github action should be enough to automatically get binaries. You may need to enable Github Actions for your fork first.
