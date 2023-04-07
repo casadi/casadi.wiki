@@ -1,0 +1,1 @@
+* `-DWITH_IPOPT=ON` will create an interface to an existing Ipopt installation. To obtain such installation with a package manager you can look [here](InstallationLinux#installing-ipopt-recommended-if-you-plan-to-solve-optimal-control-problems). Alternatively, you may specify additionally `-DWITH_BUILD_IPOPT=ON`. This will automatically download and install Ipopt.
