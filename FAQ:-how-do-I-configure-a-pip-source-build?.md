@@ -1,4 +1,4 @@
-CasADi >3.6.0 offers pip source pacakages.
+CasADi >=3.6.0 offers pip source pacakages.
 `pip install --verbose casadi` will provide more insight.
 
 Use [[FAQ: what cmake build options/build flags should I use?]] to collect a list of build options, e.g. `-DWITH_IPOPT=ON` and `-DWITH_BUILD_IPOPT=ON`.
