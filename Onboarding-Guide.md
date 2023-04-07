@@ -23,7 +23,7 @@ This a cookbook/list of how-to's. Feel free to add more.
 
 # Builds
  - [[FAQ: how can I generate my own binaries on my CasADi fork?]]
- - [[FAQ: what cmake build options should I use?]]
+ - [[FAQ: what cmake build options/build flags should I use?]]
 
 # Speedup 
 
