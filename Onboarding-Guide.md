@@ -62,6 +62,7 @@ Related: [⏯ JIT](https://yacoda-training.teachable.com/courses/1293195/lecture
 - [[FAQ: Ipopt hangs, how to debug it?]]
 - [[FAQ: In MATLAB I cannot stop the optimization with Ctrl+C, what to do?]]  
 - [[FAQ: How to debug it if the optimization would hang?]]  
+- [[FAQ: How to resolve: MUMPS returned INFO ... and requires more memory, reallocating]]  
 
 ## Error messages
 - [[FAQ: cannot evaluate ... since variables ... are free]]  
