@@ -27,3 +27,5 @@ solver(x0=0)
 ```
 Do this both for old and new CasADi in different folders (or use `dump_dir`) and do a diff between those directories (e.g. using `meld`).
 If CasADi provides identical sparsity and numerical values for typical outputs of the first iteration (e.g. `nlp_grad_f.000000.out.f.mtx`), you should look at the release notes of the third party solvers for possible explanations.
+
+**warning**: In 3.6.0 and up, Function outputs that are not used (passed a null pointer internally) evaluate to `nan` instead of earlier `0`. E.g. Ipopt `nlp_grad_f` has two outputs, `f` and `grad_f_x`. The `f` output is not used internally, so will be logged as `nan`.
