@@ -5,17 +5,17 @@ Grab a binary from the table:
   <tr><th></th><th>Windows</th><th>Linux</th><th>Mac classic (High Sierra or above)</th><th>Mac M1</th></tr>
   <tr>
     <th>Matlab</th>
-    <td><a href="https://github.com/casadi/casadi/releases/download/3.6.0/casadi-3.6.0-windows64-matlab2018b.zip">R2018b</a> or later</td>
-    <td><a href="https://github.com/casadi/casadi/releases/download/3.6.0/casadi-3.6.0-linux64-matlab2018b.zip">R2018b</a> or later</td>
-    <td><a href="https://github.com/casadi/casadi/releases/download/3.6.0/casadi-3.6.0-osx64-matlab2018b.zip">R2018b</a> or later</td>
-    <td><a href="https://github.com/casadi/casadi/releases/download/3.6.0/casadi-3.6.0-osx_arm64-matlab2018b.zip">R2018b</a> or later</td>
+    <td><a href="https://github.com/casadi/casadi/releases/download/3.6.2/casadi-3.6.2-windows64-matlab2018b.zip">R2018b</a> or later</td>
+    <td><a href="https://github.com/casadi/casadi/releases/download/3.6.2/casadi-3.6.2-linux64-matlab2018b.zip">R2018b</a> or later</td>
+    <td><a href="https://github.com/casadi/casadi/releases/download/3.6.2/casadi-3.6.2-osx64-matlab2018b.zip">R2018b</a> or later</td>
+    <td><a href="https://github.com/casadi/casadi/releases/download/3.6.2/casadi-3.6.2-osx64-matlab2018b.zip">R2020b</a> or later (normal Matlab)<br/><a href="https://github.com/casadi/casadi/releases/download/3.6.2/casadi-3.6.2-osx_arm64-matlab2018b.zip">R2018b</a> or later (<a href="https://nl.mathworks.com/support/apple-silicon-r2022b-beta.html">Open Beta</>)</td>
   </tr>
   <tr>
     <th>Octave</th>
-    <td><a href="https://github.com/casadi/casadi/releases/download/3.6.0/casadi-3.6.0-windows64-octave7.3.0.zip">6.2.0</a> or later</td>
-    <td><a href="https://github.com/casadi/casadi/releases/download/3.6.0/casadi-3.6.0-linux64-octave7.3.0.zip">6.2.0</a> or later</td>
-    <td><a href="https://github.com/casadi/casadi/releases/download/3.6.0/casadi-3.6.0-osx64-octave7.3.0.zip">6.2.0</a> or later</td>
-    <td><a href="https://github.com/casadi/casadi/releases/download/3.6.0/casadi-3.6.0-osx_arm64-octave7.3.0.zip">6.2.0</a> or later</td>
+    <td><a href="https://github.com/casadi/casadi/releases/download/3.6.2/casadi-3.6.2-windows64-octave7.3.0.zip">6.2.0</a> or later</td>
+    <td><a href="https://github.com/casadi/casadi/releases/download/3.6.2/casadi-3.6.2-linux64-octave7.3.0.zip">6.2.0</a> or later</td>
+    <td><a href="https://github.com/casadi/casadi/releases/download/3.6.2/casadi-3.6.2-osx64-octave7.3.0.zip">6.2.0</a> or later</td>
+    <td><a href="https://github.com/casadi/casadi/releases/download/3.6.2/casadi-3.6.2-osx_arm64-octave7.3.0.zip">6.2.0</a> or later</td>
   </tr>
   <tr>
     <th>Python</th>
@@ -26,7 +26,7 @@ Grab a binary from the table:
 For Matlab/Octave, unzip in your home directory and adapt the path:
 <pre>
 <code>
-addpath('&lt;yourpath>/casadi-3.6.0-windows64-matlab2018b')
+addpath('&lt;yourpath>/casadi-3.6.2-windows64-matlab2018b')
 </code>
 </pre>
 
@@ -53,7 +53,8 @@ print(jacobian(sin(x),x))
 </td></tr>
 </table>
 
-Get started with the [example pack](https://github.com/casadi/casadi/releases/download/3.6.0/casadi-example_pack-v3.6.0.zip).
+Get started with the [example pack](https://github.com/casadi/casadi/releases/download/3.6.2/casadi-example_pack-v3.6.2.zip). Onboarding pointers have been gathered by the community at our [wiki](https://github.com/casadi/casadi/wiki/Onboarding-Guide).
+
 
 # Troubleshooting
 
@@ -144,6 +145,7 @@ Sparsity get_jac_sparsity(casadi_int oind, casadi_int iind, bool symmetric) cons
 ```
  * `Function.find_function` Can be used to retrieve Functions in a hierarchy.
  * Avoid truncation in printing [#2452](https://github.com/casadi/casadi/issues/2452)
+ * **breaking**: Function outputs that are not used (passed a null pointer internally) will be logged (`dump_in` option ) as `nan` instead of earlier `0`. E.g. Ipopt `nlp_grad_f` has two outputs, `f` and `grad_f_x`. The `f` output is not used internally, so will be logged as `nan`.
 
 ## Code-generation
  * `Function` objects with an `external` call can now be codegenerated.
@@ -164,6 +166,8 @@ The `Integrator` class, which solves initial-value problems in ODEs and DAEs has
  * **breaking** The options `t0`, `tf`, `output_t0` and `grid` have been deprecated and will result in a warning if used. Instead, the user can provide equivalent information via the `integrator` constructor, cf. previous point.
  * The `backward states` are no longer part of the DAE formulation. They are now derived from a user specified number of sensitivity equations (`nadj`). This is a slight restriction in the possible problem formulations, but on the other hand allows for a much better exploitation of adjoint sensitivity structure. The the backward states remain in the integrator class function inputs and outputs, but have now been renamed to align with their meaning; `adj_xf` means the adjoint seeds corresponding to `xf` (before they were called `rx0`), `adj_p` are the adjoint sensitivities corresponding to `p` (before called `rqf` and so on.
 * An option `scale_abstol` has been added to the Sundials integrators. If this is set to true, nominal values for the differential state and algebraic variables will be passed on to the solver. Cf. [#3046](https://github.com/casadi/casadi/issues/3046)
+
+See "multipoint_simulation" in the example pack for a good starting point.
 
 ## Function factory
  * **breaking*** Hessian blocks are now symmetric by default instead of returning only the upper triangular part. Prefix with `triu:` to get the old behavior.
@@ -247,3 +251,11 @@ The `Integrator` class, which solves initial-value problems in ODEs and DAEs has
  * highs-interface, Interface to the MILP / QP solver HiGHS.
  * proxqp-interface, Interface to QP solver PROXQP.
  * ampl-interface, Interface to the AMPL solver library.
+
+## Changes in 3.6.2
+ * Various bugfixes and patches https://github.com/casadi/casadi/milestone/24?closed=1
+ * **breaking** serialization of integrator is not compatible with 3.6.0 due to bugfixes
+ * git: `master` branch has been renamed to `main`, and has different semantics: it will be the branch where new features are added regularly before they become an official release. Latest official release is available as `latest` branch.
+
+## Changes in 3.6.2
+ * Various bugfixes and patches https://github.com/casadi/casadi/milestone/25?closed=1
