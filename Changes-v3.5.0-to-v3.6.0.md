@@ -259,3 +259,4 @@ See "multipoint_simulation" in the example pack for a good starting point.
 
 ## Changes in 3.6.2
  * Various bugfixes and patches https://github.com/casadi/casadi/milestone/25?closed=1
+ * **breaking** serialization of integrator is not compatible with 3.6.0 or 3.6.1 due to bugfixes
