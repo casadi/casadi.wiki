@@ -8,7 +8,7 @@ Grab a binary from the table:
     <td><a href="https://github.com/casadi/casadi/releases/download/3.6.2/casadi-3.6.2-windows64-matlab2018b.zip">R2018b</a> or later</td>
     <td><a href="https://github.com/casadi/casadi/releases/download/3.6.2/casadi-3.6.2-linux64-matlab2018b.zip">R2018b</a> or later</td>
     <td><a href="https://github.com/casadi/casadi/releases/download/3.6.2/casadi-3.6.2-osx64-matlab2018b.zip">R2018b</a> or later</td>
-    <td><a href="https://github.com/casadi/casadi/releases/download/3.6.2/casadi-3.6.2-osx64-matlab2018b.zip">R2020b</a> or later (normal Matlab)<br/><a href="https://github.com/casadi/casadi/releases/download/3.6.2/casadi-3.6.2-osx_arm64-matlab2018b.zip">R2018b</a> or later (<a href="https://nl.mathworks.com/support/apple-silicon-r2022b-beta.html">Open Beta</>)</td>
+    <td><a href="https://github.com/casadi/casadi/releases/download/3.6.2/casadi-3.6.2-osx64-matlab2018b.zip">R2020b</a> or later (normal Matlab)<br/><a href="https://github.com/casadi/casadi/releases/download/3.6.2/casadi-3.6.2-osx_arm64-matlab2018b.zip">R2018b</a> or later (<a href="https://nl.mathworks.com/support/apple-silicon-r2022b-beta.html">Open Beta</a>)</td>
   </tr>
   <tr>
     <th>Octave</th>
