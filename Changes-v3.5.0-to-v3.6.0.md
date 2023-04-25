@@ -55,12 +55,6 @@ print(jacobian(sin(x),x))
 
 Get started with the [example pack](https://github.com/casadi/casadi/releases/download/3.6.2/casadi-example_pack-v3.6.2.zip). Onboarding pointers have been gathered by the community at our [wiki](https://github.com/casadi/casadi/wiki/Onboarding-Guide).
 
-
-# Troubleshooting
-
- * KNITRO on linux crashes with a segmentation fault without `LD_PRELOAD=<knitro_lin_path>/libiomp5.so`.
- * Callbacks with one argument are broken in Matlab CasADi
-
 # Release notes
 
 ## Symbolic expressions
@@ -252,7 +246,7 @@ See "multipoint_simulation" in the example pack for a good starting point.
  * proxqp-interface, Interface to QP solver PROXQP.
  * ampl-interface, Interface to the AMPL solver library.
 
-## Changes in 3.6.2
+## Changes in 3.6.1
  * Various bugfixes and patches https://github.com/casadi/casadi/milestone/24?closed=1
  * **breaking** serialization of integrator is not compatible with 3.6.0 due to bugfixes
  * git: `master` branch has been renamed to `main`, and has different semantics: it will be the branch where new features are added regularly before they become an official release. Latest official release is available as `latest` branch.
@@ -260,3 +254,9 @@ See "multipoint_simulation" in the example pack for a good starting point.
 ## Changes in 3.6.2
  * Various bugfixes and patches https://github.com/casadi/casadi/milestone/25?closed=1
  * **breaking** serialization of integrator is not compatible with 3.6.0 or 3.6.1 due to bugfixes
+
+
+# Troubleshooting
+
+ * KNITRO on linux crashes with a segmentation fault without `LD_PRELOAD=<knitro_lin_path>/libiomp5.so`.
+ * Callbacks with one argument are broken in Matlab CasADi
