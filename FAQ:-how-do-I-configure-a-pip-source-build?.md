@@ -7,6 +7,6 @@ Remove the previous pip build with `pip uninstall casadi.`
 
 Run `pip install --verbose casadi` again in a context with `CASADI_SETUP_CMAKE_ARGS` defined as a newline-separated list of build options. e.g. in Linux/Mac:
 ```bash
-export CASADI_SETUP_CMAKE_ARGS="-DWITH_IPOPT=ON\n-DWITH_BUILD_IPOPT=ON"
+export CASADI_SETUP_CMAKE_ARGS="-DWITH_BUILD_IPOPT=ON\n-DWITH_IPOPT=ON"
 pip install --verbose casadi
 ```
