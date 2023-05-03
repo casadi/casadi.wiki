@@ -5,8 +5,17 @@ Use [[FAQ: what cmake build options/build flags should I use?]] to collect a lis
 
 Remove the previous pip build with `pip uninstall casadi.`
 
+
+### Up to CasADi 3.6.2:
 Run `pip install --verbose casadi` again in a context with `CASADI_SETUP_CMAKE_ARGS` defined as a newline-separated list of build options. e.g. in Linux/Mac:
 ```bash
-export CASADI_SETUP_CMAKE_ARGS="-DWITH_BUILD_IPOPT=ON\n-DWITH_IPOPT=ON"
+export CASADI_SETUP_CMAKE_ARGS="-DWITH_BUILD_IPOPT=ON\n-DWITH_IPOPT=ON\n-DWITH_BUILD_REQUIRED=ON"
+pip install --verbose casadi
+```
+
+### From CasADi 3.6.3 onwards:
+Run `pip install --verbose casadi` again in a context with `CASADI_SETUP_CMAKE_ARGS` defined as a semicolon-separated list of build options. e.g. in Linux/Mac:
+```bash
+export CASADI_SETUP_CMAKE_ARGS="-DWITH_BUILD_IPOPT=ON;-DWITH_IPOPT=ON;-DWITH_BUILD_REQUIRED=ON"
 pip install --verbose casadi
 ```
