@@ -2,6 +2,8 @@ Use the `discrete` option to specify which of your decision variables is discret
 As value of the option, use a vector of booleans (Matlab) or list of booleans (Python).
 This list/vector needs to be as long as there are (scalarized) decision variables.
 
+For example, to have a binary variable $x$, set constraints $0 <= x <= 1$ and make the corresponding entry of 'discrete' true. 
+
 Supported plugins, as of 3.5.1:
 
 Nlpsol:
