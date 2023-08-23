@@ -3,6 +3,7 @@
 NaN are typically produced by division-by-zero or functions evaluated outside their domain (e.g. square root of a negative number, arcsin of a number greater than 1, logarithm of a negative number, ...).
 
 ## At iteration 0
+Typical error message: `Error evaluating Jacobian of equality constraints at user provided starting point.`
 The following is a very common case:
 
 Suppose you have decision variables `x`,`y` and a constraint that `[x y]` should lie on the outside of a circle:
