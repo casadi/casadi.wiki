@@ -40,5 +40,5 @@ If you suspect `sqrt(xˆ2+yˆ2)`to be a problem, you could monitor it: replace i
 
 The error message typically tells you row and column of the constraint Jacobian.
 Rows correspond to constraints (scalarized) and columns to variables (scalarized).
-If you were using `Opti`, you m ay use `c_describe`/`g_describe` to find out the line number in your code of where the offending variable and constraint are defined.
+If you were using `Opti`, you m ay use `x_describe`/`g_describe` to find out the line number in your code of where the offending variable and constraint are defined.
 
