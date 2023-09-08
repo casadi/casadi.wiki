@@ -4,6 +4,10 @@ It allows you to print out a number during the function evaluation of the graph.
 
 See an example here: 
 
+The syntax `expr = expr.printme(identifier)` will cause any Function or solver that contains expr to print out numerical values during each evaluation. 'identifier' is an integer of choice that you may use to disambiguate between several printme statements. This operation works both in SX and MX, and prints out each nonzero of a sparse matrix expression individually.
+
+There is a related syntax `expr=expr.monitor(label)` that can be used in MX to print out numerical values as a proper sparse matrix. 
+
 http://casadi.sourceforge.net/api/internal/d3/d2b/misc_2printme_8py-example.html
 
 Example printout that you might get:
