@@ -84,9 +84,9 @@ export PATH=/opt/ibm/ILOG/CPLEX_Studio1263/concert/include:/opt/ibm/ILOG/CPLEX_S
 
 ## Building CasADi from sources
 
-Check out CasADi from GitHub. We recommend you to check out the latest release, which is to be found in the `master` branch:
+Check out CasADi from GitHub. We recommend you to check out the latest release, which is to be found in the `main` branch:
 ```
-git clone https://github.com/casadi/casadi.git -b master casadi
+git clone https://github.com/casadi/casadi.git -b main casadi
 ```
 For developers, or to get the latest bug fixes, there is also the `develop` branch, which is where the actual development takes place. Finally, there is the `tested` branch which contains the latest development version that has undergone and passed nightly testing.
 
