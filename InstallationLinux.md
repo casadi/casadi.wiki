@@ -5,9 +5,12 @@ If you just want to evaluate CasADi quickly, use [a binary install](http://insta
 * To get started quickly, start off by grabbing as many dependencies as possible from repositories.
  - Ubuntu: ` sudo apt-get install gcc g++ gfortran git cmake liblapack-dev pkg-config --install-recommends `
  - Fedora: ` sudo yum install gcc gcc-c++ gcc-gfortran git cmake lapack-devel `
-* To compile the Python interface, you also need SWIG and a decent Python installation:
- - Ubuntu: ` sudo apt-get install swig ipython python-dev python-numpy python-scipy python-matplotlib --install-recommends`
- - Fedora: ` sudo yum install swig ipython python-devel numpy scipy python-matplotlib`
+* To compile the Python interface, you also need a decent Python installation (omit this if you already have a Python installation):
+ - Ubuntu: ` sudo apt-get install ipython python-dev python-numpy python-scipy python-matplotlib --install-recommends`
+ - Fedora: ` sudo yum install ipython python-devel numpy scipy python-matplotlib`
+* To compile the Python interface, you also need SWIG:
+ - Ubuntu: ` sudo apt-get install swig --install-recommends`
+ - Fedora: ` sudo yum install swig`
 * To prepare CasADi for use from Matlab/Octave, seed the [Matlab page](matlab).
 * If you want an easy-to-use Python IDE with a Matlab-like usage, we recommend you to install Spyder:
  - Ubuntu: ` sudo apt-get install spyder `
@@ -112,8 +115,9 @@ cd build
 
 Generate a makefile and build
 ```
-cmake -DWITH_PYTHON=ON ..
+cmake -DWITH_PYTHON=ON -DWITH_PYTHON3=ON ..
 ```
+If you installed IPOPT, you should also include the flag `-DWITH_IPOPT=ON`
 
 Look at the output and make sure that CMake was able to find the software that you wanted to use together with CasADi. If a certain software was not found correctly, edit the CMakeCache.txt file which should have been generated in your build directory. Note that CasADi will only compile interfaces to software it is able to locate. To install the CasADi Python interface in a local directory, change both the `PYTHON_PREFIX` and `CMAKE_INSTALL_PREFIX` to that directory.
 
