@@ -3,19 +3,19 @@
 If you just want to evaluate CasADi quickly, use [a binary install](http://install.casadi.org).**
 
 * To get started quickly, start off by grabbing as many dependencies as possible from repositories.
- - Ubuntu: ` sudo apt-get install gcc g++ gfortran git cmake liblapack-dev pkg-config --install-recommends `
+ - Ubuntu 22.04: ` sudo apt install gcc g++ gfortran git cmake liblapack-dev pkg-config --install-recommends `
  - Fedora: ` sudo yum install gcc gcc-c++ gcc-gfortran git cmake lapack-devel `
 * To compile the Python interface, you also need a decent Python installation (omit this if you already have a Python installation):
- - Ubuntu: ` sudo apt-get install ipython python-dev python-numpy python-scipy python-matplotlib --install-recommends`
+ - Ubuntu 22.04: ` sudo apt install ipython3 python3-dev python3-numpy python3-scipy python3-matplotlib --install-recommends`
  - Fedora: ` sudo yum install ipython python-devel numpy scipy python-matplotlib`
 * To compile the Python interface, you also need SWIG:
- - Ubuntu: ` sudo apt-get install swig --install-recommends`
+ - Ubuntu 22.04: ` sudo apt install swig --install-recommends`
  - Fedora: ` sudo yum install swig`
-* To prepare CasADi for use from Matlab/Octave, seed the [Matlab page](matlab).
-* If you want an easy-to-use Python IDE with a Matlab-like usage, we recommend you to install Spyder:
- - Ubuntu: ` sudo apt-get install spyder `
- - Fedora: ` sudo yum install spyder `
-* Install Third-party software that you wish to use from CasADi. Note the following:
+ Note that using mainline SWIG only works for the Python interface - for the MATLAB/Octave interfaces we need to use our fork of SWIG, cf. the [Matlab page](matlab).
+* If you don't already have a good editor/IDE, we recommend you to install Visual Studio Code following its [installation instructions](https://code.visualstudio.com/docs/setup/linux).
+* Note that third-party dependencies for CasADi normally do not need to be installed separately
+normally do not need to be installed prior to C
+Install Third-party software that you wish to use from CasADi. Note the following:
  - The QP-solver qpOASES, the sparse direct linear solver CSparse and the integrator suite Sundials are included in CasADi and do not need to be installed separately.
  - See section on IPOPT below for installing IPOPT, including its sIPOPT extension
  - See section on WORHP below for instructions on installing WORHP.
