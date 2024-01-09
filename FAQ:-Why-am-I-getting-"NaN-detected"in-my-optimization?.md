@@ -33,6 +33,37 @@ Perhaps a poor initial guess made the solver end up in a very weird spot in sear
 
 Maybe a reformulation can help (e.g. get rid of a square root), or some extra constraints.
 
+## After solving
+It may occur that the solver converges nicely, only to stop at an error `"solver:nlp_grad failed: NaN detected for output grad_gamma_p, at (row 6, col 1).`, `Failed to calculate multipliers`.
+
+This failure occurs in a post-processing calculation of multipliers w.r.t. parameters.
+Within `nlp_grad`, `gamma` is defined as $\gamma = \lambda_f f(x,p) + \lambda_g g(x,p) $.
+
+Output `grad_gamma_p` computes $\nabla_p \gamma$.
+The error indicates that this quantity is undefined for the chosen value of $p$.
+
+Here is a minimal example that reproduces the error:
+```python
+from casadi import *
+
+opti = Opti()
+
+x = opti.variable()
+p = opti.parameter()
+
+opti.set_value(p, 0)
+opti.minimize(x**2)
+
+opti.subject_to(sin(x-sqrt(p))<=0)
+opti.solver("ipopt")
+
+sol = opti.solve()
+opti.debug.casadi_solver.get_function('nlp_grad').disp(True)
+```
+
+A quick fix is to disable computation of `lam_p` by passing an option:
+`opti.solver("ipopt",{"calc_lam_p":False})`
+
 ## Debugging
 
 If you suspect `sqrt(xˆ2+yˆ2)`to be a problem, you could monitor it: replace it by `sqrt(printme(xˆ2+yˆ2,0))` (Matlab) or `(x**2+y**2).printme(0)` (Python) in the symbolic construction of Optimization problem. When the numerical evaluation starts, you will see floating point results prepended with "0". The integer `0` serves as an identifier to distinguish between multiple instances of printme.
