@@ -1,7 +1,7 @@
 
 # Standard documentation for `ge`:
 > 
->      Logical greater or equal to: (x,y) -> x <= y.
+>      Logical greater or equal to: (x,y) -> x >= y.
 > 
 >    ::
 > 
