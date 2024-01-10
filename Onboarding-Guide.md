@@ -129,6 +129,9 @@ Related: [⏯ Opti](https://yacoda-training.teachable.com/courses/1269601/lectur
 - [[FAQ: What are the limitations of Opti?]]
 - [[FAQ: How to clear the constraints that I specified earlier?]]
 
+## Contributing
+ - [Documenting functions](../Extra-doc-tips)
+
 ## Examples explained with pictures
 
 # Editing this page
