@@ -37,7 +37,7 @@ Anything that may have helped you when you first set out to understand a certain
 # Will my addition be reviewed?
 Not necessarily, no. The 'Extra documentation' is a community effort. We do not monitor changes in the wiki.
 
-# What if I want to contribute to the documentation source.
+# What if I want to contribute to the documentation source?
 
 Navigate to the Doc source link, and make a pull request.
 Here is an example of a commit that edits documentation source: https://github.com/casadi/casadi/commit/a66c7b28d56a745aaa5c9b7e128139f9c1b99d4a
