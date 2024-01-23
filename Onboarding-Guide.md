@@ -103,6 +103,7 @@ Related: [⏯ NLP](https://yacoda-training.teachable.com/courses/1269601/lecture
 - [[FAQ: What kind of math functions can I use on CasADi objects?]]  
 - [[FAQ: how to work with discrete mixed integer problems?]]  
 - [[FAQ: how to work with parametric BSplines?]]  
+- [[FAQ: How to use a purely numerical function inside CasADi? a.k.a how to convert a symbol to a number, a.k.a custom functions, a.k.a Callback]]
 
 ### Matrix manipulation, data types
 - [[FAQ: How to add two numbers?]]  
