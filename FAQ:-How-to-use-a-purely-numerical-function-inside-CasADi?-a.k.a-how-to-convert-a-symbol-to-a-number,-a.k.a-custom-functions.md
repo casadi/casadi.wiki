@@ -1,4 +1,8 @@
 It is very common for one to have a piece of numerical code lying around in Python/Matlab/C++ that needs to end up inside a CasADi optimization problem.
+An inexperienced user will typically proceed to ask how we can convert symbols to floats/numbers/values.
+This is an ill-posed question. A symbol has no numerical value attached to it, so conversion to numbers is meaningless.
+
+The proper question is, how can I represent numerical evaluation in a symbolic way?
 
 There is a whole chapter in the Users Guide devoted to this topic: https://web.casadi.org/docs/#document-custom
 
