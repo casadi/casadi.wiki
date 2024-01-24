@@ -15,5 +15,7 @@ Example in Matlab:
 https://github.com/casadi/casadi/blob/main/docs/examples/matlab/callback.m
 https://github.com/casadi/casadi/blob/main/docs/examples/matlab/MyCallback.m
 
+You may encounter an error like `'eval_sx' not defined for CallbackInternal` in the process. Check here for a solution: https://github.com/casadi/casadi/wiki/FAQ:-how-to-resolve-'eval_sx'-not-defined%3F
+
 The purpose of `Callback` is to make custom Functions accessible to Python/Matlab users.
 If you are using CasADi in C++ or if you are a library developer, the solution using `external` is superior (maintainability, efficiency).
