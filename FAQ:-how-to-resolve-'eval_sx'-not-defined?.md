@@ -1,3 +1,9 @@
+## Short answer
+
+Don't do `expand` `true`, or don't do `SX.sym` (but rather `MX.sym`)
+
+## Longer answer
+
 CasADi has two types of expressions graphs:
  * SX, tuned for speed, but quite restricted in what it can do
  * MX, tuned for compact memory use, and no restrictions on usage.
