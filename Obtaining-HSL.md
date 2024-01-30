@@ -9,6 +9,7 @@ The following instructions work on Linux/Mac and Msys environment on Windows.
 
  0.  Make sure that BLAS, LAPACK and a Fortran compiler are installed on your system (on Ubuntu/Debian systems, you can install these by running `sudo apt-get install libblas3gf libblas-dev liblapack3gf liblapack-dev gfortran` and for Ubuntu >= 16.04 `sudo apt-get install libblas3 libblas-dev liblapack3 liblapack-dev gfortran`).
  1. Obtain the proprietary source coinhsl package from [http://www.hsl.rl.ac.uk/ipopt/](http://www.hsl.rl.ac.uk/ipopt/). When filling out the forms, please mention that you plan to use the routines with Ipopt/CasADi. Note that, unfortunately, we cannot guarantee the stability of using the newer linear solvers (MA57, MA77, MA86 and MA97 that are only free for academics) since HSL has not granted us any maintenance license.
+> :warning: Make sure that you download the `coinhsl-2022-11-09` package, not the 2023 one. These instructions only work with the 2022 version (and presumably earlier ones). The 2023 package does not contain the `configure` script we use here.
  2. `wget http://glaros.dtc.umn.edu/gkhome/fetch/sw/metis/OLD/metis-4.0.3.tar.gz`
  3. `tar -xvf metis-4.0.3.tar.gz`
  4. Unpack the coinhsl package and navigate into the resutling coinhsl sources folder.
