@@ -123,7 +123,7 @@ param_eval = param(dummy)
 ```
 
 ### Creating parameter-dependent constraint and NLP-Callback
-The constraint contains the value (self.f) of the Callback class and multiplies it with the current value of x1. The 'nlp_callback' function sets the calls the 'set' function of the Callback class, which in turn changes the value of self.f and thus the value used in evaluating the constraint within IPOPT.
+The constraint contains the value (self.f) of the Callback class and multiplies it with the current value of x1. After each iteration, the 'nlp_callback' function calls the 'set' function of the Callback class, which in turn changes the value of self.f and thus the value used in evaluating the constraint within IPOPT for the next iteration.
 
 ```python
 opti.minimize(x1**2)
