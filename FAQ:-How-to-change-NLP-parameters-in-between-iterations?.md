@@ -1,6 +1,6 @@
 ## Use Case
 
-Let's say you have a dedicated algorithm (termed Toolbox) that computes a certain parameter but there is no derivative information on that algorithm or you only want to use the numerical value of that parameter inside every iteration of IPOPT (solving an NLP). 
+Let's say you have a dedicated algorithm (termed Toolbox) that computes a certain parameter but there is no derivative information on that algorithm or you only want to use the numerical value of that parameter inside every iteration of IPOPT (solving an NLP). This example does not converge to a useful solution but does allow to change the value of a parameter between IPOPT iterations.
 
 ## Full Example (Python)
 ```python
@@ -123,7 +123,7 @@ param_eval = param(dummy)
 ```
 
 ### Creating parameter-dependent constraint and NLP-Callback
-The constraint contains the value (self.f) of the Callback class and multiplies it with the current value of x1. After each iteration, the 'nlp_callback' function calls the 'set' function of the Callback class, which in turn changes the value of self.f and thus the value used in evaluating the constraint within IPOPT for the next iteration.
+The constraint contains the value (self.f) of the Callback class and multiplies it with the current value of x1. After each iteration, the 'nlp_callback' function calls the 'set' function of the Callback class, which in turn changes the value of self.f and thus the value used within IPOPT for the next iteration.
 
 ```python
 opti.minimize(x1**2)
