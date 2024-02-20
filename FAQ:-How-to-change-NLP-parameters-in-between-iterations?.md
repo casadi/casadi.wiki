@@ -1,4 +1,4 @@
-## Use Context
+## Use Case
 
 Let's say you have a dedicated algorithm (termed Toolbox) that computes a certain parameter but there is no derivative information on that algorithm or you only want to use the numerical value of that parameter inside every iteration of IPOPT (solving an NLP). 
 
@@ -25,7 +25,7 @@ class MyCallback(cs.Callback):
     return [cs.DM(self.f)]
   
   def set(self, value):
-    self.f = value
+    self.f = Call_Toolbox(value)
 
   def has_jacobian(self): return True
 
@@ -65,7 +65,7 @@ sol = opti.solve()
 ```
 
 ## Step-by-step explanation
-# Creating CasADi Callback class + NLP-Callback function
+### Creating CasADi Callback class + NLP-Callback function
 Creates a CasADi Callback class in which you can call Toolbox in 'set' function. The NLP-Callback function 'nlp_callback' will be used by Opti between every IPOPT iteration.
 
 ```python
@@ -103,7 +103,7 @@ def nlp_callback(param, iter_x):
     param.set(iter_x)
     return 0
 ```
-# Creating Opti instance + optimisation variable
+### Creating Opti instance + optimisation variable
 ```python
 param = MyCallback("test")
 
@@ -112,7 +112,7 @@ opti = cs.Opti()
 x1 = opti.variable()
 ```
 
-# Calling Callback class in NLP
+### Calling Callback class in NLP
 To change the value of Callback, you need to first create a dummy NLP-parameter. This dummy parameter is used to call the 'eval' function of the Callback class, storing its value in param_eval.
 
 ```python
@@ -122,7 +122,7 @@ opti.set_value(dummy, 1)
 param_eval = param(dummy)
 ```
 
-# Creating parameter-dependent constraint and NLP-Callback
+### Creating parameter-dependent constraint and NLP-Callback
 The constraint contains the value (self.f) of the Callback class and multiplies it with the current value of x1. The 'nlp_callback' function sets the calls the 'set' function of the Callback class, which in turn changes the value of self.f and thus the value used in evaluating the constraint within IPOPT.
 
 ```python
