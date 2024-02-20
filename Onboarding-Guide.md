@@ -129,6 +129,7 @@ Related: [⏯ Opti](https://yacoda-training.teachable.com/courses/1269601/lectur
 - [[FAQ: What is the difference between an Opti.variable and casadi.MX.sym? Can I mix the two?]]
 - [[FAQ: What are the limitations of Opti?]]
 - [[FAQ: How to clear the constraints that I specified earlier?]]
+- [[FAQ: How to change NLP parameters in between iterations?]]
 
 ## Contributing
  - [Documenting functions](../Extra-doc-tips)
