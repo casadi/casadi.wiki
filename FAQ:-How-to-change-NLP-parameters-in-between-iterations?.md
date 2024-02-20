@@ -113,7 +113,7 @@ x1 = opti.variable()
 ```
 
 ### Calling Callback class in NLP
-To change the value of Callback, you need to first create a dummy NLP-parameter. This dummy parameter is used to call the 'eval' function of the Callback class, storing its value in param_eval.
+To change the value of Callback, you need to first create a dummy NLP-parameter. This dummy parameter is used to initialise param_value, that acts as a casadi.MX object inside the NLP (we do this so we can change the value of the MX object later on).
 
 ```python
 dummy = opti.parameter()
