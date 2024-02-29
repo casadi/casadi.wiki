@@ -25,6 +25,11 @@ map(self, int n, [bool] reduce_in, [bool] reduce_out, dict opts)
 `reduce_in` is to avoid having to copy parameters that shall appear repeatedly on the input (however, internally CasADi might still copy).
 See also the discussion here: [issue 2963](/casadi/casadi/issues/2963)
 
+## Examples
+
+- `map` and `mapaccum` are used in the [system identification example](https://github.com/casadi/casadi/blob/70f5cc19a288a1e753d06670060d2563aa63fafa/docs/examples/python/sysid.py#L144) shipped with CasADi.
+ 
+
 ## Corner cases
 
 - if you `mapaccum()` for one sample only: check if it returns an `SXFunction`, then there is no performance overhead.
