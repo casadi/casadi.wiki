@@ -2,7 +2,7 @@ Parameters are something that are not optimized. They are a fixed value during o
 
 Then what for? 
 
-We use them if we want to solve an optimization problem multiple times, but we want to change some numbers in the optimization problem formulation in between running the optimization again and again.  
+We use them if we want to solve an optimization problem multiple times, but we want to change some numbers in the problem formulation in between running the optimization again and again.  
 
 An alternative would be to specify the equations every time again, but then CasADi would need to rebuild (and possibly JIT) the flowgraph for the formulas every single time. That takes time, and we want to avoid wasting the CPU time for that.   
 
