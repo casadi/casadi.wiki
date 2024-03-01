@@ -4,7 +4,7 @@ Then what for?
 
 We use them if we want to solve an optimization problem multiple times, but we want to change some numbers in the problem formulation in between running the optimization again and again.  
 
-An alternative would be to specify the equations every time again, but then CasADi would need to rebuild (and possibly JIT) the flowgraph for the formulas every single time. That takes time, and we want to avoid wasting the CPU time for that.   
+An alternative would be to specify the equations every time again with different constants, but then CasADi would need to rebuild (and possibly JIT compile again) the flowgraph for the formulas. That takes time, and we want to avoid wasting the CPU time for that.   
 
 ## Examples
 
