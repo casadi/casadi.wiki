@@ -8,7 +8,7 @@ An alternative would be to specify the equations every time again with different
 
 ## Examples
 
-Parameters appear, e.g., in the `nlpsol` interface:
+Parameters can be used, e.g., with the `nlpsol` interface:
 
 ```
 parameters_symbolic = MX.sym('p',3) 
