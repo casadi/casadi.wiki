@@ -1,6 +1,6 @@
-Parameters are something that are not optimized. They are a fixed value during optimization, so they are not decision variables.
+Parameters are symbols in your formulas (like `MX.sym` or `SX.sym`), but they are not optimized. They have a fixed value during optimization, so they are not decision variables.
 
-Then what for? 
+Then what for, why don't we just put there a constant, like 2.3? 
 
 We use them if we want to solve an optimization problem multiple times, but we want to change some numbers in the problem formulation in between running the optimization again and again.  
 
