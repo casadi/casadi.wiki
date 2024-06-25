@@ -1,60 +1,3 @@
-# Install
-
-Grab a binary from the table:
-<table>
-  <tr><th></th><th>Windows</th><th>Linux</th><th>Mac classic (High Sierra or above)</th><th>Mac M1</th></tr>
-  <tr>
-    <th>Matlab</th>
-    <td><a href="https://github.com/casadi/casadi/releases/download/3.6.2/casadi-3.6.2-windows64-matlab2018b.zip">R2018b</a> or later</td>
-    <td><a href="https://github.com/casadi/casadi/releases/download/3.6.2/casadi-3.6.2-linux64-matlab2018b.zip">R2018b</a> or later</td>
-    <td><a href="https://github.com/casadi/casadi/releases/download/3.6.2/casadi-3.6.2-osx64-matlab2018b.zip">R2018b</a> or later</td>
-    <td><a href="https://github.com/casadi/casadi/releases/download/3.6.2/casadi-3.6.2-osx64-matlab2018b.zip">R2020b</a> or later (normal Matlab)<br/><a href="https://github.com/casadi/casadi/releases/download/3.6.2/casadi-3.6.2-osx_arm64-matlab2018b.zip">R2018b</a> or later (<a href="https://nl.mathworks.com/support/apple-silicon-r2022b-beta.html">Open Beta</a>)</td>
-  </tr>
-  <tr>
-    <th>Octave</th>
-    <td><a href="https://github.com/casadi/casadi/releases/download/3.6.2/casadi-3.6.2-windows64-octave7.3.0.zip">6.2.0</a> or later</td>
-    <td><a href="https://github.com/casadi/casadi/releases/download/3.6.2/casadi-3.6.2-linux64-octave7.3.0.zip">6.2.0</a> or later</td>
-    <td><a href="https://github.com/casadi/casadi/releases/download/3.6.2/casadi-3.6.2-osx64-octave7.3.0.zip">6.2.0</a> or later</td>
-    <td><a href="https://github.com/casadi/casadi/releases/download/3.6.2/casadi-3.6.2-osx_arm64-octave7.3.0.zip">6.2.0</a> or later</td>
-  </tr>
-  <tr>
-    <th>Python</th>
-    <td colspan="4"><code>pip install casadi</code> (needs <code>pip -V</code>>=8.1)</td>
-  </tr>
-</table>
-
-For Matlab/Octave, unzip in your home directory and adapt the path:
-<pre>
-<code>
-addpath('&lt;yourpath>/casadi-3.6.2-windows64-matlab2018b')
-</code>
-</pre>
-
-Check your installation:
-<table>
-<tr><th>Matlab/Octave</th><th>Python</th><tr>
-<tr><td>
-<pre>
-<code>
-import casadi.*
-x = MX.sym('x')
-disp(jacobian(sin(x),x))
-</code>
-</pre>
-</td><td>
-
-<pre>
-<code>
-from casadi import *
-x = MX.sym("x")
-print(jacobian(sin(x),x))
-</code>
-</pre>
-</td></tr>
-</table>
-
-Get started with the [example pack](https://github.com/casadi/casadi/releases/download/3.6.2/casadi-example_pack-v3.6.2.zip). Onboarding pointers have been gathered by the community at our [wiki](https://github.com/casadi/casadi/wiki/Onboarding-Guide).
-
 # Release notes
 
 ## Symbolic expressions
@@ -246,6 +189,20 @@ See "multipoint_simulation" in the example pack for a good starting point.
  * highs-interface, Interface to the MILP / QP solver HiGHS.
  * proxqp-interface, Interface to QP solver PROXQP.
  * ampl-interface, Interface to the AMPL solver library.
+ 
+### 3.6.4
+ * alpaqa-sourcebuild, Build Alpaqa (BUILD_ALPAQA_VERSION=develop) from downloaded source (BUILD_ALPAQA_GIT_REPO=https://github.com/jgillis/alpaqa).
+ * highs-sourcebuild, Build HiGHS (BUILD_HIGHS_VERSION=v1.6.0) from downloaded source (BUILD_HIGHS_GIT_REPO=https://github.com/ERGO-Code/HiGHS).
+ * sleqp-sourcebuild, Build SLEQP (BUILD_SLEQP_VERSION=patch-1) from downloaded source (BUILD_SLEQP_GIT_REPO=https://github.com/jgillis/sleqp.git).
+ * bonmin-sourcebuild, Build BONMIN (BUILD_BONMIN_VERSION=releases/1.8.9) from downloaded source (BUILD_BONMIN_GIT_REPO=https://github.com/coin-or/Bonmin.git).
+ * cbc-sourcebuild, Build CBC (BUILD_CBC_VERSION=releases/2.10.11) from downloaded source.
+ * clp-sourcebuild, Build CLP (BUILD_CLP_VERSION=releases/1.17.9) from downloaded source (BUILD_CLP_GIT_REPO=https://github.com/coin-or/Clp.git).
+ * trlib-sourcebuild, Build TRLIB (BUILD_TRLIB_VERSION=c7632b8b14152e78bc21721a3bd1a2432586b824) from downloaded source (BUILD_TRLIB_GIT_REPO=https://github.com/jgillis/trlib.git).
+ * coinutils-sourcebuild, Build COINUTILS (BUILD_COINUTILS_VERSION=releases/2.11.10) from downloaded source.
+ * osi-sourcebuild, Build OSI (BUILD_OSI_VERSION=releases/0.108.9) from downloaded source.
+ * cgl-sourcebuild, Build CGL (BUILD_CGL_VERSION=releases/0.60.8) from downloaded source.
+ * sleqp-interface, Interface to the NLP solver SLEQP.
+ * alpaqa-interface, Interface to the NLP solver Alpaqa.
 
 ## Changes in 3.6.1
  * Various bugfixes and patches https://github.com/casadi/casadi/milestone/24?closed=1
@@ -256,8 +213,17 @@ See "multipoint_simulation" in the example pack for a good starting point.
  * Various bugfixes and patches https://github.com/casadi/casadi/milestone/25?closed=1
  * **breaking** serialization of integrator is not compatible with 3.6.0 or 3.6.1 due to bugfixes
 
+## Changes in 3.6.3
+ * Various bugfixes and patches https://github.com/casadi/casadi/milestone/26?closed=1
 
-# Troubleshooting
+## Changes in 3.6.4
+ * Parallelization is now officially supported for some plugins (see https://github.com/jgillis/mip_casadi): HiGHS (on the LP level, options "threads","parallel","simplex_min_concurrency","simplex_max_concurrency","simplex_strategy"), CbC & Gurobi (on the branching level of MILP, option "threads")
+ * Various bugfixes and patches https://github.com/casadi/casadi/milestone/27?closed=1
+ 
+## Changes in 3.6.5
+ * Various bugfixes and patches https://github.com/casadi/casadi/milestone/28?closed=1
+ * IPOPT solver can now be code-generated, with a dependency on ipopt.dll
 
- * KNITRO on linux crashes with a segmentation fault without `LD_PRELOAD=<knitro_lin_path>/libiomp5.so`.
- * Callbacks with one argument are broken in Matlab CasADi
+## Changes in 3.6.6
+ * Opti stack now makes it easier to work with integer variables: `opti.set_domain(x,'integer')`
+ * Added nlpsol plugin for fatrop.
