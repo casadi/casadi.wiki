@@ -204,6 +204,8 @@ See "multipoint_simulation" in the example pack for a good starting point.
  * sleqp-interface, Interface to the NLP solver SLEQP.
  * alpaqa-interface, Interface to the NLP solver Alpaqa.
 
+### 3.6.5
+
 ## Changes in 3.6.1
  * Various bugfixes and patches https://github.com/casadi/casadi/milestone/24?closed=1
  * **breaking** serialization of integrator is not compatible with 3.6.0 due to bugfixes
@@ -226,4 +228,6 @@ See "multipoint_simulation" in the example pack for a good starting point.
 
 ## Changes in 3.6.6
  * Opti stack now makes it easier to work with integer variables: `opti.set_domain(x,'integer')`
- * Added nlpsol plugin for fatrop.
+ * Added nlpsol plugin for fatrop solver, see https://github.com/jgillis/fatrop_demo/
+ * Added (experimental) nlpsol plugin for MadNLP solver, see https://github.com/jgillis/madnlp_demo/
+ * Various bugfixes and pull requets https://github.com/casadi/casadi/milestone/29?closed=1
