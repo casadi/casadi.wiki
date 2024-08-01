@@ -205,6 +205,8 @@ See "multipoint_simulation" in the example pack for a good starting point.
  * alpaqa-interface, Interface to the NLP solver Alpaqa.
 
 ### 3.6.5
+ * highs-sourcebuild, Build HiGHS (BUILD_HIGHS_VERSION=v1.7.2) from downloaded source (BUILD_HIGHS_GIT_REPO=https://github.com/ERGO-Code/HiGHS).
+ * osqp-sourcebuild, Build OSQP (BUILD_OSQP_VERSION=v0.6.3) from downloaded source (BUILD_OSQP_GIT_REPO=https://github.com/osqp/osqp.git).
 
 ## Changes in 3.6.1
  * Various bugfixes and patches https://github.com/casadi/casadi/milestone/24?closed=1
