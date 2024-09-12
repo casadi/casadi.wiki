@@ -149,7 +149,7 @@ If we remove those intermediate variables from the drawing, then we are just wit
 
 ![image](https://user-images.githubusercontent.com/5903408/201155191-0b6cfd59-a017-4884-b0c4-0f384cdd5fc3.png)
 
-## Visualizing the usign DOT (Python)
+## Visualizing the expression graph using DOT (Python)
 Using the python example above, we can generate a dotgraph representation of the expression graph. The dotgraph can be visualized using varoius editors including online editors as shown in the example below.
 
 ```python
