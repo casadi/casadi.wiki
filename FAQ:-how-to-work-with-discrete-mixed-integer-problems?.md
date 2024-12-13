@@ -62,7 +62,9 @@ For more elaborate examples, see:
  * https://github.com/casadi/casadi/blob/master/docs/examples/matlab/lotka_volterra_minlp.m
 
 
-If you use `opti`, work with the same `discrete` option. Pass it in the option struct/dictionary when declaring 'opti.solver'.
+If you use `opti` (as of CasADi 3.6.6, you can let the `discrete` option be generated automatically, by calling `opti.set_domain(x, 'integer')`.
+Prior to this version, construct and pass the `discrete` option. Pass it in the option struct/dictionary when declaring 'opti.solver'.
 The decision variables passed on to nlpsol/qpsol internally are in the order of `opti.variable` declarations.
+
 
 Set membership constraints like $s \in p$ can be encoded with the help of a binary vector $b$ of the same length of $p$, a constraint $\sum b=1$, and an inner product $s=b.p$. Some solvers interfaces support a more efficient way to encode a binary vector that sums to one: special ordered sets of type 1. E.g. bonmin interface has `sos1_groups` option. CBC, CPLEX, Gurobi interfaces have `sos_groups` options.
