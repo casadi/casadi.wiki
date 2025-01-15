@@ -5,3 +5,6 @@ you most likely do not want to use these directly in an optimization problem, si
 
 Instead, reformulate your problem. Instead of optimizing for `|| . ||_2`, optimize for `|| . ||_2^2` (e.g. using `sumqr(.)`).
 Instead of optimizing with `|| . ||_1` or `|| . ||_inf`, do a slack variable reformulation into a smooth problem.
+
+
+Related, the derivative of the L2 norm is a fragile concept: when the argument reaches zero, the derivative is of the form `0/0` resulting in a `NaN`.
