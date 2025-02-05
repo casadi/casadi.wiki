@@ -37,5 +37,8 @@ f_compact(x_num,e_0,e_1) % -0.116384
 
 f(x_num,p_num,q_num) % -0.116384
 ```
+## Code-generation
+ * We now avoid copying over input arguments into a local workvector before acting upon them.
+   This very relevant if you perform sublinear operations on large inputs (e.g. parametric lookup tables, https://github.com/casadi/casadi/issues/3962).
 
 
