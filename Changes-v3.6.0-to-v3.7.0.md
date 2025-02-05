@@ -1,6 +1,8 @@
 # Release notes
 
 ## Symbolic expressions
+ * You can now put Function calls (e.g. bsplines/lookup tables) into SX graphs. Consequently, you can always perform `expand` on an MX graph. You can force Functions to end up as SX call nodes with option `never_inline` true.
+
  * New functionality `extract_parametric`. The purpose of `extract_parametric` is ultimately to save on evaluation time of an expression, by extracting out the parts that are only solely dependent on parameters.
  Here is an example of CasADi Function with a contraction of a 100-by-100 input in its graph, dependent only on parameters:
 
@@ -39,6 +41,6 @@ f(x_num,p_num,q_num) % -0.116384
 ```
 ## Code-generation
  * We now avoid copying over input arguments into a local workvector before acting upon them.
-   This very relevant if you perform sublinear operations on large inputs (e.g. parametric lookup tables, https://github.com/casadi/casadi/issues/3962).
+   This very relevant if you perform sublinear operations on large inputs (e.g. parametric lookup tables, https://github.com/casadi/casadi/issues/3962). Influenced by `GlobalOptions`'s `setCopyElisionMinSize`.
 
 
