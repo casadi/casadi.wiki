@@ -42,5 +42,15 @@ f(x_num,p_num,q_num) % -0.116384
 ## Code-generation
  * We now avoid copying over input arguments into a local workvector before acting upon them.
    This very relevant if you perform sublinear operations on large inputs (e.g. parametric lookup tables, https://github.com/casadi/casadi/issues/3962). Influenced by `GlobalOptions`'s `setCopyElisionMinSize`.
+ * Dense sparsity patterns in the input/output scheme of generated functions are now compactly represented. You can use option `force_canonical` true to revert to old behaviour.
 
+## Thread safety
+ * CasADi used to be thread-safe for numerical evaluation. Now it is thread-safe for symbolic manipulation too.
+
+## Python
+ * CasADi-Python interfaces now releases the GIL. This is a preparation for eventually post python 3.13 GIL free releases.
+
+
+## Distribution
+ * To cater for C++ users, we started a vcpkg port for casadi. For now, just AD though, no plugins yet.
 
