@@ -42,7 +42,8 @@ f(x_num,p_num,q_num) % -0.116384
 ## Code-generation
  * We now avoid copying over input arguments into a local workvector before acting upon them.
    This very relevant if you perform sublinear operations on large inputs (e.g. parametric lookup tables, https://github.com/casadi/casadi/issues/3962). Influenced by `GlobalOptions`'s `setCopyElisionMinSize`.
- * Dense sparsity patterns in the input/output scheme of generated functions are now compactly represented. You can use option `force_canonical` true to revert to old behaviour.
+ * **Breaking** Dense sparsity patterns in the input/output scheme of generated functions are now compactly represented. You can use option `force_canonical` true to revert to old behaviour.
+ * Added a 'memory pool' feature #3812
 
 ## Solvers/plugins
  * Important bugfixes to fatrop interface
