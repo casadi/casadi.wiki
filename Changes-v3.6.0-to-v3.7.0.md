@@ -56,6 +56,7 @@ f(x_num,p_num,q_num) % -0.116384
 
 ## DaeBuilder / FMI interoperability
 
+ * Compatible with Matlab Simulink generated ME FMIs.
 
 ## Building
  * cmake install now observes CMAKE_INSTALL_LIBDIR, etc..
