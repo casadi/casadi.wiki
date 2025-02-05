@@ -48,6 +48,9 @@ f(x_num,p_num,q_num) % -0.116384
 ## Solvers/plugins
  * Important bugfixes to fatrop interface
 
+## Function
+ * * **breaking** Serialization: Functions that include an Integrator.
+
 ## Thread safety
  * CasADi used to be thread-safe for numerical evaluation. Now it is thread-safe for symbolic manipulation too.
 
