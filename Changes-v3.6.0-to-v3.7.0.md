@@ -55,6 +55,10 @@ f(x_num,p_num,q_num) % -0.116384
 
 ## DaeBuilder / FMI interoperability
 
+
+## Building
+ * cmake install now observes CMAKE_INSTALL_LIBDIR, etc..
+
 ## Distribution
  * To cater for C++ users, we started a vcpkg port for casadi. For now, just AD though, no plugins yet.
 
