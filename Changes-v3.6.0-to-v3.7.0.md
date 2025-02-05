@@ -58,6 +58,7 @@ f(x_num,p_num,q_num) % -0.116384
 
 ## Building
  * cmake install now observes CMAKE_INSTALL_LIBDIR, etc..
+ * There is now a RELOCATABLE option in cmake (default ON) that avoids spilling absolute paths into CasADi. #3896
 
 ## Distribution
  * To cater for C++ users, we started a vcpkg port for casadi. For now, just AD though, no plugins yet.
