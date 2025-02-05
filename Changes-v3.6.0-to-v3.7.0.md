@@ -1,7 +1,7 @@
 # Release notes
 
 ## Symbolic expressions
- * You can now put Function calls (e.g. bsplines/lookup tables, Callbacks) into SX graphs. Consequently, you can always perform `expand` on an MX graph. You can force Functions to end up as SX call nodes with option `never_inline` true.
+ * You can now put Function calls (e.g. bsplines/lookup tables, Callbacks) into SX graphs. Consequently, you can always perform `expand` on an MX graph (still it may not always be a good idea). You can force Functions to end up as SX call nodes with option `never_inline` true.
 
  * New functionality `extract_parametric`. The purpose of `extract_parametric` is ultimately to save on evaluation time of an expression, by extracting out the parts that are only solely dependent on parameters.
  Here is an example of CasADi Function with a contraction of a 100-by-100 input in its graph, dependent only on parameters:
