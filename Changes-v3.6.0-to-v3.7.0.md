@@ -1,0 +1,41 @@
+# Release notes
+
+## Symbolic expressions
+ * New functionality `extract_parametric`. The purpose of `extract_parametric` is ultimately to save on evaluation time of an expression, by extracting out the parts that are only solely dependent on parameters.
+ Here is an example of CasADi Function with a contraction of a 100-by-100 input in its graph, dependent only on parameters:
+
+```matlab
+
+x = MX.sym('x');
+p = MX.sym('p',100,100);
+q = MX.sym('q');
+
+expr = sin(x*sumsqr(p))*q;
+
+f = Function('f',{x,p,q},{expr}) % f:(i0,i1[100x100],i2)->(o0) MXFunction
+% Suppose we call this Function a lot of times with different values for x but equal values for p and q
+% Recomputing sumsqr(p) every time would be a waste.
+
+% Distill out the parts of the expression that only dependent on parameters p and q.
+[expr_ret, symbols, parametric] = extract_parametric(expr, {p,q}, struct('extract_trivial', true));
+
+% Construct now a hot function, called every time
+f_compact = Function('f_compact',[{x} symbols],{expr_ret}) % f_compact:(i0,i1,i2)->(o0) MXFunction
+
+% And a precompute that can be evaluated at initalization / outside a hot loop.
+f_precompute = Function('f_precompute',{p,q},parametric)   % f_precompute:(i0[100x100],i1)->(o0,o1) MXFunction
+
+% Numerical check
+rng(1)
+
+x_num = rand(1);
+p_num = rand(100,100);
+q_num = rand(1);
+
+[e_0, e_1] = f_precompute(p_num,q_num);
+f_compact(x_num,e_0,e_1) % -0.116384
+
+f(x_num,p_num,q_num) % -0.116384
+```
+
+
