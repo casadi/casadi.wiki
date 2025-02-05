@@ -53,6 +53,7 @@ f(x_num,p_num,q_num) % -0.116384
 ## Python
  * CasADi-Python interfaces now releases the GIL. This is a preparation for eventually post python 3.13 GIL free releases.
 
+## DaeBuilder / FMI interoperability
 
 ## Distribution
  * To cater for C++ users, we started a vcpkg port for casadi. For now, just AD though, no plugins yet.
