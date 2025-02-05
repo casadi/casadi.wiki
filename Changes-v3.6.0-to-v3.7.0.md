@@ -44,6 +44,9 @@ f(x_num,p_num,q_num) % -0.116384
    This very relevant if you perform sublinear operations on large inputs (e.g. parametric lookup tables, https://github.com/casadi/casadi/issues/3962). Influenced by `GlobalOptions`'s `setCopyElisionMinSize`.
  * Dense sparsity patterns in the input/output scheme of generated functions are now compactly represented. You can use option `force_canonical` true to revert to old behaviour.
 
+## Solvers/plugins
+ * Important bugfixes to fatrop interface
+
 ## Thread safety
  * CasADi used to be thread-safe for numerical evaluation. Now it is thread-safe for symbolic manipulation too.
 
