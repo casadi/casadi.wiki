@@ -54,6 +54,15 @@ f(x_num,p_num,q_num) % -0.116384
 ## Thread safety
  * CasADi used to be thread-safe for numerical evaluation. Now it is thread-safe for symbolic manipulation too.
 
+## C++
+ * The casadi cmake target now a namespace. The preferred way of configuring your cmake is:
+```
+find_package(casadi CONFIG REQUIRED)
+ 
+add_executable(casadi_demo casadi_demo.cpp)
+target_link_libraries(casadi_demo casadi::casadi)
+```
+
 ## Python
  * CasADi-Python interfaces now releases the GIL. This is a preparation for eventually post python 3.13 GIL free releases.
 
