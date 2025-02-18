@@ -39,6 +39,9 @@ f_compact(x_num,e_0,e_1) % -0.116384
 
 f(x_num,p_num,q_num) % -0.116384
 ```
+## AD
+ * The ability to perform algorithmic differentiation on nlp solvers incurs some overhead and surprises for novice users, even when unused. The default settings of `calc_lam_p` and `no_nlp_grad` have now been made `false` and `true` respectively, eliminating that overhead.
+
 ## Code-generation
  * We now avoid copying over input arguments into a local workvector before acting upon them.
    This very relevant if you perform sublinear operations on large inputs (e.g. parametric lookup tables, https://github.com/casadi/casadi/issues/3962). Influenced by `GlobalOptions`'s `setCopyElisionMinSize`.
