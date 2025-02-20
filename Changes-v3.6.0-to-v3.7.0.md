@@ -70,15 +70,17 @@ target_link_libraries(casadi_demo casadi::casadi)
  * CasADi-Python interfaces now releases the GIL. This is a preparation for eventually post python 3.13 GIL free releases.
 
 ## DaeBuilder / FMI interoperability
+ * The DaeBuilder class has had a major revision, both in terms of syntax and in functionality. With the new release, the syntax stays much closer to FMI/Modelica. If you are using or planning to use this class, we recommend you to read the updated section on DaeBuilder in the user guide.
+ * FMU import now supports FMI 3.0 (in addition to FMI 2.0). The FMU export, as before, only supports FMI 3.0. In addition, additional derivative information is handled by the interface including adjoints (FMI 3 only) and forward directional derivatives (which were previously only used to construct sparse Jacobians).
+ * The FMU export has been improved and the CasADi examples collection now contains two examples (vdp and bouncing ball, the latter with event support) where the generated FMUs can be simulated with FMPy.
+ * DaeBuilder has been extended to support events defined via when-equations, for now only compatible with symbolic modeling (not using standard FMUs), including for FMU export.
+ * The FMU import has been successfully used to import model exchange FMUs generated with MATLAB/Simulink.
 
- * Compatible with Matlab Simulink generated ME FMIs.
-
-## Building
- * cmake install now observes CMAKE_INSTALL_LIBDIR, etc..
- * There is now a RELOCATABLE option in cmake (default ON) that avoids spilling absolute paths into CasADi. #3896
-
-## Distribution
+## Building and distribution
+ * CMake install now observes CMAKE_INSTALL_LIBDIR, etc..
+ * There is now a RELOCATABLE option in CMake (default ON) that avoids spilling absolute paths into CasADi. #3896
  * To cater for C++ users, we started a vcpkg port for casadi. For now, just AD though, no plugins yet.
+ * The CMake presets have been updated to allow for an easier source build on Windows or Linux, especially when using VS Code. Just select a preset in VS Code and use the CMake GUI in VS Code to select build options.
 
 ## Misc
  * Various bugfixes and patches listed in https://github.com/casadi/casadi/milestone/22
