@@ -57,7 +57,7 @@ f(x_num,p_num,q_num) % -0.116384
  * Important bugfixes to fatrop interface
 
 ## Function
- * * **breaking** Serialization: Functions that include an Integrator or a rootfinder.
+ * * **breaking** Serialization: Functions that include an Integrator, Rootfinder or FMU Function.
 
 ## Thread safety
  * CasADi used to be thread-safe for numerical evaluation. Now it is thread-safe for symbolic manipulation too.
