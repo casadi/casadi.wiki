@@ -39,6 +39,9 @@ f_compact(x_num,e_0,e_1) % -0.116384
 
 f(x_num,p_num,q_num) % -0.116384
 ```
+
+ * New functionality `separate_linear`. The purpose is to separate out parts of an expression graph that are constant or linear.
+
 ## AD
  * The ability to perform algorithmic differentiation on nlp solvers incurs some overhead and surprises for novice users, even when unused. The default settings of `calc_lam_p` and `no_nlp_grad` have now been made `false` and `true` respectively, eliminating that overhead.
 
