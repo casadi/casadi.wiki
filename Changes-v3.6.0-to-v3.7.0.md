@@ -2,6 +2,24 @@
 
 ## Symbolic expressions
  * A sum operation is now exposed to the user. In Python, it behaves exactly like `np.sum`. In Matlab, it follows the conventions of the builtin Matlab `sum`. **breaking** If you have been doing `from casadi import *`, you'll find that `sum` no longer refers to the builtin Python sum. You may use `import builtins;builtins.sum` to access that variant.
+ * A bug was fixed related to `0^0`.
+   **breaking** The fix may impact you if you used `**(-1)` (Python) or `.^(-1)` (Matlab) (element-wise power) on sparse matrices, e.g. for scaling matrices.
+```python
+v = DM.rand(10,1)
+print(diag(v)) # Sparse matrix with only diagonal entries
+
+# Used to return a sparse matrix with diagonal entries inverted
+# Now returns a dense matrix full of infs on the off-diagonals.
+print(diag(v)**(-1))
+
+# If you had this use case before, you can do the element-wise power on the vector progenitor:
+print(diag(v**(-1)))
+
+# Or use matrix-wise operations
+print(inv(diag(v)))
+print(mpower(diag(v),-1))
+```
+
  * You can now put Function calls (e.g. bsplines/lookup tables, Callbacks) into SX graphs. Consequently, you can always perform `expand` on an MX graph (still it may not always be a good idea). You can force Functions to end up as SX call nodes with option `never_inline` true.
 
  * You can now make call SX Functions with MX in an inlining fashion, y setting `always_inline` true.
