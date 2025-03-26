@@ -2,7 +2,7 @@
 
 ## Symbolic expressions
  * A sum operation is now exposed to the user. In Python, it behaves exactly like `np.sum`. In Matlab, it follows the conventions of the builtin Matlab `sum`. **breaking** If you have been doing `from casadi import *`, you'll find that `sum` no longer refers to the builtin Python sum. You may use `import builtins;builtins.sum` to access that variant.
- * A bug was fixed related to `0^0`.
+ * A bug was fixed related to `0^0` in MX.
    **breaking** The fix may impact you if you used `**(-1)` (Python) or `.^(-1)` (Matlab) (element-wise power) on sparse matrices, e.g. for scaling matrices.
 ```python
 v = DM.rand(10,1)
