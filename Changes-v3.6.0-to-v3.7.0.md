@@ -20,7 +20,7 @@ print(inv(diag(v)))
 print(mpower(diag(v),-1))
 ```
 
- * You can now put Function calls (e.g. bsplines/lookup tables, Callbacks) into SX graphs. Consequently, you can always perform `expand` on an MX graph (still it may not always be a good idea). You can force Functions to end up as SX call nodes with option `never_inline` true.
+ * You can now put Function calls (e.g. bsplines/lookup tables, Callbacks) into SX graphs. Consequently, you can more often perform `expand` on an MX graph (still it may not always be a good idea). You can force Functions to end up as SX call nodes with option `never_inline` true.
 
  * You can now make call SX Functions with MX in an inlining fashion, y setting `always_inline` true.
 
