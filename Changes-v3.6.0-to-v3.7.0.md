@@ -1,6 +1,7 @@
 # Release notes
 
 ## Symbolic expressions
+ * A sum operation is now exposed to the user. In Python, it behaves exactly like `np.sum`. In Matlab, it follows the conventions of the builtin Matlab `sum`. **breaking** If you have been doing `from casadi import *`, you'll find that `sum` no longer refers to the builtin Python sum. You may use `import builtins;builtins.sum` to access that variant.
  * You can now put Function calls (e.g. bsplines/lookup tables, Callbacks) into SX graphs. Consequently, you can always perform `expand` on an MX graph (still it may not always be a good idea). You can force Functions to end up as SX call nodes with option `never_inline` true.
 
  * You can now make call SX Functions with MX in an inlining fashion, y setting `always_inline` true.
