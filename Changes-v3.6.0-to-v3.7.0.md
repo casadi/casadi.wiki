@@ -83,7 +83,7 @@ f(x_num,p_num,q_num) % -0.116384
  * CasADi used to be thread-safe for numerical evaluation. Now it is thread-safe for symbolic manipulation too.
 
 ## C++
- * The casadi cmake target now a namespace. The preferred way of configuring your cmake is:
+ * **breaking** The casadi cmake target now has a namespace. The preferred way of configuring your cmake is:
 ```
 find_package(casadi CONFIG REQUIRED)
  
