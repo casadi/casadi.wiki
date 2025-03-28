@@ -19,6 +19,7 @@ print(diag(v**(-1)))
 print(inv(diag(v)))
 print(mpower(diag(v),-1))
 ```
+ * Several bugfixes related to arguments shaped (0-by-n) or (n-by-0). **breaking** Your code may be relying on broken implementations of `diagcat` and `jtimes`.
 
  * You can now put Function calls (e.g. bsplines/lookup tables, Callbacks) into SX graphs. Consequently, you can more often perform `expand` on an MX graph (still it may not always be a good idea). You can force Functions to end up as SX call nodes with option `never_inline` true.
 
