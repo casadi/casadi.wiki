@@ -104,8 +104,8 @@ ca.rootfinder('ifcn', 'kinsol', rfp) # still outputs (V0[6],X0[2],U)->(V[6])
  * `show_infeasibilities` is now easier to interpret when `detect_simple_bounds` is active.
 
 ## Function
- * * **breaking** Serialization: Functions that include an Integrator, Rootfinder or FMU Function.
- * `dump*` options now create directories when needed
+ * **breaking** Serialization: Functions that include an Integrator, Rootfinder or FMU Function.
+ * `dump` `dump_in` `dump_out` options now create directories when needed.
 
 ## Thread safety
  * CasADi used to be thread-safe for numerical evaluation. Now it is thread-safe for symbolic manipulation too.
