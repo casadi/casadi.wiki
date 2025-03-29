@@ -75,6 +75,19 @@ f(x_num,p_num,q_num) % -0.116384
 
 ## Solvers/plugins
  * Important bugfixes to fatrop interface
+ * **breaking** Rootfinder was refactored internally to user different naming conventions. When you use the expression oriented interface, no adaption is visible. If you use the Function-based interface, you will need changes. For example, a code that read:
+```python
+rfp = ca.Function('rfp', [X_unknown, X[0], U], [g], ['V0', 'X0', 'U'], ['V'])
+ca.rootfinder('ifcn', 'kinsol', rfp) # output (V0[6],X0[2],U)->(V[6])
+```
+Can be adapted to:
+```python
+# For the unknown, drop the trailing '0' from the label
+# For the output, pick anything as long as there is no name collision
+rfp = ca.Function('rfp', [X_unknown, X[0], U], [g], ['V', 'X0', 'U'], ['res'])
+ca.rootfinder('ifcn', 'kinsol', rfp) # still outputs (V0[6],X0[2],U)->(V[6])
+```
+
 
 ## Function
  * * **breaking** Serialization: Functions that include an Integrator, Rootfinder or FMU Function.
