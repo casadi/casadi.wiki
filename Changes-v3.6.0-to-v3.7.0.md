@@ -88,9 +88,13 @@ rfp = ca.Function('rfp', [X_unknown, X[0], U], [g], ['V', 'X0', 'U'], ['res'])
 ca.rootfinder('ifcn', 'kinsol', rfp) # still outputs (V0[6],X0[2],U)->(V[6])
 ```
 
+## Opti Stack
+ * New `set_linear_scale` syntax for decision variables, and a `linear_scale` argument to `subject_to`.
+ * `show_infeasibilities` is now easier to interpret when `detect_simple_bounds` is active.
 
 ## Function
  * * **breaking** Serialization: Functions that include an Integrator, Rootfinder or FMU Function.
+ * `dump*` options now create directories when needed
 
 ## Thread safety
  * CasADi used to be thread-safe for numerical evaluation. Now it is thread-safe for symbolic manipulation too.
@@ -127,3 +131,69 @@ The integrator class has been extended to support state events. This is a protot
 
 ## Misc
  * Various bugfixes and patches listed in https://github.com/casadi/casadi/milestone/22
+
+## Plugin versions used in binaries
+# 3.7.0
+
+ * sundials-interface, Interface to the ODE/DAE integrator suite SUNDIALS.
+ * csparse-interface, Interface to the sparse direct linear solver CSparse.
+ * superscs-interface, Interface to QP solver SUPERSCS.
+ * osqp-interface, Interface to QP solver OSQP.
+ * tinyxml-interface, Interface to the XML parser TinyXML.
+ * qpoases-interface, Interface to the active-set QP solver qpOASES.
+ * blocksqp-interface, Interface to the NLP solver blockSQP.
+ * cplex-mockup-build, Use mockup CPLEX (BUILD_MOCKUPS_VERSION=master) from downloaded source (BUILD_MOCKUPS_GIT_REPO=https://github.com/casadi/mockups.git).
+ * snopt-mockup-build, Use mockup SNOPT (BUILD_MOCKUPS_VERSION=master) from downloaded source (BUILD_MOCKUPS_GIT_REPO=https://github.com/casadi/mockups.git).
+ * knitro-mockup-build, Use mockup KNITRO (BUILD_MOCKUPS_VERSION=master) from downloaded source (BUILD_MOCKUPS_GIT_REPO=https://github.com/casadi/mockups.git).
+ * gurobi-mockup-build, Use mockup GUROBI (BUILD_MOCKUPS_VERSION=master) from downloaded source (BUILD_MOCKUPS_GIT_REPO=https://github.com/casadi/mockups.git).
+ * worhp-mockup-build, Use mockup WORHP (BUILD_MOCKUPS_VERSION=master) from downloaded source (BUILD_MOCKUPS_GIT_REPO=https://github.com/casadi/mockups.git).
+ * hsl-mockup-build, Use mockup WORHP (BUILD_MOCKUPS_VERSION=master) from downloaded source (BUILD_MOCKUPS_GIT_REPO=https://github.com/casadi/mockups.git).
+ * madnlp-mockup-build, Use mockup MadNLP (BUILD_MOCKUPS_VERSION=master) from downloaded source (BUILD_MOCKUPS_GIT_REPO=https://github.com/casadi/mockups.git).
+ * alpaqa-sourcebuild, Build Alpaqa (BUILD_ALPAQA_VERSION=develop) from downloaded source (BUILD_ALPAQA_GIT_REPO=https://github.com/jgillis/alpaqa).
+ * highs-sourcebuild, Build HiGHS (BUILD_HIGHS_VERSION=v1.10.0) from downloaded source (BUILD_HIGHS_GIT_REPO=https://github.com/ERGO-Code/HiGHS).
+ * daqp-sourcebuild, Build DAQP (BUILD_DAQP_VERSION=master) from downloaded source (BUILD_DAQP_GIT_REPO=https://github.com/jgillis/daqp.git).
+ * proxqp-sourcebuild, Build PROXQP (BUILD_PROXQP_VERSION=v0.3.2) from downloaded source (BUILD_PROXQP_GIT_REPO=https://github.com/Simple-Robotics/proxsuite.git).
+ * osqp-sourcebuild, Build OSQP (BUILD_OSQP_VERSION=v0.6.3) from downloaded source (BUILD_OSQP_GIT_REPO=https://github.com/osqp/osqp.git).
+ * superscs-sourcebuild, Build SuperSCS (BUILD_SUPERSCS_VERSION=4d2d1bd03ed4cf93e684a880b233760ce34ca69c) from downloaded source (BUILD_SUPERSCS_GIT_REPO=https://github.com/jgillis/scs.git).
+ * sleqp-sourcebuild, Build SLEQP (BUILD_SLEQP_VERSION=patch-1) from downloaded source (BUILD_SLEQP_GIT_REPO=https://github.com/jgillis/sleqp.git).
+ * bonmin-sourcebuild, Build BONMIN (BUILD_BONMIN_VERSION=releases/1.8.9) from downloaded source (BUILD_BONMIN_GIT_REPO=https://github.com/coin-or/Bonmin.git).
+ * ipopt-sourcebuild, Build IPOPT (BUILD_IPOPT_VERSION=3.14.11.mod) from downloaded source (BUILD_IPOPT_GIT_REPO=https://github.com/jgillis/Ipopt-1.git).
+ * cbc-sourcebuild, Build CBC (BUILD_CBC_VERSION=releases/2.10.11) from downloaded source.
+ * clp-sourcebuild, Build CLP (BUILD_CLP_VERSION=releases/1.17.9) from downloaded source (BUILD_CLP_GIT_REPO=https://github.com/coin-or/Clp.git).
+ * mumps-sourcebuild, Build MUMPS (BUILD_MUMPS_TP_VERSION=releases/3.0.2) from downloaded source (BUILD_MUMPS_TP_GIT_REPO=https://github.com/coin-or-tools/ThirdParty-Mumps.git).
+ * spral-sourcebuild, Build SPRAL (BUILD_SPRAL_VERSION=d385d2c9e858366d257cafaaf05760ffa6543e26) from downloaded source (BUILD_SPRAL_GIT_REPO=https://github.com/ralna/spral.git).
+ * metis-sourcebuild, Build METIS (BUILD_METIS_TP_VERSION=6997f64) from downloaded source.
+ * fatrop-sourcebuild, Build FATROP (BUILD_FATROP_VERSION=v0.0.4.post1) from downloaded source (BUILD_FATROP_GIT_REPO=https://github.com/meco-group/fatrop.git).
+ * hpipm-sourcebuild, Build HPIPM (BUILD_HPIPM_VERSION=0e0c9f4e0d4081dceafa9b37c396db50bce0e81a) from downloaded source (BUILD_HPIPM_GIT_REPO=https://github.com/jgillis/hpipm.git).
+ * trlib-sourcebuild, Build TRLIB (BUILD_TRLIB_VERSION=c7632b8b14152e78bc21721a3bd1a2432586b824) from downloaded source (BUILD_TRLIB_GIT_REPO=https://github.com/jgillis/trlib.git).
+ * blasfeo-sourcebuild, Build BLASFEO (BUILD_BLASFEO_VERSION=edf92b396adddd9e548b9786f87ad290a0971329) from downloaded source (BUILD_BLASFEO_GIT_REPO=https://github.com/giaf/blasfeo.git).
+ * lapack-sourcebuild, Download and install OpenBLAS for LAPACK+BLAS
+ * eigen3-sourcebuild, Build Eigen (BUILD_EIGEN3_VERSION=3.4.0) from downloaded source (BUILD_EIGEN3_GIT_REPO=https://gitlab.com/libeigen/eigen.git).
+ * simde-sourcebuild, Build Simde (BUILD_SIMDE_VERSION=v0.7.2) from downloaded source.
+ * libzip-sourcebuild, Build LIBZIP (BUILD_LIBZIP_VERSION=v1.11.3) from downloaded source (BUILD_LIBZIP_GIT_REPO=https://github.com/nih-at/libzip).
+ * zlib-sourcebuild, Build ZLIB (BUILD_ZLIB_VERSION=v1.3.1) from downloaded source (BUILD_ZLIB_GIT_REPO=https://github.com/madler/zlib).
+ * cplex-interface, Interface to the QP solver CPLEX.
+ * gurobi-interface, Interface to the (mixed-integer) QP solver GUROBI
+ * knitro-interface, Interface to the NLP solver KNITRO.
+ * madnlp-interface, Interface to the NLP solver MadNLP.
+ * snopt-interface, Interface to the NLP solver KNITRO.
+ * worhp-interface, Interface to the NLP solver Worhp (requires gfortran, gomp).
+ * lapack-interface, Interface to LAPACK.
+ * mumps-interface, Interface to MUMPS.
+ * spral-interface, Interface to SPRAL.
+ * coinutils-sourcebuild, Build COINUTILS (BUILD_COINUTILS_VERSION=releases/2.11.10) from downloaded source.
+ * osi-sourcebuild, Build OSI (BUILD_OSI_VERSION=releases/0.108.9) from downloaded source.
+ * clp-interface, Interface to the LP solver CLP.
+ * cgl-sourcebuild, Build CGL (BUILD_CGL_VERSION=releases/0.60.8) from downloaded source.
+ * cbc-interface, Interface to the LP solver CBC.
+ * ipopt-interface, Interface to the NLP solver Ipopt.
+ * bonmin-interface, Interface to the MINLP framework Bonmin.
+ * highs-interface, Interface to the MILP / QP solver HiGHS.
+ * daqp-interface, Interface to the MILP / QP solver HiGHS.
+ * sleqp-interface, Interface to the NLP solver SLEQP.
+ * alpaqa-interface, Interface to the NLP solver Alpaqa.
+ * proxqp-interface, Interface to QP solver PROXQP.
+ * ampl-interface, Interface to the AMPL solver library.
+ * zlib-interface, Interface to the zlib.
+ * libzip-interface, Interface to the libzip.
+ * ghc-filesystem-interface, Interface to the ghc.
