@@ -108,6 +108,7 @@ target_link_libraries(casadi_demo casadi::casadi)
  * CasADi-Python interfaces now releases the GIL. This is a preparation for eventually post python 3.13 GIL free releases.
 
 ## DaeBuilder / FMI interoperability
+ * DaeBuilder can now accept the name of an fmu file and unzip it in a temporary folder.
  * The DaeBuilder class has had a major revision, both in terms of syntax and in functionality. With the new release, the syntax stays much closer to FMI/Modelica. If you are using or planning to use this class, we recommend you to read the updated section on DaeBuilder in the user guide.
  * FMU import now supports FMI 3.0 (in addition to FMI 2.0). The FMU export, as before, only supports FMI 3.0. In addition, additional derivative information is handled by the interface including adjoints (FMI 3 only) and forward directional derivatives (which were previously only used to construct sparse Jacobians).
  * The interface to formulate DaeBuilder symbolically has been updated with the goal of eventually supporting the proposed [Base Modelica standard](https://github.com/modelica/ModelicaSpecification/tree/MCP/0031/RationaleMCP/0031) in terms of functionality. We are currently not planning to distribute a Modelica parser with CasADi, but we are coordinating the Base Modelica effort with developers of the open-source [Rumoca](https://github.com/cognipilot/rumoca) tool. Rumoca includes a proof-of-concept implementation for converting Modelica into CasADi/DaeBuilder Python scripts.
