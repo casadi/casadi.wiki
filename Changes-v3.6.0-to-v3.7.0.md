@@ -76,7 +76,7 @@ print(mpower(diag(v),-1))
 
 
 ## AD
- * The ability to perform algorithmic differentiation on nlp solvers incurs some overhead and surprises for novice users, even when unused. The default settings of `calc_lam_p` and `no_nlp_grad` have now been made `false` and `true` respectively, eliminating that overhead.
+ * The ability to perform algorithmic differentiation on nlp solvers incurs some overhead and surprises for novice users, even when unused. **breaking** The default settings of `calc_lam_p` and `no_nlp_grad` for `nlpsol` have now been made `false` and `true` respectively, eliminating that overhead.
 
 ## Code-generation
  * We now avoid copying over input arguments into a local workvector before acting upon them.
