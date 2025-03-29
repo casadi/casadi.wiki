@@ -45,14 +45,14 @@ f_compact(x_num,e_0,e_1) % -0.116384
 f(x_num,p_num,q_num) % -0.116384
 ```
 
- * New functionality `separate_linear`. The purpose is to separate out parts of an expression graph that are constant or linear.
+ * New functionality `separate_linear`. The purpose is to separate out parts of an expression graph that are constant or linear.  Note that the partitioning is done with a straightforward pass through the graph. There are no computer-algebra-system type of transformations performed to influence the partitioning.
 ```
 [expr_const,expr_lin,expr_nonlin] = separate_linear(cos(p)+7*x+x*y, [x,y], p)
 expr_const: cos(p)
 expr_lin: 7*x
 expr_nonlin: x*y
 ```
-  Note that the partitioning is done with a straightforward pass through the graph. There are no computer-algebra-system type of transformations performed to influence the partitioning.
+
 
  * Several bugfixes related to arguments shaped (0-by-n) or (n-by-0). **breaking** Your code may be relying on broken implementations of `diagcat` and `jtimes`.
 
