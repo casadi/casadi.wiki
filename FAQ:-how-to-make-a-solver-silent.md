@@ -16,4 +16,8 @@ options.print_time = false;
 options.ipopt.print_level = 0;
 ```
 
+Other solvers: 
+- [qpOASES (in BlockSQP)](https://github.com/casadi/casadi/discussions/3521#discussioncomment-8067418)
+- [OSQP](https://github.com/casadi/casadi/discussions/3174)
+
 Other descriptions: suppress solver output, no printing, restrict printing, reduced verbosity
