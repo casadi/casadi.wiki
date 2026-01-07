@@ -1,5 +1,16 @@
 # Release notes
 
+## Thread-safety in codegen: checkout/release
+
+There was a longstanding issue (#2463) that finally got tackled.
+It is now safe to evaluate code-generated non-trivial Functions (ie. with  memory objects, such as nlp/qp solvers) in a multi-threaded context.
+
+The ingredients are:
+ * Make sure the consumer of the generated code calls incref/decref from the main thread.
+ * Pass 'thread_safe' true option in the code-generation step. This will inject generic mutex facilities into the generate code
+ * When compiling, choose pass one of these compiler definitions: `CASADI_THREAD_TYPE=CASADI_THREAD_TYPE_POSIX`, `CASADI_THREAD_TYPE=CASADI_THREAD_TYPE_C11`, `CASADI_THREAD_TYPE=CASADI_THREAD_TYPE_OMP`
+ * When compiling, specify the maximum number of threads with e.g.: `CASADI_MAX_NUM_THREADS=2`
+
 ## DaeBuilder / FMI interoperability
  * The `DaeBuilder.export_fmu` function now returns a dictionary with the relative path for each generated file instead of just a list of generated files.
  * FMUs exported from CasADi now contains the serialized CasADi expressions defined by a so-called FMI Layered Standard. If the same FMU is imported into CasADi, a symbolic DaeBuilder instance instead of a standard (black-box C API) instance is created.
