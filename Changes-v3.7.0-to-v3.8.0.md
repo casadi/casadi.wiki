@@ -8,7 +8,7 @@ It is now safe to evaluate code-generated non-trivial Functions (ie. with  memor
 The ingredients are:
  * Make sure the consumer of the generated code calls incref/decref from the main thread.
  * Pass 'thread_safe' true option in the code-generation step. This will inject generic mutex facilities into the generate code
- * When compiling, choose pass one of these compiler definitions: `CASADI_THREAD_TYPE=CASADI_THREAD_TYPE_POSIX`, `CASADI_THREAD_TYPE=CASADI_THREAD_TYPE_C11`, `CASADI_THREAD_TYPE=CASADI_THREAD_TYPE_OMP`
+ * When compiling, choose pass one of these compiler definitions: `CASADI_THREAD_TYPE=CASADI_THREAD_TYPE_POSIX`, `CASADI_THREAD_TYPE=CASADI_THREAD_TYPE_C11`, `CASADI_THREAD_TYPE=CASADI_THREAD_TYPE_OMP` and `CASADI_THREAD_TYPE=CASADI_THREAD_TYPE_WINDOWS`
  * When compiling, specify the maximum number of threads with e.g.: `CASADI_MAX_NUM_THREADS=2`
 
 ## DaeBuilder / FMI interoperability
