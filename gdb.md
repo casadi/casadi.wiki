@@ -18,6 +18,8 @@ bt
 
 ##  On windows
 
+Make sure to build casadi with CMAKE_BUILD_TYPE=RelWithDebInfo.
+
  * Go to your anaconda context shell.
  * Get absolute path to your python.exe via `where python`, e.g. `C:\Users\Gebruiker\miniconda3\envs\py310\python.exe`.
  * Run `gdb --args C:\Users\Gebruiker\miniconda3\envs\py310\python.exe function.py Functiontests.test_codegen_thread_safe --run_slow`
