@@ -26,5 +26,5 @@ bt
  * Enter `run`
 
 There is also a valgrind facsimile:
-`C:\Users\Gebruiker\casadi\test\python>C:\Users\Gebruiker\Downloads\DrMemory-Windows-2.6.0\DrMemory-Windows-2.6.0\bin64\drmemory.exe C:\Users\Gebruiker\miniconda3\envs\py310\python.exe function.py Functiontests.test_codegen_thread_safe --run_slow`
+`C:\Users\Gebruiker\Downloads\DrMemory-Windows-2.6.0\DrMemory-Windows-2.6.0\bin64\drmemory.exe C:\Users\Gebruiker\miniconda3\envs\py310\python.exe function.py Functiontests.test_codegen_thread_safe --run_slow`
 
