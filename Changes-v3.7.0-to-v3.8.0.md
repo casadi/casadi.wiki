@@ -2,8 +2,9 @@
 
 ## More efficient matrix multiplication
 
-CasADi was historically targeted to small/medium heterogeneous dynamic systems, with the appearance of dense matrix-matrix multiply being assumed a rarity.
- * CasADi runtime now has a specialization for dense matrix-matrix multiply (only codegen had it so far)
+CasADi was historically targeted to small/medium heterogeneous dynamic systems, with the appearance of dense-dense multiply being assumed a rarity. Note that sparse-sparse multiply does typically occur, in solver numerics.
+ * CasADi runtime now has a specialization for dense-dense multiply (only codegen had it so far)
+ * CasADi runtime and codegen now has a specialization for dense-sparse multiplication
  * CasADi runtime and codegen `mtimes` now take an extra 'blas argument':
 
 The following 
