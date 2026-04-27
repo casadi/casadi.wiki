@@ -1,5 +1,20 @@
 # Release notes
 
+## More efficient matrix multiplication
+
+CasADi was historically targeted to small/medium heterogeneous dynamic systems, with the appearance of dense matrix-matrix multiply being assumed a rarity.
+ * CasADi runtime now has a specialization for dense matrix-matrix multiply (only codegen had it so far)
+ * CasADi runtime and codegen `mtimes` now take an extra 'blas argument':
+
+The following 
+```python
+  mtimes(A, B)                    # default: built-in reference kernel (triple loop)                                                                                                       
+  mtimes(A, B, "reference")       # same -- explicit                                                                                                                                    
+  mtimes(A, B, "classic")         # Uses whatever was built into casadi via WITH_LAPACK (typically openblas)                                                                                                     
+  mtimes(A, B, "blasfeo")         # uses blasfeo     
+```
+The `blas` argument is ignored when dealing with sparse matrices
+
 ## Thread-safety in codegen: checkout/release
 
 There was a longstanding issue (#2463) that finally got tackled.
