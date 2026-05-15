@@ -38,6 +38,7 @@ The ingredients are:
  * Support for Python 2.7 and 3.6 is dropped
  * Python binaries 3.11 and upwards now make use of [the Python stable ABI](https://peps.python.org/pep-0652/). Thanks @jackvreeken ; Tjerk Vreeken for suggesting.
  * Python, Matlab and Octave binaries targeting linux are now compiled with manylinux_2_28 (previously manylinux2014). manylinux2014 python wheels are still supplied in parallel for backwards compatibility.
+ * As a consequence, we no longer use `CXX_USE_CXX11_ABI=0`.
  * Python binaries are no longer accessible as zip files. The mode of distribution is now solely wheels.
 
 ## Solvers
