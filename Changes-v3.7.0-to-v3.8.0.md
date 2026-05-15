@@ -31,5 +31,13 @@ The ingredients are:
  * The `DaeBuilder.export_fmu` function now returns a dictionary with the relative path for each generated file instead of just a list of generated files.
  * FMUs exported from CasADi now contains the serialized CasADi expressions defined by a so-called FMI Layered Standard. If the same FMU is imported into CasADi, a symbolic DaeBuilder instance instead of a standard (black-box C API) instance is created.
 
+## Python
+ * Python wheel now ship with type stubs. Thanks @ghorn ; Greg Horn for suggeting.
+
+## Binaries
+ * Support for Python 2.7 and 3.6 is dropped
+ * Python binaries 3.11 and upwards now make use of [the Python stable ABI](https://peps.python.org/pep-0652/). Thanks @jackvreeken ; Tjerk Vreeken for suggesting.
+ * Python, Matlab and Octave binaries targeting linux are now compiled with manylinux_2_28 (previously manylinux2014). manylinux2014 python wheels are still supplied in parallel for backwards compatibility.
+
 ## Solvers
  * FICO Xpress, Mosek, madNLP (major upgrade by @apozharski ; Anton Edvinovich Pozharskiy ), UNO (contribution by @david0oo; David Kiessling) 
