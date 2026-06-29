@@ -489,14 +489,6 @@ The full list of closed issues for this release is available
 ## Plugin versions used in binaries
 ### 3.8.0
 
- * sundials-interface, Interface to the ODE/DAE integrator suite SUNDIALS.
- * csparse-interface, Interface to the sparse direct linear solver CSparse.
- * superscs-interface, Interface to QP solver SUPERSCS.
- * osqp-interface, Interface to QP solver OSQP.
- * tinyxml-interface, Interface to the XML parser TinyXML.
- * lacemodelica-interface, Interface to the Modelica parser LaceModelica.
- * qpoases-interface, Interface to the active-set QP solver qpOASES.
- * blocksqp-interface, Interface to the NLP solver blockSQP.
  * cplex-mockup-build, Use mockup CPLEX (BUILD_MOCKUPS_VERSION=master) from downloaded source (BUILD_MOCKUPS_GIT_REPO=https://github.com/casadi/mockups.git).
  * snopt-mockup-build, Use mockup SNOPT (BUILD_MOCKUPS_VERSION=master) from downloaded source (BUILD_MOCKUPS_GIT_REPO=https://github.com/casadi/mockups.git).
  * knitro-mockup-build, Use mockup KNITRO (BUILD_MOCKUPS_VERSION=master) from downloaded source (BUILD_MOCKUPS_GIT_REPO=https://github.com/casadi/mockups.git).
@@ -532,39 +524,6 @@ The full list of closed issues for this release is available
  * protobuf-sourcebuild, Build Protobuf from source
  * libzip-sourcebuild, Build LIBZIP (BUILD_LIBZIP_VERSION=v1.11.3) from downloaded source (BUILD_LIBZIP_GIT_REPO=https://github.com/nih-at/libzip).
  * zlib-sourcebuild, Build ZLIB (BUILD_ZLIB_VERSION=v1.3.1) from downloaded source (BUILD_ZLIB_GIT_REPO=https://github.com/madler/zlib).
- * cplex-interface, Interface to the QP solver CPLEX.
- * gurobi-interface, Interface to the (mixed-integer) QP solver GUROBI
- * xpress-interface, Interface to the (mixed-integer) LP/QP solver FICO Xpress
- * mosek-interface, Interface to the (mixed-integer) LP/QP/SOCP solver MOSEK
- * knitro-interface, Interface to the NLP solver KNITRO.
- * madnlp-interface, Interface to the NLP solver MadNLP.
- * snopt-interface, Interface to the NLP solver KNITRO.
- * worhp-interface, Interface to the NLP solver Worhp (requires gfortran, gomp).
- * lapack-interface, Interface to LAPACK.
- * mumps-interface, Interface to MUMPS.
- * spral-interface, Interface to SPRAL.
  * coinutils-sourcebuild, Build COINUTILS (BUILD_COINUTILS_VERSION=releases/2.11.12) from downloaded source.
  * osi-sourcebuild, Build OSI (BUILD_OSI_VERSION=releases/0.108.11) from downloaded source.
- * clp-interface, Interface to the LP solver CLP.
  * cgl-sourcebuild, Build CGL (BUILD_CGL_VERSION=releases/0.60.9) from downloaded source.
- * cbc-interface, Interface to the LP solver CBC.
- * uno-interface, Interface to the NLP solver UNO.
- * ipopt-interface, Interface to the NLP solver Ipopt.
- * bonmin-interface, Interface to the MINLP framework Bonmin.
- * highs-interface, Interface to the MILP / QP solver HiGHS.
- * daqp-interface, Interface to the MILP / QP solver DAQP.
- * sleqp-interface, Interface to the NLP solver SLEQP.
- * alpaqa-interface, Interface to the NLP solver Alpaqa.
- * proxqp-interface, Interface to QP solver PROXQP.
- * piqp-interface, Interface to QP solver PIQP.
- * ampl-interface, Interface to the AMPL solver library.
- * zlib-interface, Interface to the zlib.
- * libzip-interface, Interface to the libzip.
- * protobuf-interface, Interface to Protobuf for ONNX.
- * clarabel-interface, Interface to QP solver Clarabel.
- * rumoca-interface, Interface to rumoca.
- * dsdp-interface, Interface to the interior point SDP solver DSDP.
- * clang-interface, Interface to the Clang JIT compiler.
- * ooqp-interface, Interface to the QP solver OOQP (requires BLAS and HSL libraries).
- * sqic-interface, Interface to the QP solver SQIC.
- * slicot-interface, Interface to the controls library SLICOT.
