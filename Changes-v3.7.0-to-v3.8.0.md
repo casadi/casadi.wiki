@@ -415,16 +415,17 @@ new `test/python/numpy_interop.py` suite. Probe availability with
    ([#2628](https://github.com/casadi/casadi/issues/2628)).
 
 ## MATLAB / Octave
+ * Custom `Callback` objects work in MATLAB again: a long-standing regression
+   that made MATLAB callbacks segfault has been fixed
+   ([#1720](https://github.com/casadi/casadi/issues/1720)).
  * Added `vcat`/`hcat` and friends for MATLAB
    ([#4338](https://github.com/casadi/casadi/issues/4338)).
  * Error messages are no longer clipped in MATLAB
    ([#3806](https://github.com/casadi/casadi/issues/3806)) or Octave
    ([#3044](https://github.com/casadi/casadi/issues/3044)).
  * Fixed a missing string typemap for MATLAB
-   ([#4205](https://github.com/casadi/casadi/issues/4205)), option troubles in
-   the SWIG director ([#1946](https://github.com/casadi/casadi/issues/1946)), the
-   `callback.m` test ([#1720](https://github.com/casadi/casadi/issues/1720)), and
-   issues with the Octave 10.2 binary package
+   ([#4205](https://github.com/casadi/casadi/issues/4205)) and issues with the
+   Octave 10.2 binary package
    ([#4193](https://github.com/casadi/casadi/issues/4193)).
 
 ## Building and distribution
