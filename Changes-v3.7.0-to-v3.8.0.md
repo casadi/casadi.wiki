@@ -357,12 +357,60 @@ New capabilities on existing solvers:
    ([#4020](https://github.com/casadi/casadi/issues/4020)).
 
 ## Python
+
+### NumPy interoperability
+
+CasADi now works much more naturally alongside NumPy, through two new pieces.
+
+**A numpy-style array view, `casadi.array` (a.k.a. `casadi.ArrayInterface`).**
+This wraps a `DM`, `SX` or `MX` and gives it NumPy semantics — a logical
+`ndim`, NumPy-style indexing (so `A[0]` is the first *row*, where a plain CasADi
+`M[0]` is the first *element*), axis-aware reductions, and the usual operators.
+Call `.to_casadi()` to get the native CasADi value back. This settles the
+long-standing confusion that CasADi indexing did not match NumPy
+([#2959](https://github.com/casadi/casadi/issues/2959)):
+```python
+import casadi as ca
+A = ca.array([[1, 2, 3], [4, 5, 6]])   # ca.array is ca.ArrayInterface
+A.ndim                                 # 2
+A[0]                                   # first row [1, 2, 3]  (NumPy-style)
+A.to_casadi()                          # back to a native DM / SX / MX
+```
+
+**Opt-in NumPy dispatch via `GlobalOptions.setNumpyMode(1)`.** With this enabled,
+calling a NumPy function on a CasADi value follows NumPy's shape/axis contract
+and returns a `casadi.array`, instead of the old behaviour of silently
+densifying. A large set of NumPy ufuncs (`__array_ufunc__`, NEP 13) and
+array-functions (`__array_function__`, NEP 18) now dispatch natively on CasADi
+types — `np.concatenate`, `np.where`, `np.reshape`, `np.dot`/`np.matmul`/`np.kron`,
+the reductions (`np.sum`, `np.cumsum`, `np.max`, ...), and `np.linalg.*`
+(`solve`, `det`, `inv`, `cholesky`, `norm`) — including symbolic `SX`/`MX`
+inputs ([#2626](https://github.com/casadi/casadi/issues/2626), partly inspired by
+aerosandbox, [#2762](https://github.com/casadi/casadi/issues/2762)):
+```python
+import numpy as np
+from casadi import SX, DM, GlobalOptions
+GlobalOptions.setNumpyMode(1)          # opt in (temporary — becomes the default later)
+
+x = SX.sym("x", 3)
+np.concatenate([x, x])                          # dispatches on a symbolic (NEP 18)
+np.sum(DM([[1, 2], [3, 4]]), axis=0)            # [4, 6] — true NumPy axis semantics
+np.linalg.solve(DM([[2, 0], [0, 4]]), DM([2, 8]))  # np.linalg.* handled natively -> [1, 2]
+```
+Along the way the semantics were corrected to match NumPy exactly: `np.mod`/
+`np.remainder` now follow Python's sign-of-divisor convention (not C's), and
+`np.reshape` follows NumPy's C (row-major) order. The mode is a temporary
+transition switch — `0` (default) keeps the old behaviour but warns, `-1` keeps
+it silently, `1` opts into the new NumPy-aware behaviour — and is covered by a
+new `test/python/numpy_interop.py` suite. Probe availability with
+`hasattr(casadi.GlobalOptions, "setNumpyMode")`.
+
+### Other Python changes
  * Python wheels now ship with type stubs, and the SWIG bindings are checked with
    pyright in CI ([#4315](https://github.com/casadi/casadi/issues/4315)). Thanks
    to @ghorn (Greg Horn) for suggesting this.
  * Fixed a crash under Python 3.10
-   ([#3878](https://github.com/casadi/casadi/issues/3878)), a NumPy `bool_` error
-   ([#1510](https://github.com/casadi/casadi/issues/1510)), and dimension-mismatch
+   ([#3878](https://github.com/casadi/casadi/issues/3878)) and dimension-mismatch
    errors that were swallowed under SWIG 4
    ([#2628](https://github.com/casadi/casadi/issues/2628)).
 
@@ -436,3 +484,86 @@ Hromatko — typo fixes, [#3848](https://github.com/casadi/casadi/pull/3848)).
 
 The full list of closed issues for this release is available
 [on the 3.8 milestone](https://github.com/casadi/casadi/milestone/23?closed=1).
+
+## Plugin versions used in binaries
+### 3.8.0
+
+ * sundials-interface, Interface to the ODE/DAE integrator suite SUNDIALS.
+ * csparse-interface, Interface to the sparse direct linear solver CSparse.
+ * superscs-interface, Interface to QP solver SUPERSCS.
+ * osqp-interface, Interface to QP solver OSQP.
+ * tinyxml-interface, Interface to the XML parser TinyXML.
+ * lacemodelica-interface, Interface to the Modelica parser LaceModelica.
+ * qpoases-interface, Interface to the active-set QP solver qpOASES.
+ * blocksqp-interface, Interface to the NLP solver blockSQP.
+ * cplex-mockup-build, Use mockup CPLEX (BUILD_MOCKUPS_VERSION=master) from downloaded source (BUILD_MOCKUPS_GIT_REPO=https://github.com/casadi/mockups.git).
+ * snopt-mockup-build, Use mockup SNOPT (BUILD_MOCKUPS_VERSION=master) from downloaded source (BUILD_MOCKUPS_GIT_REPO=https://github.com/casadi/mockups.git).
+ * knitro-mockup-build, Use mockup KNITRO (BUILD_MOCKUPS_VERSION=master) from downloaded source (BUILD_MOCKUPS_GIT_REPO=https://github.com/casadi/mockups.git).
+ * gurobi-mockup-build, Use mockup GUROBI (BUILD_MOCKUPS_VERSION=master) from downloaded source (BUILD_MOCKUPS_GIT_REPO=https://github.com/casadi/mockups.git).
+ * xpress-mockup-build, Use mockup XPRESS (BUILD_MOCKUPS_VERSION=master) from downloaded source (BUILD_MOCKUPS_GIT_REPO=https://github.com/casadi/mockups.git).
+ * mosek-mockup-build, Use mockup MOSEK (BUILD_MOCKUPS_VERSION=master) from downloaded source (BUILD_MOCKUPS_GIT_REPO=https://github.com/casadi/mockups.git).
+ * worhp-mockup-build, Use mockup WORHP (BUILD_MOCKUPS_VERSION=master) from downloaded source (BUILD_MOCKUPS_GIT_REPO=https://github.com/casadi/mockups.git).
+ * hsl-mockup-build, Use mockup WORHP (BUILD_MOCKUPS_VERSION=master) from downloaded source (BUILD_MOCKUPS_GIT_REPO=https://github.com/casadi/mockups.git).
+ * madnlp-mockup-build, Use mockup MadNLP (BUILD_MOCKUPS_VERSION=master) from downloaded source (BUILD_MOCKUPS_GIT_REPO=https://github.com/casadi/mockups.git).
+ * alpaqa-sourcebuild, Build Alpaqa (BUILD_ALPAQA_VERSION=develop) from downloaded source (BUILD_ALPAQA_GIT_REPO=https://github.com/jgillis/alpaqa).
+ * highs-sourcebuild, Build HiGHS (BUILD_HIGHS_VERSION=v1.13.1) from downloaded source (BUILD_HIGHS_GIT_REPO=https://github.com/ERGO-Code/HiGHS).
+ * daqp-sourcebuild, Build DAQP (BUILD_DAQP_VERSION=master) from downloaded source (BUILD_DAQP_GIT_REPO=https://github.com/jgillis/daqp.git).
+ * proxqp-sourcebuild, Build PROXQP (BUILD_PROXQP_VERSION=v0.7.2) from downloaded source (BUILD_PROXQP_GIT_REPO=https://github.com/Simple-Robotics/proxsuite.git).
+ * osqp-sourcebuild, Build OSQP (BUILD_OSQP_VERSION=v1.0.0) from downloaded source (BUILD_OSQP_GIT_REPO=https://github.com/osqp/osqp.git).
+ * superscs-sourcebuild, Build SuperSCS (BUILD_SUPERSCS_VERSION=4d2d1bd03ed4cf93e684a880b233760ce34ca69c) from downloaded source (BUILD_SUPERSCS_GIT_REPO=https://github.com/jgillis/scs.git).
+ * sleqp-sourcebuild, Build SLEQP (BUILD_SLEQP_VERSION=patch-1) from downloaded source (BUILD_SLEQP_GIT_REPO=https://github.com/jgillis/sleqp.git).
+ * bonmin-sourcebuild, Build BONMIN (BUILD_BONMIN_VERSION=releases/1.8.9) from downloaded source (BUILD_BONMIN_GIT_REPO=https://github.com/coin-or/Bonmin.git).
+ * ipopt-sourcebuild, Build IPOPT (BUILD_IPOPT_VERSION=3.14.19.mod) from downloaded source (BUILD_IPOPT_GIT_REPO=https://github.com/jgillis/Ipopt-1.git).
+ * cbc-sourcebuild, Build CBC (BUILD_CBC_VERSION=releases/2.10.12) from downloaded source.
+ * clp-sourcebuild, Build CLP (BUILD_CLP_VERSION=releases/1.17.10) from downloaded source (BUILD_CLP_GIT_REPO=https://github.com/coin-or/Clp.git).
+ * mumps-sourcebuild, Build MUMPS (BUILD_MUMPS_TP_VERSION=gate-unconditional-use-omp-lib) from downloaded source (BUILD_MUMPS_TP_GIT_REPO=https://github.com/jgillis/ThirdParty-Mumps.git).
+ * spral-sourcebuild, Build SPRAL (BUILD_SPRAL_VERSION=d385d2c9e858366d257cafaaf05760ffa6543e26) from downloaded source (BUILD_SPRAL_GIT_REPO=https://github.com/ralna/spral.git).
+ * metis-sourcebuild, Build METIS (BUILD_METIS_TP_VERSION=bugfix2) from downloaded source.
+ * fatrop-sourcebuild, Build FATROP (BUILD_FATROP_VERSION=v1.1.0.mod) from downloaded source (BUILD_FATROP_GIT_REPO=https://github.com/jgillis/fatrop.git).
+ * hpipm-sourcebuild, Build HPIPM (BUILD_HPIPM_VERSION=5aac723660da0e1c9c47a9b98a0a80c5789aaed4) from downloaded source (BUILD_HPIPM_GIT_REPO=https://github.com/jgillis/hpipm.git).
+ * trlib-sourcebuild, Build TRLIB (BUILD_TRLIB_VERSION=1599192a02aee4e0cbe47ad1dbb81c7b06ff4f17) from downloaded source (BUILD_TRLIB_GIT_REPO=https://github.com/jgillis/trlib.git).
+ * blasfeo-sourcebuild, Build BLASFEO (BUILD_BLASFEO_VERSION=fb39d77a8c2d87805d38d41635a1402b5bcb9e18) from downloaded source (BUILD_BLASFEO_GIT_REPO=https://github.com/giaf/blasfeo.git).
+ * lapack-sourcebuild, Download and install OpenBLAS for LAPACK+BLAS
+ * eigen3-sourcebuild, Build Eigen (BUILD_EIGEN3_VERSION=3.4.0) from downloaded source (BUILD_EIGEN3_GIT_REPO=https://gitlab.com/libeigen/eigen.git).
+ * simde-sourcebuild, Build Simde (BUILD_SIMDE_VERSION=v0.7.2) from downloaded source.
+ * lacemodelica-sourcebuild, Build LaceModelica (BUILD_LACEMODELICA_VERSION=main) from downloaded source (BUILD_LACEMODELICA_GIT_REPO=https://github.com/yacoda/lacemodelica.git).
+ * onnx-sourcebuild, Build ONNX (BUILD_ONNX_VERSION=v1.18.0) from downloaded source (BUILD_ONNX_GIT_REPO=https://github.com/onnx/onnx).
+ * protobuf-sourcebuild, Build Protobuf from source
+ * libzip-sourcebuild, Build LIBZIP (BUILD_LIBZIP_VERSION=v1.11.3) from downloaded source (BUILD_LIBZIP_GIT_REPO=https://github.com/nih-at/libzip).
+ * zlib-sourcebuild, Build ZLIB (BUILD_ZLIB_VERSION=v1.3.1) from downloaded source (BUILD_ZLIB_GIT_REPO=https://github.com/madler/zlib).
+ * cplex-interface, Interface to the QP solver CPLEX.
+ * gurobi-interface, Interface to the (mixed-integer) QP solver GUROBI
+ * xpress-interface, Interface to the (mixed-integer) LP/QP solver FICO Xpress
+ * mosek-interface, Interface to the (mixed-integer) LP/QP/SOCP solver MOSEK
+ * knitro-interface, Interface to the NLP solver KNITRO.
+ * madnlp-interface, Interface to the NLP solver MadNLP.
+ * snopt-interface, Interface to the NLP solver KNITRO.
+ * worhp-interface, Interface to the NLP solver Worhp (requires gfortran, gomp).
+ * lapack-interface, Interface to LAPACK.
+ * mumps-interface, Interface to MUMPS.
+ * spral-interface, Interface to SPRAL.
+ * coinutils-sourcebuild, Build COINUTILS (BUILD_COINUTILS_VERSION=releases/2.11.12) from downloaded source.
+ * osi-sourcebuild, Build OSI (BUILD_OSI_VERSION=releases/0.108.11) from downloaded source.
+ * clp-interface, Interface to the LP solver CLP.
+ * cgl-sourcebuild, Build CGL (BUILD_CGL_VERSION=releases/0.60.9) from downloaded source.
+ * cbc-interface, Interface to the LP solver CBC.
+ * uno-interface, Interface to the NLP solver UNO.
+ * ipopt-interface, Interface to the NLP solver Ipopt.
+ * bonmin-interface, Interface to the MINLP framework Bonmin.
+ * highs-interface, Interface to the MILP / QP solver HiGHS.
+ * daqp-interface, Interface to the MILP / QP solver DAQP.
+ * sleqp-interface, Interface to the NLP solver SLEQP.
+ * alpaqa-interface, Interface to the NLP solver Alpaqa.
+ * proxqp-interface, Interface to QP solver PROXQP.
+ * piqp-interface, Interface to QP solver PIQP.
+ * ampl-interface, Interface to the AMPL solver library.
+ * zlib-interface, Interface to the zlib.
+ * libzip-interface, Interface to the libzip.
+ * protobuf-interface, Interface to Protobuf for ONNX.
+ * clarabel-interface, Interface to QP solver Clarabel.
+ * rumoca-interface, Interface to rumoca.
+ * dsdp-interface, Interface to the interior point SDP solver DSDP.
+ * clang-interface, Interface to the Clang JIT compiler.
+ * ooqp-interface, Interface to the QP solver OOQP (requires BLAS and HSL libraries).
+ * sqic-interface, Interface to the QP solver SQIC.
+ * slicot-interface, Interface to the controls library SLICOT.
