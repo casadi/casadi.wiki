@@ -2,16 +2,16 @@
 
 ## New frontends
 
-CasADi gains two brand-new language front-ends this release, each with a full set
-of ported examples under `docs/examples`.
+CasADi gains two new language front-ends, each with a set
+of examples under `docs/examples` shipped in the example pack.
+This is experimental work. Users are encouraged to try it out and post any bugs.
 
 ### Julia
 
-CasADi can now be driven from Julia. The bindings expose the familiar API, so a
-small NLP reads much like it does in Python (from
-`docs/examples/julia/simple_nlp.jl`):
+CasADi can now be driven from Julia without Python intermediary, thanks to an extension of SWIG.
+The example `docs/examples/julia/simple_nlp.jl` should look fairly familiar to seasoned CasADi Python users:
 ```julia
-import CasADi as ca   # the CasADi Julia bindings, imported as `ca`
+import CasADi as ca
 
 x = ca.SX.sym("x", 2)
 f = x[1]^2 + x[2]^2          # objective
@@ -46,7 +46,7 @@ console.log("primal solution = " + sol["x"]);
 
 The same module loads straight from a CDN (e.g. `unpkg.com/@casadi/casadi-wasm`),
 so if you are into vibecoding self-contained HTML pages, you can now drop a full
-CasADi optimization — IPOPT and all — into a single static `.html` file with no
+CasADi optimization - IPOPT and all - into a single static `.html` file with no
 build step (see `docs/examples/javascript/unpkg_demo.html`).
 
 ## ONNX interoperability
@@ -66,13 +66,11 @@ participate directly in CasADi computations:
    differentiated analytically by CasADi like any other expression and takes part
    in code generation.
 
-Both modes are driven through the same `GraphBuilder` facade:
+Both modes are driven through a new `GraphBuilder` class:
 ```python
-from casadi import GraphBuilder, DM
-
 # Black-box: load an ONNX model and evaluate it as a CasADi Function
-f = GraphBuilder("model.onnx").create("f")
-print(f(DM([0.5, 1.0, -2.0])))
+f = ca.GraphBuilder("model.onnx").create("f")
+print(f(ca.vertcat(0.5, 1.0, -2.0)))
 
 # Symbolic: import the model into native, differentiable CasADi expressions ...
 g = GraphBuilder("model.onnx").create("g", {"symbolic": True})
@@ -111,7 +109,7 @@ penalized:
  * `det(A, lsolver)` computes a determinant through a linear-solver
    factorization (e.g. CSparse LU, `symbolic_qr`) instead of cofactor expansion,
    making determinants of large, sparse matrices practical
-   ([#2821](https://github.com/casadi/casadi/issues/2821)).
+   ([#2821](https://github.com/casadi/casadi/issues/2821)). Thanks @nielsvd (Niels van Duijkeren).
  * B-splines now accept symbolic knots: the `bspline` constructor takes its knots
    (and coefficients) as `MX`, so knot positions can be supplied or differentiated
    at evaluation time rather than baked in at construction.
@@ -149,15 +147,14 @@ penalized:
 
 Expression and Function graphs can now be optimized through a single, ordered
 pipeline of passes, exposed as `Function.transform` (and as a free function
-`transform`/`simplify` on expressions and lists of expressions). This is the new,
+`transform` on expressions). This is the new,
 consistent entry point for graph simplification, replacing the older per-type
 `simplify` methods ([#4227](https://github.com/casadi/casadi/issues/4227)); the
 simplification engine underneath has itself been substantially reworked and
 extended ([#2069](https://github.com/casadi/casadi/issues/2069),
 [#4219](https://github.com/casadi/casadi/issues/4219)).
 
-It applies either to a bare expression (or a list of expressions) through the
-free function, or to a whole Function, rewriting its graph:
+The syntax takes the form of a list of verbs such as **combine_terms** prefixed with "simplify".
 ```python
 # on an expression (or list of expressions):
 transform(8*y - 3*y, [["simplify", "combine_terms"]])   # -> 5*y
@@ -167,17 +164,17 @@ f.transform([["simplify", "combine_terms"]])
 f.transform()        # default: cse + ref_count + const_folding + empty_inputs
 ```
 
-The optimizations currently available as `simplify` tasks are:
- * **combine_terms** — like terms are collected into a single weighted term:
+The currently available verbs are:
+ * **combine_terms**: (old `simplify`) like terms are collected into a single weighted term:
    ```python
    transform(8*y - 3*y, [["simplify", "combine_terms"]])   # -> 5*y
    transform(8*(5*x) - 3*(x + 3 + (12*x - x) - 17*x),
              [["simplify", "combine_terms"]])               # -> 55*x - 9
    ```
- * **const_folding** — constant subgraphs are evaluated once, at build time. A
+ * **const_folding**: constant subgraphs are evaluated once, at build time. A
    product of constant matrices collapses to a single constant matrix, leaving
    only the symbol-dependent work (see the worked example below), and call nodes
-   that invariably evaluate to zero are dropped
+   that invariably evaluated to zero are dropped
    ([#172](https://github.com/casadi/casadi/issues/172),
    [#2574](https://github.com/casadi/casadi/issues/2574),
    [#3019](https://github.com/casadi/casadi/issues/3019)):
@@ -185,18 +182,20 @@ The optimizations currently available as `simplify` tasks are:
    A = MX(DM([[2, 0], [1, 3]]))
    transform(A @ A @ x, [["simplify", "const_folding"]])   # A@A precomputed to [[4,0],[5,9]]
    ```
- * **ref_count** — small rewrites that are applied only when they do not create
-   extra work; for example a double negation cancels, as long as the inner
-   result is not also used somewhere else:
+ * **ref_count**: a long-awaited class of simplifications that can make use of reference counting.
+   There have been a great deal of on-the-fly simplifications such `a+b-a` -> `b` since a long while in CasADi.
+   These are restricted to situations where the resultant nodes set is unconditionally beneficial.
+   As an example, a transformation `-(a-b)` -> `b-a` is only beneficial if `a-b` is not used somewhere else in the graph.
+   The list of reference-counting aware simplifications is fairly limited for now, but is expected to grow in the future.
    ```python
    transform(-(a - b), [["simplify", "ref_count"]])        # -> b - a
    ```
- * **cse** — common subexpression elimination: a repeated subexpression is
-   computed once and shared rather than recomputed per use:
+ * **cse**: common subexpression elimination: a repeated subexpression is
+   computed once and shared rather than recomputed per use (also available as `cse`):
    ```python
-   Function("f", [x], [sin(x) + 1, sin(x) + 2])            # sin(x) evaluated once, shared
+   transform(sin(x)+1/sin(x), [["simplify", "cse"]])       # sin(x) evaluated once, shared
    ```
- * **empty_inputs** — a Function argument that never reaches an output is
+ * **empty_inputs**: a Function argument that never reaches an output is
    replaced by a structurally-empty matrix, flagging it as unused
    ([#4214](https://github.com/casadi/casadi/issues/4214)):
    ```python
@@ -210,13 +209,18 @@ an `SXFunction`, and `external` applies a transform supplied by an external
 shared library (for plugin-defined optimizations).
 
 Passes run in the order given; an integer before a task sets how many times it
-runs — a positive count runs it that many times, and `0` runs it until a fixed
-point — so a pipeline can be iterated to convergence.
+runs - a positive count runs it that many times, and `0` runs it until a fixed
+point - so a pipeline can be iterated to convergence.
+
+For example, the following commands runs an unlimited amount "ref_count" passes, followed by 2 "constant_folding" passes.
+```python
+f.transform("g", [["simplify",0,"ref_count",2,"const_folding"]])
+```
 
 ## Function
  * A new `Function.activity(mask)` propagates an input "activity" mask (which
-   input nonzeros may be nonzero) to the outputs, exploiting annihilation — an
-   inactive operand of a multiplication kills the product — so it is strictly
+   input nonzeros may be nonzero) to the outputs, exploiting annihilation - an
+   inactive operand of a multiplication kills the product - so it is strictly
    sharper than ordinary sparsity propagation
    ([#3019](https://github.com/casadi/casadi/issues/3019)).
  * `get_function()` now raises a clear error instead of crashing when given an
@@ -227,6 +231,7 @@ point — so a pipeline can be iterated to convergence.
    ([#4236](https://github.com/casadi/casadi/issues/4236)), and the
    `detect_simple_bounds` helper now observes the `expand` option
    ([#4235](https://github.com/casadi/casadi/issues/4235)).
+   For example, a Function constructed with 'print_instructions' now still prints the instructions after an `.expand()` pass.
 
 ## Code generation
 
@@ -255,10 +260,10 @@ Other code-generation changes:
  * Code-generated memory handling has been refactored
    ([#4250](https://github.com/casadi/casadi/issues/4250)). **breaking**: the
    generated C API no longer exposes the legacy `alloc_mem`/`init_mem`/`free_mem`
-   entry points; memory is managed through `checkout`/`release`
+   entry points. They were always ignored by `external` so it is unlikely that any code relied on theire presence.
+   Memory was always managed through `checkout`/`release`
    ([#4249](https://github.com/casadi/casadi/issues/4249),
-   [#3764](https://github.com/casadi/casadi/issues/3764)). Code calling the old
-   entry points directly must be updated.
+   [#3764](https://github.com/casadi/casadi/issues/3764)).
  * Code-generated subroutines that were missing the `CASADI_PREFIX` are now
    correctly prefixed ([#4245](https://github.com/casadi/casadi/issues/4245)).
  * Sliced get/set/assign of nonzeros now generates efficient code rather than a
@@ -321,8 +326,8 @@ New solver interfaces:
    ([#2797](https://github.com/casadi/casadi/issues/2797),
    [#4360](https://github.com/casadi/casadi/pull/4360); contribution by
    @brunoficoxpress, Bruno Vieira). It can extract an irreducible infeasible set
-   (IIS) — a minimal subset of constraints and bounds that together make a model
-   infeasible — to help diagnose infeasible problems.
+   (IIS) - a minimal subset of constraints and bounds that together make a model
+   infeasible - to help diagnose infeasible problems.
  * Mosek, a new `conic` interface.
  * PIQP, a new `conic` interface wrapping the PIQP proximal interior-point QP
    solver.
@@ -353,17 +358,17 @@ New capabilities on existing solvers:
    ([#3090](https://github.com/casadi/casadi/issues/3090)).
 
 ## Opti
- * `opti.dual` no longer returns false values for the dual variables
+ * **breaking** Fix in `opti.dual` return values
    ([#4020](https://github.com/casadi/casadi/issues/4020)).
 
 ## Python
 
 ### NumPy interoperability
 
-CasADi now works much more naturally alongside NumPy, through two new pieces.
+CasADi now works much more naturally alongside NumPy, through two new facilities.
 
 **A numpy-style array view, `casadi.array` (a.k.a. `casadi.ArrayInterface`).**
-This wraps a `DM`, `SX` or `MX` and gives it NumPy semantics — a logical
+This wraps a `DM`, `SX` or `MX` and gives it NumPy semantics: a logical
 `ndim`, NumPy-style indexing (so `A[0]` is the first *row*, where a plain CasADi
 `M[0]` is the first *element*), axis-aware reductions, and the usual operators.
 Call `.to_casadi()` to get the native CasADi value back. This settles the
@@ -377,33 +382,49 @@ A[0]                                   # first row [1, 2, 3]  (NumPy-style)
 A.to_casadi()                          # back to a native DM / SX / MX
 ```
 
-**Opt-in NumPy dispatch via `GlobalOptions.setNumpyMode(1)`.** With this enabled,
-calling a NumPy function on a CasADi value follows NumPy's shape/axis contract
+**Opt-in NumPy dispatch via `GlobalOptions.setNumpyMode(1)`.**
+
+With this enabled, calling a NumPy function on a CasADi value follows NumPy's shape/axis contract
 and returns a `casadi.array`, instead of the old behaviour of silently
 densifying. A large set of NumPy ufuncs (`__array_ufunc__`, NEP 13) and
 array-functions (`__array_function__`, NEP 18) now dispatch natively on CasADi
 types — `np.concatenate`, `np.where`, `np.reshape`, `np.dot`/`np.matmul`/`np.kron`,
 the reductions (`np.sum`, `np.cumsum`, `np.max`, ...), and `np.linalg.*`
-(`solve`, `det`, `inv`, `cholesky`, `norm`) — including symbolic `SX`/`MX`
+(`solve`, `det`, `inv`, `cholesky`, `norm`) - including symbolic `SX`/`MX`
 inputs ([#2626](https://github.com/casadi/casadi/issues/2626), partly inspired by
 aerosandbox, [#2762](https://github.com/casadi/casadi/issues/2762)):
 ```python
 import numpy as np
 from casadi import SX, DM, GlobalOptions
-GlobalOptions.setNumpyMode(1)          # opt in (temporary — becomes the default later)
+GlobalOptions.setNumpyMode(1)          # opt in (temporary - becomes the default later)
 
 x = SX.sym("x", 3)
 np.concatenate([x, x])                          # dispatches on a symbolic (NEP 18)
 np.sum(DM([[1, 2], [3, 4]]), axis=0)            # [4, 6] — true NumPy axis semantics
 np.linalg.solve(DM([[2, 0], [0, 4]]), DM([2, 8]))  # np.linalg.* handled natively -> [1, 2]
 ```
-Along the way the semantics were corrected to match NumPy exactly: `np.mod`/
-`np.remainder` now follow Python's sign-of-divisor convention (not C's), and
-`np.reshape` follows NumPy's C (row-major) order. The mode is a temporary
-transition switch — `0` (default) keeps the old behaviour but warns, `-1` keeps
-it silently, `1` opts into the new NumPy-aware behaviour — and is covered by a
-new `test/python/numpy_interop.py` suite. Probe availability with
-`hasattr(casadi.GlobalOptions, "setNumpyMode")`.
+
+The mode is a transitional feature: `0` (default) keeps the old behaviour but warns, `-1` keeps
+it silently, `1` opts into the new NumPy-aware behaviour. As the mode may disappear in the future, it is best to probe availability with `hasattr(casadi.GlobalOptions, "setNumpyMode")`.
+
+### NumPy bug
+**breaking** The behavior of `np.remainder`/`np.mod`/`%` applied on CasADi types was fixed to be in align with numpy expectations.
+
+All of the below return `1` in Python.
+```
+print(np.remainder(3,2))
+print(np.mod(3,2))
+print(3 % 2)
+```
+
+Now consider the CasADi variants:
+```
+print(np.remainder(ca.DM(3),ca.DM(2)))
+print(np.mod(ca.DM(3),ca.DM(2)))
+print(ca.DM(3) % np.array(2))
+```
+
+These returned `-1` in prior CasADi versions, and now return 1.
 
 ### Other Python changes
  * Python wheels now ship with type stubs, and the SWIG bindings are checked with
@@ -529,3 +550,7 @@ The full list of closed issues for this release is available
  * coinutils-sourcebuild, Build COINUTILS (BUILD_COINUTILS_VERSION=releases/2.11.12) from downloaded source.
  * osi-sourcebuild, Build OSI (BUILD_OSI_VERSION=releases/0.108.11) from downloaded source.
  * cgl-sourcebuild, Build CGL (BUILD_CGL_VERSION=releases/0.60.9) from downloaded source.
+ 
+
+
+
