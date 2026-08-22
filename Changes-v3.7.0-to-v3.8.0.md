@@ -26,7 +26,7 @@ println("primal solution = ", sol["x"])
 ### JavaScript / WebAssembly
 
 CasADi now runs in the browser and in Node.js as a WebAssembly module
-([#4355](https://github.com/casadi/casadi/issues/4355)), distributed on npm. As
+([#4355](https://github.com/casadi/casadi/issues/4355)), distributed on [npm](https://www.npmjs.com/package/@casadi/casadi-wasm). As
 JavaScript has no operator overloading, expressions are built with functional
 forms such as `ca.plus`/`ca.times` (from
 `docs/examples/javascript/simple_nlp.js`):
