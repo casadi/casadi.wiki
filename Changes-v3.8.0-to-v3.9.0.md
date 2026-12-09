@@ -16,6 +16,16 @@
    which_jump(e, vertcat(x, y), True)  # [True, False, True]: which entries of e may jump
    jumps_in(e, y)                      # False
    ```
+ * New `is_continuous(expr, var, order)` tells whether an expression is continuous
+   in a variable, together with its derivatives up to `order` (default 0)
+   ([#4443](https://github.com/casadi/casadi/issues/4443)). It is conservative
+   in the other direction: it may answer false for an expression that is in fact
+   continuous, never true for one that is not.
+   ```python
+   is_continuous(fabs(x), x)      # True
+   is_continuous(fabs(x), x, 1)   # False: the derivative sign(x) jumps
+   is_continuous(floor(x)*y, y)   # True: the jump is in x, not in y
+   ```
  * **breaking**: `is_linear` and `is_quadratic` now return false when the
    expression may jump in the variable
    ([#4443](https://github.com/casadi/casadi/issues/4443)). Before,
